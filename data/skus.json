@@ -1,7 +1,7 @@
 {
   "_description": "eBay-resolved canonical identity layer. Bridges to the editorial contamination registry via contamination_key; does not subsume it.",
   "version": "0.1.0",
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "skus": {
     "peak-design-pro-tripod": {
       "contamination_key": "peak-design-pro-tripod",
@@ -18031,7 +18031,22 @@
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-10-08T04:46:08Z"
+      "resolved_at": "2026-10-08T04:46:08Z",
+      "rebind_rejected": {
+        "ts": "2026-11-29T04:45:28Z",
+        "item_id": "128197153291",
+        "title": "HOVERAir X1 Self-Flying Camera Drone – Brand New in Sealed Box",
+        "price_seen": {
+          "value": "275.00",
+          "currency": "USD",
+          "as_of": "2026-11-29T04:45:28Z"
+        },
+        "signals": [
+          "mpn_wiped",
+          "category_flip"
+        ],
+        "hard": false
+      }
     },
     "potensic-atom-lt-2-5k-foldable-expansion": {
       "contamination_key": "potensic-atom-lt-2-5k-foldable-expansion",
@@ -60675,7 +60690,7 @@
       "gtin": null,
       "marketplace_ids": {
         "ebay_epid": "",
-        "ebay_legacy_item_id": "298717519582",
+        "ebay_legacy_item_id": "117537299661",
         "amazon_asin": null
       },
       "unspsc": null,
@@ -60685,7 +60700,7 @@
       },
       "identity": {
         "brand": "Nikon",
-        "mpn": "1761",
+        "mpn": "",
         "gtin_provenance": {
           "chosen_source": null,
           "conflict": true,
@@ -60765,23 +60780,23 @@
             ]
           }
         },
-        "market_title": "Nikon Zf Mirrorless Camera (Body) - STORE DEMO",
-        "image": "https://i.ebayimg.com/images/g/W0MAAeSwutRqvAdG/s-l1600.jpg",
+        "market_title": "USED Nikon Zf Camera Body (#3015764CM)",
+        "image": "https://i.ebayimg.com/images/g/e6wAAeSw9hprA-gP/s-l1600.jpg",
         "image_catalog": "",
         "price_seen": {
-          "value": "1555.00",
+          "value": "1472.49",
           "currency": "USD",
-          "as_of": "2026-11-01T04:01:32Z"
+          "as_of": "2026-11-29T04:00:51Z"
         }
       },
       "affiliate": {
-        "ebay_epn_url": "https://www.ebay.com/itm/298717519582?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FcaSMvPzYll%2F7Te%2FwjuCSg1k%2BujSgaVPLXCoTz2cv90uwgq9VHLlgjprpVUoNWVl0S%2BaMUqRqnLOdPSeOb8jfgnWAIrgBkkiRl3wd0yhGFDbG%2B3OP%2FRKE5SfOsOWHxPpclxuREGqG5o%2FUL0NR5uilhmcakGECe3SDiVVt3T4G6b4SXHSL9zMDcWaWG7pRyzCY%3D",
+        "ebay_epn_url": "https://www.ebay.com/itm/117537299661?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
         "amazon_asin": null
       },
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-11-01T20:41:39Z",
+      "resolved_at": "2026-11-29T04:00:51Z",
       "spec_surface": {
         "wikipedia_title": "Nikon_Zf",
         "wikipedia_title_resolved": "Nikon Zf",
@@ -68695,6 +68710,69 @@
       "source": "generated",
       "minted_needs_review": true,
       "resolved_at": "2026-11-28T04:46:30Z"
+    },
+    "sirui-35mm-f1-8": {
+      "contamination_key": "sirui-35mm-f1-8",
+      "vendor": "Sirui",
+      "model": "35mm f1.8",
+      "gtin": "06952060012001",
+      "marketplace_ids": {
+        "ebay_epid": "7042096240",
+        "ebay_legacy_item_id": "960231500846",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "SIRUI",
+        "mpn": "SRMEK7E",
+        "gtin_provenance": {
+          "chosen_source": "product.gtins",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "product.gtins",
+              "identifier_type": "GTIN",
+              "raw": "6952060012001",
+              "gtin14": "06952060012001",
+              "valid": true
+            },
+            {
+              "source": "product.additionalProductIdentities",
+              "identifier_type": "EAN",
+              "raw": "6952060012001",
+              "gtin14": "06952060012001",
+              "valid": true
+            },
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "6952060012001",
+              "gtin14": "06952060012001",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "SIRUI SR35-M 35mm f/1.8 For Micro Four Thirds (MFT / M4/3) Manual Prime Lens",
+        "image": "https://i.ebayimg.com/images/g/q5MAAeSwc1NrA3LM/s-l1600.jpg",
+        "image_catalog": "https://i.ebayimg.com/images/g/23sAAOSwVu9kH~pt/s-l1200.jpg",
+        "price_seen": {
+          "value": "199.99",
+          "currency": "USD",
+          "as_of": "2026-11-29T06:00:46Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/960231500846?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-11-29T06:00:46Z"
     }
   },
   "substrate": [
