@@ -1,7 +1,7 @@
 {
   "_description": "eBay-resolved canonical identity layer. Bridges to the editorial contamination registry via contamination_key; does not subsume it.",
   "version": "0.1.0",
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "skus": {
     "peak-design-pro-tripod": {
       "contamination_key": "peak-design-pro-tripod",
@@ -68773,6 +68773,129 @@
       "source": "resolved",
       "minted_needs_review": false,
       "resolved_at": "2026-11-29T06:00:46Z"
+    },
+    "canon-70-200mm": {
+      "contamination_key": "canon-70-200mm",
+      "vendor": "Canon",
+      "model": "70 200mm",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "287636816998",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Canon",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Canon EF 70-200mm F/2.8 L USM Telephoto Zoom Lens",
+        "image": "https://i.ebayimg.com/images/g/wIUAAeSwq0VqyI41/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "595.30",
+          "currency": "USD",
+          "as_of": "2026-11-30T04:00:26Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/287636816998?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2B%2FXr0DVHN1ERAjIwVneL6mDIoKCPEVfegUjPNx1t7NBqzSqRjAdqk2lKPpGtzwj1JQwPQRYolsOz3UzWZklpMuXRFtWUJaa91i%2BJe18ZFepIVi6XQkJDyHbNj%2BgHiZVaAiKlMwNC2F8eiXfUTULs4LxhmdXRgqIQd--fCZHRu9Ge14Sz4PhGdwvM8ZIKggZto%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-11-30T04:00:26Z"
+    },
+    "leica-350mm-f4-8": {
+      "contamination_key": "leica-350mm-f4-8",
+      "vendor": "Leica",
+      "model": "350mm f4.8",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "147546772896",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Leica",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Leica LEITZ TELYT-R 350mm F4.8 Telephoto Lens",
+        "image": "https://i.ebayimg.com/images/g/elAAAeSwUXpqle1-/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "617.00",
+          "currency": "USD",
+          "as_of": "2026-11-30T04:00:49Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/147546772896?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde91BieFzDOVf9IxNuRDTJgUykNpCI9OEP92H64G3E%2BrbMNK2hCwV1ZO5IQl%2FD76S8b1M1c90k2EuqA5aMBFQ8vIa0eukSGylqGLul%2FO9z3ouYpoS%2BxwLVcpB2D7DF9ScWJcwJNoRBhYsyqyoiR1%2FW63eoJjzfJuIyY%2B8Lmoh8AttbDcLqeH0hqU%2BVWOgHZbpR4%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-11-30T04:00:49Z"
+    },
+    "hoverair-aqua-ip67-waterproof-water-takeoff-ai-auto-follow": {
+      "contamination_key": "hoverair-aqua-ip67-waterproof-water-takeoff-ai-auto-follow",
+      "vendor": "HoverAir",
+      "model": "AQUA IP67 Waterproof Water Takeoff AI Auto Follow",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "287768297045",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "drone",
+      "marketplace_categories": {
+        "ebay_category_id": "179697"
+      },
+      "identity": {
+        "brand": "HOVERAir",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "HOVERAir AQUA Camera Drone 4K IP67 Waterproof Water Takeoff AI Auto Follow",
+        "image": "https://i.ebayimg.com/images/g/l5wAAeSwzuNrDK3k/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "1977.92",
+          "currency": "USD",
+          "as_of": "2026-11-30T04:47:04Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/287768297045?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAsCHNgUiiE%2FjQhlDTaMiAde8wuwaGRfMv6cqJL%2BoDms0fx32ROzABj3Yov%2FP%2B%2F%2B5Tg974mwiLSUB9X1XxjXC9I%2Bs7A9XoUCZ3AB78VYBPD8p6q9jYBb9ynsGeF0BfZRw0ZLUpMRpprPK4H0mdW6W%2FFUdRcLIajB6sBzXQ%2BzZL2%2B9lnjG3cfygT84SXoxqZlj5Hkm%2BUy3nzN0O3pxrBIU2r%2Bo2ljycfRNOB3cmYrrhqqvY",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-11-30T04:47:04Z"
     }
   },
   "substrate": [
