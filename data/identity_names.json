@@ -2394,6 +2394,18 @@
    ],
    "vendor": "Peak Design"
   },
+  "pentax-135mm-f2-5": {
+   "lenient": [
+    "pentax135f25",
+    "pentax135mmf25"
+   ],
+   "strict": [
+    "pentaxk135mmf25",
+    "smcpentax135mmf25",
+    "smcpentaxk135mm"
+   ],
+   "vendor": "Pentax"
+  },
   "pentax-200mm-f4": {
    "lenient": [
     "pentax200mmf4"
@@ -2451,6 +2463,19 @@
    "strict": [
     "pentaxm200mm",
     "smcpentaxm200"
+   ],
+   "vendor": "Pentax"
+  },
+  "pentax-takumar-135mm-f2-5": {
+   "lenient": [],
+   "strict": [
+    "smctakumar135",
+    "supertakumar135",
+    "takumar135f25",
+    "takumar135mm25",
+    "takumar135mmf25",
+    "takumar25135",
+    "takumarbayonet135"
    ],
    "vendor": "Pentax"
   },
@@ -3412,5 +3437,5 @@
    "vendor": "Zhongyi"
   }
  },
- "registry_version": "1.19.0"
+ "registry_version": "1.20.0"
 }
