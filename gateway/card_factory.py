@@ -171,7 +171,8 @@ def build_card_runner(build_card_path=DEFAULT_BUILD_CARD, askmaddi_prod=None,
     work_queue record, mapping the record's fields onto build_card's CLI:
         slug      -> --sku-id
         label     -> --sku-label
-        category  -> --category
+        category  -> --category  (ONLY without askmaddi_prod; with it the
+                                  spine facet decides — 2026-12-01)
         seed_urls -> --seed-urls   (when present)
         aliases   -> --alias ...   (repeated)
         mount     -> --mount       (when present)
@@ -222,7 +223,6 @@ def build_card_runner(build_card_path=DEFAULT_BUILD_CARD, askmaddi_prod=None,
             python, str(build_card_path),
             '--sku-id', slug,
             '--sku-label', record['label'],
-            '--category', record.get('category') or 'lens',
             '--stop-stage', 'assemble',
             '--enrich-client', enrich_client,
             # ALWAYS passed, including on the default path. Predicting where
@@ -233,6 +233,24 @@ def build_card_runner(build_card_path=DEFAULT_BUILD_CARD, askmaddi_prod=None,
             # us. The formula above is now a starting value, not a prediction.
             '--out', str(build_root),
         ]
+        # Category (2026-12-01): the SPINE FACET decides, not the record.
+        # record['category'] is a copy of the facet taken at enqueue time
+        # (resolve_sku) or '' — and this line used to send
+        # `record.get('category') or 'lens'` as an EXPLICIT --category, which
+        # outranks the spine facet in build_card._resolve_build_category. So a
+        # stale copy beat a corrected facet and an empty one became 'lens':
+        # nine live cards (seven DJI drones built as lens, osmo-360 and
+        # gopro-hero7 as body) carried coma/bokeh/filter-thread axes, and the
+        # 11-19 re-extract rebuilds repeated it (build.log: --category lens).
+        # It also made build_card's EXIT_CATEGORY_UNRESOLVED unreachable from
+        # the factory — the 7/27 'or lens' default build_card's docstring says
+        # was removed. With a spine (every production build), pass nothing:
+        # build_card reads the facet, and a missing facet parks
+        # needs_category for a human to author IN THE SPINE. Without a spine
+        # (tests, diagnostics) the record's category is the only answer, and
+        # it is passed only when set — never invented.
+        if not askmaddi_prod and record.get('category'):
+            cmd += ['--category', record['category']]
         if record.get('resume_stage'):
             # A prior tick exited ENRICH_PARTIAL: the corpus + fingerprinted
             # checkpoint are waiting in the spool. Starting from fetch would

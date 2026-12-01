@@ -713,3 +713,52 @@ def test_build_card_runner_web_and_yt_flags(tmp_path, monkeypatch):
     cf.build_card_runner(build_card_path='/tmp/aggregator-build/build_card.py',
                          enrich_client='mock')(rec)
     assert '--web' not in captured['cmd'] and '--yt' not in captured['cmd']
+
+
+# ─── category comes from the spine facet (2026-12-01) ────────────────────────
+# Nine live cards (seven DJI drones, osmo-360, gopro-hero7) were built with
+# `--category lens`/`body` from a stale or empty record copy while their spine
+# facet said drone/action_cam: the explicit flag outranks the facet in
+# build_card. Production passes the spine, so the factory passes no category.
+
+def _capture_cmd(tmp_path, monkeypatch, record, askmaddi_prod):
+    captured = {}
+
+    def fake_run(cmd, **kw):
+        captured['cmd'] = cmd
+        class R: returncode, stderr, stdout = 0, '', ''
+        return R()
+
+    monkeypatch.setattr(cf.subprocess, 'run', fake_run)
+    bc = tmp_path / 'x' / 'y' / 'z' / 'build_card.py'
+    bc.parent.mkdir(parents=True, exist_ok=True)
+    bc.touch()
+    runner = cf.build_card_runner(build_card_path=bc, enrich_client='mock',
+                                  askmaddi_prod=askmaddi_prod,
+                                  out_root=str(tmp_path / 'spool'))
+    runner(record)
+    return captured['cmd']
+
+
+def test_with_a_spine_no_category_is_passed_even_a_stale_one(tmp_path, monkeypatch):
+    cmd = _capture_cmd(tmp_path, monkeypatch,
+                       {'slug': 'dji-mini-4-pro', 'label': 'DJI Mini 4 Pro',
+                        'category': 'lens'}, askmaddi_prod=str(tmp_path / 'prod'))
+    assert '--category' not in cmd
+    assert '--spine' in cmd
+
+
+def test_with_a_spine_an_empty_category_is_not_invented_as_lens(tmp_path, monkeypatch):
+    cmd = _capture_cmd(tmp_path, monkeypatch,
+                       {'slug': 'dji-neo-2', 'label': 'DJI Neo 2', 'category': ''},
+                       askmaddi_prod=str(tmp_path / 'prod'))
+    assert '--category' not in cmd and 'lens' not in cmd
+
+
+def test_without_a_spine_the_record_category_is_passed_only_when_set(tmp_path, monkeypatch):
+    cmd = _capture_cmd(tmp_path, monkeypatch,
+                       {'slug': 's', 'label': 'L', 'category': 'drone'}, askmaddi_prod=None)
+    assert cmd[cmd.index('--category') + 1] == 'drone'
+    cmd = _capture_cmd(tmp_path, monkeypatch,
+                       {'slug': 's', 'label': 'L'}, askmaddi_prod=None)
+    assert '--category' not in cmd
