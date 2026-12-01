@@ -147,6 +147,20 @@
    ],
    "vendor": "Canon"
   },
+  "canon-24mm-f3-5": {
+   "lenient": [
+    "24mmf35tiltshift",
+    "24mmtiltshift",
+    "canontse24",
+    "tse24mm"
+   ],
+   "strict": [
+    "canon24mmf35tiltshift",
+    "canon24mmtiltshift",
+    "tse24mmf35l"
+   ],
+   "vendor": "Canon"
+  },
   "canon-28-105mm-f3-5": {
    "lenient": [
     "28105mm",
@@ -1009,6 +1023,15 @@
    "strict": [
     "canon600exrt",
     "canon600exrtvs"
+   ],
+   "vendor": "Canon"
+  },
+  "canon-ts-e-24mm-f3-5l-ii": {
+   "lenient": [],
+   "strict": [
+    "tse24ii",
+    "tse24mmf35lii",
+    "tse24mmii"
    ],
    "vendor": "Canon"
   },
@@ -2179,6 +2202,21 @@
    ],
    "vendor": "Nikon"
   },
+  "olympus-50mm-f1-8": {
+   "lenient": [],
+   "strict": [
+    "fzuiko50mmf18",
+    "olympus50mm18",
+    "olympus50mmf18",
+    "olympusautos50mmf18",
+    "olympusfzuikof18",
+    "omzuiko50mmf18",
+    "zuiko50mm18",
+    "zuiko50mmf18",
+    "zuikoautos50mmf18"
+   ],
+   "vendor": "Olympus"
+  },
   "olympus-60mm-f2-8": {
    "lenient": [
     "olympus60mm28",
@@ -2197,6 +2235,24 @@
    "strict": [
     "olympus1240mmf28pro",
     "olympusmzuikodigitaled1240mmf28pro"
+   ],
+   "vendor": "Olympus"
+  },
+  "olympus-om-50mm-f1-2": {
+   "lenient": [],
+   "strict": [
+    "olympus50mmf12",
+    "zuiko50mmf12"
+   ],
+   "vendor": "Olympus"
+  },
+  "olympus-om-50mm-f1-4": {
+   "lenient": [],
+   "strict": [
+    "olympus50mmf14",
+    "omzuiko50mmf14",
+    "zuiko50mmf14",
+    "zuikoautos50mmf14"
    ],
    "vendor": "Olympus"
   },
@@ -2276,6 +2332,18 @@
    "strict": [
     "lumixs100mm",
     "s100mmf28macro"
+   ],
+   "vendor": "Panasonic"
+  },
+  "panasonic-lumix-s-20-60mm": {
+   "lenient": [],
+   "strict": [
+    "lumix2060",
+    "lumix2060mm",
+    "lumixs2060",
+    "lumixs2060mm",
+    "panasonic2060mm",
+    "panasoniclumixs2060mm"
    ],
    "vendor": "Panasonic"
   },
@@ -2519,6 +2587,20 @@
    ],
    "vendor": "Sigma"
   },
+  "sigma-20-60mm-f2-8": {
+   "lenient": [
+    "2060mmdg",
+    "2060mmf284"
+   ],
+   "strict": [
+    "sigma2060",
+    "sigma2060mm",
+    "sigma2060mmf284",
+    "sigmas2060",
+    "sigmas2060mm"
+   ],
+   "vendor": "Sigma"
+  },
   "sigma-20mm-f1-4": {
    "lenient": [
     "sigma20mmf14"
@@ -2708,6 +2790,57 @@
    ],
    "vendor": "Sony"
   },
+  "sony-200-600mm": {
+   "lenient": [],
+   "strict": [
+    "fe200600mm",
+    "sel200600g",
+    "sony200600",
+    "sony200600mm"
+   ],
+   "vendor": "Sony"
+  },
+  "sony-28-70mm-f2-gm": {
+   "lenient": [],
+   "strict": [
+    "2870mmf2gm",
+    "sel2870gm",
+    "sony2870f2",
+    "sony2870mmf2",
+    "sony2870mmf20"
+   ],
+   "vendor": "Sony"
+  },
+  "sony-28-70mm-f3-5": {
+   "lenient": [
+    "2870kitlens",
+    "2870mmf3556",
+    "2870mmkitlens",
+    "fe2870mm",
+    "fe2870mmf3556",
+    "kitlens2870",
+    "sony2870",
+    "sony2870mm",
+    "sony2870mmf3556",
+    "sonyfe2870mm"
+   ],
+   "strict": [
+    "fe2870mmf3556oss",
+    "sel2870",
+    "sony2870mmf3556oss",
+    "sonyfe2870mmf3556oss"
+   ],
+   "vendor": "Sony"
+  },
+  "sony-28-70mm-oss-ii": {
+   "lenient": [],
+   "strict": [
+    "2870mmf3556ossii",
+    "fe2870mmf3556ossii",
+    "sony2870mmossii"
+   ],
+   "vendor": "Sony"
+  },
   "sony-35-f14-gm": {
    "lenient": [
     "gmaster35",
@@ -2745,6 +2878,28 @@
     "fe50mmf28",
     "fe50mmf28macro",
     "sel50m28"
+   ],
+   "vendor": "Sony"
+  },
+  "sony-600mm-f4-gm": {
+   "lenient": [],
+   "strict": [
+    "fe600mmf4",
+    "sel600f40gm",
+    "sony600mmf4"
+   ],
+   "vendor": "Sony"
+  },
+  "sony-600mm-f6-3": {
+   "lenient": [
+    "600mmf63",
+    "600mmf63gm"
+   ],
+   "strict": [
+    "fe600mmf63",
+    "sel600f63gm",
+    "sony600mmf63",
+    "sonyfe600mmf63"
    ],
    "vendor": "Sony"
   },
@@ -3257,5 +3412,5 @@
    "vendor": "Zhongyi"
   }
  },
- "registry_version": "1.18.0"
+ "registry_version": "1.19.0"
 }
