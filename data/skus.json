@@ -1,7 +1,7 @@
 {
   "_description": "eBay-resolved canonical identity layer. Bridges to the editorial contamination registry via contamination_key; does not subsume it.",
   "version": "0.1.0",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "skus": {
     "peak-design-pro-tripod": {
       "contamination_key": "peak-design-pro-tripod",
@@ -19140,6 +19140,34 @@
           "value": "689.95",
           "currency": "USD",
           "as_of": "2026-11-18T20:25:23Z"
+        },
+        "image_catalog": "https://i.ebayimg.com/images/g/G~4AAAzyZONSuAdd/s-l640.jpg",
+        "image_provenance": {
+          "recovered_by": "image-second-pass",
+          "recovered_at": "2026-12-01T04:34:00Z",
+          "query": "Nikon 20126",
+          "winner": {
+            "item_id": "v1|206501589687|0",
+            "epid": "101744710",
+            "title": "Nikon NIKKOR Z 35mm f/1.4 Lens Refurbished"
+          },
+          "epid_match": false,
+          "inspected": [
+            {
+              "item_id": "v1|137857469644|0",
+              "epid": "8069742275",
+              "title": "Nikon NIKKOR Z 35mm f/1.4 Lens for Nikon Z *OPEN BOX*",
+              "had_catalog": false,
+              "accepted": false
+            },
+            {
+              "item_id": "v1|206501589687|0",
+              "epid": "101744710",
+              "title": "Nikon NIKKOR Z 35mm f/1.4 Lens Refurbished",
+              "had_catalog": true,
+              "accepted": true
+            }
+          ]
         }
       },
       "affiliate": {
@@ -68896,6 +68924,96 @@
       "source": "generated",
       "minted_needs_review": true,
       "resolved_at": "2026-11-30T04:47:04Z"
+    },
+    "gopro-hero4": {
+      "contamination_key": "gopro-hero4",
+      "vendor": "GoPro",
+      "model": "hero4",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "128225890156",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "action_cam",
+      "marketplace_categories": {
+        "ebay_category_id": "11724"
+      },
+      "identity": {
+        "brand": "GoPro",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "GoPro Hero 4 Black Action Camera",
+        "image": "https://i.ebayimg.com/images/g/C98AAeSwRvlrDdy3/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "35.00",
+          "currency": "USD",
+          "as_of": "2026-12-01T04:01:56Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/128225890156?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-01T04:01:56Z"
+    },
+    "flashpoint-zoom-r2-manual-flash": {
+      "contamination_key": "flashpoint-zoom-r2-manual-flash",
+      "vendor": "Flashpoint",
+      "model": "zoom r2 manual flash",
+      "gtin": "00840014141630",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "840093647427",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "48515"
+      },
+      "identity": {
+        "brand": "Flashpoint",
+        "mpn": "FP-LF-SM-Z",
+        "gtin_provenance": {
+          "chosen_source": "aspect",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "840014141630",
+              "gtin14": "00840014141630",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Flashpoint FPLFSMZ Zoom R2 Manual Flash Integrated R2 Radio Transceiver",
+        "image": "https://i.ebayimg.com/images/g/vJgAAeSwcPtq65BM/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "29.99",
+          "currency": "USD",
+          "as_of": "2026-12-01T04:02:57Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/840093647427?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-01T04:02:57Z"
     }
   },
   "substrate": [
