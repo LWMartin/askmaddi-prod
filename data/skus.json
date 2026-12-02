@@ -1,7 +1,7 @@
 {
   "_description": "eBay-resolved canonical identity layer. Bridges to the editorial contamination registry via contamination_key; does not subsume it.",
   "version": "0.1.0",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "skus": {
     "peak-design-pro-tripod": {
       "contamination_key": "peak-design-pro-tripod",
@@ -33963,11 +33963,45 @@
         },
         "market_title": "Nikon AF-P DX NIKKOR 10-20mm f/4.5-5.6G VR Lens",
         "image": "https://i.ebayimg.com/images/g/lT0AAeSwF-ZqkfWK/s-l1600.jpg",
-        "image_catalog": "",
+        "image_catalog": "https://i.ebayimg.com/images/g/c2IAAOSwDEdhAWqE/s-l640.jpg",
         "price_seen": {
           "value": "215.00",
           "currency": "USD",
           "as_of": "2026-09-12T04:01:45Z"
+        },
+        "image_provenance": {
+          "recovered_by": "image-second-pass",
+          "recovered_at": "2026-12-02T04:38:24Z",
+          "query": "Nikon 20067",
+          "winner": {
+            "item_id": "v1|206739697726|0",
+            "epid": "7038345036",
+            "title": "Nikon AF-P NIKKOR 10-20mm f/4.5-5.6 G VR Zoom Lens [Top Mint] #8819"
+          },
+          "epid_match": false,
+          "inspected": [
+            {
+              "item_id": "v1|237221358414|0",
+              "epid": "238373004",
+              "title": "Nikon AF-P DX NIKKOR 10-20mm f/4.5-5.6G VR Lens [Near Mint] #9546LTH",
+              "had_catalog": false,
+              "accepted": false
+            },
+            {
+              "item_id": "v1|327373894124|0",
+              "epid": "24099516885",
+              "title": "Nikon AF-P DX NIKKOR 10-20mm f/4.5-5.6G VR Lens with Filter Kit and Memory Card",
+              "had_catalog": false,
+              "accepted": false
+            },
+            {
+              "item_id": "v1|206739697726|0",
+              "epid": "7038345036",
+              "title": "Nikon AF-P NIKKOR 10-20mm f/4.5-5.6 G VR Zoom Lens [Top Mint] #8819",
+              "had_catalog": true,
+              "accepted": true
+            }
+          ]
         }
       },
       "affiliate": {
@@ -68641,11 +68675,38 @@
         },
         "market_title": "Manfrotto 546B Pro Video Tripod Legs w/ 504HD Fluid Head",
         "image": "https://i.ebayimg.com/images/g/srQAAeSwfZhq9huf/s-l1600.jpg",
-        "image_catalog": "",
+        "image_catalog": "https://i.ebayimg.com/images/g/l0gAAMXQ8odRG-A9/s-l640.jpg",
         "price_seen": {
           "value": "279.99",
           "currency": "USD",
           "as_of": "2026-11-28T04:03:48Z"
+        },
+        "image_provenance": {
+          "recovered_by": "image-second-pass",
+          "recovered_at": "2026-12-02T04:47:55Z",
+          "query": "Manfrotto 546B",
+          "winner": {
+            "item_id": "v1|257830701206|0",
+            "epid": "101670903",
+            "title": "Manfrotto 504HD Fluid Video Head + 546B Tripod Kit — With Padded Case"
+          },
+          "epid_match": false,
+          "inspected": [
+            {
+              "item_id": "v1|407245793419|0",
+              "epid": "97751516",
+              "title": "Manfrotto 546B MT502AM Aluminum Headless Tripod Legs 64in 11lb Foldable",
+              "had_catalog": false,
+              "accepted": false
+            },
+            {
+              "item_id": "v1|257830701206|0",
+              "epid": "101670903",
+              "title": "Manfrotto 504HD Fluid Video Head + 546B Tripod Kit — With Padded Case",
+              "had_catalog": true,
+              "accepted": true
+            }
+          ]
         }
       },
       "affiliate": {
@@ -69014,6 +69075,211 @@
       "source": "generated",
       "minted_needs_review": true,
       "resolved_at": "2026-12-01T04:02:57Z"
+    },
+    "canon-speedlite-320ex-flash": {
+      "contamination_key": "canon-speedlite-320ex-flash",
+      "vendor": "Canon",
+      "model": "speedlite 320ex flash",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "128174924657",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "48515"
+      },
+      "identity": {
+        "brand": "Canon",
+        "mpn": "5246B002",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Canon Speedlite 320EX Shoe Mount Flash LED Light for EOS DSLR Cameras 5246B002",
+        "image": "https://i.ebayimg.com/images/g/VOwAAeSwkElq60Os/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "105.00",
+          "currency": "USD",
+          "as_of": "2026-12-02T04:02:06Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/128174924657?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9UOC2IJJZuvnsicv7hlZSyoEQVavo8lAwR39sgUXF%2B4DPC6fIZ2KO870Y3NF63P69vLTQJssSMqZL8lRgCnQ1tj2IWyuu%2BzNurIDs73CEmViZi4VyNKsxwM%2B%2BXgBD0MbUuHwM8B3epYreClaxWvNrWiosAmbpTK9yET439afNkoDMdkCWJ%2FhuAlbJDfyLMv9I%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-02T04:02:06Z"
+    },
+    "pentax-45mm-f2-8": {
+      "contamination_key": "pentax-45mm-f2-8",
+      "vendor": "Pentax",
+      "model": "45mm f2.8",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "227598724429",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "PENTAX",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "* MINT * SMC Pentax A 645 45mm f/2.8 MF Wide Angle Lens For 645 N NII From Japan",
+        "image": "https://i.ebayimg.com/images/g/wvEAAeSwzYhq6~Xt/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "249.99",
+          "currency": "USD",
+          "as_of": "2026-12-02T06:00:30Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/227598724429?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9KmeuVO174JvF4HQbTypVjxRZy%2FXuUxSns0DufyxbrrRW%2B9e78vzxJlVsLUAYUP8A63zq5kpfmYxEIEByElz8FgcquV%2BQ1jHUPIdB4goItra0u1JGt8nSsPn1ot03ISzp9TUZSQzCqjt2CnohHWmsnl97THO6CDShrOanu3bg2wo%2FMuvSQKrnIaXr143YXsp0%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-02T06:00:30Z"
+    },
+    "nikon-200mm-f2": {
+      "contamination_key": "nikon-200mm-f2",
+      "vendor": "Nikon",
+      "model": "200mm f2",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "127417815277",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Nikon",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Nikon AF-S NIKKOR 200mm f/2 G ED VR Autofocus IF Lens {52 Drop-in/Filter}",
+        "image": "https://i.ebayimg.com/images/g/MZIAAeSwRido5TSa/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "1462.49",
+          "currency": "USD",
+          "as_of": "2026-12-02T04:05:11Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/127417815277?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FXV74STzQ2LFvPiXJnshH2DJSx9dXGsVX24vpVSirwdMowo7e3SNPeMPz3I%2Bd59m3sTBcVWHMpOXGTuDeGIdJF2KSeT1wFFGtp75pxTstzydZ2TgjSf07lSrjo8WMtgyxR40jswGupqwmjCj%2F19wAqcKez7Qzz%2BdrDhEhnWBuLCPD%2FdIt%2BDikTL2VJp5v6j8M%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-02T04:05:11Z"
+    },
+    "skydio-2-plus-never": {
+      "contamination_key": "skydio-2-plus-never",
+      "vendor": "Skydio",
+      "model": "2 plus NEVER",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "257880585054",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "drone",
+      "marketplace_categories": {
+        "ebay_category_id": "179697"
+      },
+      "identity": {
+        "brand": "skydio",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "skydio 2 plus drone NEVER USED, Still in Factory Packaging (GIFT)",
+        "image": "https://i.ebayimg.com/images/g/MoEAAeSwkqxrDt7r/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "1499.00",
+          "currency": "USD",
+          "as_of": "2026-12-02T04:45:29Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/257880585054?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-02T04:45:29Z"
+    },
+    "canon-28-300mm-f3-5": {
+      "contamination_key": "canon-28-300mm-f3-5",
+      "vendor": "Canon",
+      "model": "28 300mm f3.5",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "407398102822",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Canon",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Canon EF 28-300mm f3.5-5.6 L IS USM Lens #666",
+        "image": "https://i.ebayimg.com/images/g/VKUAAeSw4qZrDKpg/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "834.22",
+          "currency": "USD",
+          "as_of": "2026-12-02T06:01:19Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/407398102822?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FaP6gpFvJD4Yi22CE2F%2FEvxOz4Zr7qth65d1670GzShGwVEF6bNJN%2F4B%2BiHZW4yQkLuRgeSNPIUJ2Ch6OizrL%2FFQ2yLB8oLRBqV4dPfIk2TUY6%2F0HNNM8Uo11bOmOj03SW4mGZ5OMd6wSh%2BPUbCnDGnlviz5V1BalkppLnc8J1hlRcqYHlG0%2FkACbv27GJWqI%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-02T06:01:19Z"
     }
   },
   "substrate": [
