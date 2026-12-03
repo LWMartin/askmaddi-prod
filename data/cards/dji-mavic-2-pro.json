@@ -1,7 +1,7 @@
 {
   "card_version": "1.0",
   "card_id": "dji-mavic-2-pro",
-  "vertical": "photography",
+  "vertical": "aerial",
   "identity": {
     "display_name": "DJI Mavic 2 Pro",
     "brand": "DJI",
@@ -14,8 +14,8 @@
     "image_source": "ebay_catalog"
   },
   "pricing": {
-    "msrp_usd": 0.0,
-    "current_new_usd": 0.0,
+    "msrp_usd": null,
+    "current_new_usd": null,
     "current_new_source": null,
     "current_new_url": null,
     "affiliate_url": null,
@@ -26,29 +26,37 @@
       "search_url": null,
       "affiliate_url": null
     },
-    "price_updated_at": "2026-11-24T02:31:29.564096+00:00"
+    "price_updated_at": "2026-12-02T04:15:37.297833+00:00"
   },
   "freshness": {
     "created_at": "2026-09-26T13:20:34.562361+00:00",
-    "last_built": "2026-11-24T02:31:29.557751+00:00",
-    "last_checked": "2026-11-24T02:31:29.557751+00:00",
+    "last_built": "2026-12-02T04:15:37.284842+00:00",
+    "last_checked": "2026-12-02T04:15:37.284842+00:00",
     "source_count": 4,
     "source_types": {
       "pro": 4
     },
-    "build_model": "claude-sonnet-4-5-20250929",
-    "build_version": "stage6-v0.1"
+    "build_model": "classifier-v1",
+    "build_version": "stage6-v0.2"
   },
   "confidence": {
     "overall": "low",
     "per_axis": {
-      "optical_performance": "low",
+      "camera_imaging": "medium",
+      "video_specs": "medium",
+      "intelligent_flight": "medium",
+      "flight_time": "medium",
+      "obstacle_avoidance": "medium",
+      "wind_resistance": "medium",
+      "transmission_range": "low",
+      "price": "medium",
+      "portability": "medium",
+      "mount_compat": "low",
       "build": "low",
-      "vignetting": "low",
-      "color_rendition": "low",
-      "filter_thread": "low",
+      "generation_context": "low",
+      "weight": "low",
       "dimensions": "low",
-      "af_noise": "low"
+      "handling": "low"
     }
   },
   "tier": {
@@ -60,16 +68,56 @@
   },
   "lead_axes": [
     {
-      "axis_id": "optical_performance",
-      "display_name": "Optical Performance",
+      "axis_id": "camera_imaging",
+      "display_name": "Camera & Imaging",
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 7,
-        "neu": 6,
-        "neg": 3,
-        "total": 16,
+        "pos": 16,
+        "neu": 30,
+        "neg": 10,
+        "total": 56,
         "sources": [
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "quality and portability; you should also consider the Parrot Anafi Â â cheaper than the Air, but with zoom and a clever gimbal â but.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "20-megapixel camera with 1-inch sensor which is undoubtedly in a class above other drones of this size.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Both Mavic 2s feature a 3-axis gimbal and.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "the 3-axis gimbal seems a great deal more rugged (and a lot easier to get in and out of the travel protector) than its predecessor..",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "The same is true of the camera &amp; gimbal on the Mavic 2 Pro.",
+            "witness": "unattested"
+          },
           {
             "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
             "source_type": "reviewer_blog",
@@ -83,7 +131,7 @@
             "source_type": "reviewer_blog",
             "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
             "weight": 0.75,
-            "quote_excerpt": "The other issue is that, when at full zoom, vibrations and sharp turns are.",
+            "quote_excerpt": "more or bigger lens elements is countered by the new airframe.",
             "witness": "unattested"
           },
           {
@@ -91,7 +139,7 @@
             "source_type": "reviewer_blog",
             "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
             "weight": 0.75,
-            "quote_excerpt": "If you&#8217;re going to have a zoom, an optical rather than a.",
+            "quote_excerpt": "More movement is needed by the gimbal to dampen the effect and, at times, it simply can&#8217;t handle it.",
             "witness": "unattested"
           },
           {
@@ -99,7 +147,87 @@
             "source_type": "reviewer_blog",
             "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
             "weight": 0.75,
-            "quote_excerpt": "the original Mavic on quality grounds and almost as sharp at 48mm.",
+            "quote_excerpt": "with a zoom feature â the ability to adjust focal length can have even more dramatic effect in the world of videoÂ than for stills..",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "only) produces immediately compelling images.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "a real alternative to the Pro camera.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "&nbsp; Mavic 2 Pro 2 Camera &nbsp; &nbsp; The 1-inch image sensor was, for many, what.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "with the Phantom 4 Pro, which also has a fixed lens and a 20-Megapixel 1-inch sensor.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Colour Solution (HNCS) technology, which is, of course, really just a matter of taste; it seems to like images a little warmer and generally they.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "In general the camera makes good decisions â but they are.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "&nbsp; Mavic 2 Pro in low light.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Not a pretty picture, admittedly, but one that speaks well of the camera.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "a full range of DJI&#8217;s QuickShots which give you some great standard &#8216;selfie&#8217; style shots.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Micro-Four-Thirds camera and zoom lens).",
             "witness": "unattested"
           },
           {
@@ -111,12 +239,132 @@
             "witness": "unattested"
           },
           {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Sunsets do look better, and the dynamic range is palpable in.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "&nbsp; Published in: Cameras Tagged under: 2 , DJI ,.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "R50 V review In Camera by Gordon Laing Buy it at Amazon!",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Featured Reviews Fujifilm INSTAX Link Wide review In Camera book - perfect photos out-of-camera Fujifilm.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "X Camera reviews Canon camera reviews Fujifilm camera reviews Nikon camera reviews Olympus camera reviews Panasonic camera reviews Sony camera reviews All Camera reviews Lens.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
+            "weight": 0.75,
+            "quote_excerpt": "range Panorama: here Kai favors the bigger sensor, i.e.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
+            "weight": 0.75,
+            "quote_excerpt": "Very stable and very good flight capabilities Weight and dimensions: here Mavic 2 Pro camera specs: here Example.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2019-03-13-dji-mavic-2-pro-review-antartica",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2019/03/13/dji-mavic-2-pro-review-antartica/",
+            "weight": 0.75,
+            "quote_excerpt": "the image quality of the 20MP DJI Mavic 2 Pro camera versus the 12MP one on the original DJI Mavic Pro.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2019-03-13-dji-mavic-2-pro-review-antartica",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2019/03/13/dji-mavic-2-pro-review-antartica/",
+            "weight": 0.75,
+            "quote_excerpt": "when your gimbal camera can become one?",
+            "witness": "unattested"
+          },
+          {
             "source_id": "photographylife-reviews-dji-mavic-2-pro",
             "source_type": "reviewer_blog",
             "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
             "weight": 0.75,
-            "quote_excerpt": "native resolution and aspect ratio in my opinion.",
+            "quote_excerpt": "it does have a rather limited range which only makes it ideal for capturing subjects that are close by.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "In short, it is a great daylight drone that is primarily designed for shooting close subjects in good weather conditions.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "Pro vs DJI Mavic Air Specifications Comparison Drone Feature Mavic 2 Pro Mavic Air Sensor Size and Type 1&rdquo; CMOS 1/2.3&rdquo; CMOS Sensor Resolution 20.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "zero interference) 4000m (FCC, unobstructed with zero interference) Gimbal Stabilization 3-axis (tilt, roll, pan) 3-axis (tilt, roll, pan) Gimbal Mechanical Range Tilt: -135&deg;-45&deg;, Pan: -100&deg;-100&deg;.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "Tilt: -100&deg;-22&deg;, Pan: -12&deg;-12&deg; Gimbal Controllable Range Tilt: -90&deg;-30&deg;, Pan: -75&deg;-75&deg;) Tilt: -90&deg;-0&deg; (default setting), -90&deg;-+17&deg; (extended) Shutter Speed Electronic Shutter: 8-1/8000s Electronic Shutter: 8-1/8000s.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "After-all, I mostly took pictures with my regular full-frame camera and only used the drone when I was basically done.",
             "witness": "firsthand"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "accordingly depending on what you are shooting and the type of ambient light you are dealing with.",
+            "witness": "unattested"
           },
           {
             "source_id": "photographylife-reviews-dji-mavic-2-pro",
@@ -139,6 +387,62 @@
             "source_type": "reviewer_blog",
             "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
             "weight": 0.75,
+            "quote_excerpt": "and videos, especially when shooting in less than ideal lighting conditions.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "These kinds of things do matter when dealing with low-light.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "shoot at higher ISOs without adding too much noise to my images, which was great.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "Here is a vertical panorama that I captured with about 6 images from top to bottom: L1D-20c + 28mm f/2.8 @ 10.26mm, ISO.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "Dynamic Range Ease of Use Speed and Performance Stability Value Photography Life Overall Rating 4.7 About Nasim Mansurov Nasim Mansurov is the author and founder.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "As your example photos illustrate, low ISO (100) requires long exposure times (1/100s).",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "Reply I notice that all the sample photos were taken at f/2.8; do you find yourself ever narrowing the aperture or are you using ND.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
             "quote_excerpt": "Reply will the mavic two pro with the hassellblad provide sufficient image quality to print the photos a3+ size with a decent sharpness?",
             "witness": "unattested"
           },
@@ -147,8 +451,16 @@
             "source_type": "reviewer_blog",
             "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
             "weight": 0.75,
-            "quote_excerpt": "could you possibly upload a unedited straight from the camera file so i could analyse the quality please?",
-            "witness": "firsthand"
+            "quote_excerpt": "The camera delivered even during morning and early evening shots directly against the sun still plenty of detail in the shadows.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "the full panorama image, etc.",
+            "witness": "unattested"
           },
           {
             "source_id": "photographylife-reviews-dji-mavic-2-pro",
@@ -171,6 +483,30 @@
             "source_type": "reviewer_blog",
             "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
             "weight": 0.75,
+            "quote_excerpt": "inferior to the Phantom 4, despite both drones having a 1-inch sensor?",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "have leveled the financial, technical and physical demands to get these images.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "2 Pro both for my own recreation, and also to do video and photo monitoring of a seabird colony, where its relatively quiet flight and.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
             "quote_excerpt": "Coming from a Mavic Pro Platinum, I&#8217;m very impressed with the 2 Pro&#8217;s sensor, color rendering, and the sharpness of.",
             "witness": "firsthand"
           },
@@ -187,7 +523,294 @@
             "source_type": "reviewer_blog",
             "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
             "weight": 0.75,
-            "quote_excerpt": "I&#8217;ve found it&#8217;s a little sharper than both the RX100.",
+            "quote_excerpt": "definitely better in picture quality but not by much though (from my opinion).",
+            "witness": "firsthand"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 4,
+        "polarity_agreement": 1.0,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.482,
+        "contested": false
+      },
+      "notes": []
+    },
+    {
+      "axis_id": "video_specs",
+      "display_name": "Video Specs",
+      "axis_type": "lead",
+      "measurement": null,
+      "sentiment": {
+        "pos": 12,
+        "neu": 37,
+        "neg": 3,
+        "total": 52,
+        "sources": [
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Some will be slightly disappointed that 4K recording is limited to 30fps (the Phantom will do 60) and the internal memory is only 8Gb but,.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "The quality of the live preview has also been.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "digital one is always preferable, and certainly the quality is apparent in the video.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "The Mavic 2 Zoom shoots 4k video at 100Mbps at 24/25/30fps (not, sadly 60fps â a notable omission).",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "a 2677 x 1512, or 2.7k, resolution and at 1080p that can be stretched to 120fps, so you can get a bit more detail than.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Perhaps a brief clip will edit into a 4K project acceptable for a bit of.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "&nbsp; Above: This video is captured at 60fps 2.7k mode using the Zoom at 24mm.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "&nbsp; Colour-wise the Zoom model&#8217;s camera is recording 8-bit video, which has long been good enough for most, but.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "12 Megapixel images are more than adequate for most situations, and the HDR option (JPEG.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "the normal 12-megapixels, but with the HDR mode on.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Sadly, though, the Phantom&#8217;s also boasts 60fps at 4K.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "not every pixel is in use when shooting 4K video.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "The 28mm EFL camera is still an excellent choice for video nonetheless, featuring as it.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "does 10-bit recording in H.264 or H.265 (the difference is clear, but H.265 support is less common).",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Pro&#8217;s HDR mode Jpeg &nbsp; Shooting at 20-Megapixels will highlight any mistakes, so it&#8217;s important to remember to check focus on your shots, especially if.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "60fps and the slight stability boost of the form factor, why wouldn&#8217;t you want the portability of the Mavic 2 Pro?",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "and Pro versions are impressive, the 1-inch sensor on the Pro is everything a photographer could hope for while the Zoom offers excellent 4K video.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
+            "weight": 0.75,
+            "quote_excerpt": "Does it record in 120fps slow-motion?",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
+            "weight": 0.75,
+            "quote_excerpt": "here No 4K @ 60fps Really likes the Zoom model as well Is like a Sony RX100 camera in the sky 14 stops of dynamic.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
+            "weight": 0.75,
+            "quote_excerpt": "at 1080p: here It&#8217;s the perfect drone Comparing the footage from the Mavic Pro Platinum , Phantom 4 Pro , Mavic Air and the Mavic.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
+            "weight": 0.75,
+            "quote_excerpt": "footage from Mavic 2 Pro that you can download: here DJI Mavic 2 Zoom specs: here No 10-bit recording for the Zoom model: here DJI.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2019-03-13-dji-mavic-2-pro-review-antartica",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2019/03/13/dji-mavic-2-pro-review-antartica/",
+            "weight": 0.75,
+            "quote_excerpt": "the battery life, tracking system, the crystal clear and lag-free video feed, improved range, and the adjustable aperture.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "Equipped with a gimbal-stabilized Hasselblad camera that is capable of recording RAW images and 10-bit.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "ungraded 4K video footage (D-Log, up to 100 Mbps video bitrate), as well as a high-quality adjustable aperture f/2.8-f/11 lens (28mm full-frame equivalent), the Mavic.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "MP (5472&times;3648) 12 MP (4056&times;3040) Sensor ISO Range 100-6400 (video), 100-12800 (photo) 100-3200 (video), 100-3200 (photo) Video Transmission System OcuSync 2.0 (2.4 GHz and 5.8.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "Lens f/2.8-f/11, 28mm FF equivalent, 77&deg; FOV f/2.8 max aperture, 24mm equivalent, 85&deg; FOV Still Photography Modes Single Shot, HDR, Burst Shooting (3/5 frames), AEB,.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "Interval Single Shot, HDR, Burst Shooting (3/5/7 frames), AEB, Interval Photo Format JPEG / DNG (RAW) JPEG / DNG (RAW) Video Format MP4 / MOV.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "(MPEG-4 AVC/H.264, HEVC/H.265) MP4 / MOV (H.264 / MPEG-4 AVC) Video Resolution 4K (3840&times;2160 @ 24/25/30p), 2.7K (2688&times;1512 @ 24/25/30/48/50/60p), FHD (1920&times;1080 @ 24/25/30/48/50/60/120p) 4K.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "(3840&times;2160 @ 24/25/30p), 2.7K (2720&times;1530 @ 24/25/30/48/50/60p), FHD (1920&times;1080 @ 24/25/30/48/50/60/120p), HD (1280&times;720 @ 24/25/30/48/50/60/120p) Max Video Bitrate 100 Mbps 100 Mbps Video Color Mode.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "Dlog-M (10bit), Supports HDR Video (HLG 10bit) 8-bit Video Format MP4 / MOV (MPEG-4 AVC/H.264, HEVC/H.265) MP4 / MOV (H.264 / MPEG-4 AVC) Internal Storage.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "The biggest features that truly matter in the field are sensor size, video transmission.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "system / range, maximum flight time / battery life, lens quality and video features.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "Still, despite all these issues, I came back with some beautiful footage that I can use for my portfolio,.",
             "witness": "firsthand"
           },
           {
@@ -195,8 +818,795 @@
             "source_type": "reviewer_blog",
             "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
             "weight": 0.75,
-            "quote_excerpt": "definitely better in picture quality but not by much though (from my opinion).",
+            "quote_excerpt": "L1D-20c + 28mm f/2.8 @ 10.26mm, ISO 100, 1/60, f/5.6 Video Settings By default, the drone will be set to record video, which.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "I would strongly recommend to get a fast microSD card (V30 or faster preferred) that won&rsquo;t boggle down when you write 4K video into it..",
             "witness": "firsthand"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "was happy with the very fast transfer rates I was getting from the memory card to my computer.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "The video settings can be accessed by.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "that&rsquo;s where you will find the most important settings for video recording.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "From here, you can pick video size (from 720p all the way to.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "4K), video format, white balance, style and color: The last &ldquo;settings&rdquo; tab will allow you to go through other relevant functions.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "mind that the drone has a 20 MP camera, so you are better off taking pictures than trying to extract frames out of 4K footage..",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "100, 1/160, f/4.0 Video Quality The same goes for capturing high-quality video.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "You will find a lot more latitude in dealing with video footage from.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "very nice to find out that DJI released its D-Log LUT that you can load into your video editing software &ndash; you can download it.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "Overall, I am very happy with the video performance of.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "f/5.6 DJI Mavic 2 Pro Features Build Quality Handling Battery Life Image Quality High ISO Performance Size and Weight Metering and Exposure Movie Recording Features.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "could you possibly upload a unedited straight from the camera file so i could analyse the quality please?",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "Reply What do you make of the controversy about the 4K video being.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "Thanks Reply No, I haven&#8217;t tried HDR &#8211; I figured.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "shooting 4K D-Log was going to be good enough for my particular needs.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "follow a moving person, while videoing them in 4k.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "the time with the Pro gimbal, but the Zoom is helpful to have on hand for some video applications.",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 4,
+        "polarity_agreement": 1.0,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.577,
+        "contested": false
+      },
+      "notes": []
+    },
+    {
+      "axis_id": "intelligent_flight",
+      "display_name": "Intelligent Flight",
+      "axis_type": "lead",
+      "measurement": null,
+      "sentiment": {
+        "pos": 7,
+        "neu": 9,
+        "neg": 5,
+        "total": 21,
+        "sources": [
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "The auto mode generally handles this well and to be honest I didn&#8217;t.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "9, 2018 at 12:42pm PDT &nbsp; DJI has also clearly been succeeding in their efforts to improve the slightly more professionally-focused ActiveTrack tool, which can.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "access to this wealth of features via options on the left of the screen (which vary depending on your flight mode), can be a little.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "headline addition to both Mavic 2s is Hyperlapse, which is very well implemented.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Either control manually â I wouldn&#8217;t recommend this â or use an autopilot feature like orbiting a subject you select on.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Timelapse videos look great, and it&#8217;s brilliant to have the software that is both patient enough to control the aircraft steadily from shot.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "&nbsp; The Hyperlapse feature integrates well into.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "The example below is shot by hand control â better to use the auto tracking as seen above.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Mavic 2 Pro in flight.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
+            "weight": 0.75,
+            "quote_excerpt": "drone: here Compared to the Mavic Pro: here Mavic Pro Platinum is still the quietest DJI drone: here ActiveTrack is really good.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
+            "weight": 0.75,
+            "quote_excerpt": "the DJI Mavic 2 Pro DC Rainmaker test the ActiveTrack 2.0 feature DC Rainmaker test the.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
+            "weight": 0.75,
+            "quote_excerpt": "ActiveTrack 2.0 feature on the DJI Mavic Zoom.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
+            "weight": 0.75,
+            "quote_excerpt": "and spotlight: here Works much better than before but lost track here (leading), here (flew too low), here (again too low).",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
+            "weight": 0.75,
+            "quote_excerpt": "2 Zoom : here Hyperlapse and ActiveTrack: here Tom&#8217;s Tech Time: a 27-minute review of the Mavic 2 Watch this one if you have the.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
+            "weight": 0.75,
+            "quote_excerpt": "here ActiveTrack has been much improved.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
+            "weight": 0.75,
+            "quote_excerpt": "Point of Interest is improved as well and easier to use.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
+            "weight": 0.75,
+            "quote_excerpt": "Hyperlapse for both models: here Toughness test: here.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2019-03-13-dji-mavic-2-pro-review-antartica",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2019/03/13/dji-mavic-2-pro-review-antartica/",
+            "weight": 0.75,
+            "quote_excerpt": "like to stay up to date with all the latest drone news, scoops, rumors and reviews, then follow us on Twitter , Facebook , YouTube.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "the release of the drone, DJI released an even better &ldquo; Smart Controller &rdquo; that has a built-in display.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "Below is a list of things you can do with the drone: Sphere Panorama Mode Slow Motion Video Quickshot Intelligent Flight Modes Asteroid Boomerang Rocket.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "to grab quick footage of a subject during the day, I would not hesitate to use the Mavic Air.",
+            "witness": "firsthand"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 4,
+        "polarity_agreement": 0.75,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.429,
+        "contested": false
+      },
+      "notes": []
+    },
+    {
+      "axis_id": "flight_time",
+      "display_name": "Flight Time",
+      "axis_type": "lead",
+      "measurement": null,
+      "sentiment": {
+        "pos": 2,
+        "neu": 12,
+        "neg": 3,
+        "total": 17,
+        "sources": [
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "or 907g for a very pleasing 29-31 minutes (hover or in-flight measurements).",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "flight time rises from 27 to 31 minutes; that&#8217;s a very useful bonus.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Sure you might lose about 30 seconds flight time processing (though you can use this time to be.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "not perfect, and flight times, range, and manoeuvrability are all excellent.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
+            "weight": 0.75,
+            "quote_excerpt": "time and appreciate a very detailed review.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
+            "weight": 0.75,
+            "quote_excerpt": "Mavic 2 Zoom footage: here Obstacle avoidance: here Battery specs: here Real life flight-time is only 27-minutes for Tom Loves OcuSync 2.0 Intelligent flight modes:.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "long-lasting battery and ability to operate at extreme temperatures, and has a bunch of built-in features such as the ability to share videos and record.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "While it is nice to be able to fly the drone for thirty minutes, the reality is that you do not want to.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "push the drone battery that long, especially when flying in very cold or very hot temperatures.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "fly the drone up to 20-25 minutes on a single charge maybe, in order to have enough time to fly it back and safely land..",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "life of the drone for the return trip.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "Battery Life The battery life on the DJI Mavic 2 Pro is noticeably better when compared to the Mavic Air.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "can fly up to 31 minutes, while the Mavic Air is limited to 21 minutes with its 2375 mAh battery.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "When flying the drone, it is easy to lose track of time, since you are.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "&ldquo;Low Battery Warning&rdquo;, similar to the one below: Landing the Mavic 2 Pro is very easy.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "I often found myself charging the controller every other day and even then, I still had quite a bit of battery life left.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "to go through security in airports with the batteries and the Mavic Pro 2?",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 3,
+        "polarity_agreement": 1.0,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.647,
+        "contested": false
+      },
+      "notes": []
+    },
+    {
+      "axis_id": "obstacle_avoidance",
+      "display_name": "Obstacle Avoidance",
+      "axis_type": "lead",
+      "measurement": null,
+      "sentiment": {
+        "pos": 2,
+        "neu": 3,
+        "neg": 5,
+        "total": 10,
+        "sources": [
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "its two front collision cameras to assist its improved object tracking function, keeping your subject in shot, in focus and even predicting its movement during.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "on the subject of warnings, the omnidirectionalÂ collision sensors (not just 360-degree but up and down too) did seem to do a decent job of.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Thankfully, though, the underside sensors make landing a breeze â just pick your spot.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "subjects as they briefly disappear behind obstacles new does seem to work well in my tests, as did the collision detection while following.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "time really helps too, reducing the pressure to be done before the alarm goes and the drone heads home (which it will, avoiding obstacles).",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "and omnidirectional sensing (nearly) lives up to expectations (seem a bit blind on the sides).",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
+            "weight": 0.75,
+            "quote_excerpt": "How good is the obstacle avoidance?",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "The sensors on the Mavic 2 Pro work very well for easy and safe landings, but you should be careful.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "really know what you are doing, I would highly discourage from using this mode, because it disables all obstacle sensing and avoidance capabilities of the.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "Makes me want to, finally, get into drone photography, HOWEVER I am really concerned about drones being.",
+            "witness": "firsthand"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 3,
+        "polarity_agreement": 0.667,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.6,
+        "contested": false
+      },
+      "notes": []
+    },
+    {
+      "axis_id": "wind_resistance",
+      "display_name": "Wind Resistance",
+      "axis_type": "lead",
+      "measurement": null,
+      "sentiment": {
+        "pos": 2,
+        "neu": 6,
+        "neg": 2,
+        "total": 10,
+        "sources": [
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "On my second day testing I took the drone out in very windy conditions and (despite frequent and.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "irritating on-screen warnings) I was able to fly against the wind with no problem.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "confident that there is plenty of extra power to combat the gusts.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "some evidence of a little uncertainty in the camera&#8217;s movement â given the other samples I&#8217;ve seen, perhaps the high wind was an issue.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
+            "weight": 0.75,
+            "quote_excerpt": "Can it handle high wind?",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
+            "weight": 0.75,
+            "quote_excerpt": "the Mavic 2 Pro in higher wind conditions: here More stable than Mavic Air: here Hyperlapse: here Swap ND filters, an adjustable aperture, and D-log:.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "its small body footprint and a tiny 1/2.3&Prime; sensor size, the Mavic Air doesn&rsquo;t do well in low-light and windy conditions.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "If there is wind that is shaking up the drone, you will get wind warnings.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "wind, even when taking lengthy panorama shots with 21 images.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "wind resistance are enormously helpful.",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 3,
+        "polarity_agreement": 1.0,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.4,
+        "contested": false
+      },
+      "notes": []
+    },
+    {
+      "axis_id": "transmission_range",
+      "display_name": "Transmission & Range",
+      "axis_type": "lead",
+      "measurement": null,
+      "sentiment": {
+        "pos": 2,
+        "neu": 5,
+        "neg": 1,
+        "total": 8,
+        "sources": [
+          {
+            "source_id": "dronedj-2019-03-13-dji-mavic-2-pro-review-antartica",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2019/03/13/dji-mavic-2-pro-review-antartica/",
+            "weight": 0.75,
+            "quote_excerpt": "the new OcuSync 2.0 system that provides a much more solid connection between the remote controller and the drone.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "always try to keep it in my line of sight, as it tends to lose signal once it goes beyond the several hundred feet range..",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "Mavic 2 Pro Controller and Transmission Signal DJI did a.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "First of all, the Mavic 2 Pro controller uses DJI&rsquo;s Ocusync 2.0 technology that allows transmission of signal.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "of occasions, where the drone would lose signal at relatively close ranges, while the Mavic 2 Pro kept on going without any issues.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "My primary concern at the time wasn&rsquo;t really the range, but rather the battery.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "in broad daylight (as high ISO noise levels can get extreme and there is very limited dynamic range to work with), you can do way.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "range, then the Mavic 2 Pro is the right tool for the job.",
+            "witness": "unattested"
           }
         ]
       },
@@ -204,267 +1614,180 @@
       "convergence": {
         "source_count": 2,
         "polarity_agreement": 0.5,
-        "dominant_polarity": "neu",
-        "max_source_share": 0.688,
+        "dominant_polarity": "pos",
+        "max_source_share": 0.875,
         "contested": true
       },
-      "notes": [],
-      "face_quote": {
-        "quote_excerpt": "Reply will the mavic two pro with the hassellblad provide sufficient image quality to print the photos a3+ size with a decent sharpness?",
-        "source_id": "photographylife-reviews-dji-mavic-2-pro",
-        "url": "https://photographylife.com/reviews/dji-mavic-2-pro"
-      }
-    },
+      "notes": []
+    }
+  ],
+  "detail_axes": [
     {
-      "axis_id": "af_performance",
-      "display_name": "Autofocus",
-      "axis_type": "lead",
-      "stills": {
-        "measurement": null,
-        "sentiment": null,
-        "confidence": "low",
-        "convergence": null,
-        "notes": []
-      },
-      "video": {
-        "measurement": null,
-        "sentiment": {
-          "pos": 7,
-          "neu": 11,
-          "neg": 5,
-          "total": 23,
-          "sources": [
-            {
-              "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-              "source_type": "reviewer_blog",
-              "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-              "weight": 0.75,
-              "quote_excerpt": "its two front collision cameras to assist its improved object tracking function, keeping your subject in shot, in focus and even predicting its movement during.",
-              "witness": "unattested"
-            },
-            {
-              "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-              "source_type": "reviewer_blog",
-              "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-              "weight": 0.75,
-              "quote_excerpt": "to and getting back from position(s), and hovering while changing camera settings, which is why the main disappointment with the Mavic Air was the 21-minute.",
-              "witness": "unattested"
-            },
-            {
-              "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-              "source_type": "reviewer_blog",
-              "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-              "weight": 0.75,
-              "quote_excerpt": "The Mavic 2 Zoom shoots 4k video at 100Mbps at 24/25/30fps (not, sadly 60fps â a notable omission).",
-              "witness": "unattested"
-            },
-            {
-              "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-              "source_type": "reviewer_blog",
-              "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-              "weight": 0.75,
-              "quote_excerpt": "&nbsp; Above: This video is captured at 60fps 2.7k mode using the Zoom at 24mm.",
-              "witness": "unattested"
-            },
-            {
-              "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-              "source_type": "reviewer_blog",
-              "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-              "weight": 0.75,
-              "quote_excerpt": "There is one video software trick that is only available on the Zoom model, the.",
-              "witness": "unattested"
-            },
-            {
-              "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-              "source_type": "reviewer_blog",
-              "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-              "weight": 0.75,
-              "quote_excerpt": "The 28mm EFL camera is still an excellent choice for video nonetheless, featuring as it.",
-              "witness": "unattested"
-            },
-            {
-              "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-              "source_type": "reviewer_blog",
-              "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-              "weight": 0.75,
-              "quote_excerpt": "you&#8217;ve disabled the continuous autofocus.",
-              "witness": "unattested"
-            },
-            {
-              "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-              "source_type": "reviewer_blog",
-              "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-              "weight": 0.75,
-              "quote_excerpt": "You can set focus and exposure with a tap on the screen, and focus peaking is available for both models.",
-              "witness": "unattested"
-            },
-            {
-              "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-              "source_type": "reviewer_blog",
-              "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-              "weight": 0.75,
-              "quote_excerpt": "Timelapse videos look great, and it&#8217;s brilliant to have the software that is both patient enough to control the aircraft steadily from shot.",
-              "witness": "unattested"
-            },
-            {
-              "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-              "source_type": "reviewer_blog",
-              "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-              "weight": 0.75,
-              "quote_excerpt": "in one test did seem a little exaggerated compared to normal video, but this does suit the medium.",
-              "witness": "unattested"
-            },
-            {
-              "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-              "source_type": "reviewer_blog",
-              "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-              "weight": 0.75,
-              "quote_excerpt": "video â the Zoom is an amazingly practical tool that you can take anywhere and get still-stunning imagery with few problems.",
-              "witness": "unattested"
-            },
-            {
-              "source_id": "dronedj-2019-03-13-dji-mavic-2-pro-review-antartica",
-              "source_type": "reviewer_blog",
-              "url": "https://dronedj.com/2019/03/13/dji-mavic-2-pro-review-antartica/",
-              "weight": 0.75,
-              "quote_excerpt": "the battery life, tracking system, the crystal clear and lag-free video feed, improved range, and the adjustable aperture.",
-              "witness": "unattested"
-            },
-            {
-              "source_id": "photographylife-reviews-dji-mavic-2-pro",
-              "source_type": "reviewer_blog",
-              "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-              "weight": 0.75,
-              "quote_excerpt": "Often times, I was too focused on flying the drone and would forget to change my exposure and other.",
-              "witness": "firsthand"
-            },
-            {
-              "source_id": "photographylife-reviews-dji-mavic-2-pro",
-              "source_type": "reviewer_blog",
-              "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-              "weight": 0.75,
-              "quote_excerpt": "Still, despite all these issues, I came back with some beautiful footage that I can use for my portfolio,.",
-              "witness": "firsthand"
-            },
-            {
-              "source_id": "photographylife-reviews-dji-mavic-2-pro",
-              "source_type": "reviewer_blog",
-              "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-              "weight": 0.75,
-              "quote_excerpt": "shutter speed and exposure compensation: While the drone does a good job at properly exposing video, I have seen a number of cases where the.",
-              "witness": "firsthand"
-            },
-            {
-              "source_id": "photographylife-reviews-dji-mavic-2-pro",
-              "source_type": "reviewer_blog",
-              "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-              "weight": 0.75,
-              "quote_excerpt": "drone would slowly change exposure, resulting in inconsistently exposed videos (and I have certainly made a number of mistakes when using the drone in Aperture.",
-              "witness": "firsthand"
-            },
-            {
-              "source_id": "photographylife-reviews-dji-mavic-2-pro",
-              "source_type": "reviewer_blog",
-              "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-              "weight": 0.75,
-              "quote_excerpt": "and videos, especially when shooting in less than ideal lighting conditions.",
-              "witness": "unattested"
-            },
-            {
-              "source_id": "photographylife-reviews-dji-mavic-2-pro",
-              "source_type": "reviewer_blog",
-              "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-              "weight": 0.75,
-              "quote_excerpt": "While with the Mavic Air you are basically limited to capturing images and video.",
-              "witness": "unattested"
-            },
-            {
-              "source_id": "photographylife-reviews-dji-mavic-2-pro",
-              "source_type": "reviewer_blog",
-              "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-              "weight": 0.75,
-              "quote_excerpt": "You will find a lot more latitude in dealing with video footage from.",
-              "witness": "unattested"
-            },
-            {
-              "source_id": "photographylife-reviews-dji-mavic-2-pro",
-              "source_type": "reviewer_blog",
-              "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-              "weight": 0.75,
-              "quote_excerpt": "Overall, I am very happy with the video performance of.",
-              "witness": "firsthand"
-            },
-            {
-              "source_id": "photographylife-reviews-dji-mavic-2-pro",
-              "source_type": "reviewer_blog",
-              "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-              "weight": 0.75,
-              "quote_excerpt": "is a truly versatile drone that can take stunning images and videos.",
-              "witness": "unattested"
-            },
-            {
-              "source_id": "photographylife-reviews-dji-mavic-2-pro",
-              "source_type": "reviewer_blog",
-              "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-              "weight": 0.75,
-              "quote_excerpt": "to grab quick footage of a subject during the day, I would not hesitate to use the Mavic Air.",
-              "witness": "firsthand"
-            },
-            {
-              "source_id": "photographylife-reviews-dji-mavic-2-pro",
-              "source_type": "reviewer_blog",
-              "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-              "weight": 0.75,
-              "quote_excerpt": "the time with the Pro gimbal, but the Zoom is helpful to have on hand for some video applications.",
-              "witness": "unattested"
-            }
-          ]
-        },
-        "confidence": "low",
-        "convergence": {
-          "source_count": 3,
-          "polarity_agreement": 1.0,
-          "dominant_polarity": "neu",
-          "max_source_share": 0.478,
-          "contested": false
-        },
-        "notes": []
-      }
-    },
-    {
-      "axis_id": "build",
-      "display_name": "Build Quality",
-      "axis_type": "lead",
-      "sentiment": null,
-      "confidence": "low",
-      "convergence": null,
-      "notes": [],
-      "weather_sealing": false,
-      "materials": "composite",
-      "mount_construction": "composite"
-    },
-    {
-      "axis_id": "mount_compat",
-      "display_name": "Mount Compatibility",
-      "axis_type": "lead",
-      "native": [],
-      "adapters": [],
-      "crop_factor_implications": "",
-      "current_body_compatibility": [],
+      "axis_id": "price",
+      "display_name": "Price & Value",
+      "axis_type": "detail",
+      "measurement": null,
       "sentiment": {
-        "pos": 0,
-        "neu": 11,
-        "neg": 0,
-        "total": 11,
+        "pos": 1,
+        "neu": 3,
+        "neg": 3,
+        "total": 7,
         "sources": [
           {
             "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
             "source_type": "reviewer_blog",
             "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
             "weight": 0.75,
-            "quote_excerpt": "a 2x optical zoom lens coupled to a smaller 1/2.3-inch sensor.",
+            "quote_excerpt": "The Pro model carries a slightly higher price tag, check current pricing below.",
             "witness": "unattested"
           },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Not cheap, but quite possibly the best value drone on.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "prices at Amazon Like my reviews?",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
+            "weight": 0.75,
+            "quote_excerpt": "will not cost you anything extra.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "MSRP of $1,499, which is significantly more expensive than what the Mavic Air retails for at $799.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "buy it at its steep $649 price, but it looks like it would be a good option for those who do not want to bother.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "$128, you are getting quite a bit of stuff for 70 bucks.",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 3,
+        "polarity_agreement": 0.667,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.429,
+        "contested": false
+      },
+      "notes": [],
+      "face_quote": {
+        "quote_excerpt": "The Pro model carries a slightly higher price tag, check current pricing below.",
+        "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+        "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/"
+      }
+    },
+    {
+      "axis_id": "portability",
+      "display_name": "Portability",
+      "axis_type": "detail",
+      "measurement": null,
+      "sentiment": {
+        "pos": 1,
+        "neu": 5,
+        "neg": 0,
+        "total": 6,
+        "sources": [
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "fold to just 91mm wide, 84mm tall and 214mm long with a battery and props fitted, so are nearly as portable as the Air (or.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
+            "weight": 0.75,
+            "quote_excerpt": "DJI Mavic Mini The latest foldable DJI drone that weighs less than 250 grams!",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2019-03-13-dji-mavic-2-pro-review-antartica",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2019/03/13/dji-mavic-2-pro-review-antartica/",
+            "weight": 0.75,
+            "quote_excerpt": "foldable drone money can buy.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronedj-2019-03-13-dji-mavic-2-pro-review-antartica",
+            "source_type": "reviewer_blog",
+            "url": "https://dronedj.com/2019/03/13/dji-mavic-2-pro-review-antartica/",
+            "weight": 0.75,
+            "quote_excerpt": "DJI Mavic Mini The latest foldable DJI drone that weighs less than 250 grams!",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "After testing out the Mavic Air last year, I realized just how useful compact.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "and carried four lipos (2 per bag, each with contacts taped up) + the Mavic 2 Pro in a dedicated photo backpack though meanwhile 10.",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 4,
+        "polarity_agreement": 0.75,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.333,
+        "contested": false
+      },
+      "notes": []
+    },
+    {
+      "axis_id": "mount_compat",
+      "display_name": "Mount Compatibility",
+      "axis_type": "detail",
+      "measurement": null,
+      "sentiment": {
+        "pos": 0,
+        "neu": 5,
+        "neg": 0,
+        "total": 5,
+        "sources": [
           {
             "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
             "source_type": "reviewer_blog",
@@ -478,23 +1801,7 @@
             "source_type": "reviewer_blog",
             "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
             "weight": 0.75,
-            "quote_excerpt": "This works if you begin with the camera at its widest (24mm effective) to line up.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-            "weight": 0.75,
-            "quote_excerpt": "with the Phantom 4 Pro, which also has a fixed lens and a 20-Megapixel 1-inch sensor.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-            "weight": 0.75,
-            "quote_excerpt": "Micro-Four-Thirds camera and zoom lens).",
+            "quote_excerpt": "Photography Podcast Buyers&#8217; Guide Best Point and Shoot camera 2023 Best mirrorless camera Best DSLR 2023 Best waterproof camera 2022 Best Canon Lenses Best Fujifilm.",
             "witness": "unattested"
           },
           {
@@ -520,306 +1827,6 @@
             "weight": 0.75,
             "quote_excerpt": "Lenses Best Nikon Lenses Best Fujifilm lenses Best Micro Four Thirds Lenses Best Sony lenses All Lens reviews Blog Shopping Buy Gordon a coffee!",
             "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-mavic-2-pro",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-            "weight": 0.75,
-            "quote_excerpt": "Lens f/2.8-f/11, 28mm FF equivalent, 77&deg; FOV f/2.8 max aperture, 24mm equivalent, 85&deg; FOV Still Photography Modes Single Shot, HDR, Burst Shooting (3/5 frames), AEB,.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-mavic-2-pro",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-            "weight": 0.75,
-            "quote_excerpt": "system / range, maximum flight time / battery life, lens quality and video features.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-mavic-2-pro",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-            "weight": 0.75,
-            "quote_excerpt": "Site Menu About Us Beginner Photography Lens Database Lens Index Photo Spots Search Forum Reviews Reviews Archive Camera Reviews Lens Reviews Other Gear Reviews More.",
-            "witness": "unattested"
-          }
-        ]
-      },
-      "convergence": {
-        "source_count": 2,
-        "polarity_agreement": 1.0,
-        "dominant_polarity": "neu",
-        "max_source_share": 0.727,
-        "contested": false
-      },
-      "face_quote": {
-        "quote_excerpt": "Lenses Best Nikon Lenses Best Fujifilm lenses Best Micro Four Thirds Lenses Best Sony lenses All Lens reviews Blog Shopping Buy Gordon a coffee!",
-        "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-        "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/"
-      }
-    },
-    {
-      "axis_id": "price",
-      "display_name": "Price & Value",
-      "axis_type": "lead",
-      "msrp": {
-        "value": 0.0,
-        "year": 2012,
-        "currency": "USD"
-      },
-      "current_new": {
-        "value": 0.0,
-        "currency": "USD",
-        "retailer_refs": [],
-        "availability": "in_stock"
-      },
-      "used_ebay": {
-        "bands": {
-          "bgn": null,
-          "ex": null,
-          "ex_plus": null,
-          "ln": null
-        },
-        "sold_last_90d": 0,
-        "sample_size": 0
-      },
-      "sentiment": {
-        "pos": 2,
-        "neu": 6,
-        "neg": 1,
-        "total": 9,
-        "sources": [
-          {
-            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-            "weight": 0.75,
-            "quote_excerpt": "The Mavic 2s, though, undoubtedly do offer more for that significantly higher price than either the Air or Anafi.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-            "weight": 0.75,
-            "quote_excerpt": "drone , Mavic , Pro , review , zoom permalink DJI Mavic 2 Zoom Check prices at B&amp;H Recent Posts Nikon Z 24-105mm f4-7.1 review.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-            "weight": 0.75,
-            "quote_excerpt": "DJI Mavic 2 Zoom Check prices at Wex DJI Mavic 2 Zoom Check.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-            "weight": 0.75,
-            "quote_excerpt": "prices at Amazon Like my reviews?",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-            "weight": 0.75,
-            "quote_excerpt": "DJI Mavic 2 Zoom Check prices at Amazon More Camera Labs Blog Camera reviews Lenses Cameralabs.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-            "weight": 0.75,
-            "quote_excerpt": "camera Best DSLR Best point and shoot Best vlogging camera Best superzoom camera Best waterproof camera Best Camera Gifts and Accessories Best lenses Best Canon.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
-            "source_type": "reviewer_blog",
-            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
-            "weight": 0.75,
-            "quote_excerpt": "here and here Casey favors the Mavic 2 Zoom : here Mavic 2 Zoom offers the best value for money of any DJI drone currently.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-mavic-2-pro",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-            "weight": 0.75,
-            "quote_excerpt": "buy it at its steep $649 price, but it looks like it would be a good option for those who do not want to bother.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-mavic-2-pro",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-            "weight": 0.75,
-            "quote_excerpt": "Photography Life at no extra cost to you.",
-            "witness": "unattested"
-          }
-        ]
-      },
-      "convergence": {
-        "source_count": 3,
-        "polarity_agreement": 0.333,
-        "dominant_polarity": "neu",
-        "max_source_share": 0.667,
-        "contested": true
-      },
-      "face_quote": {
-        "quote_excerpt": "here and here Casey favors the Mavic 2 Zoom : here Mavic 2 Zoom offers the best value for money of any DJI drone currently.",
-        "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
-        "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/"
-      }
-    },
-    {
-      "axis_id": "generation_context",
-      "display_name": "Generation Context",
-      "axis_type": "lead",
-      "predecessor": null,
-      "successor": null,
-      "siblings": [],
-      "sentiment": {
-        "pos": 1,
-        "neu": 1,
-        "neg": 0,
-        "total": 2,
-        "sources": [
-          {
-            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-            "weight": 0.75,
-            "quote_excerpt": "and Pro versions are impressive, the 1-inch sensor on the Pro is everything a photographer could hope for while the Zoom offers excellent 4K video.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dronedj-2019-03-13-dji-mavic-2-pro-review-antartica",
-            "source_type": "reviewer_blog",
-            "url": "https://dronedj.com/2019/03/13/dji-mavic-2-pro-review-antartica/",
-            "weight": 0.75,
-            "quote_excerpt": "the image quality of the 20MP DJI Mavic 2 Pro camera versus the 12MP one on the original DJI Mavic Pro.",
-            "witness": "unattested"
-          }
-        ]
-      },
-      "convergence": {
-        "source_count": 2,
-        "polarity_agreement": 0.5,
-        "dominant_polarity": "pos",
-        "max_source_share": 0.5,
-        "contested": true
-      }
-    },
-    {
-      "axis_id": "weight",
-      "display_name": "Weight & Portability",
-      "axis_type": "lead",
-      "grams": 0,
-      "category_baseline": {
-        "value": 750.0,
-        "n_lenses": 12,
-        "category_label": "35mm f/1.4 full-frame primes"
-      },
-      "delta_from_baseline_pct": 0.0,
-      "sentiment": {
-        "pos": 2,
-        "neu": 0,
-        "neg": 1,
-        "total": 3,
-        "sources": [
-          {
-            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
-            "source_type": "reviewer_blog",
-            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
-            "weight": 0.75,
-            "quote_excerpt": "Very stable and very good flight capabilities Weight and dimensions: here Mavic 2 Pro camera specs: here Example.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-mavic-2-pro",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-            "weight": 0.75,
-            "quote_excerpt": "an amazing drone for someone like me who likes to pack light when traveling, I did struggle with it when shooting in low-light conditions.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-mavic-2-pro",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-            "weight": 0.75,
-            "quote_excerpt": "significantly lighter, cheaper and smaller compared to the Mavic 2 Pro, so it is perfectly suitable for doing more localized aerial work.",
-            "witness": "unattested"
-          }
-        ]
-      },
-      "convergence": {
-        "source_count": 2,
-        "polarity_agreement": 0.5,
-        "dominant_polarity": "pos",
-        "max_source_share": 0.667,
-        "contested": true
-      }
-    }
-  ],
-  "detail_axes": [
-    {
-      "axis_id": "vignetting",
-      "display_name": "Vignetting",
-      "axis_type": "detail",
-      "measurement": null,
-      "sentiment": {
-        "pos": 2,
-        "neu": 3,
-        "neg": 0,
-        "total": 5,
-        "sources": [
-          {
-            "source_id": "photographylife-reviews-dji-mavic-2-pro",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-            "weight": 0.75,
-            "quote_excerpt": "accordingly depending on what you are shooting and the type of ambient light you are dealing with.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-mavic-2-pro",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-            "weight": 0.75,
-            "quote_excerpt": "there wasn&rsquo;t much light left to expose the scene correctly.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-mavic-2-pro",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-            "weight": 0.75,
-            "quote_excerpt": "The camera delivered even during morning and early evening shots directly against the sun still plenty of detail in the shadows.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-mavic-2-pro",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-            "weight": 0.75,
-            "quote_excerpt": "Can these modes save even better the details from the shadows or from the lights?",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-mavic-2-pro",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-            "weight": 0.75,
-            "quote_excerpt": "the corners, but otherwise find it impressively good optically, and better than the original Pro.",
-            "witness": "unattested"
           }
         ]
       },
@@ -828,14 +1835,14 @@
       "notes": []
     },
     {
-      "axis_id": "color_rendition",
-      "display_name": "Color Rendition",
+      "axis_id": "build",
+      "display_name": "Build Quality",
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 0,
-        "neu": 3,
-        "neg": 0,
+        "pos": 2,
+        "neu": 0,
+        "neg": 1,
         "total": 3,
         "sources": [
           {
@@ -843,7 +1850,15 @@
             "source_type": "reviewer_blog",
             "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
             "weight": 0.75,
-            "quote_excerpt": "Colour Solution (HNCS) technology, which is, of course, really just a matter of taste; it seems to like images a little warmer and generally they.",
+            "quote_excerpt": "Build quality is more convincing than the appearance suggests,.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Build quality is convincing if.",
             "witness": "unattested"
           },
           {
@@ -851,15 +1866,7 @@
             "source_type": "reviewer_blog",
             "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
             "weight": 0.75,
-            "quote_excerpt": "Reply Comment Policy: Although our team at Photography Life encourages all readers to actively participate in discussions,.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-mavic-2-pro",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-            "weight": 0.75,
-            "quote_excerpt": "* Name * Email * &#916; Learn Beginner Photography Landscape Photography Wildlife Photography Portraiture Post-Processing Advanced Tutorials Start Your Shopping Here Photography Life is an.",
+            "quote_excerpt": "have been made to last, with high quality and yet lightweight plastic construction.",
             "witness": "unattested"
           }
         ]
@@ -868,37 +1875,89 @@
       "convergence": {
         "source_count": 2,
         "polarity_agreement": 1.0,
-        "dominant_polarity": "neu",
+        "dominant_polarity": "pos",
         "max_source_share": 0.667,
         "contested": false
+      },
+      "notes": [],
+      "face_quote": {
+        "quote_excerpt": "have been made to last, with high quality and yet lightweight plastic construction.",
+        "source_id": "photographylife-reviews-dji-mavic-2-pro",
+        "url": "https://photographylife.com/reviews/dji-mavic-2-pro"
+      }
+    },
+    {
+      "axis_id": "generation_context",
+      "display_name": "Generation Context",
+      "axis_type": "detail",
+      "measurement": null,
+      "sentiment": {
+        "pos": 1,
+        "neu": 1,
+        "neg": 1,
+        "total": 3,
+        "sources": [
+          {
+            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
+            "weight": 0.75,
+            "quote_excerpt": "new Mavic 2 is notably chunkier than its predecessor, and at 905/907g that&#8217;s a good bit more than 743g for the Mavic Pro &amp; Platinum..",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "not really directly comparable &ndash; the Mavic 2 Pro has a lot more features, which is why it has the &ldquo;Pro&rdquo; tag in its title..",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
+            "weight": 0.75,
+            "quote_excerpt": "Quality and Construction As expected from DJI, the build quality of the Mavic 2 Pro is excellent.",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "low",
+      "convergence": {
+        "source_count": 2,
+        "polarity_agreement": 0.5,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.667,
+        "contested": true
       },
       "notes": []
     },
     {
-      "axis_id": "filter_thread",
-      "display_name": "Filter Thread",
+      "axis_id": "weight",
+      "display_name": "Weight & Portability",
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 0,
-        "neu": 2,
+        "pos": 1,
+        "neu": 1,
         "neg": 0,
         "total": 2,
         "sources": [
           {
-            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
             "source_type": "reviewer_blog",
-            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
             "weight": 0.75,
-            "quote_excerpt": "Such as, can you fit ND filters on the Mavic 2.",
+            "quote_excerpt": "2 Pro has a lot to offer for a drone that only weighs 907 grams.",
             "witness": "unattested"
           },
           {
-            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
+            "source_id": "photographylife-reviews-dji-mavic-2-pro",
             "source_type": "reviewer_blog",
-            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
+            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
             "weight": 0.75,
-            "quote_excerpt": "You CAN get ND filters for your Mavic 2 Pro.",
+            "quote_excerpt": "Mavic Air is half the weight and much smaller.",
             "witness": "unattested"
           }
         ]
@@ -913,100 +1972,48 @@
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 1,
-        "neu": 4,
+        "pos": 0,
+        "neu": 1,
         "neg": 0,
-        "total": 5,
+        "total": 1,
         "sources": [
-          {
-            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-            "weight": 0.75,
-            "quote_excerpt": "20-megapixel camera with 1-inch sensor which is undoubtedly in a class above other drones of this size.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-            "weight": 0.75,
-            "quote_excerpt": "When you shoot, the camera automatically zooms in and turns to capture 9-images, before stitching them to produce a 48-Megapixel still.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-            "weight": 0.75,
-            "quote_excerpt": "camera on a drone really does seem to compete with a decent compact.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
-            "source_type": "reviewer_blog",
-            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
-            "weight": 0.75,
-            "quote_excerpt": "battery size: here Flying the drone: here Shows the zoom feature after almost crashing the Mavic 2 Zoom: here Dolly Zoom: here Slow-mo at 120fps.",
-            "witness": "unattested"
-          },
           {
             "source_id": "photographylife-reviews-dji-mavic-2-pro",
             "source_type": "reviewer_blog",
             "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
             "weight": 0.75,
-            "quote_excerpt": "size of a 70-200mm f/2.8 lens, so it easily fits most standard camera bags.",
+            "quote_excerpt": "If you are wondering about the size differences between the two,.",
             "witness": "unattested"
           }
         ]
       },
       "confidence": "low",
-      "convergence": {
-        "source_count": 3,
-        "polarity_agreement": 1.0,
-        "dominant_polarity": "neu",
-        "max_source_share": 0.6,
-        "contested": false
-      },
+      "convergence": null,
       "notes": []
     },
     {
-      "axis_id": "af_noise",
-      "display_name": "AF Noise",
+      "axis_id": "handling",
+      "display_name": "Handling",
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
         "pos": 1,
         "neu": 0,
-        "neg": 1,
-        "total": 2,
+        "neg": 0,
+        "total": 1,
         "sources": [
-          {
-            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
-            "source_type": "reviewer_blog",
-            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
-            "weight": 0.75,
-            "quote_excerpt": "Still noisy: here Mavic Pro vs.",
-            "witness": "unattested"
-          },
           {
             "source_id": "photographylife-reviews-dji-mavic-2-pro",
             "source_type": "reviewer_blog",
             "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
             "weight": 0.75,
-            "quote_excerpt": "shoot at higher ISOs without adding too much noise to my images, which was great.",
+            "quote_excerpt": "2) I was positively surprised how well the mavic 2 handles.",
             "witness": "firsthand"
           }
         ]
       },
       "confidence": "low",
-      "convergence": {
-        "source_count": 2,
-        "polarity_agreement": 0.5,
-        "dominant_polarity": "neg",
-        "max_source_share": 0.5,
-        "contested": true
-      },
+      "convergence": null,
       "notes": []
     }
   ],
@@ -1025,7 +2032,7 @@
       "specs.weight": {
         "source": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q66499018",
-        "fetched_at": "2026-11-24T02:31:27.531390+00:00",
+        "fetched_at": "2026-12-02T04:15:35.148803+00:00",
         "license": "",
         "reason": "",
         "extraction": null
@@ -1034,231 +2041,121 @@
     "conflicts": []
   },
   "synthesis": {
-    "consensus_paragraph": "Synthesized from 4 reviewer sources for DJI Mavic 2 Pro. AF for video draws the most discussion: 7 positive, 11 neutral, and 5 negative across 23 sentiment markers.",
+    "consensus_paragraph": "Reviewers are most positive about intelligent flight (33% positive, 43% neutral, 24% negative across 21 claims). Coverage of video specs is mostly neutral: 23% positive, 71% neutral, 6% negative across 52 claims.",
     "aspect_breakdown": [
       {
-        "aspect": "optical_performance",
-        "pos": 7,
-        "neu": 6,
+        "aspect": "camera_imaging",
+        "pos": 16,
+        "neu": 30,
+        "neg": 10,
+        "total": 56
+      },
+      {
+        "aspect": "video_specs",
+        "pos": 12,
+        "neu": 37,
         "neg": 3,
-        "total": 16,
-        "top_quote_refs": [
-          {
-            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-            "weight": 0.75,
-            "quote_excerpt": "notable example (more of which later) available on both Mavic 2s and which really does wow.Â Others include a 48MP Super Resolution Photo (Zoom model.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-            "weight": 0.75,
-            "quote_excerpt": "The other issue is that, when at full zoom, vibrations and sharp turns are.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-            "weight": 0.75,
-            "quote_excerpt": "If you&#8217;re going to have a zoom, an optical rather than a.",
-            "witness": "unattested"
-          }
-        ]
+        "total": 52
       },
       {
-        "aspect": "af_performance.video",
+        "aspect": "intelligent_flight",
         "pos": 7,
-        "neu": 11,
+        "neu": 9,
         "neg": 5,
-        "total": 23,
-        "top_quote_refs": [
-          {
-            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-            "weight": 0.75,
-            "quote_excerpt": "its two front collision cameras to assist its improved object tracking function, keeping your subject in shot, in focus and even predicting its movement during.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-            "weight": 0.75,
-            "quote_excerpt": "to and getting back from position(s), and hovering while changing camera settings, which is why the main disappointment with the Mavic Air was the 21-minute.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-            "weight": 0.75,
-            "quote_excerpt": "The Mavic 2 Zoom shoots 4k video at 100Mbps at 24/25/30fps (not, sadly 60fps â a notable omission).",
-            "witness": "unattested"
-          }
-        ]
+        "total": 21
       },
       {
-        "aspect": "vignetting",
+        "aspect": "flight_time",
+        "pos": 2,
+        "neu": 12,
+        "neg": 3,
+        "total": 17
+      },
+      {
+        "aspect": "obstacle_avoidance",
         "pos": 2,
         "neu": 3,
-        "neg": 0,
-        "total": 5,
-        "top_quote_refs": [
-          {
-            "source_id": "photographylife-reviews-dji-mavic-2-pro",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-            "weight": 0.75,
-            "quote_excerpt": "accordingly depending on what you are shooting and the type of ambient light you are dealing with.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-mavic-2-pro",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-            "weight": 0.75,
-            "quote_excerpt": "there wasn&rsquo;t much light left to expose the scene correctly.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-mavic-2-pro",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-            "weight": 0.75,
-            "quote_excerpt": "The camera delivered even during morning and early evening shots directly against the sun still plenty of detail in the shadows.",
-            "witness": "unattested"
-          }
-        ]
+        "neg": 5,
+        "total": 10
       },
       {
-        "aspect": "color_rendition",
-        "pos": 0,
+        "aspect": "wind_resistance",
+        "pos": 2,
+        "neu": 6,
+        "neg": 2,
+        "total": 10
+      },
+      {
+        "aspect": "transmission_range",
+        "pos": 2,
+        "neu": 5,
+        "neg": 1,
+        "total": 8
+      },
+      {
+        "aspect": "price",
+        "pos": 1,
         "neu": 3,
-        "neg": 0,
-        "total": 3,
-        "top_quote_refs": [
-          {
-            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-            "weight": 0.75,
-            "quote_excerpt": "Colour Solution (HNCS) technology, which is, of course, really just a matter of taste; it seems to like images a little warmer and generally they.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-mavic-2-pro",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-            "weight": 0.75,
-            "quote_excerpt": "Reply Comment Policy: Although our team at Photography Life encourages all readers to actively participate in discussions,.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-mavic-2-pro",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-            "weight": 0.75,
-            "quote_excerpt": "* Name * Email * &#916; Learn Beginner Photography Landscape Photography Wildlife Photography Portraiture Post-Processing Advanced Tutorials Start Your Shopping Here Photography Life is an.",
-            "witness": "unattested"
-          }
-        ]
+        "neg": 3,
+        "total": 7
       },
       {
-        "aspect": "filter_thread",
-        "pos": 0,
-        "neu": 2,
+        "aspect": "portability",
+        "pos": 1,
+        "neu": 5,
         "neg": 0,
-        "total": 2,
-        "top_quote_refs": [
-          {
-            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
-            "source_type": "reviewer_blog",
-            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
-            "weight": 0.75,
-            "quote_excerpt": "Such as, can you fit ND filters on the Mavic 2.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
-            "source_type": "reviewer_blog",
-            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
-            "weight": 0.75,
-            "quote_excerpt": "You CAN get ND filters for your Mavic 2 Pro.",
-            "witness": "unattested"
-          }
-        ]
+        "total": 6
+      },
+      {
+        "aspect": "mount_compat",
+        "pos": 0,
+        "neu": 5,
+        "neg": 0,
+        "total": 5
+      },
+      {
+        "aspect": "build",
+        "pos": 2,
+        "neu": 0,
+        "neg": 1,
+        "total": 3
+      },
+      {
+        "aspect": "generation_context",
+        "pos": 1,
+        "neu": 1,
+        "neg": 1,
+        "total": 3
+      },
+      {
+        "aspect": "weight",
+        "pos": 1,
+        "neu": 1,
+        "neg": 0,
+        "total": 2
       },
       {
         "aspect": "dimensions",
-        "pos": 1,
-        "neu": 4,
+        "pos": 0,
+        "neu": 1,
         "neg": 0,
-        "total": 5,
-        "top_quote_refs": [
-          {
-            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-            "weight": 0.75,
-            "quote_excerpt": "20-megapixel camera with 1-inch sensor which is undoubtedly in a class above other drones of this size.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-            "weight": 0.75,
-            "quote_excerpt": "When you shoot, the camera automatically zooms in and turns to capture 9-images, before stitching them to produce a 48-Megapixel still.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-            "weight": 0.75,
-            "quote_excerpt": "camera on a drone really does seem to compete with a decent compact.",
-            "witness": "unattested"
-          }
-        ]
+        "total": 1
       },
       {
-        "aspect": "af_noise",
+        "aspect": "handling",
         "pos": 1,
         "neu": 0,
-        "neg": 1,
-        "total": 2,
-        "top_quote_refs": [
-          {
-            "source_id": "dronedj-2018-08-24-the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-w",
-            "source_type": "reviewer_blog",
-            "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
-            "weight": 0.75,
-            "quote_excerpt": "Still noisy: here Mavic Pro vs.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-mavic-2-pro",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
-            "weight": 0.75,
-            "quote_excerpt": "shoot at higher ISOs without adding too much noise to my images, which was great.",
-            "witness": "firsthand"
-          }
-        ]
+        "neg": 0,
+        "total": 1
       }
     ],
     "issue_clusters": [],
     "attestation": {
-      "examined": 81,
-      "evaluated": 40,
-      "non_evaluative": 41,
+      "examined": 202,
+      "evaluated": 97,
+      "non_evaluative": 105,
       "non_evaluative_breakdown": {
-        "non_claim": 41
+        "non_claim": 105
       },
       "off_axis": 0,
       "ruleset": {
@@ -1266,7 +2163,7 @@
         "version": "",
         "ref": ""
       },
-      "receipt_line": "81 examined · 40 evaluated under askmaddi-polarity",
+      "receipt_line": "202 examined · 97 evaluated under askmaddi-polarity",
       "off_axis_line": ""
     }
   },
@@ -1274,36 +2171,13 @@
     "predecessor": null,
     "successor": null,
     "siblings": [],
-    "sentiment": {
-      "pos": 1,
-      "neu": 1,
-      "neg": 0,
-      "total": 2,
-      "sources": [
-        {
-          "source_id": "cameralabs-dji-mavic-2-pro-zoom-review",
-          "source_type": "reviewer_blog",
-          "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
-          "weight": 0.75,
-          "quote_excerpt": "and Pro versions are impressive, the 1-inch sensor on the Pro is everything a photographer could hope for while the Zoom offers excellent 4K video.",
-          "witness": "unattested"
-        },
-        {
-          "source_id": "dronedj-2019-03-13-dji-mavic-2-pro-review-antartica",
-          "source_type": "reviewer_blog",
-          "url": "https://dronedj.com/2019/03/13/dji-mavic-2-pro-review-antartica/",
-          "weight": 0.75,
-          "quote_excerpt": "the image quality of the 20MP DJI Mavic 2 Pro camera versus the 12MP one on the original DJI Mavic Pro.",
-          "witness": "unattested"
-        }
-      ]
-    }
+    "sentiment": {}
   },
   "axis_roles": {
     "computed_by": "axis_roles@1",
-    "most_discussed": "optical_performance",
-    "highest_rated": null,
-    "lowest_rated": null
+    "most_discussed": "camera_imaging",
+    "highest_rated": "intelligent_flight",
+    "lowest_rated": "flight_time"
   },
   "sources": [
     {
@@ -1314,7 +2188,7 @@
       "url": "https://www.cameralabs.com/dji-mavic-2-pro-zoom-review/",
       "title": "DJI Mavic 2 Pro / Zoom review | Cameralabs",
       "publication_date": "",
-      "ingested_at": "2026-11-24T02:31:29.560031+00:00",
+      "ingested_at": "2026-12-02T04:15:37.288693+00:00",
       "weight": 0.75
     },
     {
@@ -1325,7 +2199,7 @@
       "url": "https://dronedj.com/2018/08/24/the-best-youtube-reviews-of-the-dji-mavic-2-pro-and-zoom-we-watched-them-all-so-you-dont-have-to/",
       "title": "The best YouTube reviews of the DJI Mavic 2 Pro and Zoom. We watched them all so you don&#039;t have to!",
       "publication_date": "",
-      "ingested_at": "2026-11-24T02:31:29.560042+00:00",
+      "ingested_at": "2026-12-02T04:15:37.288704+00:00",
       "weight": 0.75
     },
     {
@@ -1336,7 +2210,7 @@
       "url": "https://dronedj.com/2019/03/13/dji-mavic-2-pro-review-antartica/",
       "title": "DJI Mavic 2 Pro review in Antartica [video]",
       "publication_date": "",
-      "ingested_at": "2026-11-24T02:31:29.560046+00:00",
+      "ingested_at": "2026-12-02T04:15:37.288708+00:00",
       "weight": 0.75
     },
     {
@@ -1347,17 +2221,17 @@
       "url": "https://photographylife.com/reviews/dji-mavic-2-pro",
       "title": "DJI Mavic 2 Pro Review",
       "publication_date": "",
-      "ingested_at": "2026-11-24T02:31:29.560050+00:00",
+      "ingested_at": "2026-12-02T04:15:37.288711+00:00",
       "weight": 0.75
     }
   ],
   "export": {
     "permalink": "https://askmaddi.com/cards/dji-mavic-2-pro/",
-    "reddit": "DJI Mavic 2 Pro\n\nSynthesized from 4 reviewer sources for DJI Mavic 2 Pro. AF for video draws the most discussion: 7 positive, 11 neutral, and 5 negative across 23 sentiment markers.\n\nI pulled together all 4 reviews in one place: https://askmaddi.com/cards/dji-mavic-2-pro/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
-    "discord": "**DJI Mavic 2 Pro**\nSynthesized from 4 reviewer sources for DJI Mavic 2 Pro. AF for video draws the most discussion: 7 positive, 11 neutral, and 5 negative across 23 sentiment markers.\nAll 4 reviews in one place: https://askmaddi.com/cards/dji-mavic-2-pro/\n_(disclosure: I built this)_",
+    "reddit": "DJI Mavic 2 Pro\n\nReviewers are most positive about intelligent flight (33% positive, 43% neutral, 24% negative across 21 claims). Coverage of video specs is mostly neutral: 23% positive, 71% neutral, 6% negative across 52 claims.\n\nI pulled together all 4 reviews in one place: https://askmaddi.com/cards/dji-mavic-2-pro/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
+    "discord": "**DJI Mavic 2 Pro**\nReviewers are most positive about intelligent flight (33% positive, 43% neutral, 24% negative across 21 claims). Coverage of video specs is mostly neutral: 23% positive, 71% neutral, 6% negative across 52 claims.\nAll 4 reviews in one place: https://askmaddi.com/cards/dji-mavic-2-pro/\n_(disclosure: I built this)_",
     "og": {
       "title": "DJI Mavic 2 Pro — Reviewed",
-      "description": "Synthesized from 4 reviewer sources for DJI Mavic 2 Pro. AF for video draws the most discussion: 7 positive, 11 neutral, and 5 negative across 23 sentiment markers.",
+      "description": "Reviewers are most positive about intelligent flight (33% positive, 43% neutral, 24% negative across 21 claims). Coverage of video specs is mostly neutral: 23% positive, 71% neutral, 6% negative across 52 claims.",
       "image": null,
       "url": "https://askmaddi.com/cards/dji-mavic-2-pro/"
     }
