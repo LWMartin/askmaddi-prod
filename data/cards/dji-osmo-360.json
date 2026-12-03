@@ -1,7 +1,7 @@
 {
   "card_version": "1.0",
   "card_id": "dji-osmo-360",
-  "vertical": "photography",
+  "vertical": "video",
   "identity": {
     "display_name": "DJI Osmo 360",
     "brand": "DJI",
@@ -21,23 +21,17 @@
     "affiliate_url": null,
     "used_market": {
       "source": "ebay",
-      "bands": {
-        "open_box": 299.0,
-        "pre_owned": 139.99,
-        "refurbished": 384.3
-      },
+      "bands": {},
       "sold_last_90d": 0,
       "search_url": null,
-      "affiliate_url": null,
-      "sample_size": 26,
-      "price_updated_at": "2026-12-03T10:10:44.999626+00:00"
+      "affiliate_url": null
     },
-    "price_updated_at": "2026-11-19T00:30:24.548629+00:00"
+    "price_updated_at": "2026-12-01T18:09:33.318396+00:00"
   },
   "freshness": {
     "created_at": "2026-09-24T06:51:36.316113+00:00",
-    "last_built": "2026-11-19T00:30:24.544227+00:00",
-    "last_checked": "2026-11-19T00:30:24.544227+00:00",
+    "last_built": "2026-12-01T18:09:33.313013+00:00",
+    "last_checked": "2026-12-01T18:09:33.313013+00:00",
     "source_count": 10,
     "source_types": {
       "pro": 10
@@ -46,23 +40,22 @@
     "build_version": "stage6-v0.2"
   },
   "confidence": {
-    "overall": "low",
+    "overall": "medium",
     "per_axis": {
-      "video_capability": "medium",
+      "field_of_view": "medium",
+      "video_quality": "medium",
+      "audio_capture": "medium",
       "image_quality": "medium",
-      "mount_compat": "low",
-      "stabilization": "medium",
-      "handling": "medium",
-      "sensor_performance": "medium",
-      "battery_life": "medium",
-      "evf_lcd": "medium",
+      "ease_of_use": "medium",
+      "waterproofing": "medium",
+      "mount_compat": "medium",
       "price": "low",
+      "stabilization": "low",
+      "battery_runtime": "medium",
       "generation_context": "medium",
-      "autofocus_body": "medium",
-      "connectivity": "medium",
-      "burst_buffer": "low",
-      "build": "low",
-      "dimensions": "low",
+      "handling": "low",
+      "mounting_ecosystem": "low",
+      "form_factor": "low",
       "weight": "low"
     }
   },
@@ -75,22 +68,445 @@
   },
   "lead_axes": [
     {
-      "axis_id": "video_capability",
-      "display_name": "Video Capability",
+      "axis_id": "field_of_view",
+      "display_name": "Field of View",
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 8,
-        "neu": 31,
-        "neg": 2,
-        "total": 41,
+        "pos": 6,
+        "neu": 35,
+        "neg": 4,
+        "total": 45,
         "sources": [
           {
             "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
             "source_type": "reviewer_blog",
             "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
             "weight": 0.75,
-            "quote_excerpt": "The primary 360 mode records everything.",
+            "quote_excerpt": "for immersive aerial and ground footage integration.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Dual fisheye lenses, each covering 180 degrees, sit front and back, with the camera stitching footage in real time for a seamless 360-degree view..",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
+            "weight": 0.75,
+            "quote_excerpt": "around the user, ideal for solo creators pulling multiple angles from one take, including tiny planet effects.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Selfie mode offers a third-person wide-angle view with the user centered, supporting 4K at 60fps without reframing.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Boost video in single lens provides an ultra-wide.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
+            "weight": 0.75,
+            "quote_excerpt": "As the market awaits the launch, this sponsored preview underscores trends in accessible immersive tech,.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "DJI Osmo 360 Action Camera Review Home → Reviews → Cameras and Lenses Modern cameras are amazing, and it&rsquo;s rare to go out with one.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "These lenses have a fisheye effect but can.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "behind those bulbous lenses: two 1&Prime;-type sensors with 2.4&micro;m pixels, which means it has the largest camera sensor you&rsquo;ll find in this sort of camera..",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "single lens, which gives you an approximate 14mm full-frame equivalent field of view.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "to provide additional stabilization, and it can be combined with the rear lens to make 360&ordm; videos.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "The lens is fixed at f/1.9, and its.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "14mm f/4, which is a decent full-frame lens.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "And of course, some phones can focus their lenses, whereas the Osmo 360 cannot.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "to find a subject that worked so well with such a wide angle but I&#8217;ll see if I can test that!",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "Us Beginner Photography Lens Database Lens Index Photo Spots Search Forum Reviews Reviews Archive Camera Reviews Lens Reviews Other Gear Reviews More Contact Us Workshops.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "in single lens video mode, or 120MP (a colossal 15520x7760px) for 360° stills.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "a limited pixel budget across a wider field of view than regular cameras do, but this camera has better specs than anything else near its.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "RS 1-inch 360 edition on the left in RAW, Osmo 360 on the right in JPEG, both set to 120° FOV in a 4K timeline.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "between 360° or single lens modes this way.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "selfie shoots or looking out — depending on which lens you’re using.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "you’re obviously recording everything around the camera in the 360° modes, In the single-lens modes, you’ll helpfully be told the approximate equivalent field of view.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "In Video mode, you have three field of view options.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "Use the “Standard (Dewarp)” option for a fully rectilinear view.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "(15mm equivalent) or use Wide or Ultra Wide (12mm equivalent) if you’re happy with slightly warped edges.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "a simple 1:1 mapping between source clips and equirectangular clips, because you want to choose your angles and field of view in your NLE, or.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "DJI Studio offers a variety of projection modes, tracking, and the ability to smoothly transition between various views — but I’d really like to.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "Reduce the Field of View, then set tilt to 90°, and you’ll be able to.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "achieve a wider view than is normally possible.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "Of course, the wider the field of view, the more source pixels you’ll be using, and the.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "can’t switch from front to back lenses seamlessly, and you also can’t record a dewarped image with both lenses at the same time.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "Still, with dedicated hardware buttons to swap lenses and to start or stop recording.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "If you want a regular view, you can record in single-lens mode, monitor your image or not, and you’ll be.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "Quality in single lens mode is very good, stability is great, and I can.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "shoot a 360° still for viewing on my Apple Vision Pro.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "lens mode for stable 5K video from a low or high perspective.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "Early reviews dinged the Osmo for not having user-replaceable lenses, but the situation has changed somewhat.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "If you absolutely need instantly replaceable lenses, consider the Insta360 X5 or the upcoming GoPro Max 2.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "rss-amateur-photographer-tough-new-dji-osmo-360-ii-camera-can-be-frozen-dunked-ridden-2026",
+            "source_type": "reviewer_blog",
+            "url": "https://amateurphotographer.com/latest/photo-news/tough-new-dji-osmo-360-ii-camera-can-be-frozen-dunked-ridden-hard-and-more/",
+            "weight": 0.75,
+            "quote_excerpt": "Headline features include a 1-Inch 8K/60fps sensor, tough replaceable lenses and new AI algorithms to help keep noise down when shooting in low light or at night.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "rss-digital-camera-world-dji-osmo-360-ii-review-hands-on-with-the-latest-360-camera-t-2026",
+            "source_type": "reviewer_blog",
+            "url": "https://www.digitalcameraworld.com/cameras/360-cameras/dji-osmo-360-ii-review",
+            "weight": 0.75,
+            "quote_excerpt": "The touchscreen side has also changed slightly, with red and gray physical buttons below the screens, but in essence we're looking at a camera with back-to-back lenses which have nearly 1-inch sensors.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "rss-digital-camera-world-dji-osmo-360-ii-review-hands-on-with-the-latest-360-camera-t-2026",
+            "source_type": "reviewer_blog",
+            "url": "https://www.digitalcameraworld.com/cameras/360-cameras/dji-osmo-360-ii-review",
+            "weight": 0.75,
+            "quote_excerpt": "The lens guard that is supplied with the camera is an effective solution.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "rss-digital-camera-world-dji-osmo-360-ii-review-hands-on-with-the-latest-360-camera-t-2026",
+            "source_type": "reviewer_blog",
+            "url": "https://www.digitalcameraworld.com/cameras/360-cameras/dji-osmo-360-ii-review",
+            "weight": 0.75,
+            "quote_excerpt": "Like its predecessors, the camera has replaceable lenses, which should boost its appeal to action camera users.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "rss-digital-camera-world-dji-osmo-360-ii-review-hands-on-with-the-latest-360-camera-t-2026",
+            "source_type": "reviewer_blog",
+            "url": "https://www.digitalcameraworld.com/cameras/360-cameras/dji-osmo-360-ii-review",
+            "weight": 0.75,
+            "quote_excerpt": "It was able to find clips and download them, as well as tweak the lens effects, so to some extent I could just be being a stick in the mud.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "rss-dpreview-gps-media-unboxing-the-dji-osmo-360-ii-and-answering-your-questions-2026",
+            "source_type": "reviewer_blog",
+            "url": "https://www.dpreview.com/news/unboxing-the-dji-osmo-360-ii-and-answering-your-questions/",
+            "weight": 0.75,
+            "quote_excerpt": "Of course, unless you’re mainly shooting for the few people who still watch immersive video in a headset, you won’t be using that whole area (or even the majority of it) in most of its modes.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "rss-dronexl-dji-osmo-360-ii-goes-global-at-ifa-skips-america-a-second-ti-2026",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/09/03/dji-osmo-360-ii-global-launch-ifa-no-us-price/",
+            "weight": 0.75,
+            "quote_excerpt": "The lens kit matters more than its price suggests.",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 7,
+        "polarity_agreement": 0.857,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.489,
+        "contested": false
+      },
+      "notes": []
+    },
+    {
+      "axis_id": "video_quality",
+      "display_name": "Video Quality",
+      "axis_type": "lead",
+      "measurement": null,
+      "sentiment": {
+        "pos": 8,
+        "neu": 30,
+        "neg": 4,
+        "total": 42,
+        "sources": [
+          {
+            "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Sensor Technology and Image Quality Advances At the heart of the DJI Osmo 360 lies a 1/1.1-inch CMOS sensor tailored for 360 videos, yielding.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
+            "weight": 0.75,
+            "quote_excerpt": "The result delivers sharp 8K video with improved detail in highlights and shadows.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Recording in 10-bit color surpasses the.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Support for D-Log M provides a flat profile for post-production flexibility, retaining details for.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
+            "weight": 0.75,
+            "quote_excerpt": "The reviewer notes during a comparison, “with more pixels, this essentially means better image quality, with more detail, as.",
+            "witness": "reported"
+          },
+          {
+            "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
+            "weight": 0.75,
+            "quote_excerpt": "well as better low light performance.” In low-light tests using Super Night mode at 8K 25fps against the X5 ’s Pure Video mode, the DJI.",
             "witness": "unattested"
           },
           {
@@ -114,15 +530,7 @@
             "source_type": "reviewer_blog",
             "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
             "weight": 0.75,
-            "quote_excerpt": "But, there is at least one thing dedicated ILCs don&rsquo;t do well: capturing video in intense environments where the camera could be.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
-            "weight": 0.75,
-            "quote_excerpt": "It can use either camera separately for up to 5K video, or both in conjunction to make 8K 360&ordm; videos and very wide panoramic photos..",
+            "quote_excerpt": "Mostly, it is meant for video rather than stills, but it can shoot Raw photos in DNG format that look pretty.",
             "witness": "unattested"
           },
           {
@@ -154,7 +562,7 @@
             "source_type": "reviewer_blog",
             "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
             "weight": 0.75,
-            "quote_excerpt": "Still Capabilities Although the DJI Osmo 360 is an action camera meant for video, it can take stills in.",
+            "quote_excerpt": "It can record memories well, but its stills are more of an afterthought compared to the video.",
             "witness": "unattested"
           },
           {
@@ -170,24 +578,8 @@
             "source_type": "reviewer_blog",
             "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
             "weight": 0.75,
-            "quote_excerpt": "100MB and has code for a custom focus limiter.",
+            "quote_excerpt": "The Log format is good,.",
             "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
-            "weight": 0.75,
-            "quote_excerpt": "would be nice to have some more control over the overall look of the video without resorting to Log format.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
-            "weight": 0.75,
-            "quote_excerpt": "As someone who likes to record vlogs outdoors, I&rsquo;m going to use the DJI Osmo 360 a lot.",
-            "witness": "firsthand"
           },
           {
             "source_id": "provideocoalition-review-dji-osmo-360",
@@ -210,55 +602,7 @@
             "source_type": "reviewer_blog",
             "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
             "weight": 0.75,
-            "quote_excerpt": "in single lens video mode, or 120MP (a colossal 15520x7760px) for 360° stills.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "a limited pixel budget across a wider field of view than regular cameras do, but this camera has better specs than anything else near its.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "Click for the full size 120MP JPEG,.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "RS 1-inch 360 edition on the left in RAW, Osmo 360 on the right in JPEG, both set to 120° FOV in a 4K timeline.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "use this camera are for 360° stills and single-lens regular video, but I’m probably not a typical user.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "While all the 360° video modes require a pass through DJI Studio, the 360° stills don’t, and the.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "0 for 360° video, that’s totally fine, and up to you.",
+            "quote_excerpt": "Second, D-Log M is available to help you retain more dynamic range —.",
             "witness": "unattested"
           },
           {
@@ -267,6 +611,14 @@
             "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
             "weight": 0.75,
             "quote_excerpt": "to shoot at higher frame rates, but 50fps at 8K hits a sweet spot for most, enabling some slow motion without compromising image quality.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "Use Boost Video mode for the highest frame rates (up to 120fps) and largest field of view (6mm.",
             "witness": "unattested"
           },
           {
@@ -290,6 +642,22 @@
             "source_type": "reviewer_blog",
             "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
             "weight": 0.75,
+            "quote_excerpt": "Data rate can be set to Standard or.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "High, and you’ll probably want to choose High to avoid potential compression artifacts.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
             "quote_excerpt": "Interestingly, the 5K 16:9 mode has a higher bit rate (5120&#215;2880 @.",
             "witness": "unattested"
           },
@@ -298,15 +666,31 @@
             "source_type": "reviewer_blog",
             "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
             "weight": 0.75,
-            "quote_excerpt": "I’ve shot a lot of footage with the Osmo 360, spanning many different modes, aspect ratios and frame rates, and I’ve been pleasantly surprised.",
-            "witness": "firsthand"
+            "quote_excerpt": "~120Mbps) than the higher resolution 5K 4:3 mode (5120x 3840 @ ~100Mbps).",
+            "witness": "unattested"
           },
           {
             "source_id": "provideocoalition-review-dji-osmo-360",
             "source_type": "reviewer_blog",
             "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
             "weight": 0.75,
-            "quote_excerpt": "All the single-lens options are very good for an action camera, where 10-bit Log is far from common, and.",
+            "quote_excerpt": "These data rates are still on the lower side for professional production, so.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "you may prefer to shoot 16:9 over 4:3 to minimize any potential quality loss.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "higher your image quality will be.",
             "witness": "unattested"
           },
           {
@@ -315,6 +699,14 @@
             "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
             "weight": 0.75,
             "quote_excerpt": "A 5K 4:3 sample frame, with the D-Log M LUT applied and nothing else (click for full size) Now that.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "Note that in higher bitrate modes (which you’ll want to use) you.",
             "witness": "unattested"
           },
           {
@@ -342,12 +734,12 @@
             "witness": "unattested"
           },
           {
-            "source_id": "rss-dc-rainmaker-insta360-x6-in-depth-review-worth-the-upgrade-2026",
+            "source_id": "rss-amateur-photographer-tough-new-dji-osmo-360-ii-camera-can-be-frozen-dunked-ridden-2026",
             "source_type": "reviewer_blog",
-            "url": "https://www.dcrainmaker.com/2026/08/insta360-x6-360-cam-in-depth-review.html",
+            "url": "https://amateurphotographer.com/latest/photo-news/tough-new-dji-osmo-360-ii-camera-can-be-frozen-dunked-ridden-hard-and-more/",
             "weight": 0.75,
-            "quote_excerpt": "﻿ I’ve just published my full Insta360 X6 In-Depth Review up on YouTube; this is after almost two months of usage with the camera, across all sorts of different scenarios.",
-            "witness": "firsthand"
+            "quote_excerpt": "equivalent to cropped 8K/480fps 8K/120fps Vortex: turn exciting moments into smooth high-definition wraparound slow motion with a simple swing 10-bit & D-Log M1 Color Profile: every video format now supports 10-bit color depth",
+            "witness": "unattested"
           },
           {
             "source_id": "rss-dc-rainmaker-insta360-x6-in-depth-review-worth-the-upgrade-2026",
@@ -362,15 +754,15 @@
             "source_type": "reviewer_blog",
             "url": "https://www.dcrainmaker.com/2026/08/insta360-x6-360-cam-in-depth-review.html",
             "weight": 0.75,
-            "quote_excerpt": "11:32 New 120MP Photo Mode 11:44 New Photo AI Reframing Feature Explained 12:21 8K vs Real 8K Explained 13:06 Tap to Connect NFC & Bluetooth Changes 13:32 WiFi & Wired Speed Increases 13:54 Pricing Overview 14:05 Compared to GoPro & DJI 14:36 Final Thoughts & Recommendations As always",
+            "quote_excerpt": "Increased to 8K/505:32 Increased Single Lens Resolution 5:51 Increased Single Lens Slow-Mo Mode 5:56 Big changes with Instaframe 2.0 6:45 New on-device AI editing 7:14 Low Light Changes & Comparison Footage 8:35 New Underwater Invisible Dive Case Pro & Footage 9:51 Improved underwater rating 10:08…",
             "witness": "unattested"
           },
           {
-            "source_id": "rss-digital-camera-world-dji-osmo-360-ii-review-hands-on-with-the-latest-360-camera-t-2026",
+            "source_id": "rss-dc-rainmaker-insta360-x6-in-depth-review-worth-the-upgrade-2026",
             "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/360-cameras/dji-osmo-360-ii-review",
+            "url": "https://www.dcrainmaker.com/2026/08/insta360-x6-360-cam-in-depth-review.html",
             "weight": 0.75,
-            "quote_excerpt": "In theory DJI is still playing catch up – the X6 represented a 10th anniversary – but this camera has specs which could turn the eye of any 360-degree creator, not least the 10-bit recording across all modes and 1-inch image sensor.",
+            "quote_excerpt": "11:32 New 120MP Photo Mode 11:44 New Photo AI Reframing Feature Explained 12:21 8K vs Real 8K Explained 13:06 Tap to Connect NFC & Bluetooth Changes 13:32 WiFi & Wired Speed Increases 13:54 Pricing Overview 14:05 Compared to GoPro & DJI 14:36 Final Thoughts & Recommendations As always",
             "witness": "unattested"
           },
           {
@@ -398,14 +790,6 @@
             "witness": "unattested"
           },
           {
-            "source_id": "rss-dpreview-gps-media-unboxing-the-dji-osmo-360-ii-and-answering-your-questions-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.dpreview.com/news/unboxing-the-dji-osmo-360-ii-and-answering-your-questions/",
-            "weight": 0.75,
-            "quote_excerpt": "It can capture 360 video at up to 8K/60, and features a pair of square Type 1/1.1 (92mm²) sensors that, when stitched together, add up to roughly the same area as a 4:3 Type-1 (128mm²) sensor.",
-            "witness": "unattested"
-          },
-          {
             "source_id": "rss-dronexl-dji-osmo-360-ii-goes-global-at-ifa-skips-america-a-second-ti-2026",
             "source_type": "reviewer_blog",
             "url": "https://dronexl.co/2026/09/03/dji-osmo-360-ii-global-launch-ifa-no-us-price/",
@@ -417,36 +801,31 @@
       },
       "confidence": "medium",
       "convergence": {
-        "source_count": 8,
-        "polarity_agreement": 0.875,
+        "source_count": 7,
+        "polarity_agreement": 0.714,
         "dominant_polarity": "neu",
-        "max_source_share": 0.439,
+        "max_source_share": 0.429,
         "contested": false
       },
-      "notes": [],
-      "face_quote": {
-        "quote_excerpt": "It can use either camera separately for up to 5K video, or both in conjunction to make 8K 360&ordm; videos and very wide panoramic photos..",
-        "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
-        "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera"
-      }
+      "notes": []
     },
     {
-      "axis_id": "image_quality",
-      "display_name": "Image Quality",
+      "axis_id": "audio_capture",
+      "display_name": "Audio Capture",
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 6,
-        "neu": 7,
-        "neg": 2,
-        "total": 15,
+        "pos": 4,
+        "neu": 13,
+        "neg": 5,
+        "total": 22,
         "sources": [
           {
             "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
             "source_type": "reviewer_blog",
             "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
             "weight": 0.75,
-            "quote_excerpt": "Recording in 10-bit color surpasses the.",
+            "quote_excerpt": "Audio Capabilities and Practical Features Built-in microphones enable stereo or mono recording with adjustable wind noise reduction.",
             "witness": "unattested"
           },
           {
@@ -454,9 +833,192 @@
             "source_type": "reviewer_blog",
             "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
             "weight": 0.75,
-            "quote_excerpt": "The reviewer notes during a comparison, “with more pixels, this essentially means better image quality, with more detail, as.",
-            "witness": "reported"
+            "quote_excerpt": "mic, stating, “this is how it sounds like using the internal mic on the Osmo 360 .” Wireless integration with DJI Mic 2 or Mini.",
+            "witness": "unattested"
           },
+          {
+            "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Kits bundle mics for immediate high-quality audio.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "Audio Quality On most cameras, the audio from the built-in microphone is unusuable junk.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "Is the microphone on the Osmo 360 any different?",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "voice, the audio sounds smooth with no noticeable hiss.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "There is definitely some noise reduction being applied, and it sounds natural.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "I also compared the audio of the Osmo.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "360 to the Nikon Z6 and the Audio Tecnica AT875 short shotgun microphone.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "Here&rsquo;s how I&rsquo;d rate these three microphones overall: The Z6 is a.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "The DJI Osmo 360 has decent-sounding audio that&rsquo;s a bit boxy.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "The boxiness and higher ends have been reduced to improve the sound of the recorded voice That being said, the Osmo 360&rsquo;s is not foolproof..",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "In can attenuate a gentle breeze, but intense wind will destroy your audio.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "Furthermore, the Osmo 360&rsquo;s microphone is mostly omni-directional.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "or in a well-treated room, the audio is fine.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "But when the wind starts blowing, or you&rsquo;re using it in a difficult audio space, you&rsquo;ve.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "got to bring a dedicated microphone.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "with DJI Action cameras, and DJI Mics work throughout the range too.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "noise reduction, but this camera allows you to turn all those options down.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "Audio is surprisingly clear, with multiple wind cancellation options, and you can connect a DJI Mic directly to the camera.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "rss-amateur-photographer-tough-new-dji-osmo-360-ii-camera-can-be-frozen-dunked-ridden-2026",
+            "source_type": "reviewer_blog",
+            "url": "https://amateurphotographer.com/latest/photo-news/tough-new-dji-osmo-360-ii-camera-can-be-frozen-dunked-ridden-hard-and-more/",
+            "weight": 0.75,
+            "quote_excerpt": "‘Is that a DJI Osmo 360 II, or are you just pleased to see me’ The company suggests a range of applications for the new Osmo 360 II, including motorcycling (with gesture and voice control, you can start recording without releasing the throttle), diving, skiing, cycling and, of course, everyday…",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "rss-digital-camera-world-dji-osmo-360-ii-review-hands-on-with-the-latest-360-camera-t-2026",
+            "source_type": "reviewer_blog",
+            "url": "https://www.digitalcameraworld.com/cameras/360-cameras/dji-osmo-360-ii-review",
+            "weight": 0.75,
+            "quote_excerpt": "I must admit that, in my testing (which, admittedly, was in different locations – York for this camera and New York for the X6), I felt that the Insta360 X6's microphone setup had the advantage when it came to operation without a worn wireless mic.",
+            "witness": "firsthand"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 5,
+        "polarity_agreement": 0.8,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.636,
+        "contested": false
+      },
+      "notes": []
+    },
+    {
+      "axis_id": "image_quality",
+      "display_name": "Image Quality",
+      "axis_type": "lead",
+      "measurement": null,
+      "sentiment": {
+        "pos": 4,
+        "neu": 4,
+        "neg": 3,
+        "total": 11,
+        "sources": [
           {
             "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
             "source_type": "reviewer_blog",
@@ -470,15 +1032,7 @@
             "source_type": "reviewer_blog",
             "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
             "weight": 0.75,
-            "quote_excerpt": "both JPEG and DNG Raw.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
-            "weight": 0.75,
-            "quote_excerpt": "I just used the JPEGs, because darktable could not handle the built-in corrections.",
+            "quote_excerpt": "In practice, I was impressed by the low-light video performance of.",
             "witness": "firsthand"
           },
           {
@@ -498,20 +1052,12 @@
             "witness": "unattested"
           },
           {
-            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
-            "weight": 0.75,
-            "quote_excerpt": "updated the review just now to clarify: DNG Raw files are only availale in single-camera mode, not 360º mode.",
-            "witness": "unattested"
-          },
-          {
             "source_id": "provideocoalition-review-dji-osmo-360",
             "source_type": "reviewer_blog",
             "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
             "weight": 0.75,
-            "quote_excerpt": "higher your image quality will be.",
-            "witness": "unattested"
+            "quote_excerpt": "I prefer the look with Texture at -1 or -2, and Noise Reduction at.",
+            "witness": "firsthand"
           },
           {
             "source_id": "provideocoalition-review-dji-osmo-360",
@@ -534,7 +1080,7 @@
             "source_type": "reviewer_blog",
             "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
             "weight": 0.75,
-            "quote_excerpt": "able to capture a good image that can take a bit of manipulation.",
+            "quote_excerpt": "Happily, you can lock down ISO ranges and white balance for more predictable results.",
             "witness": "unattested"
           },
           {
@@ -542,7 +1088,7 @@
             "source_type": "reviewer_blog",
             "url": "https://amateurphotographer.com/latest/photo-news/tough-new-dji-osmo-360-ii-camera-can-be-frozen-dunked-ridden-hard-and-more/",
             "weight": 0.75,
-            "quote_excerpt": "equivalent to cropped 8K/480fps 8K/120fps Vortex: turn exciting moments into smooth high-definition wraparound slow motion with a simple swing 10-bit & D-Log M1 Color Profile: every video format now supports 10-bit color depth",
+            "quote_excerpt": "DJI claims the Osmo 360 II’s advanced square HDR image sensor increases sensor utilisation by 25%, reducing power consumption while delivering low-noise shots when the light fails.",
             "witness": "unattested"
           },
           {
@@ -550,7 +1096,7 @@
             "source_type": "reviewer_blog",
             "url": "https://www.digitalcameraworld.com/cameras/360-cameras/dji-osmo-360-ii-review",
             "weight": 0.75,
-            "quote_excerpt": "This quick selfie taken with the 360 II shows good detail across the image, and the shading is excellent – with aspects of the black traffic lights and the cloud texture visible.",
+            "quote_excerpt": "Image quality – never really an issue on the previous model – is better here, and it was possible for me to detect evidence of the claimed 14.5-stop dynamic range, especially where light was mixed.",
             "witness": "unattested"
           },
           {
@@ -565,18 +1111,216 @@
       },
       "confidence": "medium",
       "convergence": {
-        "source_count": 5,
-        "polarity_agreement": 0.6,
-        "dominant_polarity": "pos",
-        "max_source_share": 0.4,
-        "contested": false
+        "source_count": 4,
+        "polarity_agreement": 0.5,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.364,
+        "contested": true
       },
       "notes": [],
       "face_quote": {
-        "quote_excerpt": "higher your image quality will be.",
-        "source_id": "provideocoalition-review-dji-osmo-360",
-        "url": "https://www.provideocoalition.com/review-dji-osmo-360/"
+        "quote_excerpt": "Its image quality may not be perfect, but for its intended purpose, it&rsquo;s.",
+        "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+        "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera"
       }
+    },
+    {
+      "axis_id": "ease_of_use",
+      "display_name": "Ease of Use",
+      "axis_type": "lead",
+      "measurement": null,
+      "sentiment": {
+        "pos": 4,
+        "neu": 5,
+        "neg": 1,
+        "total": 10,
+        "sources": [
+          {
+            "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
+            "weight": 0.75,
+            "quote_excerpt": "solidity, featuring a bright OLED touchscreen visible in sunlight, physical buttons for recording and lens switching, a recording indicator, multiple microphones, a power button with.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
+            "weight": 0.75,
+            "quote_excerpt": "intelligent tracking in the DJI Mimo app or DJI Studio desktop software follows subjects like humans, vehicles, or pets in 360 space, with keyframe options.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "a phone considering the minimal controls and limited feature set.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "What I like least is that you have to activate it using an iOS or Android app.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "it does a few things differently — can it improve on the Insta360 options?",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "The screen uses a tapping and swiping-from-the-edges interface which.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "The camera’s UI is snappy, it’s quick to start.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_type": "reviewer_blog",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "weight": 0.75,
+            "quote_excerpt": "desktop app) that’s similar to the very good Insta360 Studio, with a few features missing.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "rss-amateur-photographer-tough-new-dji-osmo-360-ii-camera-can-be-frozen-dunked-ridden-2026",
+            "source_type": "reviewer_blog",
+            "url": "https://amateurphotographer.com/latest/photo-news/tough-new-dji-osmo-360-ii-camera-can-be-frozen-dunked-ridden-hard-and-more/",
+            "weight": 0.75,
+            "quote_excerpt": "capturing over a billion colours ‘Osmo 360 II and the upgraded DJI Mimo app offer intelligent subject-tracking and improved ease-of-use features,’ added DJI.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "rss-digital-camera-world-dji-osmo-360-ii-review-hands-on-with-the-latest-360-camera-t-2026",
+            "source_type": "reviewer_blog",
+            "url": "https://www.digitalcameraworld.com/cameras/360-cameras/dji-osmo-360-ii-review",
+            "weight": 0.75,
+            "quote_excerpt": "DJI Studio is the desktop editing software, and it is polished.",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 5,
+        "polarity_agreement": 0.6,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.4,
+        "contested": false
+      },
+      "notes": []
+    },
+    {
+      "axis_id": "waterproofing",
+      "display_name": "Waterproofing & Durability",
+      "axis_type": "lead",
+      "measurement": null,
+      "sentiment": {
+        "pos": 1,
+        "neu": 7,
+        "neg": 1,
+        "total": 9,
+        "sources": [
+          {
+            "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Waterproofing to 10 meters (33 feet) without a case suits water activities.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "The Osmo 360 feels solid, and it&rsquo;s waterproof to the point of being submergible in fresh water.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "It is technically waterproof to 10 meters, however,.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "DJI recommends using a separate waterproof housing if you intend to use it submerged (mainly for image quality reasons; the bare lenses can get distorted.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "The housing improves its waterproof rating to 50 meters.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "be safely used in intense rain and snow, which is not something I&rsquo;d do with my ILC without additional protection.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "weight": 0.75,
+            "quote_excerpt": "The careful sealing of the.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "rss-amateur-photographer-tough-new-dji-osmo-360-ii-camera-can-be-frozen-dunked-ridden-2026",
+            "source_type": "reviewer_blog",
+            "url": "https://amateurphotographer.com/latest/photo-news/tough-new-dji-osmo-360-ii-camera-can-be-frozen-dunked-ridden-hard-and-more/",
+            "weight": 0.75,
+            "quote_excerpt": "The DJI Osmo 360 II camera is waterproof for up to 10 meters out of the box, while for winter sports fans, it can be used in -20° C (-4° F) temperatures.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "rss-dc-rainmaker-insta360-x6-in-depth-review-worth-the-upgrade-2026",
+            "source_type": "reviewer_blog",
+            "url": "https://www.dcrainmaker.com/2026/08/insta360-x6-360-cam-in-depth-review.html",
+            "weight": 0.75,
+            "quote_excerpt": "From trails to mountains to cities to underwater, and plenty more.",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 4,
+        "polarity_agreement": 1.0,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.667,
+        "contested": false
+      },
+      "notes": []
     },
     {
       "axis_id": "mount_compat",
@@ -584,33 +1328,25 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 2,
-        "neu": 11,
+        "pos": 0,
+        "neu": 5,
         "neg": 2,
-        "total": 15,
+        "total": 7,
         "sources": [
           {
-            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
             "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
             "weight": 0.75,
-            "quote_excerpt": "DJI Osmo 360 Action Camera Review Home → Reviews → Cameras and Lenses Modern cameras are amazing, and it&rsquo;s rare to go out with one.",
+            "quote_excerpt": "A standard 1/4-inch screw mount at the base accommodates tripods and accessories,.",
             "witness": "unattested"
           },
           {
-            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
             "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
             "weight": 0.75,
-            "quote_excerpt": "The lens is fixed at f/1.9, and its.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
-            "weight": 0.75,
-            "quote_excerpt": "14mm f/4, which is a decent full-frame lens.",
+            "quote_excerpt": "with compatibility for Osmo’s quick-release adapter.",
             "witness": "unattested"
           },
           {
@@ -626,23 +1362,7 @@
             "source_type": "reviewer_blog",
             "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
             "weight": 0.75,
-            "quote_excerpt": "360 to the Nikon Z6 and the Audio Tecnica AT875 short shotgun microphone.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
-            "weight": 0.75,
             "quote_excerpt": "confirmed from several reviews and it is a drawback in comparison with insta X5 ( as well as with bracketing capabilities ).",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
-            "weight": 0.75,
-            "quote_excerpt": "Us Beginner Photography Lens Database Lens Index Photo Spots Search Forum Reviews Reviews Archive Camera Reviews Lens Reviews Other Gear Reviews More Contact Us Workshops.",
             "witness": "unattested"
           },
           {
@@ -658,14 +1378,6 @@
             "source_type": "reviewer_blog",
             "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
             "weight": 0.75,
-            "quote_excerpt": "To use the Osmo 360 as an action camera, you’ll want the tilting mount.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
             "quote_excerpt": "Osmo 360 with the Battery Extension Rod Through electronic connections on the mount which interface with the camera, the.",
             "witness": "unattested"
           },
@@ -674,39 +1386,85 @@
             "source_type": "reviewer_blog",
             "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
             "weight": 0.75,
-            "quote_excerpt": "possible to add a tripod below with the built-in 1/4-20 socket.",
+            "quote_excerpt": "You’ll probably want to use this mostly in 360° mode, so the tilting aspect of the adapter is less critical, but it&#8217;s still.",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 3,
+        "polarity_agreement": 0.667,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.429,
+        "contested": false
+      },
+      "notes": [],
+      "face_quote": {
+        "quote_excerpt": "A standard 1/4-inch screw mount at the base accommodates tripods and accessories,.",
+        "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
+        "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/"
+      }
+    }
+  ],
+  "detail_axes": [
+    {
+      "axis_id": "price",
+      "display_name": "Price & Value",
+      "axis_type": "detail",
+      "measurement": null,
+      "sentiment": {
+        "pos": 0,
+        "neu": 6,
+        "neg": 0,
+        "total": 6,
+        "sources": [
+          {
+            "source_id": "rss-digital-camera-world-dji-osmo-360-ii-review-hands-on-with-the-latest-360-camera-t-2026",
+            "source_type": "reviewer_blog",
+            "url": "https://www.digitalcameraworld.com/cameras/360-cameras/dji-osmo-360-ii-review",
+            "weight": 0.75,
+            "quote_excerpt": "DJI Osmo 360 II: Price The Osmo 360 II launches in a Standard Combo for £509 / AU$929, and an \"Adventure Combo\" for £639 / AU$1,099.",
             "witness": "unattested"
           },
           {
-            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_id": "rss-digital-camera-world-dji-osmo-360-ii-review-hands-on-with-the-latest-360-camera-t-2026",
             "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "url": "https://www.digitalcameraworld.com/cameras/360-cameras/dji-osmo-360-ii-review",
             "weight": 0.75,
-            "quote_excerpt": "battery or a tilting adapter, but its huge reach does let you put the camera in otherwise unreachable places.",
+            "quote_excerpt": "There are no US prices as the product will not be officially sold in the USA.",
             "witness": "unattested"
           },
           {
-            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_id": "rss-dronexl-dji-osmo-360-ii-goes-global-at-ifa-skips-america-a-second-ti-2026",
             "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "url": "https://dronexl.co/2026/09/03/dji-osmo-360-ii-global-launch-ifa-no-us-price/",
             "weight": 0.75,
-            "quote_excerpt": "To tempt you further, if you’re already in the DJI ecosystem, the batteries are compatible with other DJI cameras, the magnetic tilting mounts are compatible.",
+            "quote_excerpt": "That is £99 above the first Osmo 360’s £409.99 UK launch price from July 2025, a 24 percent rise in thirteen months.",
             "witness": "unattested"
           },
           {
-            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_id": "rss-dronexl-dji-osmo-360-ii-goes-global-at-ifa-skips-america-a-second-ti-2026",
             "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "url": "https://dronexl.co/2026/09/03/dji-osmo-360-ii-global-launch-ifa-no-us-price/",
             "weight": 0.75,
-            "quote_excerpt": "The Osmo 360, on the Battery Extension Rod, ready for single lens recording The Osmo 360.",
+            "quote_excerpt": "(The original Osmo 360’s UK price has since fallen as low as £292.50 at Amazon, which is where a lot of British buyers will land.) The comparison DJI wants you to make is a different one.",
             "witness": "unattested"
           },
           {
-            "source_id": "provideocoalition-review-dji-osmo-360",
+            "source_id": "rss-dronexl-dji-osmo-360-ii-goes-global-at-ifa-skips-america-a-second-ti-2026",
             "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
+            "url": "https://dronexl.co/2026/09/03/dji-osmo-360-ii-global-launch-ifa-no-us-price/",
             "weight": 0.75,
-            "quote_excerpt": "If you absolutely need instantly replaceable lenses, consider the Insta360 X5 or the upcoming GoPro Max 2.",
+            "quote_excerpt": "One is that DJI is holding the US launch for a separate date, the way the first Osmo 360 eventually got its $549.99 American price after launching without one.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "rss-dronexl-dji-osmo-360-ii-goes-global-at-ifa-skips-america-a-second-ti-2026",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/09/03/dji-osmo-360-ii-global-launch-ifa-no-us-price/",
+            "weight": 0.75,
+            "quote_excerpt": "American creators have one choice at full price.",
             "witness": "unattested"
           }
         ]
@@ -716,30 +1474,27 @@
         "source_count": 2,
         "polarity_agreement": 1.0,
         "dominant_polarity": "neu",
-        "max_source_share": 0.533,
+        "max_source_share": 0.667,
         "contested": false
       },
-      "notes": []
+      "notes": [],
+      "face_quote": {
+        "quote_excerpt": "DJI Osmo 360 II: Price The Osmo 360 II launches in a Standard Combo for £509 / AU$929, and an \"Adventure Combo\" for £639 / AU$1,099.",
+        "source_id": "rss-digital-camera-world-dji-osmo-360-ii-review-hands-on-with-the-latest-360-camera-t-2026",
+        "url": "https://www.digitalcameraworld.com/cameras/360-cameras/dji-osmo-360-ii-review"
+      }
     },
     {
       "axis_id": "stabilization",
       "display_name": "Stabilization",
-      "axis_type": "lead",
+      "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 4,
-        "neu": 10,
+        "pos": 2,
+        "neu": 2,
         "neg": 1,
-        "total": 15,
+        "total": 5,
         "sources": [
-          {
-            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
-            "weight": 0.75,
-            "quote_excerpt": "to provide additional stabilization, and it can be combined with the rear lens to make 360&ordm; videos.",
-            "witness": "unattested"
-          },
           {
             "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
             "source_type": "reviewer_blog",
@@ -754,46 +1509,6 @@
             "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
             "weight": 0.75,
             "quote_excerpt": "It&rsquo;s got two stabilization modes: Rock Steady and Horizon Steady.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
-            "weight": 0.75,
-            "quote_excerpt": "Like the video mode, you can switch to manual and control ISO, shutter speed, and white balance.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
-            "weight": 0.75,
-            "quote_excerpt": "dedicated tripod socket, relatively large sensor, and excellent stabilization.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "modes, including timelapse, still image, video, and slow motion, while the single-lens modes include still images (at a lower resolution), Video, and a wide-angle Boost.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "I would love to see a Timelapse/Hyperlapse mode added to the single-lens side of things, as well as a high-resolution single-lens still option..",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "between 360° or single lens modes this way.",
             "witness": "unattested"
           },
           {
@@ -819,288 +1534,34 @@
             "weight": 0.75,
             "quote_excerpt": "the stabilization is great too.",
             "witness": "unattested"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "Quality in single lens mode is very good, stability is great, and I can.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "lens mode for stable 5K video from a low or high perspective.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "rss-amateur-photographer-tough-new-dji-osmo-360-ii-camera-can-be-frozen-dunked-ridden-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/latest/photo-news/tough-new-dji-osmo-360-ii-camera-can-be-frozen-dunked-ridden-hard-and-more/",
-            "weight": 0.75,
-            "quote_excerpt": "‘(It) maintains the same 360° image field as a traditional 1-inch rectangular sensor,’ DJI explained.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "rss-amateur-photographer-tough-new-dji-osmo-360-ii-camera-can-be-frozen-dunked-ridden-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/latest/photo-news/tough-new-dji-osmo-360-ii-camera-can-be-frozen-dunked-ridden-hard-and-more/",
-            "weight": 0.75,
-            "quote_excerpt": "using Clouds mode to condense interesting skies 64x Pano Slow Motion: unlock up to 64x of slow motion in post-production with DJI Studio’s AI frame interpolation",
-            "witness": "unattested"
           }
         ]
       },
-      "confidence": "medium",
+      "confidence": "low",
       "convergence": {
-        "source_count": 3,
-        "polarity_agreement": 1.0,
-        "dominant_polarity": "neu",
-        "max_source_share": 0.533,
-        "contested": false
-      },
-      "notes": []
-    },
-    {
-      "axis_id": "handling",
-      "display_name": "Handling",
-      "axis_type": "lead",
-      "measurement": null,
-      "sentiment": {
-        "pos": 5,
-        "neu": 7,
-        "neg": 0,
-        "total": 12,
-        "sources": [
-          {
-            "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
-            "weight": 0.75,
-            "quote_excerpt": "Versatile Shooting Modes for Creators The DJI Osmo 360 caters to varied needs through multiple modes.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
-            "weight": 0.75,
-            "quote_excerpt": "doors means that the Osmo 360 can withstand harsh environments It&rsquo;s also got just three buttons: on/off, record/stop, and camera switch.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
-            "weight": 0.75,
-            "quote_excerpt": "great place to grip the camera otherwise.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "This camera gets a lot right, and gives you many great ways to.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "didn’t expect to like the single-lens modes as much as I do.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "0° and 68°; release the camera by pressing both side latches Importantly, if selfie mode is your main focus, you should consider the Battery Extension.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "buttons can start and stop recording or take stills, switch between different modes, and switch between the two lenses in single lens mode.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "can’t switch from front to back lenses seamlessly, and you also can’t record a dewarped image with both lenses at the same time.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "Still, with dedicated hardware buttons to swap lenses and to start or stop recording.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "rss-amateur-photographer-tough-new-dji-osmo-360-ii-camera-can-be-frozen-dunked-ridden-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/latest/photo-news/tough-new-dji-osmo-360-ii-camera-can-be-frozen-dunked-ridden-hard-and-more/",
-            "weight": 0.75,
-            "quote_excerpt": "Related reading: DJI Osmo Pocket 4P review – the ultimate vlogging camera is now twice as powerful DJI Lito X1 review – this drone SLAPS for photography and video Do you want to win some great prizes for your photography?",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "rss-digital-camera-world-dji-osmo-360-ii-review-hands-on-with-the-latest-360-camera-t-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/360-cameras/dji-osmo-360-ii-review",
-            "weight": 0.75,
-            "quote_excerpt": "There is a bigger microphone guard on the 'front' (the side without the display) of the camera, and the case appears to be screwed together.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "rss-digital-camera-world-dji-osmo-360-ii-review-hands-on-with-the-latest-360-camera-t-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/360-cameras/dji-osmo-360-ii-review",
-            "weight": 0.75,
-            "quote_excerpt": "What I can say is that the camera produces surprisingly good results, and feels as robust as I needed in my hands.",
-            "witness": "firsthand"
-          }
-        ]
-      },
-      "confidence": "medium",
-      "convergence": {
-        "source_count": 5,
-        "polarity_agreement": 0.8,
-        "dominant_polarity": "neu",
-        "max_source_share": 0.5,
-        "contested": false
-      },
-      "notes": []
-    },
-    {
-      "axis_id": "sensor_performance",
-      "display_name": "Sensor Performance",
-      "axis_type": "lead",
-      "measurement": null,
-      "sentiment": {
-        "pos": 4,
-        "neu": 6,
-        "neg": 0,
-        "total": 10,
-        "sources": [
-          {
-            "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
-            "weight": 0.75,
-            "quote_excerpt": "Sensor Technology and Image Quality Advances At the heart of the DJI Osmo 360 lies a 1/1.1-inch CMOS sensor tailored for 360 videos, yielding.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
-            "weight": 0.75,
-            "quote_excerpt": "well as better low light performance.” In low-light tests using Super Night mode at 8K 25fps against the X5 ’s Pure Video mode, the DJI.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
-            "weight": 0.75,
-            "quote_excerpt": "In practice, I was impressed by the low-light video performance of.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
-            "weight": 0.75,
-            "quote_excerpt": "The DJI Osmo 360 frequency response to pink noise against the Nikon Z6 and AT875R..",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "I prefer the look with Texture at -1 or -2, and Noise Reduction at.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "noise reduction, but this camera allows you to turn all those options down.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "with triple 200MP sensors, the Oppo Find X10 Pro Max takes a step further the...",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "rss-amateur-photographer-tough-new-dji-osmo-360-ii-camera-can-be-frozen-dunked-ridden-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/latest/photo-news/tough-new-dji-osmo-360-ii-camera-can-be-frozen-dunked-ridden-hard-and-more/",
-            "weight": 0.75,
-            "quote_excerpt": "DJI claims the Osmo 360 II’s advanced square HDR image sensor increases sensor utilisation by 25%, reducing power consumption while delivering low-noise shots when the light fails.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "rss-digital-camera-world-dji-osmo-360-ii-review-hands-on-with-the-latest-360-camera-t-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/360-cameras/dji-osmo-360-ii-review",
-            "weight": 0.75,
-            "quote_excerpt": "Image quality – never really an issue on the previous model – is better here, and it was possible for me to detect evidence of the claimed 14.5-stop dynamic range, especially where light was mixed.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "rss-dronexl-dji-osmo-360-ii-goes-global-at-ifa-skips-america-a-second-ti-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2026/09/03/dji-osmo-360-ii-global-launch-ifa-no-us-price/",
-            "weight": 0.75,
-            "quote_excerpt": "DJI’s headline claim is a 1-inch square HDR sensor it calls an industry first, rated by DJI’s own lab at 14.5 stops of dynamic range against 13.5 on the first Osmo 360.",
-            "witness": "unattested"
-          }
-        ]
-      },
-      "confidence": "medium",
-      "convergence": {
-        "source_count": 6,
-        "polarity_agreement": 0.667,
-        "dominant_polarity": "neu",
-        "max_source_share": 0.3,
-        "contested": false
+        "source_count": 2,
+        "polarity_agreement": 0.5,
+        "dominant_polarity": "pos",
+        "max_source_share": 0.6,
+        "contested": true
       },
       "notes": [],
       "face_quote": {
-        "quote_excerpt": "Image quality – never really an issue on the previous model – is better here, and it was possible for me to detect evidence of the claimed 14.5-stop dynamic range, especially where light was mixed.",
-        "source_id": "rss-digital-camera-world-dji-osmo-360-ii-review-hands-on-with-the-latest-360-camera-t-2026",
-        "url": "https://www.digitalcameraworld.com/cameras/360-cameras/dji-osmo-360-ii-review"
+        "quote_excerpt": "Both Boost Video and Video modes give you control over stabilization, but you’ll want it on unless you’re.",
+        "source_id": "provideocoalition-review-dji-osmo-360",
+        "url": "https://www.provideocoalition.com/review-dji-osmo-360/"
       }
     },
     {
-      "axis_id": "battery_life",
-      "display_name": "Battery Life",
-      "axis_type": "lead",
+      "axis_id": "battery_runtime",
+      "display_name": "Battery & Runtime",
+      "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 2,
-        "neu": 7,
+        "pos": 0,
+        "neu": 3,
         "neg": 0,
-        "total": 9,
+        "total": 3,
         "sources": [
           {
             "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
@@ -1123,159 +1584,20 @@
             "source_type": "reviewer_blog",
             "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
             "weight": 0.75,
-            "quote_excerpt": "part of the Adventure Bundle, showing quickly which batteries are fully charged and which one needs a charge A simple switch below the camera on.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "Here&#8217;s a 360° shot I took with this monster selfie stick: Battery life in the camera.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "alone is good, but if you want to be able to film all day, I&#8217;d recommend grab the Adventure Combo or the Battery Extension Rod..",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
             "quote_excerpt": "(on the camera and the Battery Extension Rod) that’s a compromise I can live with.",
             "witness": "firsthand"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "with a Battery Extension Rod is my new favorite travel camera.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "rss-digital-camera-world-dji-osmo-360-ii-review-hands-on-with-the-latest-360-camera-t-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/360-cameras/dji-osmo-360-ii-review",
-            "weight": 0.75,
-            "quote_excerpt": "The handle doesn't just contain a battery, but remote controls for the camera too.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "rss-dronexl-dji-osmo-360-ii-goes-global-at-ifa-skips-america-a-second-ti-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2026/09/03/dji-osmo-360-ii-global-launch-ifa-no-us-price/",
-            "weight": 0.75,
-            "quote_excerpt": "The battery figure did not move: DJI still quotes 100 minutes of continuous 8K30 recording, the same number the original carried, with a 22-minute charge to 80 percent.",
-            "witness": "unattested"
           }
         ]
       },
       "confidence": "medium",
       "convergence": {
-        "source_count": 5,
+        "source_count": 3,
         "polarity_agreement": 1.0,
         "dominant_polarity": "neu",
-        "max_source_share": 0.556,
+        "max_source_share": 0.333,
         "contested": false
       },
-      "notes": [],
-      "face_quote": {
-        "quote_excerpt": "Battery life reaches 100 minutes of 8K 30fps panoramic video at 25°C (77°F), aided by high thermal conductivity.",
-        "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
-        "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/"
-      }
-    }
-  ],
-  "detail_axes": [
-    {
-      "axis_id": "price",
-      "display_name": "Price & Value",
-      "axis_type": "detail",
-      "measurement": null,
-      "sentiment": {
-        "pos": 1,
-        "neu": 6,
-        "neg": 0,
-        "total": 7,
-        "sources": [
-          {
-            "source_id": "rss-digital-camera-world-dji-osmo-360-ii-review-hands-on-with-the-latest-360-camera-t-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/360-cameras/dji-osmo-360-ii-review",
-            "weight": 0.75,
-            "quote_excerpt": "DJI Osmo 360 II: Price The Osmo 360 II launches in a Standard Combo for £509 / AU$929, and an \"Adventure Combo\" for £639 / AU$1,099.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "rss-dronexl-dji-osmo-360-ii-goes-global-at-ifa-skips-america-a-second-ti-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2026/09/03/dji-osmo-360-ii-global-launch-ifa-no-us-price/",
-            "weight": 0.75,
-            "quote_excerpt": "DJI’s launch release names no American price, no American date, and no American market, for a camera that holds a valid FCC equipment authorization.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "rss-dronexl-dji-osmo-360-ii-goes-global-at-ifa-skips-america-a-second-ti-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2026/09/03/dji-osmo-360-ii-global-launch-ifa-no-us-price/",
-            "weight": 0.75,
-            "quote_excerpt": "That is £99 above the first Osmo 360’s £409.99 UK launch price from July 2025, a 24 percent rise in thirteen months.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "rss-dronexl-dji-osmo-360-ii-goes-global-at-ifa-skips-america-a-second-ti-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2026/09/03/dji-osmo-360-ii-global-launch-ifa-no-us-price/",
-            "weight": 0.75,
-            "quote_excerpt": "(The original Osmo 360’s UK price has since fallen as low as £292.50 at Amazon, which is where a lot of British buyers will land.) The comparison DJI wants you to make is a different one.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "rss-dronexl-dji-osmo-360-ii-goes-global-at-ifa-skips-america-a-second-ti-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2026/09/03/dji-osmo-360-ii-global-launch-ifa-no-us-price/",
-            "weight": 0.75,
-            "quote_excerpt": "The Berlin Launch Adds Care Refresh And A Lens Price, Not New Hardware The IFA release restates the Chinese spec sheet with two additions: DJI Care Refresh now covers the camera, and replacement lenses sell as a kit at £35 in the UK and €39 in the eurozone.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "rss-dronexl-dji-osmo-360-ii-goes-global-at-ifa-skips-america-a-second-ti-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2026/09/03/dji-osmo-360-ii-global-launch-ifa-no-us-price/",
-            "weight": 0.75,
-            "quote_excerpt": "The lens kit matters more than its price suggests.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "rss-dronexl-dji-osmo-360-ii-goes-global-at-ifa-skips-america-a-second-ti-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2026/09/03/dji-osmo-360-ii-global-launch-ifa-no-us-price/",
-            "weight": 0.75,
-            "quote_excerpt": "One is that DJI is holding the US launch for a separate date, the way the first Osmo 360 eventually got its $549.99 American price after launching without one.",
-            "witness": "unattested"
-          }
-        ]
-      },
-      "confidence": "low",
-      "convergence": {
-        "source_count": 2,
-        "polarity_agreement": 1.0,
-        "dominant_polarity": "neu",
-        "max_source_share": 0.857,
-        "contested": false
-      },
-      "notes": [],
-      "face_quote": {
-        "quote_excerpt": "DJI’s launch release names no American price, no American date, and no American market, for a camera that holds a valid FCC equipment authorization.",
-        "source_id": "rss-dronexl-dji-osmo-360-ii-goes-global-at-ifa-skips-america-a-second-ti-2026",
-        "url": "https://dronexl.co/2026/09/03/dji-osmo-360-ii-global-launch-ifa-no-us-price/"
-      }
+      "notes": []
     },
     {
       "axis_id": "generation_context",
@@ -1284,9 +1606,9 @@
       "measurement": null,
       "sentiment": {
         "pos": 1,
-        "neu": 4,
-        "neg": 1,
-        "total": 6,
+        "neu": 2,
+        "neg": 0,
+        "total": 3,
         "sources": [
           {
             "source_id": "provideocoalition-review-dji-osmo-360",
@@ -1301,23 +1623,7 @@
             "source_type": "reviewer_blog",
             "url": "https://www.dcrainmaker.com/2026/08/insta360-x6-360-cam-in-depth-review.html",
             "weight": 0.75,
-            "quote_excerpt": "Increased to 8K/505:32 Increased Single Lens Resolution 5:51 Increased Single Lens Slow-Mo Mode 5:56 Big changes with Instaframe 2.0 6:45 New on-device AI editing 7:14 Low Light Changes & Comparison Footage 8:35 New Underwater Invisible Dive Case Pro & Footage 9:51 Improved underwater rating 10:08…",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "rss-digital-camera-world-dji-osmo-360-ii-review-hands-on-with-the-latest-360-camera-t-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/360-cameras/dji-osmo-360-ii-review",
-            "weight": 0.75,
-            "quote_excerpt": "Like its predecessors, the camera has replaceable lenses, which should boost its appeal to action camera users.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "rss-dpreview-gps-media-unboxing-the-dji-osmo-360-ii-and-answering-your-questions-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.dpreview.com/news/unboxing-the-dji-osmo-360-ii-and-answering-your-questions/",
-            "weight": 0.75,
-            "quote_excerpt": "Mitchell Clark Earlier this month, DJI announced the Osmo 360 II , a second-generation version of its camera designed to capture everything around it.",
+            "quote_excerpt": "It’s an interestingly close race these days, but it’s clear that Insta360 is making a notable difference through a number of software features – rather than straight hardware upgrades (though there are many of those too).",
             "witness": "unattested"
           },
           {
@@ -1327,21 +1633,13 @@
             "weight": 0.75,
             "quote_excerpt": "It’s a relatively minor upgrade from its predecessor, with one of the most major updates being its user-replaceable lenses for greatly improved repairability.",
             "witness": "unattested"
-          },
-          {
-            "source_id": "rss-fstoppers-dji-osmo-360-ii-brings-new-360-imaging-capabilities-built-on-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://fstoppers.com/gear/dji-osmo-360-ii-brings-new-360-imaging-capabilities-built-12-years-innovation-903948?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-            "weight": 0.75,
-            "quote_excerpt": "Building on more than 12 years of imaging expertise, the Osmo 360 II delivers new capabilities rooted in a shared lineage from previous generations of DJI's creative camera technology, from the Osmo 360 to the Avata 360.",
-            "witness": "unattested"
           }
         ]
       },
       "confidence": "medium",
       "convergence": {
-        "source_count": 5,
-        "polarity_agreement": 0.8,
+        "source_count": 3,
+        "polarity_agreement": 0.667,
         "dominant_polarity": "neu",
         "max_source_share": 0.333,
         "contested": false
@@ -1354,77 +1652,22 @@
       }
     },
     {
-      "axis_id": "autofocus_body",
-      "display_name": "Autofocus",
+      "axis_id": "handling",
+      "display_name": "Handling",
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 1,
-        "neu": 3,
-        "neg": 0,
-        "total": 4,
-        "sources": [
-          {
-            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
-            "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
-            "weight": 0.75,
-            "quote_excerpt": "In various modes, it is cropped to get a bit closer or.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "since single-lens mode is so capable, this camera can get the job done even when you do know where to point it, and because it’s.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "rss-amateur-photographer-tough-new-dji-osmo-360-ii-camera-can-be-frozen-dunked-ridden-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/latest/photo-news/tough-new-dji-osmo-360-ii-camera-can-be-frozen-dunked-ridden-hard-and-more/",
-            "weight": 0.75,
-            "quote_excerpt": "Headline features include a 1-Inch 8K/60fps sensor, tough replaceable lenses and new AI algorithms to help keep noise down when shooting in low light or at night.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "rss-dpreview-gps-media-unboxing-the-dji-osmo-360-ii-and-answering-your-questions-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.dpreview.com/news/unboxing-the-dji-osmo-360-ii-and-answering-your-questions/",
-            "weight": 0.75,
-            "quote_excerpt": "Of course, unless you’re mainly shooting for the few people who still watch immersive video in a headset, you won’t be using that whole area (or even the majority of it) in most of its modes.",
-            "witness": "unattested"
-          }
-        ]
-      },
-      "confidence": "medium",
-      "convergence": {
-        "source_count": 4,
-        "polarity_agreement": 0.75,
-        "dominant_polarity": "neu",
-        "max_source_share": 0.25,
-        "contested": false
-      },
-      "notes": []
-    },
-    {
-      "axis_id": "connectivity",
-      "display_name": "Connectivity",
-      "axis_type": "detail",
-      "measurement": null,
-      "sentiment": {
-        "pos": 1,
+        "pos": 0,
         "neu": 2,
-        "neg": 1,
-        "total": 4,
+        "neg": 0,
+        "total": 2,
         "sources": [
           {
             "source_id": "dronexl-2025-07-24-dji-osmo-360-pre-release-review",
             "source_type": "reviewer_blog",
             "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
             "weight": 0.75,
-            "quote_excerpt": "transmitters connects directly, allowing remote recording control and on-screen levels, plus ambient backup.",
+            "quote_excerpt": "comparisons to provide readers with an initial balanced overview.",
             "witness": "unattested"
           },
           {
@@ -1432,31 +1675,15 @@
             "source_type": "reviewer_blog",
             "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
             "weight": 0.75,
-            "quote_excerpt": "For video, you can use the DJI Mimo mobile app to control the camera,.",
+            "quote_excerpt": "the opposite side allows movement between straight up (good for 360° use) and a single tilted angle (68°) that makes hand-holding much more comfortable for.",
             "witness": "unattested"
-          },
-          {
-            "source_id": "provideocoalition-review-dji-osmo-360",
-            "source_type": "reviewer_blog",
-            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
-            "weight": 0.75,
-            "quote_excerpt": "control the camera using a connected Apple Watch, but the other options have been good enough.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "rss-digital-camera-world-dji-osmo-360-ii-review-hands-on-with-the-latest-360-camera-t-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/360-cameras/dji-osmo-360-ii-review",
-            "weight": 0.75,
-            "quote_excerpt": "I must admit that, in my testing (which, admittedly, was in different locations – York for this camera and New York for the X6), I felt that the Insta360 X6's microphone setup had the advantage when it came to operation without a worn wireless mic.",
-            "witness": "firsthand"
           }
         ]
       },
-      "confidence": "medium",
+      "confidence": "low",
       "convergence": {
-        "source_count": 3,
-        "polarity_agreement": 0.667,
+        "source_count": 2,
+        "polarity_agreement": 1.0,
         "dominant_polarity": "neu",
         "max_source_share": 0.5,
         "contested": false
@@ -1464,30 +1691,30 @@
       "notes": []
     },
     {
-      "axis_id": "build",
-      "display_name": "Build Quality",
+      "axis_id": "mounting_ecosystem",
+      "display_name": "Mounting Ecosystem",
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 1,
-        "neu": 0,
-        "neg": 1,
+        "pos": 0,
+        "neu": 2,
+        "neg": 0,
         "total": 2,
         "sources": [
           {
-            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_id": "provideocoalition-review-dji-osmo-360",
             "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
             "weight": 0.75,
-            "quote_excerpt": "The Osmo 360 feels solid, and it&rsquo;s waterproof to the point of being submergible in fresh water.",
+            "quote_excerpt": "about which bundle you go for, and what accessories you choose to go with it.",
             "witness": "unattested"
           },
           {
-            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
+            "source_id": "provideocoalition-review-dji-osmo-360",
             "source_type": "reviewer_blog",
-            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
+            "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
             "weight": 0.75,
-            "quote_excerpt": "Audio Quality On most cameras, the audio from the built-in microphone is unusuable junk.",
+            "quote_excerpt": "Both include a basic selfie stick and a battery, while the Adventure Combo also includes a tilting adapter mount,.",
             "witness": "unattested"
           }
         ]
@@ -1497,22 +1724,22 @@
       "notes": []
     },
     {
-      "axis_id": "dimensions",
-      "display_name": "Dimensions",
+      "axis_id": "form_factor",
+      "display_name": "Form Factor",
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 0,
-        "neu": 1,
+        "pos": 1,
+        "neu": 0,
         "neg": 0,
         "total": 1,
         "sources": [
           {
-            "source_id": "rss-digital-camera-world-dji-osmo-360-ii-review-hands-on-with-the-latest-360-camera-t-2026",
+            "source_id": "photographylife-reviews-dji-osmo-360-action-camera",
             "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/360-cameras/dji-osmo-360-ii-review",
+            "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
             "weight": 0.75,
-            "quote_excerpt": "the upshot is that they deliver as much size as a traditional rectangular sensor would in the same circumstances (and, until recently, that is how 360-degree cameras were made – simply losing a significant percentage of the chip's surface area because the optics resulted in their being disused).",
+            "quote_excerpt": "advantage over a traditional ILC because it&rsquo;s small enough to be put in a light jacket pocket.",
             "witness": "unattested"
           }
         ]
@@ -1553,96 +1780,103 @@
     "conflicts": []
   },
   "synthesis": {
-    "consensus_paragraph": "Reviewers are most positive about image quality (40% positive, 47% neutral, 13% negative across 15 claims). Coverage of mount compatibility is mostly neutral: 14% positive, 73% neutral, 13% negative across 15 claims.",
+    "consensus_paragraph": "Reviewers are most positive about video quality (19% positive, 71% neutral, 10% negative across 42 claims). The most criticism lands on audio capture: 18% positive, 59% neutral, 23% negative across 22 claims.",
     "aspect_breakdown": [
       {
-        "aspect": "video_capability",
+        "aspect": "field_of_view",
+        "pos": 6,
+        "neu": 35,
+        "neg": 4,
+        "total": 45
+      },
+      {
+        "aspect": "video_quality",
         "pos": 8,
-        "neu": 31,
-        "neg": 2,
-        "total": 41
+        "neu": 30,
+        "neg": 4,
+        "total": 42
+      },
+      {
+        "aspect": "audio_capture",
+        "pos": 4,
+        "neu": 13,
+        "neg": 5,
+        "total": 22
       },
       {
         "aspect": "image_quality",
-        "pos": 6,
-        "neu": 7,
-        "neg": 2,
-        "total": 15
-      },
-      {
-        "aspect": "mount_compat",
-        "pos": 2,
-        "neu": 11,
-        "neg": 2,
-        "total": 15
-      },
-      {
-        "aspect": "stabilization",
         "pos": 4,
-        "neu": 10,
+        "neu": 4,
+        "neg": 3,
+        "total": 11
+      },
+      {
+        "aspect": "ease_of_use",
+        "pos": 4,
+        "neu": 5,
         "neg": 1,
-        "total": 15
-      },
-      {
-        "aspect": "handling",
-        "pos": 5,
-        "neu": 7,
-        "neg": 0,
-        "total": 12
-      },
-      {
-        "aspect": "sensor_performance",
-        "pos": 4,
-        "neu": 6,
-        "neg": 0,
         "total": 10
       },
       {
-        "aspect": "battery_life",
-        "pos": 2,
+        "aspect": "waterproofing",
+        "pos": 1,
         "neu": 7,
-        "neg": 0,
+        "neg": 1,
         "total": 9
       },
       {
+        "aspect": "mount_compat",
+        "pos": 0,
+        "neu": 5,
+        "neg": 2,
+        "total": 7
+      },
+      {
         "aspect": "price",
-        "pos": 1,
+        "pos": 0,
         "neu": 6,
         "neg": 0,
-        "total": 7
+        "total": 6
+      },
+      {
+        "aspect": "stabilization",
+        "pos": 2,
+        "neu": 2,
+        "neg": 1,
+        "total": 5
+      },
+      {
+        "aspect": "battery_runtime",
+        "pos": 0,
+        "neu": 3,
+        "neg": 0,
+        "total": 3
       },
       {
         "aspect": "generation_context",
         "pos": 1,
-        "neu": 4,
-        "neg": 1,
-        "total": 6
-      },
-      {
-        "aspect": "autofocus_body",
-        "pos": 1,
-        "neu": 3,
-        "neg": 0,
-        "total": 4
-      },
-      {
-        "aspect": "connectivity",
-        "pos": 1,
         "neu": 2,
-        "neg": 1,
-        "total": 4
+        "neg": 0,
+        "total": 3
       },
       {
-        "aspect": "build",
-        "pos": 1,
-        "neu": 0,
-        "neg": 1,
+        "aspect": "handling",
+        "pos": 0,
+        "neu": 2,
+        "neg": 0,
         "total": 2
       },
       {
-        "aspect": "dimensions",
+        "aspect": "mounting_ecosystem",
         "pos": 0,
-        "neu": 1,
+        "neu": 2,
+        "neg": 0,
+        "total": 2
+      },
+      {
+        "aspect": "form_factor",
+        "pos": 1,
+        "neu": 0,
         "neg": 0,
         "total": 1
       },
@@ -1656,11 +1890,11 @@
     ],
     "issue_clusters": [],
     "attestation": {
-      "examined": 153,
-      "evaluated": 57,
-      "non_evaluative": 96,
+      "examined": 169,
+      "evaluated": 70,
+      "non_evaluative": 99,
       "non_evaluative_breakdown": {
-        "non_claim": 96
+        "non_claim": 99
       },
       "off_axis": 0,
       "ruleset": {
@@ -1668,7 +1902,7 @@
         "version": "",
         "ref": ""
       },
-      "receipt_line": "153 examined · 57 evaluated under askmaddi-polarity",
+      "receipt_line": "169 examined · 70 evaluated under askmaddi-polarity",
       "off_axis_line": ""
     }
   },
@@ -1680,9 +1914,9 @@
   },
   "axis_roles": {
     "computed_by": "axis_roles@1",
-    "most_discussed": "video_capability",
-    "highest_rated": "image_quality",
-    "lowest_rated": "mount_compat"
+    "most_discussed": "field_of_view",
+    "highest_rated": "video_quality",
+    "lowest_rated": "audio_capture"
   },
   "sources": [
     {
@@ -1693,7 +1927,7 @@
       "url": "https://dronexl.co/2025/07/24/dji-osmo-360-pre-release-review/",
       "title": "DJI Osmo 360 Pre-Release Review: Sponsored Video Offers First Look at Enhanced 360 Camera",
       "publication_date": "",
-      "ingested_at": "2026-11-19T00:30:24.547423+00:00",
+      "ingested_at": "2026-12-01T18:09:33.316186+00:00",
       "weight": 0.75
     },
     {
@@ -1704,7 +1938,7 @@
       "url": "https://photographylife.com/reviews/dji-osmo-360-action-camera",
       "title": "DJI Osmo 360 Action Camera Review",
       "publication_date": "",
-      "ingested_at": "2026-11-19T00:30:24.547434+00:00",
+      "ingested_at": "2026-12-01T18:09:33.316196+00:00",
       "weight": 0.75
     },
     {
@@ -1715,7 +1949,7 @@
       "url": "https://www.provideocoalition.com/review-dji-osmo-360/",
       "title": "Review: DJI Osmo 360 by Iain Anderson - ProVideo Coalition",
       "publication_date": "",
-      "ingested_at": "2026-11-19T00:30:24.547439+00:00",
+      "ingested_at": "2026-12-01T18:09:33.316202+00:00",
       "weight": 0.75
     },
     {
@@ -1726,7 +1960,7 @@
       "url": "https://amateurphotographer.com/latest/photo-news/tough-new-dji-osmo-360-ii-camera-can-be-frozen-dunked-ridden-hard-and-more/",
       "title": "Tough new DJI Osmo 360 II camera can be frozen, dunked, ridden hard and more",
       "publication_date": "",
-      "ingested_at": "2026-11-19T00:30:24.547443+00:00",
+      "ingested_at": "2026-12-01T18:09:33.316207+00:00",
       "weight": 0.75
     },
     {
@@ -1737,7 +1971,7 @@
       "url": "https://www.dcrainmaker.com/2026/08/insta360-x6-360-cam-in-depth-review.html",
       "title": "Insta360 X6 In-Depth Review: Worth The Upgrade?",
       "publication_date": "",
-      "ingested_at": "2026-11-19T00:30:24.547446+00:00",
+      "ingested_at": "2026-12-01T18:09:33.316212+00:00",
       "weight": 0.75
     },
     {
@@ -1748,7 +1982,7 @@
       "url": "https://www.digitalcameraworld.com/cameras/360-cameras/dji-osmo-360-ii-review",
       "title": "DJI Osmo 360 II review –hands on with the latest 360° camera to enter the battle",
       "publication_date": "",
-      "ingested_at": "2026-11-19T00:30:24.547449+00:00",
+      "ingested_at": "2026-12-01T18:09:33.316217+00:00",
       "weight": 0.75
     },
     {
@@ -1759,7 +1993,7 @@
       "url": "https://www.dpreview.com/news/unboxing-the-dji-osmo-360-ii-and-answering-your-questions/",
       "title": "Unboxing the DJI Osmo 360 II, and answering your questions",
       "publication_date": "",
-      "ingested_at": "2026-11-19T00:30:24.547452+00:00",
+      "ingested_at": "2026-12-01T18:09:33.316221+00:00",
       "weight": 0.75
     },
     {
@@ -1770,7 +2004,7 @@
       "url": "https://dronexl.co/2026/09/03/dji-osmo-360-ii-global-launch-ifa-no-us-price/",
       "title": "DJI Osmo 360 II Goes Global at IFA, Skips America a Second Time",
       "publication_date": "",
-      "ingested_at": "2026-11-19T00:30:24.547455+00:00",
+      "ingested_at": "2026-12-01T18:09:33.316226+00:00",
       "weight": 0.75
     },
     {
@@ -1781,7 +2015,7 @@
       "url": "https://fstoppers.com/gear/dji-osmo-360-ii-brings-new-360-imaging-capabilities-built-12-years-innovation-903948?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
       "title": "DJI Osmo 360 II Brings New 360 Imaging Capabilities, Built on 12 Years of Innovation",
       "publication_date": "",
-      "ingested_at": "2026-11-19T00:30:24.547458+00:00",
+      "ingested_at": "2026-12-01T18:09:33.316232+00:00",
       "weight": 0.75
     },
     {
@@ -1792,17 +2026,17 @@
       "url": "https://petapixel.com/2026/09/03/dji-osmo-360-ii-action-cam-has-a-new-square-sensor-and-replaceable-lenses/",
       "title": "DJI Osmo 360 II Action Cam Has a New Square Sensor and Replaceable Lenses",
       "publication_date": "",
-      "ingested_at": "2026-11-19T00:30:24.547462+00:00",
+      "ingested_at": "2026-12-01T18:09:33.316237+00:00",
       "weight": 0.75
     }
   ],
   "export": {
     "permalink": "https://askmaddi.com/cards/dji-osmo-360/",
-    "reddit": "DJI Osmo 360\n\nReviewers are most positive about image quality (40% positive, 47% neutral, 13% negative across 15 claims). Coverage of mount compatibility is mostly neutral: 14% positive, 73% neutral, 13% negative across 15 claims.\n\nI pulled together all 10 reviews in one place: https://askmaddi.com/cards/dji-osmo-360/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
-    "discord": "**DJI Osmo 360**\nReviewers are most positive about image quality (40% positive, 47% neutral, 13% negative across 15 claims). Coverage of mount compatibility is mostly neutral: 14% positive, 73% neutral, 13% negative across 15 claims.\nAll 10 reviews in one place: https://askmaddi.com/cards/dji-osmo-360/\n_(disclosure: I built this)_",
+    "reddit": "DJI Osmo 360\n\nReviewers are most positive about video quality (19% positive, 71% neutral, 10% negative across 42 claims). The most criticism lands on audio capture: 18% positive, 59% neutral, 23% negative across 22 claims.\n\nI pulled together all 10 reviews in one place: https://askmaddi.com/cards/dji-osmo-360/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
+    "discord": "**DJI Osmo 360**\nReviewers are most positive about video quality (19% positive, 71% neutral, 10% negative across 42 claims). The most criticism lands on audio capture: 18% positive, 59% neutral, 23% negative across 22 claims.\nAll 10 reviews in one place: https://askmaddi.com/cards/dji-osmo-360/\n_(disclosure: I built this)_",
     "og": {
       "title": "DJI Osmo 360 — Reviewed",
-      "description": "Reviewers are most positive about image quality (40% positive, 47% neutral, 13% negative across 15 claims). Coverage of mount compatibility is mostly neutral: 14% positive, 73% neutral, 13% negative across 15 claims.",
+      "description": "Reviewers are most positive about video quality (19% positive, 71% neutral, 10% negative across 42 claims). The most criticism lands on audio capture: 18% positive, 59% neutral, 23% negative across 22 claims.",
       "image": null,
       "url": "https://askmaddi.com/cards/dji-osmo-360/"
     }
