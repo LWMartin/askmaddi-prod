@@ -1,7 +1,7 @@
 {
   "card_version": "1.0",
   "card_id": "dji-mavic-4-pro-usa-in-stock-2-4-shipping",
-  "vertical": "photography",
+  "vertical": "aerial",
   "identity": {
     "display_name": "DJI Mavic 4 Pro",
     "brand": "DJI",
@@ -14,46 +14,50 @@
     "image_source": "ebay_listing"
   },
   "pricing": {
-    "msrp_usd": 0.0,
-    "current_new_usd": 0.0,
+    "msrp_usd": null,
+    "current_new_usd": null,
     "current_new_source": null,
     "current_new_url": null,
     "affiliate_url": null,
     "used_market": {
       "source": "ebay",
-      "bands": {
-        "pre_owned": 1595.0,
-        "open_box": 1916.0
-      },
+      "bands": {},
       "sold_last_90d": 0,
       "search_url": null,
-      "affiliate_url": null,
-      "sample_size": 7,
-      "price_updated_at": "2026-11-07T10:10:38.167866+00:00"
+      "affiliate_url": null
     },
-    "price_updated_at": "2026-09-19T07:19:50.631258+00:00"
+    "price_updated_at": "2026-12-02T02:01:05.803127+00:00"
   },
   "freshness": {
     "created_at": "2026-09-19T07:19:50.611088+00:00",
-    "last_built": "2026-09-19T07:19:50.611088+00:00",
-    "last_checked": "2026-09-19T07:19:50.611088+00:00",
+    "last_built": "2026-12-02T02:01:05.797921+00:00",
+    "last_checked": "2026-12-02T02:01:05.797921+00:00",
     "source_count": 7,
     "source_types": {
       "pro": 7
     },
-    "build_model": "claude-sonnet-4-5-20250929",
-    "build_version": "stage6-v0.1"
+    "build_model": "classifier-v1",
+    "build_version": "stage6-v0.2"
   },
   "confidence": {
-    "overall": "low",
+    "overall": "medium",
     "per_axis": {
-      "optical_performance": "low",
+      "camera_imaging": "medium",
+      "video_specs": "medium",
+      "flight_time": "medium",
+      "intelligent_flight": "medium",
+      "wind_resistance": "medium",
+      "obstacle_avoidance": "medium",
+      "transmission_range": "medium",
+      "generation_context": "medium",
+      "handling": "medium",
+      "dimensions": "medium",
+      "mount_compat": "medium",
+      "safety_regulatory": "low",
       "build": "low",
-      "vignetting": "low",
-      "coma": "low",
-      "color_rendition": "low",
-      "dimensions": "low",
-      "af_noise": "low"
+      "portability": "low",
+      "price": "low",
+      "weight": "low"
     }
   },
   "tier": {
@@ -65,16 +69,144 @@
   },
   "lead_axes": [
     {
-      "axis_id": "optical_performance",
-      "display_name": "Optical Performance",
+      "axis_id": "camera_imaging",
+      "display_name": "Camera & Imaging",
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 6,
-        "neu": 3,
-        "neg": 3,
-        "total": 12,
+        "pos": 37,
+        "neu": 29,
+        "neg": 14,
+        "total": 80,
         "sources": [
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "DJI Mavic 4 Pro Camera Drone Design.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "The standout feature is the unique rounded camera gimbal, which can rotate 440 degrees—an impressive capability that sparks creativity.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "It features a triple-camera setup: Main Camera.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": ": A 4/3 CMOS sensor (28 mm equivalent) with an adjustable aperture of f/2 to f/11, capturing up to 100-megapixel images.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "A 1/1.3-inch sensor (70 mm equivalent), capturing 48-megapixel images.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "Tele Camera : A 1/1.5-inch sensor (168 mm equivalent), capturing 50-megapixel images.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "rounded gimbal enables unique perspectives, including a 440-degree camera roll and incredible upward angles.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "The drone’s image quality and unique camera system will capture.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "most significant overhaul is the new gimbal design, dubbed the Infinity Gimbal, which can spin 360°, enabling unique spinning Dutch angle shots and true vertical.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "DJI Mavic 4 Pro Camera Drone.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": ", offering a wider optical zoom range with three fixed focal lengths and some digital zoom in between.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "the Mavic 4 a superior photo and video shooter.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "Key highlights include: Photos at 25 megapixels or up to 100 megapixels with the quad Bayer.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "now quad Bayer, capturing higher-resolution photos and offering greater capability.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "the DJI Mavic 4 Pro The Mavic 4 Pro has the best camera in a folding drone.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "Every lens delivers vibrant colors, excellent dynamic range,.",
+            "witness": "unattested"
+          },
           {
             "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
             "source_type": "reviewer_blog",
@@ -88,480 +220,7 @@
             "source_type": "reviewer_blog",
             "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
             "weight": 0.75,
-            "quote_excerpt": "but the Mavic 4 Pro ’s 100-megapixel resolution is their highest yet for photography.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
-            "weight": 0.75,
-            "quote_excerpt": "the DJI Inspire 3’s 50-megapixel full-frame sensor, the extra resolution is valuable.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
-            "weight": 0.75,
-            "quote_excerpt": "delivering sharp images even in windy conditions.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dronexl-2025-05-14-unboxing-and-testing-the-dji-mavic-4-pro-a-first-look",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/05/14/unboxing-and-testing-the-dji-mavic-4-pro-a-first-look/",
-            "weight": 0.75,
-            "quote_excerpt": "zoom lens, though the 2.5-times lens can be soft in some scenarios.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
-            "weight": 0.75,
-            "quote_excerpt": "Full control over sharpness (-1) and noise reduction (-2) allows for organic, post-production-ready images, a game-changer for editors.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
-            "weight": 0.75,
-            "quote_excerpt": "I’ve complained before about how soft the image.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
-            "weight": 0.75,
-            "quote_excerpt": "for my liking and lacks the sharpness I’d want.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
-            "weight": 0.75,
-            "quote_excerpt": "of light, detail, and clarity you can extract from this camera is fantastic.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
-            "weight": 0.75,
-            "quote_excerpt": "His work focuses on practical setups, image quality, and the small settings.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
-            "source_type": "reviewer_blog",
-            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
-            "weight": 0.75,
-            "quote_excerpt": "it a realistic option to use as far as the image quality is concerned.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
-            "source_type": "reviewer_blog",
-            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
-            "weight": 0.75,
-            "quote_excerpt": "Do you choose image quality over portability?",
-            "witness": "unattested"
-          }
-        ]
-      },
-      "confidence": "low",
-      "convergence": {
-        "source_count": 5,
-        "polarity_agreement": 0.4,
-        "dominant_polarity": "pos",
-        "max_source_share": 0.333,
-        "contested": true
-      },
-      "notes": [],
-      "face_quote": {
-        "quote_excerpt": "Full control over sharpness (-1) and noise reduction (-2) allows for organic, post-production-ready images, a game-changer for editors.",
-        "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
-        "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/"
-      }
-    },
-    {
-      "axis_id": "af_performance",
-      "display_name": "af_performance",
-      "axis_type": "lead",
-      "stills": {
-        "measurement": null,
-        "sentiment": {
-          "pos": 1,
-          "neu": 0,
-          "neg": 0,
-          "total": 1,
-          "sources": [
-            {
-              "source_id": "dronexl-2025-05-14-unboxing-and-testing-the-dji-mavic-4-pro-a-first-look",
-              "source_type": "reviewer_blog",
-              "url": "https://dronexl.co/2025/05/14/unboxing-and-testing-the-dji-mavic-4-pro-a-first-look/",
-              "weight": 0.75,
-              "quote_excerpt": "From one-times to 2.5-times, then six-times zoom—the switch between cameras is significantly faster than on the Mavic 3 .",
-              "witness": "unattested"
-            }
-          ]
-        },
-        "confidence": "low",
-        "convergence": null,
-        "notes": []
-      },
-      "video": {
-        "measurement": null,
-        "sentiment": {
-          "pos": 4,
-          "neu": 3,
-          "neg": 0,
-          "total": 7,
-          "sources": [
-            {
-              "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
-              "source_type": "reviewer_blog",
-              "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
-              "weight": 0.75,
-              "quote_excerpt": "I also tested focus tracking on a walking trail with semi-challenging terrain.",
-              "witness": "firsthand"
-            },
-            {
-              "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
-              "source_type": "reviewer_blog",
-              "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
-              "weight": 0.75,
-              "quote_excerpt": "Focus Tracking and Intelligent Flight Modes The Mavic 4 Pro ’s focus tracking is its most advanced yet, recognizing vehicles from 650.",
-              "witness": "unattested"
-            },
-            {
-              "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
-              "source_type": "reviewer_blog",
-              "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
-              "weight": 0.75,
-              "quote_excerpt": "is the best video quality in a drone of this size.",
-              "witness": "unattested"
-            },
-            {
-              "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
-              "source_type": "reviewer_blog",
-              "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
-              "weight": 0.75,
-              "quote_excerpt": "own review video (stay tuned).",
-              "witness": "unattested"
-            },
-            {
-              "source_id": "dronexl-2025-05-14-unboxing-and-testing-the-dji-mavic-4-pro-a-first-look",
-              "source_type": "reviewer_blog",
-              "url": "https://dronexl.co/2025/05/14/unboxing-and-testing-the-dji-mavic-4-pro-a-first-look/",
-              "weight": 0.75,
-              "quote_excerpt": "Zoom Stability and Performance The six-times zoom camera is impressively stable, with no noticeable wobbling, unlike.",
-              "witness": "unattested"
-            },
-            {
-              "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
-              "source_type": "reviewer_blog",
-              "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
-              "weight": 0.75,
-              "quote_excerpt": "and meticulous camera evaluations, Bloom’s video review unveils the Mavic 4 Pro as a transformative tool for aerial cinematography, with a triple-camera system that outshines.",
-              "witness": "unattested"
-            },
-            {
-              "source_id": "dronexl-2025-06-20-dji-mavic-4-pro-hard-shell-case-review",
-              "source_type": "reviewer_blog",
-              "url": "https://dronexl.co/2025/06/20/dji-mavic-4-pro-hard-shell-case-review/",
-              "weight": 0.75,
-              "quote_excerpt": "Tips and tricks that will help you capture beautiful cinematic drone videos as well as stunning.",
-              "witness": "unattested"
-            }
-          ]
-        },
-        "confidence": "low",
-        "convergence": {
-          "source_count": 5,
-          "polarity_agreement": 0.6,
-          "dominant_polarity": "pos",
-          "max_source_share": 0.286,
-          "contested": false
-        },
-        "notes": []
-      }
-    },
-    {
-      "axis_id": "build",
-      "display_name": "Build Quality",
-      "axis_type": "lead",
-      "sentiment": {
-        "pos": 1,
-        "neu": 2,
-        "neg": 0,
-        "total": 3,
-        "sources": [
-          {
-            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
-            "weight": 0.75,
-            "quote_excerpt": "care about image quality, flexibility, and reliability.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
-            "source_type": "reviewer_blog",
-            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
-            "weight": 0.75,
-            "quote_excerpt": "technical information out of the way, how is the image quality and how is it to fly?",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
-            "source_type": "reviewer_blog",
-            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
-            "weight": 0.75,
-            "quote_excerpt": "looking at a locked off tripod shot from a building &#8211; its that good.",
-            "witness": "unattested"
-          }
-        ]
-      },
-      "confidence": "low",
-      "convergence": {
-        "source_count": 2,
-        "polarity_agreement": 1.0,
-        "dominant_polarity": "neu",
-        "max_source_share": 0.667,
-        "contested": false
-      },
-      "notes": [],
-      "weather_sealing": false,
-      "materials": "composite",
-      "mount_construction": "composite"
-    },
-    {
-      "axis_id": "mount_compat",
-      "display_name": "Mount Compatibility",
-      "axis_type": "lead",
-      "native": [],
-      "adapters": [],
-      "crop_factor_implications": "",
-      "current_body_compatibility": [],
-      "sentiment": {
-        "pos": 1,
-        "neu": 3,
-        "neg": 0,
-        "total": 4,
-        "sources": [
-          {
-            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
-            "weight": 0.75,
-            "quote_excerpt": ": A 4/3 CMOS sensor (28 mm equivalent) with an adjustable aperture of f/2 to f/11, capturing up to 100-megapixel images.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
-            "weight": 0.75,
-            "quote_excerpt": "(6x equivalent), equipped with a 1/1.5-inch sensor and faster aperture, steals the show.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
-            "source_type": "reviewer_blog",
-            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
-            "weight": 0.75,
-            "quote_excerpt": "The Phantom 4 Pro has a 20MP 1&#8243; CMOS camera with a FOV 84° and a 24mm (35 mm format equivalent) lens..",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
-            "source_type": "reviewer_blog",
-            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
-            "weight": 0.75,
-            "quote_excerpt": "The older Phantom 4 uses a 12.4MP 1/2.3” CMOS camera with a FOV of 94°and a 20mm (35 mm format equivalent) lens.",
-            "witness": "unattested"
-          }
-        ]
-      },
-      "convergence": {
-        "source_count": 3,
-        "polarity_agreement": 0.667,
-        "dominant_polarity": "neu",
-        "max_source_share": 0.5,
-        "contested": false
-      }
-    },
-    {
-      "axis_id": "price",
-      "display_name": "Price & Value",
-      "axis_type": "lead",
-      "msrp": {
-        "value": 0.0,
-        "year": 2012,
-        "currency": "USD"
-      },
-      "current_new": {
-        "value": 0.0,
-        "currency": "USD",
-        "retailer_refs": [],
-        "availability": "in_stock"
-      },
-      "used_ebay": {
-        "bands": {
-          "bgn": null,
-          "ex": null,
-          "ex_plus": null,
-          "ln": null
-        },
-        "sold_last_90d": 0,
-        "sample_size": 0
-      },
-      "sentiment": null,
-      "convergence": null
-    },
-    {
-      "axis_id": "generation_context",
-      "display_name": "Generation Context",
-      "axis_type": "lead",
-      "predecessor": null,
-      "successor": null,
-      "siblings": [],
-      "sentiment": {
-        "pos": 3,
-        "neu": 1,
-        "neg": 0,
-        "total": 4,
-        "sources": [
-          {
-            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
-            "weight": 0.75,
-            "quote_excerpt": "The camera, drone, specs, charging, flight modes—literally everything has been improved.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
-            "weight": 0.75,
-            "quote_excerpt": "stage for a review that dissects the drone’s camera upgrades with surgical precision.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
-            "weight": 0.75,
-            "quote_excerpt": "gives you something completely different.” These upgrades enable seamless wide-to-telephoto transitions, empowering filmmakers to craft dynamic narratives.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
-            "source_type": "reviewer_blog",
-            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
-            "weight": 0.75,
-            "quote_excerpt": "It&#8217;s this combination of the new camera/sensor and increased bitrate that gives the Phantom 4 Pro a big advantage over the Mavic Pro.",
-            "witness": "unattested"
-          }
-        ]
-      },
-      "convergence": {
-        "source_count": 3,
-        "polarity_agreement": 0.667,
-        "dominant_polarity": "pos",
-        "max_source_share": 0.5,
-        "contested": false
-      }
-    },
-    {
-      "axis_id": "weight",
-      "display_name": "Weight & Portability",
-      "axis_type": "lead",
-      "grams": 0,
-      "category_baseline": {
-        "value": 750.0,
-        "n_lenses": 12,
-        "category_label": "35mm f/1.4 full-frame primes"
-      },
-      "delta_from_baseline_pct": 0.0,
-      "sentiment": null,
-      "convergence": null
-    }
-  ],
-  "detail_axes": [
-    {
-      "axis_id": "vignetting",
-      "display_name": "Vignetting",
-      "axis_type": "detail",
-      "measurement": null,
-      "sentiment": {
-        "pos": 0,
-        "neu": 1,
-        "neg": 0,
-        "total": 1,
-        "sources": [
-          {
-            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
-            "weight": 0.75,
-            "quote_excerpt": "They function with just 0.1 lux of light, compared to 1 lux for the Air 3S and 15 lux for the Mavic 3 Pro ..",
-            "witness": "unattested"
-          }
-        ]
-      },
-      "confidence": "low",
-      "convergence": null,
-      "notes": []
-    },
-    {
-      "axis_id": "coma",
-      "display_name": "Coma",
-      "axis_type": "detail",
-      "measurement": null,
-      "sentiment": {
-        "pos": 1,
-        "neu": 0,
-        "neg": 0,
-        "total": 1,
-        "sources": [
-          {
-            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
-            "weight": 0.75,
-            "quote_excerpt": "The telephoto lenses are the real stars of this drone The DJI Mavic 4 Pro carries three lenses: a 28.",
-            "witness": "unattested"
-          }
-        ]
-      },
-      "confidence": "low",
-      "convergence": null,
-      "notes": []
-    },
-    {
-      "axis_id": "color_rendition",
-      "display_name": "Color Rendition",
-      "axis_type": "detail",
-      "measurement": null,
-      "sentiment": {
-        "pos": 7,
-        "neu": 3,
-        "neg": 0,
-        "total": 10,
-        "sources": [
-          {
-            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
-            "weight": 0.75,
-            "quote_excerpt": "Every lens delivers vibrant colors, excellent dynamic range,.",
+            "quote_excerpt": "Both photos and videos offer depth and ample room for post-production adjustments..",
             "witness": "unattested"
           },
           {
@@ -577,7 +236,7 @@
             "source_type": "reviewer_blog",
             "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
             "weight": 0.75,
-            "quote_excerpt": "However, shooting in normal colors with.",
+            "quote_excerpt": "Low-Light Performance Nighttime low-light video is equally impressive.",
             "witness": "unattested"
           },
           {
@@ -585,7 +244,7 @@
             "source_type": "reviewer_blog",
             "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
             "weight": 0.75,
-            "quote_excerpt": "Daytime video is solid, with built-in HDR software ensuring great exposure, top-tier dynamic range, accurate colors, and crisp 6K clarity.",
+            "quote_excerpt": "Testing in Philadelphia was challenging due to poor lighting conditions, but shots in Miami and Fort Lauderdale confirmed the camera’s low-light prowess.",
             "witness": "unattested"
           },
           {
@@ -605,6 +264,182 @@
             "witness": "unattested"
           },
           {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "While the quad Bayer sensor doesn’t match the true clarity of.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "the DJI Inspire 3’s 50-megapixel full-frame sensor, the extra resolution is valuable.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "Nighttime photos are equally impressive, thanks to the f/2.0 aperture and stable airframe,.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "Infinity Gimbal is the Mavic 4 Pro’s standout feature, allowing 360° spins for Dutch angle shots (0° to -40° left, up to 400° right).",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "found it gimmicky for everyday shooting.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "The gimbal’s bigger issue is its limitation when shooting true vertical video or portrait photos, similar to the Mini.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "The RC Pro 2 ’s screen rotation feature spins the camera to fill the display, but the gimbal’s design restricts pitch to.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "This severely limits the ability to point the camera up or down, which I rely on for many shots.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "I’d prefer the Mini 4 Pro ’s gimbal design, sacrificing Dutch angles for full pitch range in both horizontal.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "cases, the 28 mm focal length made shots challenging compared to the Air 3S ’s wider lens.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "through the sensors, is sharper and more effective in complex lighting, like flying in pitch-dark conditions in Hollywood, Florida.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "Its camera is the best in its class, excelling in photos, videos, daytime, and low-light conditions.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "However, the Infinity Gimbal’s limitations in vertical shooting and the 28 mm focal length are.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-unboxing-and-testing-the-dji-mavic-4-pro-a-first-look",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/unboxing-and-testing-the-dji-mavic-4-pro-a-first-look/",
+            "weight": 0.75,
+            "quote_excerpt": "Zoom Stability and Performance The six-times zoom camera is impressively stable, with no noticeable wobbling, unlike.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-unboxing-and-testing-the-dji-mavic-4-pro-a-first-look",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/unboxing-and-testing-the-dji-mavic-4-pro-a-first-look/",
+            "weight": 0.75,
+            "quote_excerpt": "The rotating lens effect is insane, and I’m even more excited for my mountain trip.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-unboxing-and-testing-the-dji-mavic-4-pro-a-first-look",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/unboxing-and-testing-the-dji-mavic-4-pro-a-first-look/",
+            "weight": 0.75,
+            "quote_excerpt": "zoom lens, though the 2.5-times lens can be soft in some scenarios.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-unboxing-and-testing-the-dji-mavic-4-pro-a-first-look",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/unboxing-and-testing-the-dji-mavic-4-pro-a-first-look/",
+            "weight": 0.75,
+            "quote_excerpt": "The six-times lens offers better consistency across conditions.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
+            "weight": 0.75,
+            "quote_excerpt": "and meticulous camera evaluations, Bloom’s video review unveils the Mavic 4 Pro as a transformative tool for aerial cinematography, with a triple-camera system that outshines.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
+            "weight": 0.75,
+            "quote_excerpt": "stage for a review that dissects the drone’s camera upgrades with surgical precision.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
+            "weight": 0.75,
+            "quote_excerpt": "Bloom praises its performance compared to another one of his favorite DJI drones, noting: “The dynamic range is just so much better…the whole image looks.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
+            "weight": 0.75,
+            "quote_excerpt": "so much better than my Air 3S .” A quad-Bayer mode delivers 100-megapixel stills, ideal for high-resolution prints, albeit at the expense of low-light performance..",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
+            "weight": 0.75,
+            "quote_excerpt": "(6x equivalent), equipped with a 1/1.5-inch sensor and faster aperture, steals the show.",
+            "witness": "unattested"
+          },
+          {
             "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
             "source_type": "reviewer_blog",
             "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
@@ -617,7 +452,71 @@
             "source_type": "reviewer_blog",
             "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
             "weight": 0.75,
+            "quote_excerpt": "Full control over sharpness (-1) and noise reduction (-2) allows for organic, post-production-ready images, a game-changer for editors.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
+            "weight": 0.75,
+            "quote_excerpt": "Low-light performance impresses, with the main.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
+            "weight": 0.75,
+            "quote_excerpt": "crop on the main camera slightly hampers flexibility compared to the Air 3S .",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
+            "weight": 0.75,
+            "quote_excerpt": "24mm to a 28mm lens, driven by a higher-tilting gimbal to avoid propeller interference.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
+            "weight": 0.75,
             "quote_excerpt": "setback, its low-light prowess, color consistency, and creative flexibility make it Bloom’s top drone, “It’s a truly exceptional flying camera.” For DroneXL readers, this review.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-06-20-dji-mavic-4-pro-hard-shell-case-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/20/dji-mavic-4-pro-hard-shell-case-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Dji Mavic 4 Pro: A Hard Shell Case Review For Dji’S Camera Drone Good day, folks!",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-06-20-dji-mavic-4-pro-hard-shell-case-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/20/dji-mavic-4-pro-hard-shell-case-review/",
+            "weight": 0.75,
+            "quote_excerpt": "camera gear I really enjoy and want to share.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2025-06-20-dji-mavic-4-pro-hard-shell-case-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/20/dji-mavic-4-pro-hard-shell-case-review/",
+            "weight": 0.75,
+            "quote_excerpt": "51 Drones Jun 18 DJI What is the Best DJI Camera Drone for You?",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "care about image quality, flexibility, and reliability.",
             "witness": "unattested"
           },
           {
@@ -629,126 +528,67 @@
             "witness": "unattested"
           },
           {
-            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
             "source_type": "reviewer_blog",
-            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
             "weight": 0.75,
-            "quote_excerpt": "as colour accuracy goes I think the Phantom 4 Pro does a better job.",
+            "quote_excerpt": "mm wide-angle, a 70 mm medium telephoto, and a 168 mm telephoto.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Night performance that keeps surprising me The Mavic 4 Pro’s low-light performance is surprisingly.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Even in pitch-black scenarios with almost no ambient light sources, this drone produces usable footage.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "of light, detail, and clarity you can extract from this camera is fantastic.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "shoot All-I because I want maximum flexibility and the most detail this drone can give me.",
             "witness": "firsthand"
-          }
-        ]
-      },
-      "confidence": "low",
-      "convergence": {
-        "source_count": 4,
-        "polarity_agreement": 0.5,
-        "dominant_polarity": "pos",
-        "max_source_share": 0.6,
-        "contested": true
-      },
-      "notes": [],
-      "face_quote": {
-        "quote_excerpt": "DJI’s color science ensures consistently great results across their drones,.",
-        "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
-        "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/"
-      }
-    },
-    {
-      "axis_id": "dimensions",
-      "display_name": "Dimensions",
-      "axis_type": "detail",
-      "measurement": null,
-      "sentiment": {
-        "pos": 0,
-        "neu": 4,
-        "neg": 1,
-        "total": 5,
-        "sources": [
-          {
-            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
-            "weight": 0.75,
-            "quote_excerpt": ", offering a wider optical zoom range with three fixed focal lengths and some digital zoom in between.",
-            "witness": "unattested"
           },
           {
-            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
             "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
             "weight": 0.75,
-            "quote_excerpt": "Main camera focal length of 28 mm.",
-            "witness": "unattested"
+            "quote_excerpt": "I appreciate the tilt capability, but I don’t care about the 360-degree rotation.",
+            "witness": "firsthand"
           },
           {
-            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
             "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
             "weight": 0.75,
-            "quote_excerpt": "Focal Length Concerns The main camera’s 28 mm focal length is slightly tighter than the standard 24 mm on most drones.",
-            "witness": "unattested"
+            "quote_excerpt": "I prefer my camera drone footage to look more traditional.",
+            "witness": "firsthand"
           },
           {
-            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
             "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
             "weight": 0.75,
-            "quote_excerpt": "cases, the 28 mm focal length made shots challenging compared to the Air 3S ’s wider lens.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
-            "source_type": "reviewer_blog",
-            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
-            "weight": 0.75,
-            "quote_excerpt": "is of course the physical size.",
-            "witness": "unattested"
-          }
-        ]
-      },
-      "confidence": "low",
-      "convergence": {
-        "source_count": 2,
-        "polarity_agreement": 1.0,
-        "dominant_polarity": "neu",
-        "max_source_share": 0.8,
-        "contested": false
-      },
-      "notes": []
-    },
-    {
-      "axis_id": "af_noise",
-      "display_name": "AF Noise",
-      "axis_type": "detail",
-      "measurement": null,
-      "sentiment": {
-        "pos": 3,
-        "neu": 2,
-        "neg": 2,
-        "total": 7,
-        "sources": [
-          {
-            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
-            "weight": 0.75,
-            "quote_excerpt": "dedicated night mode, the Mavic 4 Pro integrates noise reduction into its HDR software when shooting in normal color mode.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dronexl-2025-05-14-unboxing-and-testing-the-dji-mavic-4-pro-a-first-look",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/05/14/unboxing-and-testing-the-dji-mavic-4-pro-a-first-look/",
-            "weight": 0.75,
-            "quote_excerpt": "One standout feature: it’s remarkably quiet.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
-            "weight": 0.75,
-            "quote_excerpt": "Bloom advises against in-camera noise reduction, stating, “Using the in-camera noise reduction at.",
+            "quote_excerpt": "That’s a personal preference, but the Infinity Gimbal is not a selling point for.",
             "witness": "unattested"
           },
           {
@@ -756,7 +596,23 @@
             "source_type": "reviewer_blog",
             "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
             "weight": 0.75,
-            "quote_excerpt": "the built-in noise reduction handles it well.",
+            "quote_excerpt": "Vertical shooting: Connected to the Infinity Gimbal, but I never use it either.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "if I need vertical content.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "If you record an incredible shot and only have it in vertical, that’s extremely limiting.",
             "witness": "unattested"
           },
           {
@@ -764,15 +620,15 @@
             "source_type": "reviewer_blog",
             "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
             "weight": 0.75,
-            "quote_excerpt": "how quiet this drone is.",
-            "witness": "unattested"
+            "quote_excerpt": "But for me personally, for the type of shots I pursue and the quality I expect every time.",
+            "witness": "firsthand"
           },
           {
             "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
             "source_type": "reviewer_blog",
             "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
             "weight": 0.75,
-            "quote_excerpt": "is a big drone, it’s still remarkably silent.",
+            "quote_excerpt": "His work focuses on practical setups, image quality, and the small settings.",
             "witness": "unattested"
           },
           {
@@ -780,126 +636,15 @@
             "source_type": "reviewer_blog",
             "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
             "weight": 0.75,
-            "quote_excerpt": "I didn&#8217;t really appreciate just how quiet the Mavic Pro.",
-            "witness": "firsthand"
-          }
-        ]
-      },
-      "confidence": "low",
-      "convergence": {
-        "source_count": 5,
-        "polarity_agreement": 0.4,
-        "dominant_polarity": "pos",
-        "max_source_share": 0.429,
-        "contested": true
-      },
-      "notes": []
-    }
-  ],
-  "facts": {
-    "specs": {},
-    "provenance": {},
-    "conflicts": []
-  },
-  "synthesis": {
-    "consensus_paragraph": "Synthesized from 7 reviewer sources for DJI Mavic 4 Pro USA In Stock 2-4 SHIPPING. Optical performance draws the most discussion: 6 positive, 3 neutral, and 3 negative across 12 sentiment markers.",
-    "aspect_breakdown": [
-      {
-        "aspect": "optical_performance",
-        "pos": 6,
-        "neu": 3,
-        "neg": 3,
-        "total": 12,
-        "top_quote_refs": [
-          {
-            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
-            "weight": 0.75,
-            "quote_excerpt": "clarity, and sharpness—a clear step up from the Mavic 3 ’s similar-sized sensor.",
+            "quote_excerpt": "DJI Phantom 4 Pro review and comparison against the Mavic Pro - Newsshooter IBC 2026 News Reviews Cameras Lenses Lighting Light Reviews Camera Accessories Menu.",
             "witness": "unattested"
           },
           {
-            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
             "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
             "weight": 0.75,
-            "quote_excerpt": "but the Mavic 4 Pro ’s 100-megapixel resolution is their highest yet for photography.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
-            "weight": 0.75,
-            "quote_excerpt": "the DJI Inspire 3’s 50-megapixel full-frame sensor, the extra resolution is valuable.",
-            "witness": "unattested"
-          }
-        ]
-      },
-      {
-        "aspect": "af_performance.stills",
-        "pos": 1,
-        "neu": 0,
-        "neg": 0,
-        "total": 1,
-        "top_quote_refs": [
-          {
-            "source_id": "dronexl-2025-05-14-unboxing-and-testing-the-dji-mavic-4-pro-a-first-look",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/05/14/unboxing-and-testing-the-dji-mavic-4-pro-a-first-look/",
-            "weight": 0.75,
-            "quote_excerpt": "From one-times to 2.5-times, then six-times zoom—the switch between cameras is significantly faster than on the Mavic 3 .",
-            "witness": "unattested"
-          }
-        ]
-      },
-      {
-        "aspect": "af_performance.video",
-        "pos": 4,
-        "neu": 3,
-        "neg": 0,
-        "total": 7,
-        "top_quote_refs": [
-          {
-            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
-            "weight": 0.75,
-            "quote_excerpt": "I also tested focus tracking on a walking trail with semi-challenging terrain.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
-            "weight": 0.75,
-            "quote_excerpt": "Focus Tracking and Intelligent Flight Modes The Mavic 4 Pro ’s focus tracking is its most advanced yet, recognizing vehicles from 650.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
-            "weight": 0.75,
-            "quote_excerpt": "is the best video quality in a drone of this size.",
-            "witness": "unattested"
-          }
-        ]
-      },
-      {
-        "aspect": "build",
-        "pos": 1,
-        "neu": 2,
-        "neg": 0,
-        "total": 3,
-        "top_quote_refs": [
-          {
-            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
-            "weight": 0.75,
-            "quote_excerpt": "care about image quality, flexibility, and reliability.",
+            "quote_excerpt": "creating more detailed and vivid images.",
             "witness": "unattested"
           },
           {
@@ -915,58 +660,134 @@
             "source_type": "reviewer_blog",
             "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
             "weight": 0.75,
-            "quote_excerpt": "looking at a locked off tripod shot from a building &#8211; its that good.",
+            "quote_excerpt": "The Mavic Pro uses a very similar sized 1/2.3” (CMOS) sensor as the Phantom 4 so it is a pretty interesting.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "when it comes to image quality.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "Photo taken from the Mavic Pro..",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "my eye D-Log on that camera doesn&#8217;t seem to give you much, if any additional dynamic range and tends to make the pictures look very.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "as colour accuracy goes I think the Phantom 4 Pro does a better job.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "it a realistic option to use as far as the image quality is concerned.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "Do you choose image quality over portability?",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "superior images to the Mavic Pro.",
             "witness": "unattested"
           }
         ]
       },
-      {
-        "aspect": "vignetting",
-        "pos": 0,
-        "neu": 1,
-        "neg": 0,
-        "total": 1,
-        "top_quote_refs": [
-          {
-            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
-            "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
-            "weight": 0.75,
-            "quote_excerpt": "They function with just 0.1 lux of light, compared to 1 lux for the Air 3S and 15 lux for the Mavic 3 Pro ..",
-            "witness": "unattested"
-          }
-        ]
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 7,
+        "polarity_agreement": 0.571,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.35,
+        "contested": true
       },
-      {
-        "aspect": "coma",
-        "pos": 1,
-        "neu": 0,
-        "neg": 0,
-        "total": 1,
-        "top_quote_refs": [
+      "notes": []
+    },
+    {
+      "axis_id": "video_specs",
+      "display_name": "Video Specs",
+      "axis_type": "lead",
+      "measurement": null,
+      "sentiment": {
+        "pos": 4,
+        "neu": 42,
+        "neg": 4,
+        "total": 50,
+        "sources": [
           {
-            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
             "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
             "weight": 0.75,
-            "quote_excerpt": "The telephoto lenses are the real stars of this drone The DJI Mavic 4 Pro carries three lenses: a 28.",
+            "quote_excerpt": "All three cameras support D-Log, D-Log M, and HLG, ensuring consistent footage across focal lengths, which simplifies editing.",
             "witness": "unattested"
-          }
-        ]
-      },
-      {
-        "aspect": "color_rendition",
-        "pos": 7,
-        "neu": 3,
-        "neg": 0,
-        "total": 10,
-        "top_quote_refs": [
+          },
           {
-            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
             "source_type": "reviewer_blog",
-            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
             "weight": 0.75,
-            "quote_excerpt": "Every lens delivers vibrant colors, excellent dynamic range,.",
+            "quote_excerpt": "records up to 6K at 60 fps, while the tele cameras record up to 4K at 60 fps.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "All three support 4K slow-motion recording.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "Pro , so I’ll fine-tune the control stick settings and share them in a future video.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "video quality despite reduced battery life.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "A dedicated video will cover the controller in detail.",
             "witness": "unattested"
           },
           {
@@ -974,7 +795,15 @@
             "source_type": "reviewer_blog",
             "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
             "weight": 0.75,
-            "quote_excerpt": "DJI’s normal color profile aligns with my preference for natural tones, requiring only minor tweaks for punchier, saturated shots.",
+            "quote_excerpt": "Video in 6K at 60 frames per second.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "For video shooters, the 512 GB version unlocks a new codec called All-I, which.",
             "witness": "firsthand"
           },
           {
@@ -982,24 +811,15 @@
             "source_type": "reviewer_blog",
             "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
             "weight": 0.75,
-            "quote_excerpt": "However, shooting in normal colors with.",
-            "witness": "unattested"
-          }
-        ]
-      },
-      {
-        "aspect": "dimensions",
-        "pos": 0,
-        "neu": 4,
-        "neg": 1,
-        "total": 5,
-        "top_quote_refs": [
+            "quote_excerpt": "of 1,200 Mbps, my 512 GB storage holds only 1.5 hours of 6K video at 30 fps.",
+            "witness": "firsthand"
+          },
           {
             "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
             "source_type": "reviewer_blog",
             "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
             "weight": 0.75,
-            "quote_excerpt": ", offering a wider optical zoom range with three fixed focal lengths and some digital zoom in between.",
+            "quote_excerpt": "6K video at the same frame rate.",
             "witness": "unattested"
           },
           {
@@ -1007,7 +827,31 @@
             "source_type": "reviewer_blog",
             "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
             "weight": 0.75,
-            "quote_excerpt": "Main camera focal length of 28 mm.",
+            "quote_excerpt": "For daily videos, I’ll stick with H.264 to avoid constantly buying more hard drives.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "D-Log and All-I codecs maintain a constant bitrate,.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "I tested the camera in Philadelphia and Miami, capturing shots in normal, D-Log, H.264, and All-I.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "Check the video description for.",
             "witness": "unattested"
           },
           {
@@ -1015,24 +859,47 @@
             "source_type": "reviewer_blog",
             "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
             "weight": 0.75,
-            "quote_excerpt": "Focal Length Concerns The main camera’s 28 mm focal length is slightly tighter than the standard 24 mm on most drones.",
+            "quote_excerpt": "Daytime video is solid, with built-in HDR software ensuring great exposure, top-tier dynamic range, accurate colors, and crisp 6K clarity.",
             "witness": "unattested"
-          }
-        ]
-      },
-      {
-        "aspect": "af_noise",
-        "pos": 3,
-        "neu": 2,
-        "neg": 2,
-        "total": 7,
-        "top_quote_refs": [
+          },
           {
             "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
             "source_type": "reviewer_blog",
             "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
             "weight": 0.75,
-            "quote_excerpt": "dedicated night mode, the Mavic 4 Pro integrates noise reduction into its HDR software when shooting in normal color mode.",
+            "quote_excerpt": "is the best video quality in a drone of this size.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "Downloadable low-light clips are available in the video description.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "Switching to 4K 9×6 resolution provides more vertical frame space but tightens the field of.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "I’ve captured great 6K vertical video and 100-megapixel portrait photos of skylines, beaches, and real estate properties..",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "own review video (stay tuned).",
             "witness": "unattested"
           },
           {
@@ -1040,7 +907,31 @@
             "source_type": "reviewer_blog",
             "url": "https://dronexl.co/2025/05/14/unboxing-and-testing-the-dji-mavic-4-pro-a-first-look/",
             "weight": 0.75,
-            "quote_excerpt": "One standout feature: it’s remarkably quiet.",
+            "quote_excerpt": "some B-roll and other shots for the main Mavic 4 Pro video, which should be out by now.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-unboxing-and-testing-the-dji-mavic-4-pro-a-first-look",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/unboxing-and-testing-the-dji-mavic-4-pro-a-first-look/",
+            "weight": 0.75,
+            "quote_excerpt": "video is a behind-the-scenes look at my process and real-time reactions.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-unboxing-and-testing-the-dji-mavic-4-pro-a-first-look",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/unboxing-and-testing-the-dji-mavic-4-pro-a-first-look/",
+            "weight": 0.75,
+            "quote_excerpt": "setups, image quality, and the small settings changes that can make modern camera gear perform at its best.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-unboxing-and-testing-the-dji-mavic-4-pro-a-first-look",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/unboxing-and-testing-the-dji-mavic-4-pro-a-first-look/",
+            "weight": 0.75,
+            "quote_excerpt": "Keep reading DJI Mavic 4 Pro REVIEW – 6K Infinity.",
             "witness": "unattested"
           },
           {
@@ -1048,19 +939,1388 @@
             "source_type": "reviewer_blog",
             "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
             "weight": 0.75,
-            "quote_excerpt": "Bloom advises against in-camera noise reduction, stating, “Using the in-camera noise reduction at.",
+            "quote_excerpt": "4 Pro Review by Philip Bloom: A Cinematic Leap Forward Haye Kesteloo · Editor-in-Chief June 6, 2025 · 09:14 ET 4 min read DroneXL may.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
+            "weight": 0.75,
+            "quote_excerpt": "The main 4/3-inch, 25-megapixel sensor captures 6K at 25fps, boasting 16 stops of dynamic range for vibrant, detailed footage..",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
+            "weight": 0.75,
+            "quote_excerpt": "Unlike its predecessor, where only the main camera supported full D-Log, all.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
+            "weight": 0.75,
+            "quote_excerpt": "camera handling 6,400 ISO and the telephoto managing 3,200 ISO in D-Log.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
+            "weight": 0.75,
+            "quote_excerpt": "high ISOs especially can give you some awful looking footage.” Slow-motion capabilities include 4K at 120fps on the main and 70mm lenses, though a 1.5x.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
+            "weight": 0.75,
+            "quote_excerpt": "a 7-inch, 2,000-nit screen and vertical video support, enhances usability, though non-removable 512GB storage frustrates data management.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "6K 60fps All-I codec changes the post-production game The 6K at 60.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "frames per second with the All-I codec is reserved for the Creator Combo, which costs more.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Not everyone has experienced what this codec offers.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "M footage, and my DaVinci Resolve Power Grade has been tweaked to work with both.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Power Grade on top of All-I D-Log footage from the Mavic 4 Pro and watch it come together in less than a second.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "D-Log M with Auto ISO: I’ve seen plenty.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "the bigger sensor camera DJI also increased the maximum recording bitrate to 100 Mbps and give you the choice to capture video in MP4/MOV AVC/H.264,.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "or the newer HEVC/H.265 codec.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "Above you can see footage recorded in the HEVC/H.265 codec.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "The maximum ISO you can record video at has also been increased from 3200 to 6400..",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "recording at a higher bitrate.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "on the codec and you end up with even more compression artefacts.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "and shooting in the D-Log Colour Style, but I personally think that is a very bad idea given the low 60Mbps UHD data rate.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "in Log on any camera (including the Mavic) that records to a low bitrate codec.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "With low bitrate codecs it is best to try and.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "I was interested to see if the higher bitrate recording offered by the camera made.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "From my limited testing my initial thoughts are that you can get reasonably good results using D-Log on the.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "when shooting D-Log on the Phantom 4 Pro.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "The whole purpose of shooting in D-Log was just to see if the new camera and increased bitrate made.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "With an improved camera, higher bitrate codec, as well.",
             "witness": "unattested"
           }
         ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 6,
+        "polarity_agreement": 1.0,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.28,
+        "contested": false
+      },
+      "notes": []
+    },
+    {
+      "axis_id": "flight_time",
+      "display_name": "Flight Time",
+      "axis_type": "lead",
+      "measurement": null,
+      "sentiment": {
+        "pos": 3,
+        "neu": 19,
+        "neg": 3,
+        "total": 25,
+        "sources": [
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "Paired with a 95-watt-hour battery, it’s the longest- and fastest-flying drone in its category.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "Flight Performance and Battery Life The Mavic 4.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "after more flights, as I’ve seen with other drones.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "For battery life, I conducted three tests, mimicking DJI’s.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "In 15–20 mph winds at 160 feet, flying randomly and recording occasionally, I achieved 43 minutes.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "and 23 seconds (85% of advertised flight time)—the highest percentage I’ve gotten from a DJI drone.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "Mavic 3 Pro ’s 5,000 mAh battery, showcasing efficiency.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "The 240-watt charger (included with the Creator Combo) charges three batteries in 90 minutes, compared to.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "80 minutes for one battery with the Mavic 3 Pro ’s 100-watt charger.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "Charging one battery from 20% to 100% took just 35 minutes and.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "Longest flight time of any DJI consumer drone (advertised at 51 minutes).",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "40 minutes, even with aggressive flying.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "25-minute hyperlapse (750 photos) pushed the battery to its limit, often landing with 5% left.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "battery remaining, allowing additional shots or longer hyperlapses (up to 120 seconds).",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "1-hour-40-minute flight time for a 120-second hyperlapse seems optimistic.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "extended flight time and charge faster thanks to a new charging hub and an optional 240 W charging brick (included with the Creator Combo).",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "tested charging speeds: Via drone (USB-C): 63 W, 1 hour 38 minutes from 5% to full.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "per battery, 3 hours 3 minutes for three batteries.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "Via hub (240 W brick): 261 W peak, 1 hour 23 minutes for three batteries; 207.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "W for one battery (47 minutes); 260 W for two batteries (59 minutes).",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "Charging from 15–20% (typical after flights) would be even faster.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Pro After a long list of positives, there are things I don’t love about this drone even after nine months of use.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "The faster you are flying the Mavic Pro in these environments the more apparent the problem becomes.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "DJI claim that you can get up to 30 minutes flight time from the DJI Phantom 4 Pro and 27 minutes.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "reality it is pretty safe to assume that you will get a similar level of flight time out of both drones.",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 4,
+        "polarity_agreement": 0.75,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.44,
+        "contested": false
+      },
+      "notes": []
+    },
+    {
+      "axis_id": "intelligent_flight",
+      "display_name": "Intelligent Flight",
+      "axis_type": "lead",
+      "measurement": null,
+      "sentiment": {
+        "pos": 7,
+        "neu": 7,
+        "neg": 0,
+        "total": 14,
+        "sources": [
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "Focus Tracking and Intelligent Flight Modes The Mavic 4 Pro ’s focus tracking is its most advanced yet, recognizing vehicles from 650.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "The new auto mode in active track intelligently selects the best angle, enhancing usability.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "Follow DroneXL reports under its editorial standards .",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "specs, camera, airframe, flight software—essentially the best of everything.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "The camera, drone, specs, charging, flight modes—literally everything has been improved.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "The smart return-to-home function, introduced with the Air 3S , maps the flight path and ensures.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "Follow DroneXL reports under its editorial standards .",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-unboxing-and-testing-the-dji-mavic-4-pro-a-first-look",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/unboxing-and-testing-the-dji-mavic-4-pro-a-first-look/",
+            "weight": 0.75,
+            "quote_excerpt": "Follow DroneXL reports under its editorial standards.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
+            "weight": 0.75,
+            "quote_excerpt": "Follow DroneXL reports under its editorial standards .",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-06-20-dji-mavic-4-pro-hard-shell-case-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/20/dji-mavic-4-pro-hard-shell-case-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Follow DroneXL reports under its editorial standards .",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Intelligent flight modes and tracking keep getting smarter The intelligent flight modes on the Mavic.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "The tracking is solid .",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "I’ve used Active Track, the experience has been positive.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Follow DroneXL reports under its editorial standards .",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 6,
+        "polarity_agreement": 0.5,
+        "dominant_polarity": "pos",
+        "max_source_share": 0.286,
+        "contested": true
+      },
+      "notes": []
+    },
+    {
+      "axis_id": "wind_resistance",
+      "display_name": "Wind Resistance",
+      "axis_type": "lead",
+      "measurement": null,
+      "sentiment": {
+        "pos": 8,
+        "neu": 2,
+        "neg": 1,
+        "total": 11,
+        "sources": [
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "method (100% to 0% at 15 mph, zero wind).",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "In 35 mph gusts, it handled flawlessly, with stable.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "delivering sharp images even in windy conditions.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "Infinity Gimbal Quirks I’ve noticed more crooked horizons than usual, especially in windy.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-unboxing-and-testing-the-dji-mavic-4-pro-a-first-look",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/unboxing-and-testing-the-dji-mavic-4-pro-a-first-look/",
+            "weight": 0.75,
+            "quote_excerpt": "The movement is incredibly smooth, even in windy conditions, and the drone remains stable.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
+            "weight": 0.75,
+            "quote_excerpt": "The drone’s enhanced wind resistance,.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
+            "weight": 0.75,
+            "quote_excerpt": "courtesy of stronger motors and larger propellers, ensures stability in gusty conditions, vital for outdoor shoots.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "the drone behaves in windy conditions, this drone will make a very strong impression on you.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Quiet operation and wind resistance you can count on Something that should not be underestimated is.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Wind resistance is something I never worry about with the Mavic 4 Pro .",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "The small things you notice in different lighting conditions, different environments, and stronger winds.",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 5,
+        "polarity_agreement": 0.8,
+        "dominant_polarity": "pos",
+        "max_source_share": 0.364,
+        "contested": false
+      },
+      "notes": []
+    },
+    {
+      "axis_id": "obstacle_avoidance",
+      "display_name": "Obstacle Avoidance",
+      "axis_type": "lead",
+      "measurement": null,
+      "sentiment": {
+        "pos": 2,
+        "neu": 6,
+        "neg": 1,
+        "total": 9,
+        "sources": [
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "Safety and Obstacle Avoidance The Mavic 4 Pro features obstacle avoidance sensors on the top and bottom, using binocular vision for.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "all-directional coverage—a step up from the Mavic 3 Pro ’s eight sensors to six.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "Obstacle Avoidance The Mavic 4 Pro’s obstacle avoidance sensors are vastly improved, particularly in low light..",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "This enables active sensors at night, as long as there’s minimal light from street lamps or buildings.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "A forward-facing LiDAR sensor enhances obstacle.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "avoidance in near-darkness, though it’s limited to the front.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "speed, flight time, obstacle avoidance, and charging are all top-tier.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "The Phantom 4 came with a forward facing obstacle sensing system.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "backwards, and downwards facing obstacle avoidance sensors.",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 3,
+        "polarity_agreement": 1.0,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.556,
+        "contested": false
+      },
+      "notes": []
+    },
+    {
+      "axis_id": "transmission_range",
+      "display_name": "Transmission & Range",
+      "axis_type": "lead",
+      "measurement": null,
+      "sentiment": {
+        "pos": 0,
+        "neu": 6,
+        "neg": 1,
+        "total": 7,
+        "sources": [
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "Transmission and Controller The Mavic 4 Pro ’s O4 Plus transmission doubles the Mavic 3 Pro ’s range, reaching up to 18 miles..",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "I haven’t lost signal in my rural community, and city tests are upcoming.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "This provides an ISO range.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "Enhanced transmission system for greater range and fewer video.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "of people talk about this combination for maximizing dynamic range.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "That said, I couldn&#8217;t really see any drastic improvement in dynamic range.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "and I were flying we found that the operational range we were getting from the Mavic and Phantom before we started to get interference was.",
+            "witness": "firsthand"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 4,
+        "polarity_agreement": 0.75,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.286,
+        "contested": false
+      },
+      "notes": []
+    }
+  ],
+  "detail_axes": [
+    {
+      "axis_id": "generation_context",
+      "display_name": "Generation Context",
+      "axis_type": "detail",
+      "measurement": null,
+      "sentiment": {
+        "pos": 4,
+        "neu": 0,
+        "neg": 0,
+        "total": 4,
+        "sources": [
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "Instead, it’s a massive upgrade over the Mavic 3 Pro in every way.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "The sleek design and bright display make it a significant upgrade, deserving its.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-unboxing-and-testing-the-dji-mavic-4-pro-a-first-look",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/unboxing-and-testing-the-dji-mavic-4-pro-a-first-look/",
+            "weight": 0.75,
+            "quote_excerpt": "New Features and First Flight I love the redesigned gimbal protector—it’s much easier to.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "Pro DJI took the smart approach of refining and improving an already popular platform.",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 3,
+        "polarity_agreement": 1.0,
+        "dominant_polarity": "pos",
+        "max_source_share": 0.5,
+        "contested": false
+      },
+      "notes": [],
+      "face_quote": {
+        "quote_excerpt": "New Features and First Flight I love the redesigned gimbal protector—it’s much easier to.",
+        "source_id": "dronexl-2025-05-14-unboxing-and-testing-the-dji-mavic-4-pro-a-first-look",
+        "url": "https://dronexl.co/2025/05/14/unboxing-and-testing-the-dji-mavic-4-pro-a-first-look/"
+      }
+    },
+    {
+      "axis_id": "handling",
+      "display_name": "Handling",
+      "axis_type": "detail",
+      "measurement": null,
+      "sentiment": {
+        "pos": 2,
+        "neu": 2,
+        "neg": 0,
+        "total": 4,
+        "sources": [
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "Handling feels different from the Mavic 3.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "Ergonomics are improved, with the screen above the hands for a.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "more comfortable flying posture, unlike the original RC Pro ’s awkward positioning.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "The folding mechanism on the back feels a.",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 3,
+        "polarity_agreement": 0.667,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.5,
+        "contested": false
+      },
+      "notes": [],
+      "face_quote": {
+        "quote_excerpt": "Handling feels different from the Mavic 3.",
+        "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+        "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/"
+      }
+    },
+    {
+      "axis_id": "dimensions",
+      "display_name": "Dimensions",
+      "axis_type": "detail",
+      "measurement": null,
+      "sentiment": {
+        "pos": 0,
+        "neu": 2,
+        "neg": 1,
+        "total": 3,
+        "sources": [
+          {
+            "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
+            "weight": 0.75,
+            "quote_excerpt": "However, All-I’s massive file sizes are a drawback.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "You don’t feel the large file sizes because everything.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "is of course the physical size.",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 3,
+        "polarity_agreement": 0.667,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.333,
+        "contested": false
+      },
+      "notes": []
+    },
+    {
+      "axis_id": "mount_compat",
+      "display_name": "Mount Compatibility",
+      "axis_type": "detail",
+      "measurement": null,
+      "sentiment": {
+        "pos": 0,
+        "neu": 3,
+        "neg": 0,
+        "total": 3,
+        "sources": [
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "mounts, wing-like arms, upward-arched body, and more.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
+            "weight": 0.75,
+            "quote_excerpt": "The 70mm lens (2.5x, full-frame equivalent), with a 1/1.3-inch sensor, mirrors the Air 3S but gains full D-Log support, ensuring color consistency.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
+            "source_type": "reviewer_blog",
+            "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
+            "weight": 0.75,
+            "quote_excerpt": "× Close IBC 2026 News Reviews Cameras Lenses Lighting Light Reviews Camera Accessories About Advertise Not only did we see them launch the diminutive Mavic.",
+            "witness": "firsthand"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 3,
+        "polarity_agreement": 1.0,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.333,
+        "contested": false
+      },
+      "notes": []
+    },
+    {
+      "axis_id": "safety_regulatory",
+      "display_name": "Safety & Regulatory",
+      "axis_type": "detail",
+      "measurement": null,
+      "sentiment": {
+        "pos": 0,
+        "neu": 3,
+        "neg": 0,
+        "total": 3,
+        "sources": [
+          {
+            "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
+            "weight": 0.75,
+            "quote_excerpt": "Regulatory constraints, such as the FAA’s 400-foot (120-meter) altitude.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "drone regulations instead of C1.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "That means more regulations and more compliance requirements.",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "low",
+      "convergence": {
+        "source_count": 2,
+        "polarity_agreement": 1.0,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.667,
+        "contested": false
+      },
+      "notes": []
+    },
+    {
+      "axis_id": "build",
+      "display_name": "Build Quality",
+      "axis_type": "detail",
+      "measurement": null,
+      "sentiment": {
+        "pos": 0,
+        "neu": 0,
+        "neg": 2,
+        "total": 2,
+        "sources": [
+          {
+            "source_id": "dronexl-2025-05-13-dji-mavic-4-pro-review-test-results",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
+            "weight": 0.75,
+            "quote_excerpt": "It performed well, only getting stuck once when surrounded by.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "What concerns me is the build quality.",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "low",
+      "convergence": {
+        "source_count": 2,
+        "polarity_agreement": 1.0,
+        "dominant_polarity": "neg",
+        "max_source_share": 0.5,
+        "contested": false
+      },
+      "notes": [],
+      "face_quote": {
+        "quote_excerpt": "What concerns me is the build quality.",
+        "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+        "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/"
+      }
+    },
+    {
+      "axis_id": "portability",
+      "display_name": "Portability",
+      "axis_type": "detail",
+      "measurement": null,
+      "sentiment": {
+        "pos": 0,
+        "neu": 1,
+        "neg": 1,
+        "total": 2,
+        "sources": [
+          {
+            "source_id": "dronexl-2025-06-20-dji-mavic-4-pro-hard-shell-case-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/20/dji-mavic-4-pro-hard-shell-case-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Hard cases, however, can be bulky and less practical for such scenarios.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dronexl-2025-06-20-dji-mavic-4-pro-hard-shell-case-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/20/dji-mavic-4-pro-hard-shell-case-review/",
+            "weight": 0.75,
+            "quote_excerpt": "for travel, especially road trips.",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "low",
+      "convergence": null,
+      "notes": []
+    },
+    {
+      "axis_id": "price",
+      "display_name": "Price & Value",
+      "axis_type": "detail",
+      "measurement": null,
+      "sentiment": {
+        "pos": 1,
+        "neu": 0,
+        "neg": 0,
+        "total": 1,
+        "sources": [
+          {
+            "source_id": "dronexl-2025-06-20-dji-mavic-4-pro-hard-shell-case-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/06/20/dji-mavic-4-pro-hard-shell-case-review/",
+            "weight": 0.75,
+            "quote_excerpt": "an affordable yet durable option.",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "low",
+      "convergence": null,
+      "notes": [],
+      "face_quote": {
+        "quote_excerpt": "an affordable yet durable option.",
+        "source_id": "dronexl-2025-06-20-dji-mavic-4-pro-hard-shell-case-review",
+        "url": "https://dronexl.co/2025/06/20/dji-mavic-4-pro-hard-shell-case-review/"
+      }
+    },
+    {
+      "axis_id": "weight",
+      "display_name": "Weight & Portability",
+      "axis_type": "detail",
+      "measurement": null,
+      "sentiment": {
+        "pos": 0,
+        "neu": 1,
+        "neg": 0,
+        "total": 1,
+        "sources": [
+          {
+            "source_id": "dronexl-2026-02-05-dji-mavic-4-pro-drone-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "The C2 label: The Mavic 4 Pro weighs more than 900 grams, which places it in the C2 category under European.",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "low",
+      "convergence": null,
+      "notes": []
+    }
+  ],
+  "facts": {
+    "specs": {},
+    "provenance": {},
+    "conflicts": []
+  },
+  "synthesis": {
+    "consensus_paragraph": "Reviewers are most positive about flight time (12% positive, 76% neutral, 12% negative across 25 claims). Coverage of video specs is mostly neutral: 8% positive, 84% neutral, 8% negative across 50 claims.",
+    "aspect_breakdown": [
+      {
+        "aspect": "camera_imaging",
+        "pos": 37,
+        "neu": 29,
+        "neg": 14,
+        "total": 80
+      },
+      {
+        "aspect": "video_specs",
+        "pos": 4,
+        "neu": 42,
+        "neg": 4,
+        "total": 50
+      },
+      {
+        "aspect": "flight_time",
+        "pos": 3,
+        "neu": 19,
+        "neg": 3,
+        "total": 25
+      },
+      {
+        "aspect": "intelligent_flight",
+        "pos": 7,
+        "neu": 7,
+        "neg": 0,
+        "total": 14
+      },
+      {
+        "aspect": "wind_resistance",
+        "pos": 8,
+        "neu": 2,
+        "neg": 1,
+        "total": 11
+      },
+      {
+        "aspect": "obstacle_avoidance",
+        "pos": 2,
+        "neu": 6,
+        "neg": 1,
+        "total": 9
+      },
+      {
+        "aspect": "transmission_range",
+        "pos": 0,
+        "neu": 6,
+        "neg": 1,
+        "total": 7
+      },
+      {
+        "aspect": "generation_context",
+        "pos": 4,
+        "neu": 0,
+        "neg": 0,
+        "total": 4
+      },
+      {
+        "aspect": "handling",
+        "pos": 2,
+        "neu": 2,
+        "neg": 0,
+        "total": 4
+      },
+      {
+        "aspect": "dimensions",
+        "pos": 0,
+        "neu": 2,
+        "neg": 1,
+        "total": 3
+      },
+      {
+        "aspect": "mount_compat",
+        "pos": 0,
+        "neu": 3,
+        "neg": 0,
+        "total": 3
+      },
+      {
+        "aspect": "safety_regulatory",
+        "pos": 0,
+        "neu": 3,
+        "neg": 0,
+        "total": 3
+      },
+      {
+        "aspect": "build",
+        "pos": 0,
+        "neu": 0,
+        "neg": 2,
+        "total": 2
+      },
+      {
+        "aspect": "portability",
+        "pos": 0,
+        "neu": 1,
+        "neg": 1,
+        "total": 2
+      },
+      {
+        "aspect": "price",
+        "pos": 1,
+        "neu": 0,
+        "neg": 0,
+        "total": 1
+      },
+      {
+        "aspect": "weight",
+        "pos": 0,
+        "neu": 1,
+        "neg": 0,
+        "total": 1
       }
     ],
     "issue_clusters": [],
     "attestation": {
-      "examined": 55,
-      "evaluated": 37,
-      "non_evaluative": 18,
+      "examined": 219,
+      "evaluated": 106,
+      "non_evaluative": 113,
       "non_evaluative_breakdown": {
-        "non_claim": 18
+        "non_claim": 113
       },
       "off_axis": 0,
       "ruleset": {
@@ -1068,7 +2328,7 @@
         "version": "",
         "ref": ""
       },
-      "receipt_line": "55 examined · 37 evaluated under askmaddi-polarity",
+      "receipt_line": "219 examined · 106 evaluated under askmaddi-polarity",
       "off_axis_line": ""
     }
   },
@@ -1076,52 +2336,13 @@
     "predecessor": null,
     "successor": null,
     "siblings": [],
-    "sentiment": {
-      "pos": 3,
-      "neu": 1,
-      "neg": 0,
-      "total": 4,
-      "sources": [
-        {
-          "source_id": "dronexl-2025-05-14-dji-mavic-4-pro-review-camera-drone",
-          "source_type": "reviewer_blog",
-          "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
-          "weight": 0.75,
-          "quote_excerpt": "The camera, drone, specs, charging, flight modes—literally everything has been improved.",
-          "witness": "unattested"
-        },
-        {
-          "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
-          "source_type": "reviewer_blog",
-          "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
-          "weight": 0.75,
-          "quote_excerpt": "stage for a review that dissects the drone’s camera upgrades with surgical precision.",
-          "witness": "unattested"
-        },
-        {
-          "source_id": "dronexl-2025-06-06-dji-mavic-4-pro-review-philip-bloom",
-          "source_type": "reviewer_blog",
-          "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
-          "weight": 0.75,
-          "quote_excerpt": "gives you something completely different.” These upgrades enable seamless wide-to-telephoto transitions, empowering filmmakers to craft dynamic narratives.",
-          "witness": "unattested"
-        },
-        {
-          "source_id": "newsshooter-2017-01-13-dji-phantom-4-pro-review-and-comparison-against-the-mavic",
-          "source_type": "reviewer_blog",
-          "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
-          "weight": 0.75,
-          "quote_excerpt": "It&#8217;s this combination of the new camera/sensor and increased bitrate that gives the Phantom 4 Pro a big advantage over the Mavic Pro.",
-          "witness": "unattested"
-        }
-      ]
-    }
+    "sentiment": {}
   },
   "axis_roles": {
     "computed_by": "axis_roles@1",
-    "most_discussed": null,
-    "highest_rated": null,
-    "lowest_rated": null
+    "most_discussed": "camera_imaging",
+    "highest_rated": "flight_time",
+    "lowest_rated": "video_specs"
   },
   "sources": [
     {
@@ -1132,7 +2353,7 @@
       "url": "https://dronexl.co/2025/05/13/dji-mavic-4-pro-review-test-results/",
       "title": "DJI Mavic 4 Pro – Comprehensive Review + Test Results",
       "publication_date": "",
-      "ingested_at": "2026-09-19T07:19:50.613047+00:00",
+      "ingested_at": "2026-12-02T02:01:05.802054+00:00",
       "weight": 0.75
     },
     {
@@ -1143,7 +2364,7 @@
       "url": "https://dronexl.co/2025/05/14/dji-mavic-4-pro-review-camera-drone/",
       "title": "DJI Mavic 4 Pro Review: This Camera Drone Changes EVERYTHING",
       "publication_date": "",
-      "ingested_at": "2026-09-19T07:19:50.613056+00:00",
+      "ingested_at": "2026-12-02T02:01:05.802066+00:00",
       "weight": 0.75
     },
     {
@@ -1154,7 +2375,7 @@
       "url": "https://dronexl.co/2025/05/14/unboxing-and-testing-the-dji-mavic-4-pro-a-first-look/",
       "title": "Unboxing and Testing the DJI Mavic 4 Pro: A First Look",
       "publication_date": "",
-      "ingested_at": "2026-09-19T07:19:50.613060+00:00",
+      "ingested_at": "2026-12-02T02:01:05.802070+00:00",
       "weight": 0.75
     },
     {
@@ -1165,7 +2386,7 @@
       "url": "https://dronexl.co/2025/06/06/dji-mavic-4-pro-review-philip-bloom/",
       "title": "DJI Mavic 4 Pro Review by Philip Bloom: A Cinematic Leap Forward",
       "publication_date": "",
-      "ingested_at": "2026-09-19T07:19:50.613064+00:00",
+      "ingested_at": "2026-12-02T02:01:05.802073+00:00",
       "weight": 0.75
     },
     {
@@ -1176,7 +2397,7 @@
       "url": "https://dronexl.co/2025/06/20/dji-mavic-4-pro-hard-shell-case-review/",
       "title": "DJI Mavic 4 Pro: A Hard Shell Case Review for DJI’s Camera Drone",
       "publication_date": "",
-      "ingested_at": "2026-09-19T07:19:50.613067+00:00",
+      "ingested_at": "2026-12-02T02:01:05.802076+00:00",
       "weight": 0.75
     },
     {
@@ -1187,7 +2408,7 @@
       "url": "https://dronexl.co/2026/02/05/dji-mavic-4-pro-drone-long-term-review/",
       "title": "DJI Mavic 4 Pro 9-Month Long-Term Review: The Drone I Keep Choosing Over Everything Else",
       "publication_date": "",
-      "ingested_at": "2026-09-19T07:19:50.613070+00:00",
+      "ingested_at": "2026-12-02T02:01:05.802079+00:00",
       "weight": 0.75
     },
     {
@@ -1198,17 +2419,17 @@
       "url": "https://www.newsshooter.com/2017/01/13/dji-phantom-4-pro-review-and-comparison-against-the-mavic-pro/",
       "title": "DJI Phantom 4 Pro review and comparison against the Mavic Pro - Newsshooter",
       "publication_date": "",
-      "ingested_at": "2026-09-19T07:19:50.613073+00:00",
+      "ingested_at": "2026-12-02T02:01:05.802082+00:00",
       "weight": 0.75
     }
   ],
   "export": {
     "permalink": "https://askmaddi.com/cards/dji-mavic-4-pro-usa-in-stock-2-4-shipping/",
-    "reddit": "DJI Mavic 4 Pro\n\nSynthesized from 7 reviewer sources for DJI Mavic 4 Pro USA In Stock 2-4 SHIPPING. Optical performance draws the most discussion: 6 positive, 3 neutral, and 3 negative across 12 sentiment markers.\n\nI pulled together all 7 reviews in one place: https://askmaddi.com/cards/dji-mavic-4-pro-usa-in-stock-2-4-shipping/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
-    "discord": "**DJI Mavic 4 Pro**\nSynthesized from 7 reviewer sources for DJI Mavic 4 Pro USA In Stock 2-4 SHIPPING. Optical performance draws the most discussion: 6 positive, 3 neutral, and 3 negative across 12 sentiment markers.\nAll 7 reviews in one place: https://askmaddi.com/cards/dji-mavic-4-pro-usa-in-stock-2-4-shipping/\n_(disclosure: I built this)_",
+    "reddit": "DJI Mavic 4 Pro\n\nReviewers are most positive about flight time (12% positive, 76% neutral, 12% negative across 25 claims). Coverage of video specs is mostly neutral: 8% positive, 84% neutral, 8% negative across 50 claims.\n\nI pulled together all 7 reviews in one place: https://askmaddi.com/cards/dji-mavic-4-pro-usa-in-stock-2-4-shipping/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
+    "discord": "**DJI Mavic 4 Pro**\nReviewers are most positive about flight time (12% positive, 76% neutral, 12% negative across 25 claims). Coverage of video specs is mostly neutral: 8% positive, 84% neutral, 8% negative across 50 claims.\nAll 7 reviews in one place: https://askmaddi.com/cards/dji-mavic-4-pro-usa-in-stock-2-4-shipping/\n_(disclosure: I built this)_",
     "og": {
       "title": "DJI Mavic 4 Pro — Reviewed",
-      "description": "Synthesized from 7 reviewer sources for DJI Mavic 4 Pro USA In Stock 2-4 SHIPPING. Optical performance draws the most discussion: 6 positive, 3 neutral, and 3 negative across 12 sentiment markers.",
+      "description": "Reviewers are most positive about flight time (12% positive, 76% neutral, 12% negative across 25 claims). Coverage of video specs is mostly neutral: 8% positive, 84% neutral, 8% negative across 50 claims.",
       "image": null,
       "url": "https://askmaddi.com/cards/dji-mavic-4-pro-usa-in-stock-2-4-shipping/"
     }
