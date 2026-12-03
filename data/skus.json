@@ -1,7 +1,7 @@
 {
   "_description": "eBay-resolved canonical identity layer. Bridges to the editorial contamination registry via contamination_key; does not subsume it.",
   "version": "0.1.0",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "skus": {
     "peak-design-pro-tripod": {
       "contamination_key": "peak-design-pro-tripod",
@@ -68917,11 +68917,31 @@
         },
         "market_title": "Canon EF 70-200mm F/2.8 L IS USM Telephoto Zoom Lens US STOCK #12883",
         "image": "https://i.ebayimg.com/images/g/QK8AAeSwqWRq6Km7/s-l1600.jpg",
-        "image_catalog": "",
+        "image_catalog": "https://i.ebayimg.com/images/g/LPUAAOSwkztgUIPm/s-l640.jpg",
         "price_seen": {
           "value": "698.00",
           "currency": "USD",
           "as_of": "2026-11-22T04:00:30Z"
+        },
+        "image_provenance": {
+          "recovered_by": "image-second-pass",
+          "recovered_at": "2026-12-03T04:47:23Z",
+          "query": "Canon 7042A002",
+          "winner": {
+            "item_id": "v1|407378794976|0",
+            "epid": "1924563013",
+            "title": "Canon EF Ultrasonic Zoom Lens 70-200mm F/1: 2.8 L USM Used"
+          },
+          "epid_match": false,
+          "inspected": [
+            {
+              "item_id": "v1|407378794976|0",
+              "epid": "1924563013",
+              "title": "Canon EF Ultrasonic Zoom Lens 70-200mm F/1: 2.8 L USM Used",
+              "had_catalog": true,
+              "accepted": true
+            }
+          ]
         }
       },
       "affiliate": {
@@ -69572,11 +69592,38 @@
         },
         "market_title": "DJI Osmo Pocket OT110 HD Handheld Gimbal Camera LCD USB-C Black",
         "image": "https://i.ebayimg.com/images/g/T~YAAeSwKg9q-Ni0/s-l1600.jpg",
-        "image_catalog": "",
+        "image_catalog": "https://i.ebayimg.com/images/g/pioAAOSwTtZg~t7t/s-l640.jpg",
         "price_seen": {
           "value": "99.00",
           "currency": "USD",
           "as_of": "2026-11-27T04:04:00Z"
+        },
+        "image_provenance": {
+          "recovered_by": "image-second-pass",
+          "recovered_at": "2026-12-03T04:47:41Z",
+          "query": "DJI OT110",
+          "winner": {
+            "item_id": "v1|920207516202|0",
+            "epid": "3031098534",
+            "title": "DJI Osmo Action 12MP 3-Axis Gimbal Camera OT110 READ"
+          },
+          "epid_match": false,
+          "inspected": [
+            {
+              "item_id": "v1|127171586756|0",
+              "epid": "2298589953",
+              "title": "DJI Osmo Pocket 1 Handheld 3-Axis Stabilizer 4K Camera OT110 w/Box",
+              "had_catalog": false,
+              "accepted": false
+            },
+            {
+              "item_id": "v1|920207516202|0",
+              "epid": "3031098534",
+              "title": "DJI Osmo Action 12MP 3-Axis Gimbal Camera OT110 READ",
+              "had_catalog": true,
+              "accepted": true
+            }
+          ]
         }
       },
       "affiliate": {
@@ -69845,6 +69892,448 @@
       "source": "resolved",
       "minted_needs_review": false,
       "resolved_at": "2026-12-02T14:57:40Z"
+    },
+    "canon-powershot-sx710": {
+      "contamination_key": "canon-powershot-sx710",
+      "vendor": "Canon",
+      "model": "powershot sx710",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "820256147630",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "body",
+      "marketplace_categories": {
+        "ebay_category_id": "31388"
+      },
+      "identity": {
+        "brand": "Canon",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Canon PowerShot SX710 HS Black Digital Camera 20.3MP 30x Optical Zoom Wifi",
+        "image": "https://i.ebayimg.com/images/g/xysAAeSwLWxq1ekg/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "295.99",
+          "currency": "USD",
+          "as_of": "2026-12-03T04:01:28Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/820256147630?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8wB05wLIshf8Gq0P9tjcF55YEeYC5x6mneGujcaGfzL3E9W0Z7hGoE4TInFKRocaJDjpLQhOttMMGCPHXaDi%2B9xkBublZ7UIEm8r7B7FamMuPyyWigBUlZ83ffzqJ7tqZ0FZ2MHsorUG7i%2Bt6NENT4soxlYzFSNOH%2B66CHv65YuwRxCMpBdnwbjCBJ9F0%2FrPo%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-03T04:01:28Z"
+    },
+    "voigtlander-21mm-f1-4": {
+      "contamination_key": "voigtlander-21mm-f1-4",
+      "vendor": "Voigtlander",
+      "model": "21mm f1.4",
+      "gtin": "04530076132399",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "377669631841",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Voigtlander",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": "aspect",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "4530076132399",
+              "gtin14": "04530076132399",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Voigtlander NOKTON 21mm F/1.4 ASPH. VM (for Leica M mount) #90",
+        "image": "https://i.ebayimg.com/images/g/Nu0AAeSwXndrA~DM/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "685.90",
+          "currency": "USD",
+          "as_of": "2026-12-03T04:01:57Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/377669631841?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-03T04:01:57Z"
+    },
+    "steadicam-merlin-stabilizing-system": {
+      "contamination_key": "steadicam-merlin-stabilizing-system",
+      "vendor": "SteadiCam",
+      "model": "merlin stabilizing system",
+      "gtin": "00884613025502",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "267704980304",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "172511"
+      },
+      "identity": {
+        "brand": "Steadicam",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": "aspect",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "884613025502",
+              "gtin14": "00884613025502",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Steadicam Merlin 2 Camera Stabilizing System",
+        "image": "https://i.ebayimg.com/images/g/mj8AAeSwUGhqNvme/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "88.99",
+          "currency": "USD",
+          "as_of": "2026-12-03T04:02:16Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/267704980304?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-03T04:02:16Z"
+    },
+    "nikon-sb-15-speedlight": {
+      "contamination_key": "nikon-sb-15-speedlight",
+      "vendor": "Nikon",
+      "model": "sb 15 speedlight",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "237222883964",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "48515"
+      },
+      "identity": {
+        "brand": "Nikon",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Nikon SB-15 SB15 TTL Speedlight Flash [EXC]",
+        "image": "https://i.ebayimg.com/images/g/jZgAAeSwTfhrEFZd/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "109.95",
+          "currency": "USD",
+          "as_of": "2026-12-03T04:02:35Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/237222883964?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-03T04:02:35Z"
+    },
+    "profoto-b1-500-airttl-battery": {
+      "contamination_key": "profoto-b1-500-airttl-battery",
+      "vendor": "Profoto",
+      "model": "b1 500 airttl battery",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "147061049483",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "124850"
+      },
+      "identity": {
+        "brand": "Profoto",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Profoto B1 500 AirTTL (Air TTL) Battery-Powered Flash Monolight *Read #965",
+        "image": "https://i.ebayimg.com/images/g/AesAAeSwDWppUpMX/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "418.20",
+          "currency": "USD",
+          "as_of": "2026-12-03T04:02:58Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/147061049483?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2Fv8FZBvi%2BrBacTdwi%2FWKMqPjwpMpRTE0tHLoVtmqzKB7Xyhf6F0d%2FGM%2B1vafMy%2Bpu85SzONTT9P%2FDA6mKvOmXDD%2BOO9QK4%2B6YSBF8lNZj27FzFIGXQnzjOZQu6%2F5wSu7%2F%2BBPNNi%2B%2BRSoZtjOLijUz4--aW9QWs9nfN5S3rq2znwXaT2LdPj6ZdvkHCM5rbwe8%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-03T04:02:58Z"
+    },
+    "insta360-pov-head-tracker-luna": {
+      "contamination_key": "insta360-pov-head-tracker-luna",
+      "vendor": "Insta360",
+      "model": "pov head tracker luna",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "820410715553",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "167930"
+      },
+      "identity": {
+        "brand": "Insta360",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Genuine Insta360 Luna Ultra POV Head Tracker (First-person POV footage)",
+        "image": "https://i.ebayimg.com/images/g/PzcAAeSw3ItrC1Kk/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "109.99",
+          "currency": "USD",
+          "as_of": "2026-12-03T04:03:57Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/820410715553?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8NLOn1WxfJVesbxxjCjSRX3CI9h4s5wtIybdGOn8pKEx3DEdsgka%2BBmk5tpnk0FTaZRfNRKZLcFqjLgXcjHY9IuD1UJVRbfNSEjm7eHd10LBBnao1AbJeA4R2kirXpdJzlM0goAmPBGEX4pEjn5OeuGoUJnxkZBcPxK2ajTd8DvQlw%2Fm32Aj%2BaTGqwnitTIDw%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-03T04:03:57Z"
+    },
+    "sigma-20-200mm-f3-5": {
+      "contamination_key": "sigma-20-200mm-f3-5",
+      "vendor": "Sigma",
+      "model": "20 200mm f3.5",
+      "gtin": "00198983796697",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "376592433696",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Sigma",
+        "mpn": "796969",
+        "gtin_provenance": {
+          "chosen_source": "aspect",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "198983796697",
+              "gtin14": "00198983796697",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Sigma 20-200mm F3.5-6.3 DG Contemporary Lens (L Mount) Wide Zoom",
+        "image": "https://i.ebayimg.com/images/g/ZcgAAeSwR1hpj9zw/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "799.00",
+          "currency": "USD",
+          "as_of": "2026-12-03T04:04:19Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/376592433696?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BAAMCC12CT8TE3llXLBaF10bUXRvlWaQ1JF3VICyoMyyZUQMaEsoaDM4ANH3lUHVPfRupTLZidDyG6ce2CFrAWO7rsVD2qb4NCOdvucrPgvpEe1E%2BEJTk5eQBL9KU%2F1haK3ygBLPwwfsALMLX95TrM2K1K5leZJ093poXiwkg%2Fq3HAU%2FOWawogHsfhxVUvusA%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-03T04:04:19Z"
+    },
+    "dji-avata-3": {
+      "contamination_key": "dji-avata-3",
+      "vendor": "DJI",
+      "model": "Avata 3",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "128217392378",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "drone",
+      "marketplace_categories": {
+        "ebay_category_id": "179697"
+      },
+      "identity": {
+        "brand": "DJI",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "DJI Avata 3 NEW UNACTIVATED",
+        "image": "https://i.ebayimg.com/images/g/nA0AAeSwjA1rB78A/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "505.00",
+          "currency": "USD",
+          "as_of": "2026-12-03T04:46:12Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/128217392378?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-03T04:46:12Z"
+    },
+    "fujifilm-100-200mm-f5-6": {
+      "contamination_key": "fujifilm-100-200mm-f5-6",
+      "vendor": "Fujifilm",
+      "model": "100 200mm f5.6",
+      "gtin": "04547410391732",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "206680314233",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Fujifilm",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": "aspect",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "4547410391732",
+              "gtin14": "04547410391732",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Fujifilm GF 100-200mm f5.6 R LM OIS WR Lens #979",
+        "image": "https://i.ebayimg.com/images/g/kdcAAeSwDTdq7fwF/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "1188.74",
+          "currency": "USD",
+          "as_of": "2026-12-03T08:01:49Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/206680314233?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2B9TnXkojFpGfsOHeTHXNYlL6NopH3WcFpF1tsA6nEFoWnI8CD44gPe5D1n%2FY1%2Bx83mKI77JaEjqEBxKjCEJDoAx%2BRXhleuooTXJElWUx2MLl1qLk46mEFbQC5rU7Im50wHRhKs9zPi8Ng7lmW7RXqkckgJmuHGg7%2Frsm%2Bi7%2B2K0HNclekhypqIftHnrNwGW14%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-03T08:01:49Z"
+    },
+    "nikon-sb-24-auto-focus": {
+      "contamination_key": "nikon-sb-24-auto-focus",
+      "vendor": "Nikon",
+      "model": "sb 24 auto focus",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "287154100179",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "48515"
+      },
+      "identity": {
+        "brand": "Nikon",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Used Nikon SB-24 Auto Focus TTL Speedlight *4AA, USA, Tested,  Good",
+        "image": "https://i.ebayimg.com/images/g/SQAAAeSwtydpmKf7/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "48.00",
+          "currency": "USD",
+          "as_of": "2026-12-03T08:03:22Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/287154100179?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-03T08:03:22Z"
     }
   },
   "substrate": [

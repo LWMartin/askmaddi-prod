@@ -2970,6 +2970,13 @@
       ]
     },
     {
+      "card_id": "pentax-45mm-f2-8",
+      "display_name": "Pentax 45mm f2.8",
+      "reasons": [
+        "require focal_length_mm >= 300: got 45"
+      ]
+    },
+    {
       "card_id": "rokinon-35mm",
       "display_name": "Rokinon 35mm T1.5 Cine DS",
       "reasons": [
@@ -3114,6 +3121,13 @@
       "display_name": "Sigma 85mm f/1.2 DG Art",
       "reasons": [
         "require focal_length_mm >= 300: got 85"
+      ]
+    },
+    {
+      "card_id": "sirui-35mm-f1-8",
+      "display_name": "Sirui 35mm f1.8",
+      "reasons": [
+        "require focal_length_mm >= 300: got 35"
       ]
     },
     {
@@ -3309,9 +3323,9 @@
     }
   ],
   "counts": {
-    "in_scope": 138,
+    "in_scope": 140,
     "ranked": 12,
-    "excluded": 125,
+    "excluded": 127,
     "pending_backfill": 1
   }
 }
