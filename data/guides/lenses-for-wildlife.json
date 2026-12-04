@@ -856,20 +856,20 @@
       "card_id": "sony-600mm-f6-3",
       "display_name": "Sony FE 600mm f/6.3 GM OSS",
       "rankable": true,
-      "score": 3.7504,
+      "score": 3.6977,
       "mention_boost": 0.0,
       "rationale": [
         {
           "axis": "optical_performance",
           "weight": 3,
-          "s": 0.4082,
-          "pos": 54,
-          "neg": 14,
-          "total": 98,
+          "s": 0.3973,
+          "pos": 41,
+          "neg": 12,
+          "total": 73,
           "confidence": "low",
           "contested": false,
           "thin": false,
-          "contribution": 1.2245,
+          "contribution": 1.1918,
           "top_sources": [
             {
               "source_id": "youtube-chelsea-northrup-mercado-and-tony-chelsea-northrup-can-the-new-600mm-f63-replace-my-huge",
@@ -895,14 +895,14 @@
         {
           "axis": "handling",
           "weight": 2,
-          "s": 0.129,
-          "pos": 9,
-          "neg": 5,
-          "total": 31,
+          "s": 0.1905,
+          "pos": 5,
+          "neg": 1,
+          "total": 21,
           "confidence": "low",
-          "contested": true,
+          "contested": false,
           "thin": false,
-          "contribution": 0.2581,
+          "contribution": 0.381,
           "top_sources": [
             {
               "source_id": "youtube-jared-polin-sony-600mm-f63-review-the-ultimate-budget-birding-wildlife-sports-prime-lens",
@@ -929,9 +929,9 @@
           "axis": "build",
           "weight": 2,
           "s": 0.75,
-          "pos": 6,
+          "pos": 3,
           "neg": 0,
-          "total": 8,
+          "total": 4,
           "confidence": "low",
           "contested": false,
           "thin": true,
@@ -949,14 +949,14 @@
         {
           "axis": "chromatic_aberration",
           "weight": 1,
-          "s": 0.125,
-          "pos": 5,
+          "s": 0.0,
+          "pos": 3,
           "neg": 3,
-          "total": 16,
+          "total": 13,
           "confidence": "low",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.125,
+          "contested": false,
+          "thin": true,
+          "contribution": 0.0,
           "top_sources": [
             {
               "source_id": "digitalcameraworld-cameras-lenses-sony-fe-600mm-f-6-3-gm-oss-review-it-seems-tha",
@@ -982,14 +982,14 @@
         {
           "axis": "bokeh",
           "weight": 1,
-          "s": 0.6429,
-          "pos": 9,
+          "s": 0.625,
+          "pos": 5,
           "neg": 0,
-          "total": 14,
+          "total": 8,
           "confidence": "low",
           "contested": false,
           "thin": true,
-          "contribution": 0.6429,
+          "contribution": 0.625,
           "top_sources": [
             {
               "source_id": "youtube-andy-rouse-wildmanrouse-i-took-sonys-new-600mm-f63-into-the-wild-first-impressions",
@@ -1045,12 +1045,13 @@
       ],
       "thin_axes": [
         "build",
+        "chromatic_aberration",
         "bokeh",
         "color_rendition"
       ],
       "flags": [
         "missing weighted axes: af_performance",
-        "thin (< 15 claims): build, bokeh, color_rendition"
+        "thin (< 15 claims): build, chromatic_aberration, bokeh, color_rendition"
       ],
       "rank": 5
     },
@@ -2219,6 +2220,191 @@
       "rank": 11
     },
     {
+      "card_id": "canon-28-300mm-f3-5",
+      "display_name": "Canon 28 300mm f3.5",
+      "rankable": true,
+      "score": -0.4121,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "optical_performance",
+          "weight": 3,
+          "s": -0.1864,
+          "pos": 21,
+          "neg": 32,
+          "total": 59,
+          "confidence": "low",
+          "contested": true,
+          "thin": false,
+          "contribution": -0.5593,
+          "top_sources": [
+            {
+              "source_id": "youtube-top-5-tech-giant-canon-ef-28-300mm-f35-56l-is-usm-ultimate-travel-lens",
+              "url": "https://www.youtube.com/watch?v=fJkA4pANzJc",
+              "witness": "unattested",
+              "quote": "need let's dive into the lens itself that 28 to 300 mm range is seriously impressive imagine capturing sweeping Landscapes and then zooming in to isolate distant Wildlife all without swapping lenses That's The Power of t…"
+            }
+          ],
+          "axis_display": "Optical Performance"
+        },
+        {
+          "axis": "handling",
+          "weight": 2,
+          "s": 0.125,
+          "pos": 7,
+          "neg": 5,
+          "total": 16,
+          "confidence": "low",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.25,
+          "top_sources": [
+            {
+              "source_id": "youtube-top-5-tech-giant-canon-ef-28-300mm-f35-56l-is-usm-ultimate-travel-lens",
+              "url": "https://www.youtube.com/watch?v=fJkA4pANzJc",
+              "witness": "unattested",
+              "quote": "you're looking for a Do-it all travel lens this is definitely worth considering just remember to manage your expectations regarding image quality compar to prime lenses this lens is about convenience and versatility and …"
+            },
+            {
+              "source_id": "youtube-voltvibe-sk-canon-ef-28-300mm-f35-56l-is-usm-the-ultimate-all-in-one-travel-beast",
+              "url": "https://www.youtube.com/watch?v=WziLQHqoFhA",
+              "witness": "unattested",
+              "quote": "It feels dense, reassuringly solid in the hand, and demands a sturdy camera body to balance things out."
+            }
+          ],
+          "axis_display": "Handling"
+        },
+        {
+          "axis": "build",
+          "weight": 2,
+          "s": 0.1111,
+          "pos": 4,
+          "neg": 3,
+          "total": 9,
+          "confidence": "low",
+          "contested": true,
+          "thin": true,
+          "contribution": 0.2222,
+          "top_sources": [
+            {
+              "source_id": "youtube-top-5-tech-giant-canon-ef-28-300mm-f35-56l-is-usm-ultimate-travel-lens",
+              "url": "https://www.youtube.com/watch?v=fJkA4pANzJc",
+              "witness": "unattested",
+              "quote": "quite flimsy and won't provide much stability overall this bundle offers a lot of value the Canon 28 to 300 mm lens is a fantastic option for travelers who want a single lens solution it's not perfect but the versatility…"
+            },
+            {
+              "source_id": "youtube-voltvibe-sk-canon-ef-28-300mm-f35-56l-is-usm-the-ultimate-all-in-one-travel-beast",
+              "url": "https://www.youtube.com/watch?v=WziLQHqoFhA",
+              "witness": "unattested",
+              "quote": "But once it's mounted, that massive zoom range from a clean wide angle all the way to a punchy 300 mm means swapping glass in dusty or rainy environments becomes a thing of the past."
+            }
+          ],
+          "axis_display": "Build Quality"
+        },
+        {
+          "axis": "chromatic_aberration",
+          "weight": 1,
+          "s": -0.625,
+          "pos": 0,
+          "neg": 5,
+          "total": 8,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": -0.625,
+          "top_sources": [
+            {
+              "source_id": "youtube-apertureonepointfour-canon-ef-28-300mm-l-is-usm-35-56-real-world-review-sample-images-fr",
+              "url": "https://www.youtube.com/watch?v=TItgFp9TjW0",
+              "witness": "unattested",
+              "quote": "[Music] That said, chromatic aberrations are still clearly visible at 35 m, especially along high contrast edges near bright areas."
+            },
+            {
+              "source_id": "youtube-apertureonepointfour-the-ultimate-one-lens-solution-canon-28-300mm-l-re-tested-on-the-eo",
+              "url": "https://www.youtube.com/watch?v=8ZvsHsdKlBw",
+              "witness": "unattested",
+              "quote": "If you look closely, you'll see that the color fringing isn't just a simple purple line."
+            },
+            {
+              "source_id": "youtube-christopher-frost-canon-28-135mm-f35-56-is-usm-lens-review-with-samples-full-frame-and-a",
+              "url": "https://www.youtube.com/watch?v=DiNwvca7nMM",
+              "witness": "unattested",
+              "quote": "aberration also known as color fringing on contrasting edges it's pretty ugly stop the aperture down to f5.6 and there's a touch more sharpness improving again at f8 and the lens is sharpest at f11 that color fringing is…"
+            }
+          ],
+          "axis_display": "Chromatic Aberration"
+        },
+        {
+          "axis": "bokeh",
+          "weight": 1,
+          "s": -0.7,
+          "pos": 1,
+          "neg": 8,
+          "total": 10,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": -0.7,
+          "top_sources": [
+            {
+              "source_id": "youtube-aleksandr-usovich-the-best-canon-ef-travel-lens-that-money-can-buy-with-photo-samples-ca",
+              "url": "https://www.youtube.com/watch?v=cEdrsCpsnII",
+              "witness": "firsthand",
+              "quote": "your application i love this lens it's on my 1d mark ii almost all the time besides just the prime 50 sigma but check out the sample videos and pictures to see if this is what you're looking for if you're looking for bok…"
+            },
+            {
+              "source_id": "youtube-apertureonepointfour-the-ultimate-one-lens-solution-canon-28-300mm-l-re-tested-on-the-eo",
+              "url": "https://www.youtube.com/watch?v=8ZvsHsdKlBw",
+              "witness": "firsthand",
+              "quote": "First, I want to show you a shot with some very obvious blur."
+            },
+            {
+              "source_id": "youtube-slr-lounge-photography-tutorials-best-canon-300mm-lens-shootout-for-the-canon-lens-wars",
+              "url": "https://www.youtube.com/watch?v=3D5WL8ogwEE",
+              "witness": "firsthand",
+              "quote": "when I had this monster among the set but as I flip through the image sequence more and more I was finally able to tell apart certain lenses for example the 28 to 300 and the 100 to 400 I noticed that they had slightly s…"
+            }
+          ],
+          "axis_display": "Bokeh"
+        },
+        {
+          "axis": "color_rendition",
+          "weight": 1,
+          "s": 1.0,
+          "pos": 2,
+          "neg": 0,
+          "total": 2,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 1.0,
+          "top_sources": [
+            {
+              "source_id": "youtube-voltvibe-sk-canon-ef-28-300mm-f35-56l-is-usm-the-ultimate-all-in-one-travel-beast",
+              "url": "https://www.youtube.com/watch?v=WziLQHqoFhA",
+              "witness": "unattested",
+              "quote": "Keeping contrast punchy and details sharp."
+            }
+          ],
+          "axis_display": "Color Rendition"
+        }
+      ],
+      "missing_axes": [
+        "af_performance"
+      ],
+      "thin_axes": [
+        "build",
+        "chromatic_aberration",
+        "bokeh",
+        "color_rendition"
+      ],
+      "flags": [
+        "missing weighted axes: af_performance",
+        "thin (< 15 claims): build, chromatic_aberration, bokeh, color_rendition"
+      ],
+      "rank": 12
+    },
+    {
       "card_id": "nikon-70-300mm-f4-5",
       "display_name": "Nikon 70 300mm f4.5",
       "rankable": true,
@@ -2419,7 +2605,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): build, chromatic_aberration, bokeh, color_rendition"
       ],
-      "rank": 12
+      "rank": 13
     }
   ],
   "excluded": [
@@ -2655,6 +2841,13 @@
       ]
     },
     {
+      "card_id": "fujifilm-100-200mm-f5-6",
+      "display_name": "Fujifilm 100 200mm f5.6",
+      "reasons": [
+        "require focal_length_mm >= 300: got 200"
+      ]
+    },
+    {
       "card_id": "fujifilm-16-55mm-f2-8",
       "display_name": "Fujifilm XF 16-55mm f/2.8 R LM WR",
       "reasons": [
@@ -2750,6 +2943,13 @@
       "display_name": "Nikon NIKKOR Z DX 16-50mm f/2.8 VR",
       "reasons": [
         "require focal_length_mm >= 300: got 50"
+      ]
+    },
+    {
+      "card_id": "nikon-200mm-f2",
+      "display_name": "Nikon 200mm f2",
+      "reasons": [
+        "require focal_length_mm >= 300: got 200"
       ]
     },
     {
@@ -3023,6 +3223,13 @@
       "display_name": "Sigma 19mm f/2.8 DN Art",
       "reasons": [
         "require focal_length_mm >= 300: got 19"
+      ]
+    },
+    {
+      "card_id": "sigma-20-200mm-f3-5",
+      "display_name": "Sigma 20 200mm f3.5",
+      "reasons": [
+        "require focal_length_mm >= 300: got 200"
       ]
     },
     {
@@ -3311,6 +3518,13 @@
       "reasons": [
         "require focal_length_mm >= 300: got 40"
       ]
+    },
+    {
+      "card_id": "voigtlander-21mm-f1-4",
+      "display_name": "Voigtlander 21mm f1.4",
+      "reasons": [
+        "require focal_length_mm >= 300: got 21"
+      ]
     }
   ],
   "pending_backfill": [
@@ -3323,9 +3537,9 @@
     }
   ],
   "counts": {
-    "in_scope": 140,
-    "ranked": 12,
-    "excluded": 127,
+    "in_scope": 145,
+    "ranked": 13,
+    "excluded": 131,
     "pending_backfill": 1
   }
 }

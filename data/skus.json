@@ -1,7 +1,7 @@
 {
   "_description": "eBay-resolved canonical identity layer. Bridges to the editorial contamination registry via contamination_key; does not subsume it.",
   "version": "0.1.0",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "skus": {
     "peak-design-pro-tripod": {
       "contamination_key": "peak-design-pro-tripod",
@@ -4985,7 +4985,7 @@
       "gtin": "00663701782776",
       "marketplace_ids": {
         "ebay_epid": "",
-        "ebay_legacy_item_id": "398298226453",
+        "ebay_legacy_item_id": "307316695929",
         "amazon_asin": null
       },
       "unspsc": null,
@@ -4995,7 +4995,7 @@
       },
       "identity": {
         "brand": "Sigma",
-        "mpn": "402965, 402965K2",
+        "mpn": "",
         "gtin_provenance": {
           "chosen_source": "product.gtins",
           "conflict": false,
@@ -5030,23 +5030,23 @@
             }
           ]
         },
-        "market_title": "SIGMA 16mm F1.4 Wide-angle Prime Lens for Sony E mount DC DN Contemporary",
-        "image": "https://i.ebayimg.com/images/g/UI8AAeSw5NJqg9VQ/s-l1600.jpg",
+        "market_title": "Sigma 16mm F/1.4 DC DN Contemporary (for Canon EF-M / APS-C) Excellent 56179785",
+        "image": "https://i.ebayimg.com/images/g/EH4AAeSwSrFrECUj/s-l1600.jpg",
         "image_catalog": "https://i.ebayimg.com/images/g/v4oAAOSwoLhifP80/s-l640.jpg",
         "price_seen": {
-          "value": "259.00",
+          "value": "229.00",
           "currency": "USD",
-          "as_of": "2026-08-27T22:53:40Z"
+          "as_of": "2026-12-04T04:02:24Z"
         }
       },
       "affiliate": {
-        "ebay_epn_url": "https://www.ebay.com/itm/398298226453?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BQP1eaVMKYVD1g6ekUeRHiSHIGTrTfknJsx918ywfqn8aLZaoqoms88nqXlTyalopa2MKsvG%2BEO1Y3VnM2eg6H0xUQ4WRcMx1k%2BKNOH%2BZ%2BYa14D5vzBY%2BfJsJ7%2FtAlB0DNFLAYwCkJIiL4wLImhN5Ajadqjm3%2BpYbZYfN3igbgvTk3XxtUx%2FGnMWtAXySUB6k%3D",
+        "ebay_epn_url": "https://www.ebay.com/itm/307316695929?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
         "amazon_asin": null
       },
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-09-15T14:00:26Z",
+      "resolved_at": "2026-12-04T04:02:24Z",
       "overrides": {
         "display_name": "Sigma 16mm f/1.4 DC DN Contemporary"
       }
@@ -68506,11 +68506,38 @@
         },
         "market_title": "Parrot Bebop Drone Quadcopter - Blue - COMPLETE",
         "image": "https://i.ebayimg.com/images/g/wwAAAOSw~1Rml~yJ/s-l1600.jpg",
-        "image_catalog": "",
+        "image_catalog": "https://i.ebayimg.com/images/g/Vz8AAOSwzhleThRH/s-l640.jpg",
         "price_seen": {
           "value": "151.00",
           "currency": "USD",
           "as_of": "2026-11-24T04:45:49Z"
+        },
+        "image_provenance": {
+          "recovered_by": "image-second-pass",
+          "recovered_at": "2026-12-04T04:46:34Z",
+          "query": "Parrot PF722000",
+          "winner": {
+            "item_id": "v1|276555875998|0",
+            "epid": "18032264081",
+            "title": "Parrot Bebop Drone Quadcopter - Red - COMPLETE"
+          },
+          "epid_match": false,
+          "inspected": [
+            {
+              "item_id": "v1|800994987453|0",
+              "epid": "759746019",
+              "title": "Parrot Bebop 2 PF722000 4K Quadcopter Camera Drone",
+              "had_catalog": false,
+              "accepted": false
+            },
+            {
+              "item_id": "v1|276555875998|0",
+              "epid": "18032264081",
+              "title": "Parrot Bebop Drone Quadcopter - Red - COMPLETE",
+              "had_catalog": true,
+              "accepted": true
+            }
+          ]
         }
       },
       "affiliate": {
@@ -69789,7 +69816,28 @@
         "mpn": "3558B002",
         "brand": "Canon",
         "market_title": "Canon EF-S 18-135mm f/3.5-5.6 IS Autofocus Zoom Lens",
-        "image": "https://www.adorama.com/images/Large/CA18135ISU.JPG"
+        "image": "https://www.adorama.com/images/Large/CA18135ISU.JPG",
+        "image_catalog": "https://i.ebayimg.com/images/g/i4MAAOSwVbVfFSo1/s-l640.jpg",
+        "image_provenance": {
+          "recovered_by": "image-second-pass",
+          "recovered_at": "2026-12-04T04:47:11Z",
+          "query": "Canon 3558B002",
+          "winner": {
+            "item_id": "v1|800710760686|0",
+            "epid": "99692499",
+            "title": "CANON LENS EFS 18-135MM TESTED WORKING CLEAN"
+          },
+          "epid_match": false,
+          "inspected": [
+            {
+              "item_id": "v1|800710760686|0",
+              "epid": "99692499",
+              "title": "CANON LENS EFS 18-135MM TESTED WORKING CLEAN",
+              "had_catalog": true,
+              "accepted": true
+            }
+          ]
+        }
       },
       "affiliate": {
         "ebay_epn_url": "https://adorama.prf.hn/click/camref:1101l5Pw9q/creativeref:1110l15401/destination:https%3A%2F%2Fwww.adorama.com%2Fused-canon-ef-s-18-135mm-f-35-56-is-autofocus-zoom-lens%2Fp%2Fus2127791",
@@ -70854,7 +70902,28 @@
         "mpn": "16384941",
         "brand": "Fujifilm",
         "market_title": "Fujifilm XF 55-200mm (83-300mm) F3.5-4.8 R LM OIS Lens",
-        "image": "https://www.adorama.com/images/Large/IFJ555200XF.jpg"
+        "image": "https://www.adorama.com/images/Large/IFJ555200XF.jpg",
+        "image_catalog": "https://i.ebayimg.com/images/g/1PQAAOSwc3JjvuOZ/s-l640.jpg",
+        "image_provenance": {
+          "recovered_by": "image-second-pass",
+          "recovered_at": "2026-12-04T04:47:33Z",
+          "query": "Fujifilm 16384941",
+          "winner": {
+            "item_id": "v1|307313201347|0",
+            "epid": "219583885",
+            "title": "FUJIFILM XF55-200mm F3.5-4.8 R LM OIS [Top Mint] US Stock"
+          },
+          "epid_match": false,
+          "inspected": [
+            {
+              "item_id": "v1|307313201347|0",
+              "epid": "219583885",
+              "title": "FUJIFILM XF55-200mm F3.5-4.8 R LM OIS [Top Mint] US Stock",
+              "had_catalog": true,
+              "accepted": true
+            }
+          ]
+        }
       },
       "affiliate": {
         "ebay_epn_url": "https://adorama.prf.hn/click/camref:1101l5Pw9q/creativeref:1110l15401/destination:https%3A%2F%2Fwww.adorama.com%2Fused-fujifilm-xf-55-200mm-83-300mm-f35-48-r-lm-ois-lens%2Fp%2Fus2123351",
@@ -71001,11 +71070,31 @@
         },
         "market_title": "Sony FE 24-70mm f4 ZA Zeiss Vario-Tessar T* OSS E-Mount Lens SEL2470Z",
         "image": "https://i.ebayimg.com/images/g/ouQAAeSwOXBq1g45/s-l1600.jpg",
-        "image_catalog": "",
+        "image_catalog": "https://i.ebayimg.com/images/g/XFoAAMXQatBSb--8/s-l640.jpg",
         "price_seen": {
           "value": "269.95",
           "currency": "USD",
           "as_of": "2026-11-27T04:03:15Z"
+        },
+        "image_provenance": {
+          "recovered_by": "image-second-pass",
+          "recovered_at": "2026-12-04T04:47:34Z",
+          "query": "Sony SEL2470Z",
+          "winner": {
+            "item_id": "v1|407405865383|0",
+            "epid": "175159454",
+            "title": "Sony FE 24-70mm F4 ZA OSS 24-70mm f/4 E E-Mount Standard Zoom SEL2470Z "
+          },
+          "epid_match": false,
+          "inspected": [
+            {
+              "item_id": "v1|407405865383|0",
+              "epid": "175159454",
+              "title": "Sony FE 24-70mm F4 ZA OSS 24-70mm f/4 E E-Mount Standard Zoom SEL2470Z ",
+              "had_catalog": true,
+              "accepted": true
+            }
+          ]
         }
       },
       "affiliate": {
@@ -71178,7 +71267,28 @@
         "mpn": "261057",
         "brand": "Olympus",
         "market_title": "Olympus Zuiko 70-300mm F/4-5.6 E-ED Digital Zoom Lens for E Series DSLRs - (Four Thirds System)",
-        "image": "https://www.adorama.com/images/Large/IOM70300.jpg"
+        "image": "https://www.adorama.com/images/Large/IOM70300.jpg",
+        "image_catalog": "https://i.ebayimg.com/images/g/G2gAAMXQ-BZQ9m91/s-l640.jpg",
+        "image_provenance": {
+          "recovered_by": "image-second-pass",
+          "recovered_at": "2026-12-04T04:47:41Z",
+          "query": "Olympus 261057",
+          "winner": {
+            "item_id": "v1|128131268942|0",
+            "epid": "99698251",
+            "title": "Olympus Zuiko 70-300mm f/4.0-5.6 ED Lens For Four Thirds"
+          },
+          "epid_match": false,
+          "inspected": [
+            {
+              "item_id": "v1|128131268942|0",
+              "epid": "99698251",
+              "title": "Olympus Zuiko 70-300mm f/4.0-5.6 ED Lens For Four Thirds",
+              "had_catalog": true,
+              "accepted": true
+            }
+          ]
+        }
       },
       "affiliate": {
         "ebay_epn_url": "https://adorama.prf.hn/click/camref:1101l5Pw9q/creativeref:1110l15401/destination:https%3A%2F%2Fwww.adorama.com%2Fused-olympus-zuiko-70-300mm-f-4-56-e-ed-digital-zoom-lens-for-e-series-dslrs-four-thirds-system%2Fp%2Fus2126890",
@@ -71208,7 +71318,28 @@
         "mpn": "600018568",
         "brand": "Fujifilm",
         "market_title": "Fujifilm FUJINON GF 110mm F/2 R WR LM Lens for GFX Medium Format System",
-        "image": "https://www.adorama.com/images/Large/IFJGF1102.jpg"
+        "image": "https://www.adorama.com/images/Large/IFJGF1102.jpg",
+        "image_catalog": "https://i.ebayimg.com/images/g/gVIAAOSwx~dfe~74/s-l640.jpg",
+        "image_provenance": {
+          "recovered_by": "image-second-pass",
+          "recovered_at": "2026-12-04T04:47:42Z",
+          "query": "Fujifilm 600018568",
+          "winner": {
+            "item_id": "v1|880160465779|0",
+            "epid": "9011970368",
+            "title": "Fujifilm FUJINON GF 110mm f/2 Lens"
+          },
+          "epid_match": false,
+          "inspected": [
+            {
+              "item_id": "v1|880160465779|0",
+              "epid": "9011970368",
+              "title": "Fujifilm FUJINON GF 110mm f/2 Lens",
+              "had_catalog": true,
+              "accepted": true
+            }
+          ]
+        }
       },
       "affiliate": {
         "ebay_epn_url": "https://adorama.prf.hn/click/camref:1101l5Pw9q/creativeref:1110l15401/destination:https%3A%2F%2Fwww.adorama.com%2Fused-fujifilm-fujinon-gf-110mm-f-2-r-wr-lm-lens-for-gfx-medium-format-system%2Fp%2Fus2130163",
@@ -71218,6 +71349,317 @@
       "source": "resolved",
       "minted_needs_review": false,
       "resolved_at": "2026-12-03T22:03:23Z"
+    },
+    "sigma-50-120mm-f2-8": {
+      "contamination_key": "sigma-50-120mm-f2-8",
+      "vendor": "Sigma",
+      "model": "50 120mm f2.8",
+      "gtin": "00198983694757",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "840178419356",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Sigma",
+        "mpn": "694975",
+        "gtin_provenance": {
+          "chosen_source": "aspect",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "198983694757",
+              "gtin14": "00198983694757",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Sigma 50-120mm f/2.8 DC OS Contemporary Lens (FUJIFILM X) 694975 Bundle",
+        "image": "https://i.ebayimg.com/images/g/MMoAAeSwV0hrDUmt/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "829.95",
+          "currency": "USD",
+          "as_of": "2026-12-04T04:00:29Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/840178419356?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8BIjdUGeLx3H%2FNtvvuFf%2BTGC3LnWz0tEwLc9q3IZg7ZcYJsGFdjEM6MnIeN7znpkYMKl3hXB%2Fu%2FFNJm1gC7LEPiVahksksE1KwRebGr1uSTI8RuhRdwos4T7kg1%2BIKJoCY9gAZo5eJsxch%2BVzte18errqs8nemc%2FY6nwjIvgcncjhNubDacnC2URZ4W2GgY9M%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-04T04:00:29Z"
+    },
+    "minolta-maxxum-5": {
+      "contamination_key": "minolta-maxxum-5",
+      "vendor": "Minolta",
+      "model": "maxxum 5",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "820351241674",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "11720"
+      },
+      "identity": {
+        "brand": "Minolta",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Minolta Maxxum 5 35mm SLR Film Camera Body Only - Silver",
+        "image": "https://i.ebayimg.com/images/g/zOwAAeSwgH5q91KS/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "30.00",
+          "currency": "USD",
+          "as_of": "2026-12-04T04:01:14Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/820351241674?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9ltieQPivac2iqOHAJuz1TgV%2BxlKz7BFmk2cHYFOf3LXXsDyfEiEXkQvEcTzKanCCiXQEKFSph5M9bWoAfx4KDjpWN12Oy%2FsSyBoN4IuAbzSenqzTem2ySMHGUsU6u8zF7BpfIjnINO%2BnrzY8vsS%2FEdGoefJmXqzUmm6n2K0ZlbHGqKYhCHrgesLMc9tgci2Y%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-04T04:01:14Z"
+    },
+    "sigma-28-105mm-f2-8": {
+      "contamination_key": "sigma-28-105mm-f2-8",
+      "vendor": "Sigma",
+      "model": "28 105mm f2.8",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "820371965296",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Sigma",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "85126636692",
+              "gtin14": null,
+              "valid": false
+            }
+          ]
+        },
+        "market_title": "Sigma 28-105mm F/2.8 DG DN Art (for L mount) -Near Mint- #239",
+        "image": "https://i.ebayimg.com/images/g/NaAAAeSwFm9q~rin/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "1448.75",
+          "currency": "USD",
+          "as_of": "2026-12-04T04:01:37Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/820371965296?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FYBatuQ%2BrVz%2BR%2BVGlKC0icxr%2FEN1brmVbC%2F5yzWAEN5lI%2Bsi9FD00XDeEWQicRdaQ4IAkfRNhdV6OSCEoHNDc2yARFKG13jynTn93rEZWoFrJMmHNu8wPf9BBxA%2B4MbTm7CdJI6rigdvGotU%2FQNFKoOC9ZTr8oMtJzv2fkmsrIFPQnqI8sdw%2F5TBEipcqH1T4%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-04T04:01:37Z"
+    },
+    "leica-50mm-f2-0": {
+      "contamination_key": "leica-50mm-f2-0",
+      "vendor": "Leica",
+      "model": "50mm f2.0",
+      "gtin": "02717000297528",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "820400342771",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Leica",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": "aspect",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "2717000297528",
+              "gtin14": "02717000297528",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Leica Summicron-M 50mm F/2.0 *3rd Silver #11825 #224",
+        "image": "https://i.ebayimg.com/images/g/lx4AAeSwYoJrB-IT/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "2125.15",
+          "currency": "USD",
+          "as_of": "2026-12-04T04:02:01Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/820400342771?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-04T04:02:01Z"
+    },
+    "nikon-70-200mm-f4": {
+      "contamination_key": "nikon-70-200mm-f4",
+      "vendor": "Nikon",
+      "model": "70 200mm f4",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "407394046854",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Nikon",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Nikon Nikkor AF-S 70-200mm f4 G VR ED IF Lens AFS #077",
+        "image": "https://i.ebayimg.com/images/g/yHMAAeSwtYprChPv/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "322.34",
+          "currency": "USD",
+          "as_of": "2026-12-04T06:01:46Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/407394046854?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-04T06:01:46Z"
+    },
+    "sony-a7s-ii": {
+      "contamination_key": "sony-a7s-ii",
+      "vendor": "Sony",
+      "model": "a7s ii",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "407321247831",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "body",
+      "marketplace_categories": {
+        "ebay_category_id": "31388"
+      },
+      "identity": {
+        "brand": "Sony",
+        "mpn": "ILCE7SM2/B",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Sony ILCE-7SM2 Alpha A7S II 12.2MP Full Frame Mirrorless Camera Body Only",
+        "image": "https://i.ebayimg.com/images/g/OO8AAeSwjJlq4Wmd/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "449.99",
+          "currency": "USD",
+          "as_of": "2026-12-04T06:02:12Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/407321247831?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8K8zB%2FyVwNATu7isy1rpIYUh7wxjRz9j6%2BHVGsihmUhto6nDH7uv06MkfVkRRRoPpnragLXYHUplrshfHInHJAm5RhQ5bLsEq8yv9TAyeqdmeRpX03ML%2Fv0tN%2Fr0Y5B5uwR7eOWfJfh379aTAovGcR0Eo5xan6VOMMOo49Ap9%2FtzHSht0drA2O0I4smkE%2FfLk%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-04T06:02:13Z"
+    },
+    "nikon-11-year-old-dslr": {
+      "contamination_key": "nikon-11-year-old-dslr",
+      "vendor": "Nikon",
+      "model": "11 year old dslr",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "388019081626",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "body",
+      "marketplace_categories": {
+        "ebay_category_id": "15230"
+      },
+      "identity": {
+        "brand": "Nikon",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Nikon D90 12.3MP DX-Format CMOS Digital SLR Camera old model",
+        "image": "https://i.ebayimg.com/images/g/rCoAAeSwkTtnw56h/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "700.00",
+          "currency": "USD",
+          "as_of": "2026-12-04T06:03:42Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/388019081626?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9wkCGg0OaB4wvSJQ4zxqarfThidgcKkVDtoEeod%2FBNaf%2F%2BhZ2HWNzqcP8gVJGFEMCYr0Wo%2BCJziMgwS6vT%2BwVVRkTvOFoL%2BzRFKkrwH14hewYx5cfAduVOo2c1DQYovaiCIw6vtmLENMZctYYlt5i5dm9CD0eHzEIMA%2FXQUG%2FOzA8qRQvIZIKA0qf9F5uTh4w%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-04T06:03:42Z"
     }
   },
   "substrate": [
