@@ -324,16 +324,20 @@
       "contamination_key": "sony-a7-iv",
       "vendor": "Sony",
       "model": "A7 IV (ILCE-7M4)",
+      "gtin": "00027242923577",
+      "marketplace_ids": {
+        "ebay_epid": "22051113475",
+        "ebay_legacy_item_id": "920211989655",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "body",
+      "marketplace_categories": {
+        "ebay_category_id": "31388"
+      },
       "identity": {
         "brand": "Sony",
-        "mpn": "ILCE-7M4",
-        "market_title": "Sony Alpha A7 IV 33MP Full Frame Interchangeable Lens Camera 8,518 Shutter Count",
-        "image": "https://i.ebayimg.com/images/g/O60AAeSwhmlqJIhq/s-l1600.jpg",
-        "price_seen": {
-          "value": "1699.99",
-          "currency": "USD",
-          "as_of": "2026-06-23T22:40:51Z"
-        },
+        "mpn": "ILCE7M4B1",
         "gtin_provenance": {
           "chosen_source": null,
           "conflict": true,
@@ -413,59 +417,23 @@
             }
           ]
         },
-        "image_catalog": "https://i.ebayimg.com/images/g/AmgAAOSwYvtm2M9s/s-l1600.jpg",
-        "image_provenance": {
-          "recovered_by": "image-second-pass",
-          "recovered_at": "2026-07-15T16:45:55Z",
-          "query": "Sony ILCE-7M4",
-          "winner": {
-            "item_id": "v1|316164590977|0",
-            "epid": "9062852223",
-            "title": "Sony a7 IV Mirrorless Alpha Interchangeable Lens Camera Body ILCE7M4/B"
-          },
-          "epid_match": false,
-          "inspected": [
-            {
-              "item_id": "v1|336680383784|0",
-              "epid": "26053424205",
-              "title": "Sony A7 IV (ILCE-7M4) 33 MP Mirrorless Camera in Black *Body Only*",
-              "had_catalog": false,
-              "accepted": false
-            },
-            {
-              "item_id": "v1|335290057886|0",
-              "epid": "19061155829",
-              "title": "Sony A7IV ILCE-7M4 A7M4 LCD Screen Monitor Repair Replacement Part GENUINE SONY",
-              "had_catalog": false,
-              "accepted": false
-            },
-            {
-              "item_id": "v1|316164590977|0",
-              "epid": "9062852223",
-              "title": "Sony a7 IV Mirrorless Alpha Interchangeable Lens Camera Body ILCE7M4/B",
-              "had_catalog": true,
-              "accepted": true
-            }
-          ]
+        "market_title": "Sony Alpha a7 IV Full-Frame Mirrorless Camera Body (ILCE-7M4)",
+        "image": "https://i.ebayimg.com/images/g/w8sAAeSwGQxrClae/s-l1600.jpg",
+        "image_catalog": "https://i.ebayimg.com/images/g/OiEAAOSwzu9ibow8/s-l1600.jpg",
+        "price_seen": {
+          "value": "1485.00",
+          "currency": "USD",
+          "as_of": "2026-12-03T06:02:21Z"
         }
       },
       "affiliate": {
-        "ebay_epn_url": "https://www.ebay.com/itm/358647062376?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=sony-a7iv&toolid=10050",
+        "ebay_epn_url": "https://www.ebay.com/itm/920211989655?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
         "amazon_asin": null
-      },
-      "resolved_at": "2026-06-23T22:40:51Z",
-      "gtin": "00027242923577",
-      "marketplace_ids": {
-        "ebay_epid": "",
-        "ebay_legacy_item_id": "358647062376",
-        "amazon_asin": null
-      },
-      "unspsc": null,
-      "facet": "body",
-      "marketplace_categories": {
-        "ebay_category_id": "88433"
       },
       "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-03T22:03:17Z",
       "spec_surface": {
         "tree": "2110",
         "doc_id": "TP1000660153",
@@ -4510,7 +4478,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:07:18Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "DJI Pocket 2 OP2CP1 Standard 4K Camera 3 Axis Gimbal Light Vlogging",
         "image": "https://i.ebayimg.com/images/g/I2QAAeSwsx9qhpE4/s-l1600.jpg",
@@ -6209,7 +6185,15 @@
                 "token_match": false
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:08:05Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Fujifilm GFX 50S II 51.4MP Medium Format Mirrorless Camera Body",
         "image": "https://i.ebayimg.com/images/g/ljoAAeSww45qhcAD/s-l1600.jpg",
@@ -6542,7 +6526,15 @@
                 "token_match": false
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:07:32Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "DJI RS 4 Pro",
         "image": "https://i.ebayimg.com/images/g/oO4AAeSwU9ppl2q4/s-l1600.jpg",
@@ -6804,7 +6796,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:06:08Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Canon EOS 5D 12.8MP Full Frame Digital SLR Camera Body #506",
         "image": "https://i.ebayimg.com/images/g/G64AAeSw5TlqejJV/s-l1600.jpg",
@@ -7647,7 +7647,15 @@
                 "token_match": false
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:07:22Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "DJI RS 5/DJI RS 5 Combo Gimbal Stabilizer 4 3 Axis Tracking Pro Kit Handheld",
         "image": "https://i.ebayimg.com/images/g/nR0AAeSwbS9qjrN4/s-l1600.jpg",
@@ -8340,7 +8348,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:05:38Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Canon EF 50mm F/1.4 USM Lens - NO CAPS - *Preowned*",
         "image": "https://i.ebayimg.com/images/g/vi8AAeSwL3VqkLdX/s-l1600.jpg",
@@ -8796,7 +8812,15 @@
                 "token_match": false
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:07:28Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "DJI RS 4 Mini Combo - Handheld Camera Stabilizer",
         "image": "https://i.ebayimg.com/images/g/JE0AAeSwWh1nydK4/s-l1600.jpg",
@@ -9508,7 +9532,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:05:34Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "CANON EF 40MM F2.8 STM (E17000298)",
         "image": "https://i.ebayimg.com/images/g/9JIAAeSwau1qmDkc/s-l1600.jpg",
@@ -11808,7 +11840,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:05:08Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Canon EF 100mm f2.8 Macro USM Lens #130",
         "image": "https://i.ebayimg.com/images/g/k0QAAeSwmvhqmHUv/s-l1600.jpg",
@@ -13970,7 +14010,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:06:56Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "DJI Mavic 3 Cine - Brand New, Never Activated, Never Flown! (Drone Only)",
         "image": "https://i.ebayimg.com/images/g/Va0AAeSwtZFqMsIn/s-l1600.jpg",
@@ -14089,7 +14137,15 @@
                 "token_match": false
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:06:53Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "DJI Mavic 3 Classic Drone Display Unit",
         "image": "https://i.ebayimg.com/images/g/AeQAAeSwzbZqmEt8/s-l1600.jpg",
@@ -14256,7 +14312,15 @@
                 "token_match": false
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:07:03Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "DJI Mavic Air 2 Drone Only (Without Battery & Remote Controller) — 90% new",
         "image": "https://i.ebayimg.com/images/g/vTMAAeSw6XlqaZz0/s-l1600.jpg",
@@ -14380,7 +14444,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:06:47Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "DJI Inspire 1 Professional Drone (Drone Only)",
         "image": "https://i.ebayimg.com/images/g/yQkAAeSwdRNp8l5J/s-l1600.jpg",
@@ -14555,7 +14627,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:04:02Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Autel MAX 4T V.2 Thermal Camera Drone | Brand New | US VERSION",
         "image": "https://i.ebayimg.com/images/g/-wsAAeSwLcVqhArn/s-l1600.jpg",
@@ -15032,7 +15112,15 @@
                 "token_match": false
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:07:09Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "DJI Neo, Mini Drone with 4K UHD Camera, 135g-BRAND NEW, SEALED BOX",
         "image": "https://i.ebayimg.com/images/g/oQcAAeSwli9qd9KR/s-l1600.jpg",
@@ -15270,7 +15358,15 @@
                 "token_match": false
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:03:49Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Autel Robotics EVO Lite 6K Enterprise / EVO Lite 640T Enterprise",
         "image": "https://i.ebayimg.com/images/g/bEkAAeSwDhxqcBA4/s-l1600.jpg",
@@ -17009,7 +17105,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:07:26Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "DJI Goggles N3 (Refurbished)",
         "image": "https://i.ebayimg.com/images/g/8rEAAeSwgNlpndnS/s-l1600.jpg",
@@ -17564,7 +17668,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:07:44Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Fujifilm Fujinon XF 100-400mm F4.5-5.6 R LM OIS WR - Used Once Mint",
         "image": "https://i.ebayimg.com/images/g/xiwAAeSwXyxqi6D3/s-l1600.jpg",
@@ -17866,7 +17978,15 @@
                 "token_match": false
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:08:17Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Sony HDR-AS50 HD Wearable Action Camera basic model Tested Working",
         "image": "https://i.ebayimg.com/images/g/0UMAAeSwsv9qOmh6/s-l1600.jpg",
@@ -18986,7 +19106,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:06:18Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Canon PowerShot SX530 HS Digital Camera, Black {16MP} CAMERA ONLY",
         "image": "https://i.ebayimg.com/images/g/Gl4AAeSw3EVqlaoB/s-l1600.jpg",
@@ -19085,7 +19213,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:05:30Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Near MINT Canon EF 35mm f/2 Wide Angle Prime non-IS EF Lens w/caps From Japan",
         "image": "https://i.ebayimg.com/images/g/snMAAeSwzf9qiOej/s-l1600.jpg",
@@ -20575,7 +20711,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:06:25Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "\"Near MINT w/Box\" Canon PowerShot SX 730 HS Black 20.1MP Compact Digital Camera",
         "image": "https://i.ebayimg.com/images/g/pQoAAeSwlDZqcCwH/s-l1600.jpg",
@@ -22448,7 +22592,15 @@
                 "token_match": false
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:07:06Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "DJI Mavic 3 Pro ONLY (With Warranty) Hasselblad 4/3 CMOS 4k Triple Camera Drone",
         "image": "https://i.ebayimg.com/images/g/5lQAAOSwms5la~Iq/s-l1600.jpg",
@@ -22721,7 +22873,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:06:30Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Canon Speedlite EL-1 E-TTL / E-TTL II Flash #693",
         "image": "https://i.ebayimg.com/images/g/UeEAAeSwJL9pru1t/s-l1600.jpg",
@@ -23010,7 +23170,15 @@
                 "token_match": false
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:05:48Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Canon Speedlite EL-1 E-TTL / E-TTL II Flash #693",
         "image": "https://i.ebayimg.com/images/g/UeEAAeSwJL9pru1t/s-l1600.jpg",
@@ -23125,7 +23293,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:05:56Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Canon EOS-1D X Mark II Body DigitalSLR Camera From Japan Tested [Read Cond]",
         "image": "https://i.ebayimg.com/images/g/tKIAAeSwTtFqmSpk/s-l1600.jpg",
@@ -24188,7 +24364,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:05:21Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Canon EF 300mm f/4 L IS",
         "image": "https://i.ebayimg.com/images/g/IDUAAeSwIR1qkTLi/s-l1600.jpg",
@@ -26034,7 +26218,15 @@
                 "token_match": false
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:06:04Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Canon EOS Kiss X4 550D Rebel T2i 18MP Digital SLR DSLR Camera Body Japan",
         "image": "https://i.ebayimg.com/images/g/FFcAAeSwvDhqkVc2/s-l1600.jpg",
@@ -26291,7 +26483,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:05:12Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Canon EF-M 11-22mm f/4-5.6 IS STM 11-22mm f/4-5.6 IS STM Auto & Manual Lens",
         "image": "https://i.ebayimg.com/images/g/57AAAeSwLKlqdLjh/s-l1600.jpg",
@@ -26538,7 +26738,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:05:17Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "mpn_provenance": {
           "method": "wrong-listing-correction",
@@ -27541,7 +27749,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:07:47Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         }
       },
       "affiliate": {
@@ -29733,7 +29949,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:08:02Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         }
       },
       "affiliate": {
@@ -30181,7 +30405,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:07:59Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         }
       },
       "affiliate": {
@@ -31554,7 +31786,15 @@
                 "token_match": false
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:06:50Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Canon Speedlite 90EX Compact Flash for EOS M Series Camera DSLR [Top Mint] #E1A",
         "image": "https://i.ebayimg.com/images/g/0YoAAeSwhhBqHTxO/s-l1600.jpg",
@@ -32140,7 +32380,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:05:59Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Canon EOS 2000D Digital Camera Black Body Only Working",
         "image": "https://i.ebayimg.com/images/g/DWMAAeSwYwdqnatf/s-l1600.jpg",
@@ -32574,7 +32822,15 @@
                 "token_match": false
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:03:58Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Autel EVO Nano+ 4K 50MP - 5 Batteries, ND Filters & Accessories - Like New",
         "image": "https://i.ebayimg.com/images/g/0lcAAeSwiTNqnZBN/s-l1600.jpg",
@@ -32937,7 +33193,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:06:12Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Canon PowerShot ELPH 340 HS 16.1MP Digital Camera – Black – TESTED W/ BAT+SD",
         "image": "https://i.ebayimg.com/images/g/trAAAeSw8VZps6G3/s-l1600.jpg",
@@ -33720,7 +33984,15 @@
                 "token_match": false
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:07:13Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "DJI Osmo Mobile SE Smartphone Gimbal Stabilizer – Open Box",
         "image": "https://i.ebayimg.com/images/g/u~wAAeSwDW5qo8rQ/s-l1600.jpg",
@@ -36127,7 +36399,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:04:07Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Autel MAX 4T V2 Enterprise Inspection Drone Thermal | New | Generic",
         "image": "https://i.ebayimg.com/images/g/bCwAAeSwgIBqdVOf/s-l1600.jpg",
@@ -39513,7 +39793,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:06:44Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "DJI Mavic 3 Classic Drone Quadcopter w/ Mavic 3 Intelligent Flight Battery- READ",
         "image": "https://i.ebayimg.com/images/g/oQIAAeSwbp5qhKd2/s-l1600.jpg",
@@ -40607,7 +40895,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:06:59Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "DJI Osmo Action 5 Pro",
         "image": "https://i.ebayimg.com/images/g/bIEAAeSwu5VqrLUV/s-l1600.jpg",
@@ -40742,7 +41038,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:07:50Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Fujifilm XF 16-55mm f2.8 R LM WR Lens #726",
         "image": "https://i.ebayimg.com/images/g/KhUAAeSwFNNqqFDM/s-l1600.jpg",
@@ -42135,7 +42439,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:05:45Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Canon RF 800mm F/11",
         "image": "https://i.ebayimg.com/images/g/9B8AAeSwTH9qsxoR/s-l1600.jpg",
@@ -43008,7 +43320,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:06:15Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Canon PowerShot G2 4.0MP Digital Camera 3x Optical Zoom LCD Tested Working",
         "image": "https://i.ebayimg.com/images/g/CqEAAeSw2AdqbRzl/s-l1600.jpg",
@@ -44796,7 +45116,15 @@
                 "token_match": false
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:07:38Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Flashpoint 620 Studio Flash Tested Great Condition",
         "image": "https://i.ebayimg.com/images/g/RogAAeSwe~xn-a4-/s-l1600.jpg",
@@ -45772,7 +46100,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:06:22Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Canon Powershot SX620 HS 20.2MP 25x Zoom Compact Digital Camera Black",
         "image": "https://i.ebayimg.com/images/g/8noAAeSw-4NqXxc3/s-l1600.jpg",
@@ -50560,7 +50896,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:07:16Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "DJI Osmo Mobile 3 Combo 3-Axis Smartphone Gimbal Stabilizer Kit Tested",
         "image": "https://i.ebayimg.com/images/g/AMcAAeSw9KNqjgBn/s-l1600.jpg",
@@ -50993,7 +51337,15 @@
                 "token_match": false
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:06:34Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "[NEW] DJI Flip Camera Drone + DJI RC-N3 Remote Controller -Authentic (1 Battery)",
         "image": "https://i.ebayimg.com/images/g/nfcAAeSwQbdpDDTm/s-l1600.jpg",
@@ -51205,7 +51557,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:08:08Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "[ Near Mint  w/Hood ] Fujifilm Fujinon XF 50-140mm F/2.8 R LM OIS WR Lens #27370",
         "image": "https://i.ebayimg.com/images/g/56cAAeSwHVJqw1rp/s-l1600.jpg",
@@ -53444,7 +53804,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:06:37Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "DJI Neo Motion Fly More Combo Drone 4K UHD Camera,135g,3 Battery+RC Motion 3",
         "image": "https://i.ebayimg.com/images/g/H2EAAeSwfRBqbl1c/s-l1600.jpg",
@@ -54146,7 +54514,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:04:10Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "MINT - Canon EF 100-400mm f/4.5-5.6L IS II USM Telephoto Zoom Lens - USA/CANADA",
         "image": "https://i.ebayimg.com/images/g/y3YAAeSwTLVq1xlD/s-l1600.jpg",
@@ -54542,7 +54918,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:06:27Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Canon Speedlite 430EX III-RT Flash #121",
         "image": "https://i.ebayimg.com/images/g/ZiYAAeSwwvxq0r4V/s-l1600.jpg",
@@ -54994,7 +55378,15 @@
                 "token_match": false
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:07:41Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "DJI Ronin 4D 6K 4-Axis Gimbal Cinema Camera",
         "image": "https://i.ebayimg.com/images/g/bSEAAeSwRQpq1svp/s-l1600.jpg",
@@ -55797,7 +56189,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:05:42Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Canon EF 70-300mm f/4-5.6 IS II USM Telephoto Zoom Lens - Black",
         "image": "https://i.ebayimg.com/images/g/hQwAAeSwl0pq2pph/s-l1600.jpg",
@@ -55971,7 +56371,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:06:41Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "DJI Mavic 2 Enterprise Dual Thermal Drone",
         "image": "https://i.ebayimg.com/images/g/hpIAAeSw08Zq3leF/s-l1600.jpg",
@@ -56107,7 +56515,15 @@
                 "token_match": false
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:05:52Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Canon EOS 1200D Camera DSLR 18MP with 18-55mm, Shutter Count 3148 USED",
         "image": "https://i.ebayimg.com/images/g/fAkAAeSwIJxpXt5-/s-l1600.jpg",
@@ -58690,7 +59106,15 @@
                 "token_match": true
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:07:52Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         }
       },
       "affiliate": {
@@ -59504,7 +59928,15 @@
                 "token_match": false
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:07:56Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         }
       },
       "affiliate": {
@@ -63137,7 +63569,15 @@
                 "token_match": false
               }
             ]
-          }
+          },
+          "adjudications": [
+            {
+              "action": "dismiss",
+              "actor": "admin",
+              "at": "2026-12-03T22:07:35Z",
+              "reason": "variant_ambiguous"
+            }
+          ]
         },
         "market_title": "Elinchrom D-Lite RX 4 400ws AC Powered Studio Flash Monolight-(EL20487.1)",
         "image": "https://i.ebayimg.com/images/g/9o0AAeSwb95ouS-v/s-l1600.jpg",
@@ -70334,6 +70774,450 @@
       "source": "generated",
       "minted_needs_review": true,
       "resolved_at": "2026-12-03T08:03:22Z"
+    },
+    "bowens-gemini-1000-pro-gemini": {
+      "contamination_key": "bowens-gemini-1000-pro-gemini",
+      "vendor": "Bowens",
+      "model": "gemini 1000 pro gemini",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": ""
+      },
+      "identity": {
+        "mpn": "BO BW-3945USP",
+        "brand": "Bowens",
+        "market_title": "Bowens Gemini 1000 Pro, Gemini 1000 Watt Second Monolight",
+        "image": "https://www.adorama.com/images/Large/BZ3945USP.jpg"
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://adorama.prf.hn/click/camref:1101l5Pw9q/creativeref:1110l15401/destination:https%3A%2F%2Fwww.adorama.com%2Fused-bowens-gemini-1000-pro-gemini-1000-watt-second-monolight%2Fp%2Fus2128733",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-03T22:00:45Z"
+    },
+    "insta360-ace-pro-8k-ai": {
+      "contamination_key": "insta360-ace-pro-8k-ai",
+      "vendor": "Insta360",
+      "model": "ace pro 8k ai",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": ""
+      },
+      "identity": {
+        "mpn": "CINSBBGA-ACEPRO2106",
+        "brand": "Insta360",
+        "market_title": "Insta360 Ace Pro 2 8K AI-Powered Action Camera Standard Bundle Dual Batteries",
+        "image": "https://www.adorama.com/images/Large/INSACEPR2106_50.JPG"
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://adorama.prf.hn/click/camref:1101l5Pw9q/creativeref:1110l15401/destination:https%3A%2F%2Fwww.adorama.com%2Fused-insta360-ace-pro-2-8k-ai-powered-action-camera-standard-bundle-dual-batteries%2Fp%2Fus2131065",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-03T22:00:54Z"
+    },
+    "fujifilm-55-200mm-f3.5": {
+      "contamination_key": "fujifilm-55-200mm-f3.5",
+      "vendor": "Fujifilm",
+      "model": "55 200mm f3.5",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": ""
+      },
+      "identity": {
+        "mpn": "16384941",
+        "brand": "Fujifilm",
+        "market_title": "Fujifilm XF 55-200mm (83-300mm) F3.5-4.8 R LM OIS Lens",
+        "image": "https://www.adorama.com/images/Large/IFJ555200XF.jpg"
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://adorama.prf.hn/click/camref:1101l5Pw9q/creativeref:1110l15401/destination:https%3A%2F%2Fwww.adorama.com%2Fused-fujifilm-xf-55-200mm-83-300mm-f35-48-r-lm-ois-lens%2Fp%2Fus2123351",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-03T22:00:58Z"
+    },
+    "hoverair-x1-2-7k-ai-auto-follow-125g": {
+      "contamination_key": "hoverair-x1-2-7k-ai-auto-follow-125g",
+      "vendor": "HoverAir",
+      "model": "X1 2.7K AI Auto-Follow 125g",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "137963537159",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "drone",
+      "marketplace_categories": {
+        "ebay_category_id": "179697"
+      },
+      "identity": {
+        "brand": "Zero Zero Robotics",
+        "mpn": "ZZ-H-1-001",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "HoverAir X1 Drone 2.7K HD AI Auto-Follow 125g Ready to Fly",
+        "image": "https://i.ebayimg.com/images/g/S04AAeSwRYlrB58U/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "145.00",
+          "currency": "USD",
+          "as_of": "2026-11-26T04:47:18Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/137963537159?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8dbbPkfb1qyegSOgj6JTe%2FGC6x%2FoCQZ%2BGwy64fqxT8g9bnhugZ7g018O1UO3n0XKkue5icm184VrdCibFxhYjJItnM4sZ%2Foo1kk8RXkkBFbmAwxDumSTZBTbfCowMFPa7Oa0SNCi1H2tsYfJtcAZKdhz92WPbwldvF5fZO8h5pXecifHXiJVkEaUQEWbWhvtw%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-03T22:01:04Z"
+    },
+    "sony-85mm": {
+      "contamination_key": "sony-85mm",
+      "vendor": "Sony",
+      "model": "85mm",
+      "gtin": "00027242906105",
+      "marketplace_ids": {
+        "ebay_epid": "233854697",
+        "ebay_legacy_item_id": "800950954049",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Sony",
+        "mpn": "SEL85F18",
+        "gtin_provenance": {
+          "chosen_source": "product.gtins",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "product.gtins",
+              "identifier_type": "GTIN",
+              "raw": "0027242906105",
+              "gtin14": "00027242906105",
+              "valid": true
+            },
+            {
+              "source": "product.additionalProductIdentities",
+              "identifier_type": "UPC",
+              "raw": "0027242906105",
+              "gtin14": "00027242906105",
+              "valid": true
+            },
+            {
+              "source": "product.additionalProductIdentities",
+              "identifier_type": "EAN",
+              "raw": "0027242906105",
+              "gtin14": "00027242906105",
+              "valid": true
+            },
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "0027242906105",
+              "gtin14": "00027242906105",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Sony FE 85mm f/1.8 SEL85F18 (Sony E-Mount) [Near Mint] US Stock",
+        "image": "https://i.ebayimg.com/images/g/F3AAAeSwPqNq4fuu/s-l1600.jpg",
+        "image_catalog": "https://i.ebayimg.com/images/g/pT0AAOSw7bJjWhJk/s-l640.jpg",
+        "price_seen": {
+          "value": "322.07",
+          "currency": "USD",
+          "as_of": "2026-11-26T06:00:50Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/800950954049?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9jqwHj0D9Kxp1B24mpeTTjHgvw5XDEldG44fOsp1gMtzxh7mO14JP6%2FwcOaR%2F5HGIQaJnL4TJNI94oKMG4MfTg9loFUST8DB1LYnZFlK9JBo1ycopJdoFyr4%2FwFV3Bw1h0Yp6OwA9XpIu1tVaPUyYZgDwf2h8SrFuztb4BUm%2FVrAQFnGY4cFLTMkkxVa9sY98%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-03T22:01:14Z"
+    },
+    "sony-24-70mm-f4": {
+      "contamination_key": "sony-24-70mm-f4",
+      "vendor": "Sony",
+      "model": "24 70mm f4",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "960244979903",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Sony",
+        "mpn": "SEL2470Z",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Sony FE 24-70mm f4 ZA Zeiss Vario-Tessar T* OSS E-Mount Lens SEL2470Z",
+        "image": "https://i.ebayimg.com/images/g/ouQAAeSwOXBq1g45/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "269.95",
+          "currency": "USD",
+          "as_of": "2026-11-27T04:03:15Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/960244979903?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-03T22:01:25Z"
+    },
+    "dji-betafpv-pavo-series-whoop-pavo-20-pro-ii-dji-o4-pro": {
+      "contamination_key": "dji-betafpv-pavo-series-whoop-pavo-20-pro-ii-dji-o4-pro",
+      "vendor": "DJI",
+      "model": "BETAFPV PAVO Series Whoop - Pavo 20 pro II-DJI O4 Pro",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "287765753252",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "drone",
+      "marketplace_categories": {
+        "ebay_category_id": "179697"
+      },
+      "identity": {
+        "brand": "BETAFPV",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "BETAFPV PAVO Series Whoop Drone FPV Quadcopter - Pavo 20 pro II-DJI O4 Pro",
+        "image": "https://i.ebayimg.com/images/g/wH4AAeSw61FrCx~3/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "415.00",
+          "currency": "USD",
+          "as_of": "2026-11-29T04:45:52Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/287765753252?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-03T22:02:06Z"
+    },
+    "hoverair-x1-pro-max-model-x1-pro-max": {
+      "contamination_key": "hoverair-x1-pro-max-model-x1-pro-max",
+      "vendor": "HoverAir",
+      "model": "X1 PRO MAX Model X1 PRO MAX",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "128197153291",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "175837"
+      },
+      "identity": {
+        "brand": "hover air",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "HOVERAir X1 Self-Flying Camera Drone – Brand New in Sealed Box",
+        "image": "https://i.ebayimg.com/images/g/VAMAAeSwU-Nq-i1s/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "275.00",
+          "currency": "USD",
+          "as_of": "2026-11-30T04:46:47Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/128197153291?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8uvmBUFkJ56rYygDYsREFkazpMGaf4TQGdyZeC8oOudisb%2B5TOUP2gY85SYjt%2FGdTuOCbe83A0FGCtOugvRHfRR9AMgbUzCl1Y4eFNsv6tjCBa4XCVnZiIlQBcSArfWUhtVzoM%2Fu%2FV4Zee1duNOaFZC%2FThKfPhHj7A3zO9f%2BaRdFa1IJPasxUHnRWgPCYthNg%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-03T22:02:16Z"
+    },
+    "canon-55-210mm-f5": {
+      "contamination_key": "canon-55-210mm-f5",
+      "vendor": "Canon",
+      "model": "55 210mm f5",
+      "gtin": "013803352931",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": ""
+      },
+      "identity": {
+        "mpn": "5824C002",
+        "brand": "Canon",
+        "market_title": "Canon RF-S 55-210mm f/5-7.1 IS STM Lens",
+        "image": "https://www.adorama.com/images/Large/CAR55210.jpg"
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://adorama.prf.hn/click/camref:1101l5Pw9q/creativeref:1110l15401/destination:https%3A%2F%2Fwww.adorama.com%2Fcanon-rf-s-55-210-mm-f-5-7-1-is-stm-lens%2Fp%2Fcar55210",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-03T22:02:25Z"
+    },
+    "flashpoint-zoom-li-ion-r2": {
+      "contamination_key": "flashpoint-zoom-li-ion-r2",
+      "vendor": "Flashpoint",
+      "model": "zoom li ion r2",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": ""
+      },
+      "identity": {
+        "mpn": "FP-LF-SM-ZLNK-V2",
+        "brand": "Flashpoint",
+        "market_title": "Flashpoint Zoom Li-ion R2 TTL On-Camera Flash Speedlight For Nikon (V860II-N)",
+        "image": "https://www.adorama.com/images/Large/FPLFSMZL2NK.jpg"
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://adorama.prf.hn/click/camref:1101l5Pw9q/creativeref:1110l15401/destination:https%3A%2F%2Fwww.adorama.com%2Fused-flashpoint-zoom-li-ion-r2-ttl-on-camera-flash-speedlight-for-nikon-v860ii-n%2Fp%2Fus2113373",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-03T22:02:59Z"
+    },
+    "olympus-70-300mm-f4": {
+      "contamination_key": "olympus-70-300mm-f4",
+      "vendor": "Olympus",
+      "model": "70 300mm f4",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": ""
+      },
+      "identity": {
+        "mpn": "261057",
+        "brand": "Olympus",
+        "market_title": "Olympus Zuiko 70-300mm F/4-5.6 E-ED Digital Zoom Lens for E Series DSLRs - (Four Thirds System)",
+        "image": "https://www.adorama.com/images/Large/IOM70300.jpg"
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://adorama.prf.hn/click/camref:1101l5Pw9q/creativeref:1110l15401/destination:https%3A%2F%2Fwww.adorama.com%2Fused-olympus-zuiko-70-300mm-f-4-56-e-ed-digital-zoom-lens-for-e-series-dslrs-four-thirds-system%2Fp%2Fus2126890",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-03T22:03:05Z"
+    },
+    "fujifilm-110mm-f2": {
+      "contamination_key": "fujifilm-110mm-f2",
+      "vendor": "Fujifilm",
+      "model": "110mm f2",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": ""
+      },
+      "identity": {
+        "mpn": "600018568",
+        "brand": "Fujifilm",
+        "market_title": "Fujifilm FUJINON GF 110mm F/2 R WR LM Lens for GFX Medium Format System",
+        "image": "https://www.adorama.com/images/Large/IFJGF1102.jpg"
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://adorama.prf.hn/click/camref:1101l5Pw9q/creativeref:1110l15401/destination:https%3A%2F%2Fwww.adorama.com%2Fused-fujifilm-fujinon-gf-110mm-f-2-r-wr-lm-lens-for-gfx-medium-format-system%2Fp%2Fus2130163",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-03T22:03:23Z"
     }
   },
   "substrate": [
