@@ -11102,6 +11102,13 @@
       ]
     },
     {
+      "card_id": "nikon-70-200mm-f4",
+      "display_name": "Nikon 70 200mm f4",
+      "reasons": [
+        "require focal_length_mm <= 35: got 200"
+      ]
+    },
+    {
       "card_id": "nikon-70-300mm-f4-5",
       "display_name": "Nikon 70 300mm f4.5",
       "reasons": [
@@ -11242,6 +11249,13 @@
       ]
     },
     {
+      "card_id": "sigma-28-105mm-f2-8",
+      "display_name": "Sigma 28 105mm f2.8",
+      "reasons": [
+        "require focal_length_mm <= 35: got 105"
+      ]
+    },
+    {
       "card_id": "sigma-28-45mm-f1-8",
       "display_name": "Sigma 28-45mm f/1.8 DG DN Art",
       "reasons": [
@@ -11260,6 +11274,13 @@
       "display_name": "Sigma 45mm f/2.8 DG DN Contemporary",
       "reasons": [
         "require focal_length_mm <= 35: got 45"
+      ]
+    },
+    {
+      "card_id": "sigma-50-120mm-f2-8",
+      "display_name": "Sigma 50 120mm f2.8",
+      "reasons": [
+        "require focal_length_mm <= 35: got 120"
       ]
     },
     {
@@ -11427,9 +11448,9 @@
     }
   ],
   "counts": {
-    "in_scope": 145,
+    "in_scope": 148,
     "ranked": 59,
-    "excluded": 85,
+    "excluded": 88,
     "pending_backfill": 1
   }
 }
