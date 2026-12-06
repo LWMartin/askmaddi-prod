@@ -1,7 +1,7 @@
 {
   "_description": "eBay-resolved canonical identity layer. Bridges to the editorial contamination registry via contamination_key; does not subsume it.",
   "version": "0.1.0",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "skus": {
     "peak-design-pro-tripod": {
       "contamination_key": "peak-design-pro-tripod",
@@ -29392,7 +29392,35 @@
         "mpn": "20070",
         "brand": "Nikon",
         "market_title": "Nikon NIKKOR Z 14-30mm f/4 S Lens",
-        "image": "https://www.adorama.com/images/Large/NKZ1430.jpg"
+        "image": "https://www.adorama.com/images/Large/NKZ1430.jpg",
+        "image_catalog": "https://i.ebayimg.com/images/g/qTcAAOSwKcFhcA~v/s-l640.jpg",
+        "image_provenance": {
+          "recovered_by": "image-second-pass",
+          "recovered_at": "2026-12-06T04:36:34Z",
+          "query": "Nikon 20070",
+          "winner": {
+            "item_id": "v1|206748937315|0",
+            "epid": "3048917707",
+            "title": "Nikon NIKKOR Z 14-30mm f/4 S Ultra-Wide Zoom Lens - Black"
+          },
+          "epid_match": false,
+          "inspected": [
+            {
+              "item_id": "v1|307096124003|0",
+              "epid": "20027891938",
+              "title": "Nikon NIKKOR Z 14-30mm f/4 S Lens 20070 - 7PC Accessory Bundle",
+              "had_catalog": false,
+              "accepted": false
+            },
+            {
+              "item_id": "v1|206748937315|0",
+              "epid": "3048917707",
+              "title": "Nikon NIKKOR Z 14-30mm f/4 S Ultra-Wide Zoom Lens - Black",
+              "had_catalog": true,
+              "accepted": true
+            }
+          ]
+        }
       },
       "affiliate": {
         "ebay_epn_url": "https://adorama.prf.hn/click/camref:1101l5Pw9q/creativeref:1110l15401/destination:https%3A%2F%2Fwww.adorama.com%2Fnikon-nikkor-z-14-30-mm-f-4-s-lens%2Fp%2Fnkz1430",
@@ -67963,8 +67991,8 @@
       "model": "18 150mm f3.5",
       "gtin": "00013803346718",
       "marketplace_ids": {
-        "ebay_epid": "9054956636",
-        "ebay_legacy_item_id": "388119942972",
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "336924690099",
         "amazon_asin": null
       },
       "unspsc": null,
@@ -67974,7 +68002,7 @@
       },
       "identity": {
         "brand": "Canon",
-        "mpn": "5564C002",
+        "mpn": "",
         "gtin_provenance": {
           "chosen_source": "product.gtins",
           "conflict": true,
@@ -68009,23 +68037,23 @@
             }
           ]
         },
-        "market_title": "Canon RF-S 18-150mm f/3.5-6.3 IS STM Lens 5564C002",
-        "image": "https://i.ebayimg.com/images/g/S9MAAOSwKNln3Exw/s-l1600.jpg",
+        "market_title": "Canon RFS 18-150mm f/3.5-6.3 IS STM Wide Angle Telephoto Camera Lens #T-02462",
+        "image": "https://i.ebayimg.com/images/g/Gh8AAeSwV5NrDt3E/s-l1600.jpg",
         "image_catalog": "https://i.ebayimg.com/images/g/q4gAAOSwtaRi8i-T/s-l640.jpg",
         "price_seen": {
-          "value": "411.00",
+          "value": "299.99",
           "currency": "USD",
-          "as_of": "2026-11-20T04:03:02Z"
+          "as_of": "2026-12-06T04:01:35Z"
         }
       },
       "affiliate": {
-        "ebay_epn_url": "https://www.ebay.com/itm/388119942972?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "ebay_epn_url": "https://www.ebay.com/itm/336924690099?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
         "amazon_asin": null
       },
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-11-20T15:38:26Z"
+      "resolved_at": "2026-12-06T04:01:35Z"
     },
     "dji-osmo-4k": {
       "contamination_key": "dji-osmo-4k",
@@ -71859,6 +71887,47 @@
       "source": "generated",
       "minted_needs_review": true,
       "resolved_at": "2026-12-05T04:46:10Z"
+    },
+    "hoverair-x1-pocket-sized-black": {
+      "contamination_key": "hoverair-x1-pocket-sized-black",
+      "vendor": "HoverAir",
+      "model": "X1 Pocket-Sized - Black",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "196182767056",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "drone",
+      "marketplace_categories": {
+        "ebay_category_id": "179697"
+      },
+      "identity": {
+        "brand": "HOVERAir",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "HOVERAir X1 Self-Flying Camera Pocket-Sized Drone Palm Takeoff Black (Standard)",
+        "image": "https://i.ebayimg.com/images/g/a1MAAOSwHytln5dC/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "299.00",
+          "currency": "USD",
+          "as_of": "2026-12-06T04:46:31Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/196182767056?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9BH5AgvGycVxpz5O7SKvdS%2FH%2BEGVzJcwM2zG146CnS0kKP%2BG%2FfHyuiq63hokeb2zgwqV5AQKUcSMIjdLmut1IzSaKmUnmTMvG3c07Wx8YXqyRbHV4Y8tcRHLQ4oLhgUnUNXtBKhIGBW%2BDQ0c8%2FRYhGK%2Bw9RPsse8GUZ8HnQ7ugA2GHBYYsX59z9P7YkT7H86s%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-06T04:46:31Z"
     }
   },
   "substrate": [
