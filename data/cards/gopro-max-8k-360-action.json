@@ -21,26 +21,20 @@
     "affiliate_url": null,
     "used_market": {
       "source": "ebay",
-      "bands": {
-        "open_box": 240.0,
-        "pre_owned": 174.99,
-        "refurbished": 289.99
-      },
+      "bands": {},
       "sold_last_90d": 0,
       "search_url": null,
-      "affiliate_url": null,
-      "sample_size": 25,
-      "price_updated_at": "2026-12-07T10:11:05.625941+00:00"
+      "affiliate_url": null
     },
-    "price_updated_at": "2026-10-07T08:03:36.643080+00:00"
+    "price_updated_at": "2026-12-07T20:52:57.821708+00:00"
   },
   "freshness": {
     "created_at": "2026-10-07T08:03:36.635592+00:00",
-    "last_built": "2026-10-07T08:03:36.635592+00:00",
-    "last_checked": "2026-10-07T08:03:36.635592+00:00",
-    "source_count": 16,
+    "last_built": "2026-12-07T20:52:57.813197+00:00",
+    "last_checked": "2026-12-07T20:52:57.813197+00:00",
+    "source_count": 13,
     "source_types": {
-      "pro": 16
+      "pro": 13
     },
     "build_model": "classifier-v1",
     "build_version": "stage6-v0.2"
@@ -51,16 +45,16 @@
       "video_quality": "high",
       "field_of_view": "high",
       "ease_of_use": "high",
-      "image_quality": "high",
-      "audio_capture": "high",
-      "battery_runtime": "high",
+      "image_quality": "medium",
+      "audio_capture": "medium",
+      "battery_runtime": "medium",
       "mounting_ecosystem": "medium",
       "mount_compat": "medium",
       "waterproofing": "medium",
       "generation_context": "low",
       "stabilization": "medium",
       "dimensions": "low",
-      "price": "medium",
+      "price": "low",
       "weight": "medium",
       "build": "low",
       "handling": "low"
@@ -80,10 +74,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 29,
-        "neu": 62,
-        "neg": 16,
-        "total": 107,
+        "pos": 28,
+        "neu": 55,
+        "neg": 15,
+        "total": 98,
         "sources": [
           {
             "source_id": "youtube-cole-bielecki-why-the-gopro-max-2-beats-every-other-360-camera",
@@ -438,62 +432,6 @@
             "witness": "unattested"
           },
           {
-            "source_id": "youtube-hugh-hou-gopro-max-killer-qoocam-8k-360-cam-world-first-look-specs-10-bit-4k-120fps-aps",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=cyTnkcteb7M",
-            "weight": 0.75,
-            "quote_excerpt": "The Kandao Qoocam 8K can capture 8K 10 bit 4:2:0 color subsample H.265 video in 30fps and 4K in 120fps slow motion.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-hugh-hou-gopro-max-killer-qoocam-8k-360-cam-world-first-look-specs-10-bit-4k-120fps-aps",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=cyTnkcteb7M",
-            "weight": 0.75,
-            "quote_excerpt": "The raw camera output support H.264 and H.265 - both in bitrate 200Mbps.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-hugh-hou-gopro-max-killer-qoocam-8k-360-cam-world-first-look-specs-10-bit-4k-120fps-aps",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=cyTnkcteb7M",
-            "weight": 0.75,
-            "quote_excerpt": "Qoocam 8K takes a different approach to Audio compared to GoPro MAX.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-hugh-hou-gopro-max-killer-qoocam-8k-360-cam-world-first-look-specs-10-bit-4k-120fps-aps",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=cyTnkcteb7M",
-            "weight": 0.75,
-            "quote_excerpt": "So it can have very fast processing and write speed to capture 8K 360 video in 10 bit 420 in H.265.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-hugh-hou-gopro-max-killer-qoocam-8k-360-cam-world-first-look-specs-10-bit-4k-120fps-aps",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=cyTnkcteb7M",
-            "weight": 0.75,
-            "quote_excerpt": "But that is also why Qoocam 8K provide internal storage for consumer that just don't want to spend extra money.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-hugh-hou-gopro-max-killer-qoocam-8k-360-cam-world-first-look-specs-10-bit-4k-120fps-aps",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=cyTnkcteb7M",
-            "weight": 0.75,
-            "quote_excerpt": "AI slowmotion is back in Qoocam 8K to get you 960fps in 4K slowmotion.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-hugh-hou-gopro-max-killer-qoocam-8k-360-cam-world-first-look-specs-10-bit-4k-120fps-aps",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=cyTnkcteb7M",
-            "weight": 0.75,
-            "quote_excerpt": "It can do In-camera stitched 8K VR Live Streaming - officially become the world Smallest, lightest and probably the easist 8K VR live streaming solution.",
-            "witness": "unattested"
-          },
-          {
             "source_id": "youtube-itstrew-gopro-max-2-review-8k-all-the-way",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=wQnnikEDh0o",
@@ -606,14 +544,6 @@
             "witness": "unattested"
           },
           {
-            "source_id": "youtube-jmtech-ultimate-360-camera-showdown-gopro-max-vs-insta360-x4",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=Z7PQC344oeA",
-            "weight": 0.75,
-            "quote_excerpt": "not that big of a deal now when we talk about battery life the insta 360 x4's battery is substantially bigger than the GoPro Max's and although it shoots at a higher resolution it still gets better battery life and now we have to talk about the image quality first I'm going to start with the day…",
-            "witness": "firsthand"
-          },
-          {
             "source_id": "youtube-oasthar-gopro-max-2-vs-gopro-max-which-360-camera-is-better-in-2025",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=X8u0Xua-2QM",
@@ -716,14 +646,6 @@
             "weight": 0.75,
             "quote_excerpt": "As for my final verdict, the Insta360 X6 is the better choice for most creators who want stronger low-light video, longer battery life, higher 8K frame rates, easier controls, internal storage, and better waterproofing.",
             "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-smartphone-predictions-gopro-max-360-2025-worth-it-or-outdated",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=vjQ7r0oSO8w",
-            "weight": 0.75,
-            "quote_excerpt": "let's break it down first off let's talk specs the max 360 keeps the same 5.6k resolution and dual end setup as its predecessor that's not bad but in 2025 it's starting to feel a little outdated especially when insta 360 dropped the X4 last year with 8K recording but here's the twist GoPro has…",
-            "witness": "unattested"
           },
           {
             "source_id": "youtube-techmishka-gopro-max-2-after-the-hype-the-truth-about-8k-360",
@@ -945,10 +867,10 @@
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 16,
-        "polarity_agreement": 0.5,
-        "dominant_polarity": "neu",
-        "max_source_share": 0.14,
+        "source_count": 13,
+        "polarity_agreement": 0.462,
+        "dominant_polarity": "pos",
+        "max_source_share": 0.153,
         "contested": true
       },
       "notes": []
@@ -960,9 +882,9 @@
       "measurement": null,
       "sentiment": {
         "pos": 23,
-        "neu": 42,
+        "neu": 40,
         "neg": 11,
-        "total": 76,
+        "total": 74,
         "sources": [
           {
             "source_id": "youtube-cole-bielecki-why-the-gopro-max-2-beats-every-other-360-camera",
@@ -1269,14 +1191,6 @@
             "witness": "unattested"
           },
           {
-            "source_id": "youtube-hugh-hou-gopro-max-killer-qoocam-8k-360-cam-world-first-look-specs-10-bit-4k-120fps-aps",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=cyTnkcteb7M",
-            "weight": 0.75,
-            "quote_excerpt": "The Lenses are 200 degrees with an aperture of 2.0 The sensors are 1/1.7 inches 20 Megapixels sensors - bigger than most of the consumer 360 cameras.",
-            "witness": "unattested"
-          },
-          {
             "source_id": "youtube-itstrew-gopro-max-2-review-8k-all-the-way",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=wQnnikEDh0o",
@@ -1395,14 +1309,6 @@
             "weight": 0.75,
             "quote_excerpt": "So, having used user replaceable lenses in the field that easily with no special tools is fantastic.",
             "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-jmtech-ultimate-360-camera-showdown-gopro-max-vs-insta360-x4",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=Z7PQC344oeA",
-            "weight": 0.75,
-            "quote_excerpt": "you're going to be looking like and just so you can see it here is the video in single lens mode the widest that both of these cameras will do in single lens mode what do you think of this video and now when we turn it over to nighttime the insta 360 X4 again is going to be using",
-            "witness": "firsthand"
           },
           {
             "source_id": "youtube-oasthar-gopro-max-2-vs-gopro-max-which-360-camera-is-better-in-2025",
@@ -1576,10 +1482,10 @@
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 15,
-        "polarity_agreement": 0.533,
+        "source_count": 13,
+        "polarity_agreement": 0.462,
         "dominant_polarity": "neu",
-        "max_source_share": 0.211,
+        "max_source_share": 0.216,
         "contested": true
       },
       "notes": []
@@ -1590,10 +1496,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 14,
-        "neu": 24,
+        "pos": 12,
+        "neu": 22,
         "neg": 16,
-        "total": 54,
+        "total": 50,
         "sources": [
           {
             "source_id": "youtube-dc-rainmaker-gopro-max-2-in-depth-review-the-best-gopro",
@@ -1796,14 +1702,6 @@
             "witness": "unattested"
           },
           {
-            "source_id": "youtube-hugh-hou-gopro-max-killer-qoocam-8k-360-cam-world-first-look-specs-10-bit-4k-120fps-aps",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=cyTnkcteb7M",
-            "weight": 0.75,
-            "quote_excerpt": "Touch screen is introduced in Qoocam 8K - just like GoPro MAX.",
-            "witness": "unattested"
-          },
-          {
             "source_id": "youtube-itstrew-gopro-max-2-review-8k-all-the-way",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=wQnnikEDh0o",
@@ -1860,22 +1758,6 @@
             "witness": "unattested"
           },
           {
-            "source_id": "youtube-jmtech-ultimate-360-camera-showdown-gopro-max-vs-insta360-x4",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=Z7PQC344oeA",
-            "weight": 0.75,
-            "quote_excerpt": "softwares on the camera and then there's software on the app and on the camera insta 360 I really feel is better than the GoPro Max it's so easy to be able to go down to the settings and change some stuff however I will say here that if you're used to GoPros then this would probably be a little",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-jmtech-ultimate-360-camera-showdown-gopro-max-vs-insta360-x4",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=Z7PQC344oeA",
-            "weight": 0.75,
-            "quote_excerpt": "bit easier now when we talk about the apps for these different phones the insta 360 X4 is going to win because not only is it more reliable and it does not crash at all where the GoPro I've had any problems but it also has all these generative AI features that are just kind of fun to play with",
-            "witness": "firsthand"
-          },
-          {
             "source_id": "youtube-oasthar-gopro-max-2-vs-gopro-max-which-360-camera-is-better-in-2025",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=X8u0Xua-2QM",
@@ -1921,14 +1803,6 @@
             "url": "https://www.youtube.com/watch?v=TIF4PT210Qc",
             "weight": 0.75,
             "quote_excerpt": "Its Quick app handles basic reframing, but advanced desktop users are directed toward Adobe Premiere Pro or After Effects with GoPro plugins.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-smartphone-predictions-gopro-max-360-2025-worth-it-or-outdated",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=vjQ7r0oSO8w",
-            "weight": 0.75,
-            "quote_excerpt": "app now includes AI based object tracking key Framing and automatic transitions there's even a new camera effects mode for quick edits and if you edit on Premiere Pro or after effects GoPro has introduced a new reframe plugin to make working with 360 footage much smoother plus if you're a GoPro…",
             "witness": "unattested"
           },
           {
@@ -2031,11 +1905,11 @@
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 15,
-        "polarity_agreement": 0.6,
+        "source_count": 12,
+        "polarity_agreement": 0.583,
         "dominant_polarity": "neu",
-        "max_source_share": 0.167,
-        "contested": false
+        "max_source_share": 0.18,
+        "contested": true
       },
       "notes": []
     },
@@ -2046,9 +1920,9 @@
       "measurement": null,
       "sentiment": {
         "pos": 14,
-        "neu": 12,
-        "neg": 18,
-        "total": 44,
+        "neu": 11,
+        "neg": 17,
+        "total": 42,
         "sources": [
           {
             "source_id": "youtube-cole-bielecki-why-the-gopro-max-2-beats-every-other-360-camera",
@@ -2187,14 +2061,6 @@
             "witness": "unattested"
           },
           {
-            "source_id": "youtube-hugh-hou-gopro-max-killer-qoocam-8k-360-cam-world-first-look-specs-10-bit-4k-120fps-aps",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=cyTnkcteb7M",
-            "weight": 0.75,
-            "quote_excerpt": "Let's talk about photo quality.",
-            "witness": "unattested"
-          },
-          {
             "source_id": "youtube-jake-sloan-gopro-max-2-review",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=eF3QFeqBskQ",
@@ -2265,14 +2131,6 @@
             "weight": 0.75,
             "quote_excerpt": "Even though they are heavily processing the image to get those images to look that way, they do look better and they do better in low light.",
             "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-jmtech-ultimate-360-camera-showdown-gopro-max-vs-insta360-x4",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=Z7PQC344oeA",
-            "weight": 0.75,
-            "quote_excerpt": "that AI chip to help out 360 cameras are not known for being good at low light I'm pretty impressed with the insta 360 X4 and the GoPro Max I actually am kind of surprised at how well it's held on with the image quality considering how old it is so I'd be really curious to see if GoPro launched",
-            "witness": "firsthand"
           },
           {
             "source_id": "youtube-techmishka-gopro-max-2-after-the-hype-the-truth-about-8k-360",
@@ -2404,12 +2262,12 @@
           }
         ]
       },
-      "confidence": "high",
+      "confidence": "medium",
       "convergence": {
-        "source_count": 11,
-        "polarity_agreement": 0.455,
+        "source_count": 9,
+        "polarity_agreement": 0.556,
         "dominant_polarity": "pos",
-        "max_source_share": 0.205,
+        "max_source_share": 0.214,
         "contested": true
       },
       "notes": [],
@@ -2426,9 +2284,9 @@
       "measurement": null,
       "sentiment": {
         "pos": 2,
-        "neu": 33,
-        "neg": 6,
-        "total": 41,
+        "neu": 32,
+        "neg": 5,
+        "total": 39,
         "sources": [
           {
             "source_id": "youtube-dc-rainmaker-gopro-max-2-in-depth-review-the-best-gopro",
@@ -2615,22 +2473,6 @@
             "witness": "unattested"
           },
           {
-            "source_id": "youtube-hugh-hou-gopro-max-killer-qoocam-8k-360-cam-world-first-look-specs-10-bit-4k-120fps-aps",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=cyTnkcteb7M",
-            "weight": 0.75,
-            "quote_excerpt": "Instead of a super nice ambisonic audio mic built inside the camera, it provides a 3.5mm Mic Port for External Mic.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-hugh-hou-gopro-max-killer-qoocam-8k-360-cam-world-first-look-specs-10-bit-4k-120fps-aps",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=cyTnkcteb7M",
-            "weight": 0.75,
-            "quote_excerpt": "So you can just attach your wireless mic like the Sennheiser to get even better audio.",
-            "witness": "unattested"
-          },
-          {
             "source_id": "youtube-jake-sloan-gopro-max-2-review",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=eF3QFeqBskQ",
@@ -2760,12 +2602,12 @@
           }
         ]
       },
-      "confidence": "high",
+      "confidence": "medium",
       "convergence": {
-        "source_count": 10,
-        "polarity_agreement": 0.9,
+        "source_count": 9,
+        "polarity_agreement": 1.0,
         "dominant_polarity": "neu",
-        "max_source_share": 0.293,
+        "max_source_share": 0.308,
         "contested": false
       },
       "notes": []
@@ -2776,10 +2618,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 7,
-        "neu": 14,
+        "pos": 6,
+        "neu": 13,
         "neg": 4,
-        "total": 25,
+        "total": 23,
         "sources": [
           {
             "source_id": "youtube-dc-rainmaker-gopro-max-2-in-depth-review-the-best-gopro",
@@ -2886,14 +2728,6 @@
             "witness": "unattested"
           },
           {
-            "source_id": "youtube-hugh-hou-gopro-max-killer-qoocam-8k-360-cam-world-first-look-specs-10-bit-4k-120fps-aps",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=cyTnkcteb7M",
-            "weight": 0.75,
-            "quote_excerpt": "The internal battery last 45 minutes for continue recording.",
-            "witness": "unattested"
-          },
-          {
             "source_id": "youtube-jake-sloan-gopro-max-2-review",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=eF3QFeqBskQ",
@@ -2950,14 +2784,6 @@
             "witness": "unattested"
           },
           {
-            "source_id": "youtube-smartphone-predictions-gopro-max-360-2025-worth-it-or-outdated",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=vjQ7r0oSO8w",
-            "weight": 0.75,
-            "quote_excerpt": "still there but now you have options and then there's the new 1,600 milliamp hours uro battery designed to handle extreme cold much better down to- 1° c 14° fit if you've ever tried filming in freezing temperatures you know how much of a GameChanger that can be on the software side GoPro has also…",
-            "witness": "unattested"
-          },
-          {
             "source_id": "youtube-techmishka-gopro-max-2-after-the-hype-the-truth-about-8k-360",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=4HMd_ETFJmY",
@@ -2983,12 +2809,12 @@
           }
         ]
       },
-      "confidence": "high",
+      "confidence": "medium",
       "convergence": {
-        "source_count": 10,
-        "polarity_agreement": 0.6,
+        "source_count": 8,
+        "polarity_agreement": 0.625,
         "dominant_polarity": "neu",
-        "max_source_share": 0.2,
+        "max_source_share": 0.217,
         "contested": false
       },
       "notes": []
@@ -2999,10 +2825,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 2,
+        "pos": 1,
         "neu": 20,
         "neg": 0,
-        "total": 22,
+        "total": 21,
         "sources": [
           {
             "source_id": "youtube-dc-rainmaker-gopro-max-2-in-depth-review-the-best-gopro",
@@ -3171,23 +2997,15 @@
             "weight": 0.75,
             "quote_excerpt": "It also gives you folding fingers, a built-in thread, quick release, and a magnetic mounting base, plus screw-on optical lens guards that are easy to replace.",
             "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-smartphone-predictions-gopro-max-360-2025-worth-it-or-outdated",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=vjQ7r0oSO8w",
-            "weight": 0.75,
-            "quote_excerpt": "$350 that's $150 cheaper than the original Max making it one of the most affordable 360 cameras in its class so what's actually new well for starters mounting this thing just got way easier GoPro finally added support for standard January 4th 20 mounts which means you're no longer locked into…",
-            "witness": "unattested"
           }
         ]
       },
       "confidence": "medium",
       "convergence": {
-        "source_count": 7,
-        "polarity_agreement": 0.857,
+        "source_count": 6,
+        "polarity_agreement": 1.0,
         "dominant_polarity": "neu",
-        "max_source_share": 0.364,
+        "max_source_share": 0.381,
         "contested": false
       },
       "notes": []
@@ -3326,8 +3144,8 @@
       "sentiment": {
         "pos": 1,
         "neu": 6,
-        "neg": 2,
-        "total": 9,
+        "neg": 1,
+        "total": 8,
         "sources": [
           {
             "source_id": "youtube-dc-rainmaker-gopro-max-2-in-depth-review-the-best-gopro",
@@ -3386,14 +3204,6 @@
             "witness": "unattested"
           },
           {
-            "source_id": "youtube-hugh-hou-gopro-max-killer-qoocam-8k-360-cam-world-first-look-specs-10-bit-4k-120fps-aps",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=cyTnkcteb7M",
-            "weight": 0.75,
-            "quote_excerpt": "It is not waterproof like GoPro MAX, but it has underwater housing just like the ONE X.",
-            "witness": "unattested"
-          },
-          {
             "source_id": "youtube-oasthar-insta360-x6-vs-gopro-max-2-which-360-camera-is-better-in-2026",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=TIF4PT210Qc",
@@ -3405,10 +3215,10 @@
       },
       "confidence": "medium",
       "convergence": {
-        "source_count": 6,
-        "polarity_agreement": 0.833,
+        "source_count": 5,
+        "polarity_agreement": 1.0,
         "dominant_polarity": "neu",
-        "max_source_share": 0.333,
+        "max_source_share": 0.375,
         "contested": false
       },
       "notes": []
@@ -3619,9 +3429,9 @@
       "measurement": null,
       "sentiment": {
         "pos": 0,
-        "neu": 4,
+        "neu": 3,
         "neg": 0,
-        "total": 4,
+        "total": 3,
         "sources": [
           {
             "source_id": "youtube-dc-rainmaker-ultimate-360-action-cam-comparison-gopro-vs-insta360-vs-dji",
@@ -3646,31 +3456,18 @@
             "weight": 0.75,
             "quote_excerpt": "And which one works best for you depends on what you value most and what you're happy to compromise.",
             "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-hugh-hou-gopro-max-killer-qoocam-8k-360-cam-world-first-look-specs-10-bit-4k-120fps-aps",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=cyTnkcteb7M",
-            "weight": 0.75,
-            "quote_excerpt": "The official price of Qoocam 8K is $589 in US.",
-            "witness": "unattested"
           }
         ]
       },
-      "confidence": "medium",
+      "confidence": "low",
       "convergence": {
-        "source_count": 3,
+        "source_count": 2,
         "polarity_agreement": 1.0,
         "dominant_polarity": "neu",
-        "max_source_share": 0.5,
+        "max_source_share": 0.667,
         "contested": false
       },
-      "notes": [],
-      "face_quote": {
-        "quote_excerpt": "The official price of Qoocam 8K is $589 in US.",
-        "source_id": "youtube-hugh-hou-gopro-max-killer-qoocam-8k-360-cam-world-first-look-specs-10-bit-4k-120fps-aps",
-        "url": "https://www.youtube.com/watch?v=cyTnkcteb7M"
-      }
+      "notes": []
     },
     {
       "axis_id": "weight",
@@ -3679,9 +3476,9 @@
       "measurement": null,
       "sentiment": {
         "pos": 0,
-        "neu": 4,
+        "neu": 3,
         "neg": 0,
-        "total": 4,
+        "total": 3,
         "sources": [
           {
             "source_id": "youtube-dc-rainmaker-ultimate-360-action-cam-comparison-gopro-vs-insta360-vs-dji",
@@ -3689,14 +3486,6 @@
             "url": "https://www.youtube.com/watch?v=XdJOQ2YS-dU",
             "weight": 0.75,
             "quote_excerpt": "Here's the exact weights in the screen there.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-hugh-hou-gopro-max-killer-qoocam-8k-360-cam-world-first-look-specs-10-bit-4k-120fps-aps",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=cyTnkcteb7M",
-            "weight": 0.75,
-            "quote_excerpt": "The weight of the camera 243G.",
             "witness": "unattested"
           },
           {
@@ -3719,10 +3508,10 @@
       },
       "confidence": "medium",
       "convergence": {
-        "source_count": 4,
+        "source_count": 3,
         "polarity_agreement": 1.0,
         "dominant_polarity": "neu",
-        "max_source_share": 0.25,
+        "max_source_share": 0.333,
         "contested": false
       },
       "notes": [],
@@ -3789,56 +3578,56 @@
     "conflicts": []
   },
   "synthesis": {
-    "consensus_paragraph": "Reviewers are most positive about image quality (32% positive, 27% neutral, 41% negative across 44 claims). The most criticism lands on ease of use: 26% positive, 44% neutral, 30% negative across 54 claims. Coverage of mounting ecosystem is mostly neutral: 9% positive, 91% neutral, 0% negative across 22 claims.",
+    "consensus_paragraph": "Reviewers are most positive about image quality (33% positive, 26% neutral, 41% negative across 42 claims). The most criticism lands on ease of use: 24% positive, 44% neutral, 32% negative across 50 claims. Coverage of mounting ecosystem is mostly neutral: 5% positive, 95% neutral, 0% negative across 21 claims.",
     "aspect_breakdown": [
       {
         "aspect": "video_quality",
-        "pos": 29,
-        "neu": 62,
-        "neg": 16,
-        "total": 107
+        "pos": 28,
+        "neu": 55,
+        "neg": 15,
+        "total": 98
       },
       {
         "aspect": "field_of_view",
         "pos": 23,
-        "neu": 42,
+        "neu": 40,
         "neg": 11,
-        "total": 76
+        "total": 74
       },
       {
         "aspect": "ease_of_use",
-        "pos": 14,
-        "neu": 24,
+        "pos": 12,
+        "neu": 22,
         "neg": 16,
-        "total": 54
+        "total": 50
       },
       {
         "aspect": "image_quality",
         "pos": 14,
-        "neu": 12,
-        "neg": 18,
-        "total": 44
+        "neu": 11,
+        "neg": 17,
+        "total": 42
       },
       {
         "aspect": "audio_capture",
         "pos": 2,
-        "neu": 33,
-        "neg": 6,
-        "total": 41
+        "neu": 32,
+        "neg": 5,
+        "total": 39
       },
       {
         "aspect": "battery_runtime",
-        "pos": 7,
-        "neu": 14,
+        "pos": 6,
+        "neu": 13,
         "neg": 4,
-        "total": 25
+        "total": 23
       },
       {
         "aspect": "mounting_ecosystem",
-        "pos": 2,
+        "pos": 1,
         "neu": 20,
         "neg": 0,
-        "total": 22
+        "total": 21
       },
       {
         "aspect": "mount_compat",
@@ -3851,8 +3640,8 @@
         "aspect": "waterproofing",
         "pos": 1,
         "neu": 6,
-        "neg": 2,
-        "total": 9
+        "neg": 1,
+        "total": 8
       },
       {
         "aspect": "generation_context",
@@ -3878,16 +3667,16 @@
       {
         "aspect": "price",
         "pos": 0,
-        "neu": 4,
+        "neu": 3,
         "neg": 0,
-        "total": 4
+        "total": 3
       },
       {
         "aspect": "weight",
         "pos": 0,
-        "neu": 4,
+        "neu": 3,
         "neg": 0,
-        "total": 4
+        "total": 3
       },
       {
         "aspect": "build",
@@ -3906,11 +3695,11 @@
     ],
     "issue_clusters": [],
     "attestation": {
-      "examined": 415,
-      "evaluated": 218,
-      "non_evaluative": 197,
+      "examined": 390,
+      "evaluated": 207,
+      "non_evaluative": 183,
       "non_evaluative_breakdown": {
-        "non_claim": 197
+        "non_claim": 183
       },
       "off_axis": 0,
       "ruleset": {
@@ -3918,7 +3707,7 @@
         "version": "",
         "ref": ""
       },
-      "receipt_line": "415 examined · 218 evaluated under askmaddi-polarity",
+      "receipt_line": "390 examined · 207 evaluated under askmaddi-polarity",
       "off_axis_line": ""
     }
   },
@@ -3932,7 +3721,7 @@
     "computed_by": "axis_roles@1",
     "most_discussed": "video_quality",
     "highest_rated": "image_quality",
-    "lowest_rated": "audio_capture"
+    "lowest_rated": "mounting_ecosystem"
   },
   "sources": [
     {
@@ -3943,7 +3732,7 @@
       "url": "https://www.youtube.com/watch?v=HQx9d3OfYrk",
       "title": "Why the GoPro Max 2 Beats Every Other 360 Camera!",
       "publication_date": "",
-      "ingested_at": "2026-10-07T08:03:36.641999+00:00",
+      "ingested_at": "2026-12-07T20:52:57.819384+00:00",
       "weight": 0.75
     },
     {
@@ -3954,7 +3743,7 @@
       "url": "https://www.youtube.com/watch?v=Br6aObdnOSQ",
       "title": "GoPro MAX 2 In-Depth Review: The Best GoPro?",
       "publication_date": "",
-      "ingested_at": "2026-10-07T08:03:36.642008+00:00",
+      "ingested_at": "2026-12-07T20:52:57.819396+00:00",
       "weight": 0.75
     },
     {
@@ -3965,7 +3754,7 @@
       "url": "https://www.youtube.com/watch?v=XdJOQ2YS-dU",
       "title": "Ultimate 360 Action Cam Comparison: GoPro vs Insta360 vs DJI!",
       "publication_date": "",
-      "ingested_at": "2026-10-07T08:03:36.642011+00:00",
+      "ingested_at": "2026-12-07T20:52:57.819399+00:00",
       "weight": 0.75
     },
     {
@@ -3976,7 +3765,7 @@
       "url": "https://www.youtube.com/watch?v=nzzLrQyiG1E",
       "title": "insta360 X5 vs GoPro Max 2 vs Osmo 360 - Don't Buy The Wrong One",
       "publication_date": "",
-      "ingested_at": "2026-10-07T08:03:36.642014+00:00",
+      "ingested_at": "2026-12-07T20:52:57.819402+00:00",
       "weight": 0.75
     },
     {
@@ -3987,18 +3776,7 @@
       "url": "https://www.youtube.com/watch?v=WqY7JY-aQE0",
       "title": "Get Everything You Need to Know About MAX2",
       "publication_date": "",
-      "ingested_at": "2026-10-07T08:03:36.642017+00:00",
-      "weight": 0.75
-    },
-    {
-      "source_id": "youtube-hugh-hou-gopro-max-killer-qoocam-8k-360-cam-world-first-look-specs-10-bit-4k-120fps-aps",
-      "source_type": "pro",
-      "reviewer": "Hugh Hou",
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=cyTnkcteb7M",
-      "title": "GoPro MAX Killer? Qoocam 8K 360 Cam World First Look & Specs - 10-bit, 4K 120fps, APS-C and MORE!",
-      "publication_date": "",
-      "ingested_at": "2026-10-07T08:03:36.642019+00:00",
+      "ingested_at": "2026-12-07T20:52:57.819405+00:00",
       "weight": 0.75
     },
     {
@@ -4009,7 +3787,7 @@
       "url": "https://www.youtube.com/watch?v=wQnnikEDh0o",
       "title": "GoPro Max 2 review: 8K, all the way",
       "publication_date": "",
-      "ingested_at": "2026-10-07T08:03:36.642022+00:00",
+      "ingested_at": "2026-12-07T20:52:57.819407+00:00",
       "weight": 0.75
     },
     {
@@ -4020,18 +3798,7 @@
       "url": "https://www.youtube.com/watch?v=eF3QFeqBskQ",
       "title": "GoPro Max 2 Review",
       "publication_date": "",
-      "ingested_at": "2026-10-07T08:03:36.642024+00:00",
-      "weight": 0.75
-    },
-    {
-      "source_id": "youtube-jmtech-ultimate-360-camera-showdown-gopro-max-vs-insta360-x4",
-      "source_type": "pro",
-      "reviewer": "JMTech",
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=Z7PQC344oeA",
-      "title": "ULTIMATE 360° Camera Showdown!! | GoPro MAX vs Insta360 X4",
-      "publication_date": "",
-      "ingested_at": "2026-10-07T08:03:36.642027+00:00",
+      "ingested_at": "2026-12-07T20:52:57.819410+00:00",
       "weight": 0.75
     },
     {
@@ -4042,7 +3809,7 @@
       "url": "https://www.youtube.com/watch?v=X8u0Xua-2QM",
       "title": "GoPro Max 2 vs GoPro Max – Which 360 Camera Is Better in 2025?",
       "publication_date": "",
-      "ingested_at": "2026-10-07T08:03:36.642030+00:00",
+      "ingested_at": "2026-12-07T20:52:57.819412+00:00",
       "weight": 0.75
     },
     {
@@ -4053,18 +3820,7 @@
       "url": "https://www.youtube.com/watch?v=TIF4PT210Qc",
       "title": "Insta360 X6 vs GoPro Max 2 – Which 360 Camera Is Better in 2026?",
       "publication_date": "",
-      "ingested_at": "2026-10-07T08:03:36.642032+00:00",
-      "weight": 0.75
-    },
-    {
-      "source_id": "youtube-smartphone-predictions-gopro-max-360-2025-worth-it-or-outdated",
-      "source_type": "pro",
-      "reviewer": "SmartPhone Predictions",
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=vjQ7r0oSO8w",
-      "title": "GoPro Max 360 (2025) – Worth It or Outdated!",
-      "publication_date": "",
-      "ingested_at": "2026-10-07T08:03:36.642035+00:00",
+      "ingested_at": "2026-12-07T20:52:57.819415+00:00",
       "weight": 0.75
     },
     {
@@ -4075,7 +3831,7 @@
       "url": "https://www.youtube.com/watch?v=4HMd_ETFJmY",
       "title": "GoPro MAX 2 AFTER the Hype – The Truth About 8K 360°",
       "publication_date": "",
-      "ingested_at": "2026-10-07T08:03:36.642037+00:00",
+      "ingested_at": "2026-12-07T20:52:57.819418+00:00",
       "weight": 0.75
     },
     {
@@ -4086,7 +3842,7 @@
       "url": "https://www.youtube.com/watch?v=1joLhQ0pC8o",
       "title": "GoPro Max 2: Everything you need to know in under 5 minutes",
       "publication_date": "",
-      "ingested_at": "2026-10-07T08:03:36.642039+00:00",
+      "ingested_at": "2026-12-07T20:52:57.819420+00:00",
       "weight": 0.75
     },
     {
@@ -4097,7 +3853,7 @@
       "url": "https://www.youtube.com/watch?v=VLVCE8EPniQ",
       "title": "GoPro Max 2 Review – Real 8K 360° Video Test!",
       "publication_date": "",
-      "ingested_at": "2026-10-07T08:03:36.642042+00:00",
+      "ingested_at": "2026-12-07T20:52:57.819422+00:00",
       "weight": 0.75
     },
     {
@@ -4108,17 +3864,17 @@
       "url": "https://www.youtube.com/watch?v=x_u8IhD-3e0",
       "title": "GoPro Max 2: The Best Action Camera for Skiing?",
       "publication_date": "",
-      "ingested_at": "2026-10-07T08:03:36.642044+00:00",
+      "ingested_at": "2026-12-07T20:52:57.819425+00:00",
       "weight": 0.75
     }
   ],
   "export": {
     "permalink": "https://askmaddi.com/cards/gopro-max-8k-360-action/",
-    "reddit": "GoPro MAX 2\n\nReviewers are most positive about image quality (32% positive, 27% neutral, 41% negative across 44 claims). The most criticism lands on ease of use: 26% positive, 44% neutral, 30% negative across 54 claims. Coverage of mounting ecosystem is mostly neutral: 9% positive, 91% neutral, 0% negative across 22 claims.\n\nI pulled together all 16 reviews in one place: https://askmaddi.com/cards/gopro-max-8k-360-action/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
-    "discord": "**GoPro MAX 2**\nReviewers are most positive about image quality (32% positive, 27% neutral, 41% negative across 44 claims). The most criticism lands on ease of use: 26% positive, 44% neutral, 30% negative across 54 claims. Coverage of mounting ecosystem is mostly neutral: 9% positive, 91% neutral, 0% negative across 22 claims.\nAll 16 reviews in one place: https://askmaddi.com/cards/gopro-max-8k-360-action/\n_(disclosure: I built this)_",
+    "reddit": "GoPro MAX 2\n\nReviewers are most positive about image quality (33% positive, 26% neutral, 41% negative across 42 claims). The most criticism lands on ease of use: 24% positive, 44% neutral, 32% negative across 50 claims. Coverage of mounting ecosystem is mostly neutral: 5% positive, 95% neutral, 0% negative across 21 claims.\n\nI pulled together all 13 reviews in one place: https://askmaddi.com/cards/gopro-max-8k-360-action/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
+    "discord": "**GoPro MAX 2**\nReviewers are most positive about image quality (33% positive, 26% neutral, 41% negative across 42 claims). The most criticism lands on ease of use: 24% positive, 44% neutral, 32% negative across 50 claims. Coverage of mounting ecosystem is mostly neutral: 5% positive, 95% neutral, 0% negative across 21 claims.\nAll 13 reviews in one place: https://askmaddi.com/cards/gopro-max-8k-360-action/\n_(disclosure: I built this)_",
     "og": {
       "title": "GoPro MAX 2 — Reviewed",
-      "description": "Reviewers are most positive about image quality (32% positive, 27% neutral, 41% negative across 44 claims). The most criticism lands on ease of use: 26% positive, 44% neutral, 30% negative across 54 claims. Coverage of mounting ecosystem is mostly neutral: 9% positive, 91% neutral, 0% negative across 22 claims.",
+      "description": "Reviewers are most positive about image quality (33% positive, 26% neutral, 41% negative across 42 claims). The most criticism lands on ease of use: 24% positive, 44% neutral, 32% negative across 50 claims. Coverage of mounting ecosystem is mostly neutral: 5% positive, 95% neutral, 0% negative across 21 claims.",
       "image": null,
       "url": "https://askmaddi.com/cards/gopro-max-8k-360-action/"
     }
