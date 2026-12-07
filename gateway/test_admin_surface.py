@@ -729,6 +729,64 @@ def test_publish_runner_banks_after_render(tmp_path):
     assert calls[1][1].get('timeout') == 600
 
 
+def _live_runner(a, tmp_path, cards_dir, snap):
+    return a.build_site_runner(build_site_path=tmp_path / 'b.py',
+                               output_dir=tmp_path / 'o',
+                               cards_dir=cards_dir,
+                               indexnow_path=None,
+                               bank_bot_push_path=tmp_path / 'bp.py',
+                               bank_snapshot=snap,
+                               bank_repo=tmp_path)
+
+
+def test_publish_runner_calls_on_live_after_render_before_bank(tmp_path):
+    # 2026-12-04: the bank (bot_push gate + push) can outlast the gunicorn
+    # worker's 30s timeout. on_live must fire after build_site succeeds and
+    # BEFORE the bank starts, so the publish is recorded before the slow leg.
+    a, card, calls, fake_run, cards_dir, snap = _bank_runner(tmp_path)
+    order = []
+    def run(cmd, **kw):
+        order.append('bank' if len(calls) >= 1 else 'build_site')
+        return fake_run(cmd, **kw)
+    real = a.subprocess.run; a.subprocess.run = run
+    try:
+        rc, detail = _live_runner(a, tmp_path, cards_dir, snap)(
+            str(card), on_live=lambda: order.append('on_live'))
+    finally:
+        a.subprocess.run = real
+    assert rc == 0 and detail == 'ok (+bank)'
+    assert order == ['build_site', 'on_live', 'bank']
+
+
+def test_publish_runner_never_calls_on_live_when_render_fails(tmp_path):
+    a, card, calls, _, cards_dir, snap = _bank_runner(tmp_path)
+    def failing(cmd, **kw):
+        calls.append(cmd)
+        return type('R', (), {'returncode': 1, 'stderr': 'boom', 'stdout': ''})()
+    fired = []
+    real = a.subprocess.run; a.subprocess.run = failing
+    try:
+        rc, _ = _live_runner(a, tmp_path, cards_dir, snap)(
+            str(card), on_live=lambda: fired.append(1))
+    finally:
+        a.subprocess.run = real
+    assert rc == 1 and fired == [] and len(calls) == 1   # no bank either
+
+
+def test_publish_runner_on_live_error_is_reported_and_bank_still_runs(tmp_path):
+    a, card, calls, fake_run, cards_dir, snap = _bank_runner(tmp_path)
+    def boom():
+        raise RuntimeError('queue locked')
+    real = a.subprocess.run; a.subprocess.run = fake_run
+    try:
+        rc, detail = _live_runner(a, tmp_path, cards_dir, snap)(
+            str(card), on_live=boom)
+    finally:
+        a.subprocess.run = real
+    assert rc == 0 and len(calls) == 2                   # card live, banked
+    assert '(+bank)' in detail and '(record: queue locked)' in detail
+
+
 def test_publish_runner_bank_fail_never_gates_publish(tmp_path):
     a, card, calls, fake_run, cards_dir, snap = _bank_runner(
         tmp_path, bank_rc=2, bank_stderr='[bot:admin_publish] BLOCKED — gate failed')

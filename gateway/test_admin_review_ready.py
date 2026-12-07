@@ -96,8 +96,12 @@ class _Render:
         self.detail = detail
         self.calls = []
 
-    def __call__(self, card_path):
+    def __call__(self, card_path, on_live=None):
+        # Same contract as build_site_runner: on_live fires the moment the
+        # card is live (a clean render), before the soft legs.
         self.calls.append(card_path)
+        if self.rc == 0 and on_live is not None:
+            on_live()
         return self.rc, self.detail
 
 
@@ -341,6 +345,76 @@ def test_publish_banner_shows_a_skipped_bank(client, stores, render):
                        data={'slug': 'sigma-35-art'})
     body = resp.get_data(as_text=True)
     assert 'skipped' in body and '/nope/writeback.json' in body
+
+
+# ── 2026-12-04: a worker killed in the soft legs must leave the card recorded ─
+
+class _WorkerKilled(BaseException):
+    """Stands in for gunicorn aborting the worker at its timeout. BaseException
+    so Flask's error handling cannot swallow it — like the real abort, nothing
+    after the raise point in the request runs."""
+
+
+def test_publish_is_recorded_before_the_soft_legs(stores, monkeypatch):
+    # The 12-04 case: build_site succeeded (card live), then the worker was
+    # killed inside the bank's push (Apache 502 at 16:00:42 and 16:02:13).
+    # Before the fix the record was written only after the runner returned,
+    # so both cards stayed review_ready while live. Now it is written at
+    # go-live, so the kill cannot undo it.
+    seen_at_soft_leg = {}
+
+    def runner(card_path, on_live=None):
+        on_live()                                       # card is live
+        seen_at_soft_leg['state'] = work_queue.get('sigma-35-art')['state']
+        raise _WorkerKilled()                           # killed in the bank
+
+    monkeypatch.setenv('ADMIN_TOKEN', TOKEN)
+    app = Flask(__name__)
+    admin_surface.register_admin(app, render_runner=runner)
+    c = app.test_client()
+    _enroll_ready(stores, 'sigma-35-art')
+    with pytest.raises(_WorkerKilled):
+        c.post('/admin/publish', headers=_auth(), data={'slug': 'sigma-35-art'})
+    assert seen_at_soft_leg['state'] == 'promoted'
+    rec = work_queue.get('sigma-35-art')
+    assert rec['state'] == 'promoted' and rec.get('published_at')
+
+
+def test_publish_records_when_runner_never_calls_on_live(stores, monkeypatch):
+    # A runner that reports rc 0 without calling on_live (an older or minimal
+    # runner) must still get the card recorded, after the fact as before.
+    def runner(card_path, on_live=None):
+        return 0, 'ok'
+
+    monkeypatch.setenv('ADMIN_TOKEN', TOKEN)
+    app = Flask(__name__)
+    admin_surface.register_admin(app, render_runner=runner)
+    c = app.test_client()
+    _enroll_ready(stores, 'sigma-35-art')
+    resp = c.post('/admin/publish', headers=_auth(), data={'slug': 'sigma-35-art'})
+    assert 'is live' in resp.get_data(as_text=True)
+    assert work_queue.get('sigma-35-art')['state'] == 'promoted'
+
+
+def test_publish_state_advance_failure_is_loud(stores, monkeypatch):
+    # on_live reached a record that is no longer review_ready (e.g. promoted
+    # by a concurrent publish): the card is live, the banner must say the
+    # advance failed rather than "is live".
+    def runner(card_path, on_live=None):
+        q = work_queue.load_queue()
+        q['queue']['sigma-35-art']['state'] = 'promoted'
+        work_queue._atomic_write(q)
+        on_live()
+        return 0, 'ok'
+
+    monkeypatch.setenv('ADMIN_TOKEN', TOKEN)
+    app = Flask(__name__)
+    admin_surface.register_admin(app, render_runner=runner)
+    c = app.test_client()
+    _enroll_ready(stores, 'sigma-35-art')
+    body = c.post('/admin/publish', headers=_auth(),
+                  data={'slug': 'sigma-35-art'}).get_data(as_text=True)
+    assert 'Rendered live but state advance failed' in body
 
 
 def test_publish_unknown_slug_banner(client, stores):

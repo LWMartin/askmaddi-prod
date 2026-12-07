@@ -176,12 +176,27 @@ def build_site_runner(build_site_path=_BUILD_SITE, output_dir=_BROWSER_OUT,
     Returns (returncode, detail): rc 0 means the card is live; non-zero
     carries the stderr tail for the publish banner. A card missing card_id
     fails closed BEFORE touching the corpus.
+
+    `on_live` (2026-12-07): called once, with no arguments, the moment step 2
+    succeeds — the card is live from then on — and BEFORE the soft legs 3 and
+    4. The publish route records the publish there. Steps 3-4 are network
+    work (the bank runs bot_push's full test gate, then a push; up to
+    bank_timeout=600s) while the gunicorn worker serving the request is
+    killed at its 30s default timeout. On 2026-12-04 two of four publishes
+    crossed 30s inside the bank's push (Apache 502 at 16:00:42 and 16:02:13;
+    their commits landed at +27s/+22s and the NEXT publish's bank pushed
+    them): both cards went live and banked, and neither was ever recorded
+    promoted, because the record was written only after the bank returned.
+    Recording at go-live means a kill in the soft legs costs at most an
+    unpushed commit (the next bank carries it), never a live card the queue
+    still offers for review. An exception from on_live is reported in detail
+    and never stops the legs: the card is live and still gets banked.
     """
     python = python or sys.executable
     build_site_path = Path(build_site_path)
     cards_dir = Path(cards_dir)
 
-    def _run(card_path):
+    def _run(card_path, on_live=None):
         try:
             card = json.loads(Path(card_path).read_text(encoding='utf-8'))
             card_id = card['card_id']
@@ -210,6 +225,14 @@ def build_site_runner(build_site_path=_BUILD_SITE, output_dir=_BROWSER_OUT,
         ]
         proc = subprocess.run(cmd, capture_output=True, text=True)
         if proc.returncode == 0:
+            # 2b. The card is live: hand that fact to the caller NOW, before
+            #     any leg that can outlast the worker's timeout (see on_live).
+            live_note = ''
+            if on_live is not None:
+                try:
+                    on_live()
+                except Exception as e:  # the card is live; keep going
+                    live_note = f' (record: {e})'
             # 3. IndexNow ping (2026-07-18, maddi-distribution v2.0 Next #3):
             #    the freshly regenerated sitemap self-announces to Bing at the
             #    tail of every publish. SOFT BY CONSTRUCTION — the tool
@@ -261,7 +284,7 @@ def build_site_runner(build_site_path=_BUILD_SITE, output_dir=_BROWSER_OUT,
                             detail += f' (bank: {tail})'
                     except Exception as e:
                         detail += f' (bank: {e})'
-            return 0, detail
+            return 0, detail + live_note
         tail = (proc.stderr or proc.stdout or '').strip().splitlines()
         return proc.returncode, (tail[-1] if tail else f'exit {proc.returncode}')
 
@@ -1267,8 +1290,10 @@ def register_admin(app, render_runner=None):
     """Attach the admin review surface to a Flask app. Called by
     app_production under the HAS_CAPTURE guard.
 
-    `render_runner` is the publish-time card renderer, callable(card_path) ->
-    (rc, detail) (rc 0 == card is live). Defaults to the real build_site shell-
+    `render_runner` is the publish-time card renderer, callable(card_path,
+    on_live=None) -> (rc, detail) (rc 0 == card is live); it calls on_live()
+    the moment the card goes live, before its slow soft legs (see
+    build_site_runner). Defaults to the real build_site shell-
     out; tests inject a fake so the publish gate's auth/state/provenance logic is
     exercised with no filesystem render. Same injection discipline as the
     factory's build runner — the route stays pure, the subprocess is swappable.
@@ -1394,17 +1419,31 @@ def register_admin(app, render_runner=None):
             return _render_page(_banner(
                 'err', f'{slug}: no spine entry — identity unavailable, '
                        'cannot publish.'))
-        # Render live FIRST; only advance state on a clean render.
-        rc, detail = render_runner(card_path)
+        # Render live FIRST; only advance state on a clean render. The advance
+        # happens INSIDE the render, via on_live, the moment the card is live
+        # and before the slow soft legs (indexnow, bank) that can outlast the
+        # worker timeout (2026-12-04: two 502s left live cards review_ready).
+        recorded = {}
+
+        def _record_live():
+            try:
+                work_queue.mark_published(slug)
+                recorded['ok'] = True
+            except (KeyError, ValueError) as e:
+                recorded['err'] = e
+
+        rc, detail = render_runner(card_path, on_live=_record_live)
         if rc != 0:
             return _render_page(_banner(
                 'err', f'Render failed for {slug}: {detail} — left review_ready, '
                        'retry after fixing.'))
-        try:
-            work_queue.mark_published(slug)
-        except (KeyError, ValueError) as e:
+        if not recorded:
+            # A runner that reports live without calling on_live: record now.
+            _record_live()
+        if 'err' in recorded:
             return _render_page(_banner(
-                'err', f'Rendered live but state advance failed: {e}'))
+                'err', f'Rendered live but state advance failed: '
+                       f'{recorded["err"]}'))
         # The indexnow and bank legs append their outcome to `detail` AFTER rc
         # is already fixed at 0 (both are soft by construction — the card is
         # live, so neither may gate the publish). That makes THIS the only path
