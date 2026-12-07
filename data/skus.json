@@ -1,7 +1,7 @@
 {
   "_description": "eBay-resolved canonical identity layer. Bridges to the editorial contamination registry via contamination_key; does not subsume it.",
   "version": "0.1.0",
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "skus": {
     "peak-design-pro-tripod": {
       "contamination_key": "peak-design-pro-tripod",
@@ -64650,7 +64650,28 @@
         "mpn": "DC-LX100M2",
         "brand": "Panasonic",
         "market_title": "Panasonic Lumix DC-LX100 II Digital Point & Shoot Camera with 24-75mm LEICA DC Lens, Black",
-        "image": "https://www.adorama.com/images/Large/IPCLX100M2.jpg"
+        "image": "https://www.adorama.com/images/Large/IPCLX100M2.jpg",
+        "image_catalog": "https://i.ebayimg.com/images/g/wVwAAOSwGEFeUmDK/s-l640.jpg",
+        "image_provenance": {
+          "recovered_by": "image-second-pass",
+          "recovered_at": "2026-12-07T04:45:26Z",
+          "query": "Panasonic DC-LX100M2",
+          "winner": {
+            "item_id": "v1|206745004817|0",
+            "epid": "14023400774",
+            "title": "Panasonic Lumix DC-LX100M2 Compact Digital Camera [Top Mint] #8773"
+          },
+          "epid_match": false,
+          "inspected": [
+            {
+              "item_id": "v1|206745004817|0",
+              "epid": "14023400774",
+              "title": "Panasonic Lumix DC-LX100M2 Compact Digital Camera [Top Mint] #8773",
+              "had_catalog": true,
+              "accepted": true
+            }
+          ]
+        }
       },
       "affiliate": {
         "ebay_epn_url": "https://adorama.prf.hn/click/camref:1101l5Pw9q/creativeref:1110l15401/destination:https%3A%2F%2Fwww.adorama.com%2Fused-panasonic-lumix-dc-lx100-ii-digital-point-shoot-camera-with-24-75mm-leica-dc-lens-black%2Fp%2Fus2107419",
@@ -71928,6 +71949,47 @@
       "source": "generated",
       "minted_needs_review": true,
       "resolved_at": "2026-12-06T04:46:31Z"
+    },
+    "potensic-atom-2-hdr": {
+      "contamination_key": "potensic-atom-2-hdr",
+      "vendor": "Potensic",
+      "model": "ATOM 2 HDR",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "800317772201",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "182969"
+      },
+      "identity": {
+        "brand": "Potensic",
+        "mpn": "6013001701",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Potensic ATOM 2 Drone Body only No Battery No Accessory",
+        "image": "https://i.ebayimg.com/images/g/BS0AAOSwGd1oNsS8/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "236.99",
+          "currency": "USD",
+          "as_of": "2026-12-07T04:45:24Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/800317772201?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BnOWsHDhfQvOPD%2FHLT91eiJxBo01WzchGiVvWKJNM9RNSZaDETdCpkPOOmI3kAjXHRisoEZ0KZ8rNMPYmKNC%2BbKGsUeOhue%2BtzrlduQVt0KcwAIxIPGj9L4LQRooKWU8WbRN7JCXiwlFNNhnat5mOHqDwXjJXjHttcbykLOB8lFHRwCycaiLTDUurJIwAH3ks%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-07T04:45:24Z"
     }
   },
   "substrate": [
