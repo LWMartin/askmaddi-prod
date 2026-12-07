@@ -1044,6 +1044,23 @@
    ],
    "vendor": "Canon"
   },
+  "dji-air-2s": {
+   "lenient": [],
+   "strict": [
+    "air2s",
+    "djiair2s",
+    "mavicair2s"
+   ],
+   "vendor": "DJI"
+  },
+  "dji-air-3": {
+   "lenient": [],
+   "strict": [
+    "air3",
+    "djiair3"
+   ],
+   "vendor": "DJI"
+  },
   "dji-fpv-goggles-v1": {
    "lenient": [],
    "strict": [
@@ -1103,6 +1120,24 @@
    ],
    "vendor": "DJI"
   },
+  "dji-mavic-3-cine": {
+   "lenient": [
+    "mavic3"
+   ],
+   "strict": [
+    "djimavic3cine",
+    "mavic3cine"
+   ],
+   "vendor": "DJI"
+  },
+  "dji-mavic-3-classic": {
+   "lenient": [],
+   "strict": [
+    "djimavic3classic",
+    "mavic3classic"
+   ],
+   "vendor": "DJI"
+  },
   "dji-mavic-3-pro": {
    "lenient": [],
    "strict": [
@@ -1116,6 +1151,14 @@
    "strict": [
     "djimavic4pro",
     "mavic4pro"
+   ],
+   "vendor": "DJI"
+  },
+  "dji-mavic-air-2": {
+   "lenient": [],
+   "strict": [
+    "djimavicair2",
+    "mavicair2"
    ],
    "vendor": "DJI"
   },
@@ -1151,6 +1194,29 @@
    ],
    "vendor": "DJI"
   },
+  "dji-neo": {
+   "lenient": [],
+   "strict": [
+    "djineo"
+   ],
+   "vendor": "DJI"
+  },
+  "dji-neo-2": {
+   "lenient": [],
+   "strict": [
+    "djineo2",
+    "neo2"
+   ],
+   "vendor": "DJI"
+  },
+  "dji-neo-3": {
+   "lenient": [],
+   "strict": [
+    "djineo3",
+    "neo3"
+   ],
+   "vendor": "DJI"
+  },
   "dji-original-dji-goggles-v2-digital-flight-goggles-powers-on": {
    "lenient": [
     "djidigitalfpv",
@@ -1164,6 +1230,22 @@
     "gogglesv2",
     "gogglesv2vsv1",
     "gogglev2"
+   ],
+   "vendor": "DJI"
+  },
+  "dji-osmo-360": {
+   "lenient": [],
+   "strict": [
+    "djiosmo360",
+    "osmo360"
+   ],
+   "vendor": "DJI"
+  },
+  "dji-osmo-360-ii": {
+   "lenient": [],
+   "strict": [
+    "djiosmo360ii",
+    "osmo360ii"
    ],
    "vendor": "DJI"
   },
@@ -3520,5 +3602,5 @@
    "vendor": "Zhongyi"
   }
  },
- "registry_version": "1.21.0"
+ "registry_version": "1.22.0"
 }
