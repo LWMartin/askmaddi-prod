@@ -3280,10 +3280,23 @@
    ],
    "vendor": "Sony"
   },
+  "sony-a7": {
+   "lenient": [],
+   "strict": [
+    "ilce7",
+    "originalsonya7",
+    "sonya7",
+    "sonyalpha7",
+    "sonyalphaa7"
+   ],
+   "vendor": "Sony"
+  },
   "sony-a7-ii": {
    "lenient": [],
    "strict": [
-    "a7ii"
+    "a7ii",
+    "a7markii",
+    "sonya7markii"
    ],
    "vendor": "Sony"
   },
@@ -3840,5 +3853,5 @@
    "vendor": "Zhongyi"
   }
  },
- "registry_version": "1.24.0"
+ "registry_version": "1.25.0"
 }
