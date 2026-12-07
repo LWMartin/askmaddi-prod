@@ -68,6 +68,10 @@ EXIT_ENRICH_PARTIAL = 6
 # CORPUS_THIN, so it parks; unlike CORPUS_THIN what re-opens it is a human
 # authoring the facet, not better sourcing.
 EXIT_CATEGORY_UNRESOLVED = 7
+# Mirror of build_card.EXIT_PROXY_QUOTA: the YouTube proxy's monthly allowance
+# is spent (HTTP 402) and the build was thin on written reviews alone. Cools
+# down to the reset on the 1st; no attempt spent (2026-12-07).
+EXIT_PROXY_QUOTA = 75
 
 DEFAULT_DAILY_CAP = 12          # cards/day. History: 12 until 2026-07-07, then
                                 # 2 (quality-first reframe), then 4 on
@@ -421,6 +425,11 @@ def tick(runner, *, cap=DEFAULT_DAILY_CAP, path=work_queue.WORK_QUEUE_PATH):
         # human to author the facet; requeue() re-opens it.
         work_queue.mark_needs_category(slug, detail, path=path)
         return {'action': 'needs_category', 'slug': slug, 'detail': detail}
+
+    if rc == EXIT_PROXY_QUOTA:
+        rec = work_queue.mark_proxy_quota(slug, detail, path=path)
+        return {'action': 'proxy_quota', 'slug': slug, 'detail': detail,
+                'cooldown_until': rec.get('cooldown_until')}
 
     if rc == EXIT_ENRICH_PARTIAL:
         rec = work_queue.mark_enrich_partial(slug, detail, path=path)

@@ -649,6 +649,37 @@ def mark_enrich_partial(slug, detail, *, path=WORK_QUEUE_PATH):
     return record
 
 
+def _next_allowance_reset(now=None):
+    """00:30 UTC on the 1st of next month: the proxy's monthly allowance resets
+    on the 1st (Lee, 2026-12-07); half an hour of margin past midnight."""
+    t = time.gmtime(now if now is not None else time.time())
+    year, month = (t.tm_year + 1, 1) if t.tm_mon == 12 else (t.tm_year, t.tm_mon + 1)
+    return f"{year:04d}-{month:02d}-01T00:30:00Z"
+
+
+def mark_proxy_quota(slug, detail, *, path=WORK_QUEUE_PATH, now=None):
+    """The YouTube proxy's monthly allowance is spent (HTTP 402) and the build,
+    on written reviews alone, came out thin — a verdict build_card refuses to
+    give without the video leg (12-01: a refused search is not an empty one).
+
+    Neither defect nor weather: back to 'resolved', NO attempt and NO transient
+    retry spent, cooling down until the allowance resets on the 1st, when the
+    drip re-claims it with the video leg available. A build that came out FULL
+    on written reviews never reaches here (it exits 0 with a provenance
+    warning). 2026-12-07."""
+    queue = load_queue(path)
+    record = queue['queue'].get(slug)
+    if record is None:
+        raise KeyError(f"unknown slug: {slug}")
+    record['state'] = 'resolved'
+    record['last_error'] = str(detail)[:500]
+    record['proxy_quota_at'] = _now()
+    record['proxy_quota_ticks'] = record.get('proxy_quota_ticks', 0) + 1
+    record['cooldown_until'] = _next_allowance_reset(now)
+    _atomic_write(queue, path)
+    return record
+
+
 _REQUEUEABLE = ('failed', 'rejected', 'corpus_thin', 'needs_category')
 
 

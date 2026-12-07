@@ -762,3 +762,34 @@ def test_without_a_spine_the_record_category_is_passed_only_when_set(tmp_path, m
     cmd = _capture_cmd(tmp_path, monkeypatch,
                        {'slug': 's', 'label': 'L'}, askmaddi_prod=None)
     assert '--category' not in cmd
+
+
+# ─── proxy quota: the allowance is spent until the 1st (2026-12-07) ──────────
+
+def test_proxy_quota_cools_down_to_the_reset_without_a_strike(tmp_path, monkeypatch):
+    """rc 75 = the YouTube proxy's monthly allowance is spent and the build was
+    thin on written reviews alone (build_card refuses a corpus_thin verdict
+    without the video leg). No attempt, no transient retry; cooling down until
+    the 1st, so the drip does not re-claim it before the video leg is back."""
+    qp = tmp_path / 'wq.json'
+    wq.enroll('dji-osmo-360', 'DJI Osmo 360', 'action_cam', path=qp)
+    monkeypatch.setattr(cf.subprocess, 'run', lambda cmd, **kw: _Proc(
+        75, out='[build_card] PROXY QUOTA: thin without the video leg — deferred'))
+    runner = cf.build_card_runner(build_card_path=tmp_path / 'build_card.py',
+                                  out_root=str(tmp_path / 'spool'), enrich_client='mock')
+    out = cf.tick(runner, path=qp)
+    assert out['action'] == 'proxy_quota'
+    rec = wq.load_queue(qp)['queue']['dji-osmo-360']
+    assert rec['state'] == 'resolved'
+    assert rec['build_attempts'] == 0
+    assert rec.get('transient_retries', 0) == 0
+    assert rec['cooldown_until'].endswith('-01T00:30:00Z')
+    assert cf.tick(runner, path=qp)['action'] == 'idle'   # cooling: not re-claimed
+
+
+def test_allowance_reset_is_the_first_of_next_month():
+    import calendar
+    dec7 = calendar.timegm((2026, 12, 7, 23, 0, 0))
+    jan31 = calendar.timegm((2027, 1, 31, 12, 0, 0))
+    assert wq._next_allowance_reset(dec7) == '2027-01-01T00:30:00Z'
+    assert wq._next_allowance_reset(jan31) == '2027-02-01T00:30:00Z'
