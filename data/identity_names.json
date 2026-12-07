@@ -554,14 +554,23 @@
    "vendor": "Canon"
   },
   "canon-ef-70-200mm-f2-8l-is-usm": {
-   "lenient": [],
+   "lenient": [
+    "canon70200f28l",
+    "canon70200mmf28l",
+    "canonef70200",
+    "ef70200f28",
+    "ef70200mmf28l"
+   ],
    "strict": [
-    "70200f28is",
+    "7020028isusmi",
     "70200f28isi",
-    "70200f28isusm",
-    "70200mmf28is",
-    "70200mmf28lis",
-    "70200mmf28lisusm"
+    "70200f28ismki",
+    "70200mmf28lismki",
+    "ef7020028is",
+    "ef70200f28is",
+    "ef70200mmf28is",
+    "ef70200mmf28lis",
+    "ef70200mmf28lisusm"
    ],
    "vendor": "Canon"
   },
@@ -1065,6 +1074,80 @@
    "strict": [
     "gogglesintegra",
     "integragoggles"
+   ],
+   "vendor": "DJI"
+  },
+  "dji-mavic-2-pro": {
+   "lenient": [
+    "mavic2"
+   ],
+   "strict": [
+    "djimavic2pro",
+    "mavic2pro",
+    "mavic2proandzoom",
+    "mavic2proorzoom",
+    "mavic2prozoom"
+   ],
+   "vendor": "DJI"
+  },
+  "dji-mavic-2-zoom": {
+   "lenient": [
+    "mavic2"
+   ],
+   "strict": [
+    "djimavic2zoom",
+    "mavic2proandzoom",
+    "mavic2proorzoom",
+    "mavic2prozoom",
+    "mavic2zoom"
+   ],
+   "vendor": "DJI"
+  },
+  "dji-mavic-3-pro": {
+   "lenient": [],
+   "strict": [
+    "djimavic3pro",
+    "mavic3pro"
+   ],
+   "vendor": "DJI"
+  },
+  "dji-mavic-4-pro": {
+   "lenient": [],
+   "strict": [
+    "djimavic4pro",
+    "mavic4pro"
+   ],
+   "vendor": "DJI"
+  },
+  "dji-mini-3-pro": {
+   "lenient": [],
+   "strict": [
+    "djimini3pro",
+    "mini3pro"
+   ],
+   "vendor": "DJI"
+  },
+  "dji-mini-4-pro": {
+   "lenient": [],
+   "strict": [
+    "djimini4pro",
+    "mini4pro"
+   ],
+   "vendor": "DJI"
+  },
+  "dji-mini-4k": {
+   "lenient": [],
+   "strict": [
+    "djimini4k",
+    "mini4k"
+   ],
+   "vendor": "DJI"
+  },
+  "dji-mini-5-pro": {
+   "lenient": [],
+   "strict": [
+    "djimini5pro",
+    "mini5pro"
    ],
    "vendor": "DJI"
   },
@@ -3437,5 +3520,5 @@
    "vendor": "Zhongyi"
   }
  },
- "registry_version": "1.20.0"
+ "registry_version": "1.21.0"
 }
