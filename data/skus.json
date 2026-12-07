@@ -15744,7 +15744,7 @@
       "resolved_at": "2026-09-03T21:46:05Z"
     },
     "dji-air-2s-da2sue1": {
-      "contamination_key": "dji-air-2s-da2sue1",
+      "contamination_key": "dji-air-2s",
       "vendor": "DJI",
       "model": "Air 2S",
       "gtin": null,
@@ -15788,6 +15788,12 @@
         "observed": "https://www.dji.com/air-2s/specs",
         "discovered_by": "resolve_spec_surface",
         "curated_at": "2026-09-18"
+      },
+      "contamination_key_provenance": {
+        "method": "correct_contamination_key",
+        "actor": "lee",
+        "reason": "registry v1.22.0 card entry (2026-12-07)",
+        "corrected_from": "dji-air-2s-da2sue1"
       }
     },
     "dji-air-3": {
@@ -47986,7 +47992,7 @@
       "resolved_at": "2026-10-06T13:58:47Z"
     },
     "insta360-go-3s-4k": {
-      "contamination_key": "insta360-go-3s-4k",
+      "contamination_key": "insta360-go-3s",
       "vendor": "Insta360",
       "model": "go 3s 4k",
       "gtin": "06970357857425",
@@ -48058,10 +48064,16 @@
       "resolved_at": "2026-10-07T06:00:23Z",
       "overrides": {
         "display_name": "Insta360 GO 3S"
+      },
+      "contamination_key_provenance": {
+        "method": "correct_contamination_key",
+        "actor": "lee",
+        "reason": "registry v1.23.0 card entry (2026-12-07)",
+        "corrected_from": "insta360-go-3s-4k"
       }
     },
     "gopro-max-8k-360-action": {
-      "contamination_key": "gopro-max-8k-360-action",
+      "contamination_key": "gopro-max-2",
       "vendor": "GoPro",
       "model": "max 8k 360 action",
       "gtin": null,
@@ -48204,6 +48216,12 @@
       "resolved_at": "2026-10-07T04:01:41Z",
       "overrides": {
         "display_name": "GoPro MAX 2"
+      },
+      "contamination_key_provenance": {
+        "method": "correct_contamination_key",
+        "actor": "lee",
+        "reason": "registry v1.23.0 card entry (2026-12-07)",
+        "corrected_from": "gopro-max-8k-360-action"
       }
     },
     "smallrig-fill-light-action": {
@@ -68890,7 +68908,7 @@
       "gtin": null,
       "marketplace_ids": {
         "ebay_epid": "",
-        "ebay_legacy_item_id": "407384108488",
+        "ebay_legacy_item_id": "960262910165",
         "amazon_asin": null
       },
       "unspsc": null,
@@ -68900,29 +68918,29 @@
       },
       "identity": {
         "brand": "Nikon",
-        "mpn": "",
+        "mpn": "20061",
         "gtin_provenance": {
           "chosen_source": null,
           "conflict": false,
           "observations": []
         },
-        "market_title": "Nikon Nikkor AF-S 70-300mm f4.5-5.6 G ED VR IF Lens AFS #853",
-        "image": "https://i.ebayimg.com/images/g/k~kAAeSw~j9rBKVu/s-l1600.jpg",
+        "market_title": "** EXCELLENT ** Nikon AF-P Nikkor 70-300mm F/4.5-6.3G ED DX Zoom Lens",
+        "image": "https://i.ebayimg.com/images/g/mkIAAeSwOPZrD2k9/s-l1600.jpg",
         "image_catalog": "",
         "price_seen": {
-          "value": "194.84",
+          "value": "129.99",
           "currency": "USD",
-          "as_of": "2026-11-27T04:00:41Z"
+          "as_of": "2026-12-05T04:01:10Z"
         }
       },
       "affiliate": {
-        "ebay_epn_url": "https://www.ebay.com/itm/407384108488?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8Lwg77PzrxWqCPUO%2Fhh3wIBGpFBxcPVougszyp0MzaNu08hoYghWq7x41BkisbbtNYss362Gw2LE%2BxKrIqoYLTaiDKuoyxfrcIjeDmAKkk7e8KRtepLRIw16sIU3qcEC7kc6B%2F9%2FWAJpMSoqKO7IDiZXICP4tJya%2BSEHT2yKXqpMrRxSzh5Kgochmm8qIeQIg%3D",
+        "ebay_epn_url": "https://www.ebay.com/itm/960262910165?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
         "amazon_asin": null
       },
       "needs_review": true,
-      "source": "generated",
-      "minted_needs_review": true,
-      "resolved_at": "2026-11-27T04:00:41Z"
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-07T18:10:24Z"
     },
     "sky-watcher-skywatchr-eq8-tripod-sold": {
       "contamination_key": "sky-watcher-skywatchr-eq8-tripod-sold",
@@ -68974,7 +68992,7 @@
       "resolved_at": "2026-11-27T04:01:47Z"
     },
     "dji-avata360-motion-goggles-n3-3batteries": {
-      "contamination_key": "dji-avata360-motion-goggles-n3-3batteries",
+      "contamination_key": "dji-avata-360",
       "vendor": "DJI",
       "model": "Avata360 Motion Goggles N3 + 3Batteries",
       "gtin": "06937224137639",
@@ -69020,7 +69038,13 @@
       "needs_review": true,
       "source": "generated",
       "minted_needs_review": true,
-      "resolved_at": "2026-11-27T04:46:17Z"
+      "resolved_at": "2026-11-27T04:46:17Z",
+      "contamination_key_provenance": {
+        "method": "correct_contamination_key",
+        "actor": "lee",
+        "reason": "registry v1.24.0 card entry (2026-12-07)",
+        "corrected_from": "dji-avata360-motion-goggles-n3-3batteries"
+      }
     },
     "godox-ving-v860iif-ttl-li": {
       "contamination_key": "godox-ving-v860iif-ttl-li",
@@ -69105,7 +69129,7 @@
       "resolved_at": "2026-11-28T04:03:26Z"
     },
     "manfrotto-546b-aluminum-professional-video": {
-      "contamination_key": "manfrotto-546b-aluminum-professional-video",
+      "contamination_key": "manfrotto-546b",
       "vendor": "Manfrotto",
       "model": "546b aluminum professional video",
       "gtin": null,
@@ -69170,7 +69194,13 @@
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-12-02T14:54:10Z"
+      "resolved_at": "2026-12-02T14:54:10Z",
+      "contamination_key_provenance": {
+        "method": "correct_contamination_key",
+        "actor": "lee",
+        "reason": "registry v1.23.0 card entry (2026-12-07)",
+        "corrected_from": "manfrotto-546b-aluminum-professional-video"
+      }
     },
     "leica-35mm-f1-4": {
       "contamination_key": "leica-35mm-f1-4",
@@ -70656,47 +70686,6 @@
       "minted_needs_review": true,
       "resolved_at": "2026-12-03T04:04:19Z"
     },
-    "dji-avata-3": {
-      "contamination_key": "dji-avata-3",
-      "vendor": "DJI",
-      "model": "Avata 3",
-      "gtin": null,
-      "marketplace_ids": {
-        "ebay_epid": "",
-        "ebay_legacy_item_id": "128217392378",
-        "amazon_asin": null
-      },
-      "unspsc": null,
-      "facet": "drone",
-      "marketplace_categories": {
-        "ebay_category_id": "179697"
-      },
-      "identity": {
-        "brand": "DJI",
-        "mpn": "",
-        "gtin_provenance": {
-          "chosen_source": null,
-          "conflict": false,
-          "observations": []
-        },
-        "market_title": "DJI Avata 3 NEW UNACTIVATED",
-        "image": "https://i.ebayimg.com/images/g/nA0AAeSwjA1rB78A/s-l1600.jpg",
-        "image_catalog": "",
-        "price_seen": {
-          "value": "505.00",
-          "currency": "USD",
-          "as_of": "2026-12-03T04:46:12Z"
-        }
-      },
-      "affiliate": {
-        "ebay_epn_url": "https://www.ebay.com/itm/128217392378?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
-        "amazon_asin": null
-      },
-      "needs_review": true,
-      "source": "generated",
-      "minted_needs_review": true,
-      "resolved_at": "2026-12-03T04:46:12Z"
-    },
     "fujifilm-100-200mm-f5-6": {
       "contamination_key": "fujifilm-100-200mm-f5-6",
       "vendor": "Fujifilm",
@@ -71871,6 +71860,85 @@
       "source": "generated",
       "minted_needs_review": true,
       "resolved_at": "2026-12-07T04:45:24Z"
+    },
+    "fujifilm-32-64mm-f4": {
+      "contamination_key": "fujifilm-32-64mm-f4",
+      "vendor": "Fujifilm",
+      "model": "32 64mm f4",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": ""
+      },
+      "identity": {
+        "mpn": "600018214",
+        "brand": "Fujifilm",
+        "market_title": "Fujifilm GF 32-64mm f/4 R LM WR Wide-Angle Zoom Lens",
+        "image": "https://www.adorama.com/images/Large/IFJGF3264.jpg"
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://adorama.prf.hn/click/camref:1101l5Pw9q/creativeref:1110l15401/destination:https%3A%2F%2Fwww.adorama.com%2Fused-fujifilm-gf-32-64mm-f-4-r-lm-wr-wide-angle-zoom-lens%2Fp%2Fus2132666",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-07T18:10:28Z"
+    },
+    "nikon-d5500": {
+      "contamination_key": "nikon-d5500",
+      "vendor": "Nikon",
+      "model": "d5500",
+      "gtin": "00018208015443",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "801002787834",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "body",
+      "marketplace_categories": {
+        "ebay_category_id": "31388"
+      },
+      "identity": {
+        "brand": "Nikon",
+        "mpn": "D5500",
+        "gtin_provenance": {
+          "chosen_source": "aspect",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "0018208015443",
+              "gtin14": "00018208015443",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "(Open Box) Nikon D5500 Digital SLR Camera - Black (Body Only) #304",
+        "image": "https://i.ebayimg.com/images/g/jikAAeSwVNVp~Vl8/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "365.00",
+          "currency": "USD",
+          "as_of": "2026-12-05T04:03:36Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/801002787834?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9dInoOYSKMtyFT2nS3ngX7RVZ%2FxnNGy5kmDzYtJNEY488TQMgf1E5r2Ceo04aoCaS5plZYFEvoLOHBt3XJV4qgg7utwcfnChtShiMObCYc%2BL%2BdFWroeetkKojJL%2FCsQddVUkrrRqZrXhrhT6NiqM42dgXAc7i3JUzK%2BI70N%2BABgaX1Fa6aQKpqBi%2FmVbTAeEY%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-07T18:10:35Z"
     }
   },
   "substrate": [
