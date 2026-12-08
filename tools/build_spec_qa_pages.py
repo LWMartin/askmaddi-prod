@@ -26,6 +26,20 @@ ROOT = Path(__file__).resolve().parent.parent
 
 SITE_NAME = 'AskMaddi'
 
+# Specs pages shipped with no stylesheet at all (plain browser serif) until
+# 2026-12-08; they now load the site CSS like /where-they-split/ does.
+_PAGE_CSS = """
+.spec-qa-page{padding:1rem 0 2rem}
+.spec-qa-back{margin:.2rem 0 .6rem;font-size:.9rem}
+.spec-qa-back a{color:var(--color-primary-dark,#c4623f);text-decoration:none}
+.spec-qa-title{margin:.2rem 0 .5rem}
+.spec-qa-intro{color:var(--color-text-secondary,#555);max-width:62ch;line-height:1.55}
+.spec-qa-item{padding:.9rem 0;border-bottom:1px solid var(--color-border-light,#f0ece8)}
+.spec-qa-item:last-child{border-bottom:none}
+.spec-qa-question{font-size:1.02rem;font-weight:650;margin:0 0 .3rem}
+.spec-qa-answer{margin:0;font-size:1.05rem}
+"""
+
 # spec_key -> {question: '...{name}...' template, unit: default unit word
 # appended to the value when the spec's own 'unit' field is blank and the
 # value doesn't already mention it}. Extending coverage is just adding an
@@ -187,10 +201,18 @@ def render_spec_qa_page(card, base_url, pairs):
   <script type="application/ld+json">
 {jsonld}
   </script>
+  <link rel="icon" type="image/png" href="/images/logo.png">
+  <link rel="stylesheet" href="/css/maddi.css">
+  <link rel="stylesheet" href="/css/cards-detail.css">
+  <style>{_PAGE_CSS}</style>
 </head>
 <body data-category="{esc(PC.page_category(card))}">
   <div class="container">
-    <article class="spec-qa-page">
+    <header class="header-compact">
+      <a href="/" class="logo-title"><img src="/images/logo.png" alt="{esc(SITE_NAME)}" class="site-logo">{esc(SITE_NAME)}</a>
+    </header>
+    <article class="spec-qa-page card-detail">
+      <p class="spec-qa-back"><a href="{esc(card_url)}">← Full {esc(name)} report</a></p>
       <h1 class="spec-qa-title">{esc(name)} — spec questions and answers</h1>
       <p class="spec-qa-intro">Factual answers to common spec questions about the {esc(name)}, drawn only from its published specifications.</p>
       {PC.retail_strip(card)}

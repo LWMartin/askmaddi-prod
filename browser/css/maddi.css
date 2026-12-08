@@ -409,13 +409,41 @@ body {
 }
 
 .axis-pct {
-    width: 36px;
+    /* pos/neu/neg together (2026-12-08): one share without the other two is
+       ungrounded (Lee's 7/27 ruling); the triple used to live only in a hover
+       tooltip that phones never show. */
+    width: 64px;
     text-align: right;
     flex-shrink: 0;
-    color: var(--color-success);
-    font-weight: 600;
     font-size: 11px;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
 }
+.axis-pct b { font-weight: 600; }
+.axis-pct i { font-style: normal; color: var(--color-text-tertiary, #aaa); padding: 0 1px; }
+.pct-pos { color: var(--color-success); }
+.pct-neu { color: var(--color-text-tertiary, #8a8580); }
+.pct-neg { color: var(--color-error); }
+.axis-legend {
+    margin: calc(-1 * var(--space-xs)) 0 var(--space-sm);
+    font-size: 10px;
+    color: var(--color-text-tertiary, #8a8580);
+    text-align: right;
+}
+.cat-more {
+    display: block;
+    margin: var(--space-md) auto 0;
+    padding: var(--space-sm) var(--space-lg);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-primary);
+    background: transparent;
+    border: 1px solid var(--color-primary);
+    border-radius: 999px;
+    cursor: pointer;
+}
+.cat-more:hover { background: var(--color-primary); color: #fff; }
 
 /* Role micro-labels on teaser axis bars (most discussed / highest rated /
    biggest gripe). Absent on entries without a role — layout unchanged. */

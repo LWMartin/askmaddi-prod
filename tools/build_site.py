@@ -345,6 +345,43 @@ def pct_triple(pos, neu, neg):
     return (floors[0], floors[1], floors[2])
 
 
+# Two focal lengths joined by a dash or (slug-style) a space, ending in mm. The
+# lookbehind stops an aperture's digits ("f1.4 21mm") reading as a range start.
+_FOCAL_RANGE = re.compile(r"(?<![\w./])\d+(?:\.\d+)?\s*(?:-|\u2013|\s)\s*\d+(?:\.\d+)?\s*mm", re.I)
+
+
+def display_subtype(card):
+    """The reader-facing subtype, or '' when we hold none we can stand behind.
+
+    identity.subcategory is NOT a product type: it is the extraction-vocabulary
+    facet the category resolver picked (lens/prime, body/mirrorless), and on
+    the 2026-12-08 corpus it read 'prime' on all 152 typed lenses (52 of them
+    zooms) and 'mirrorless' on all 111 typed bodies (DSLRs, compacts and film
+    cameras among them). Printing it put a wrong claim under the product name.
+
+      lens  -> derived from the name: a focal RANGE ("70-200mm", "18 150mm")
+               is a zoom, a single focal length is a prime.
+      body  -> '' until a body type is authored (no rule in hand separates
+               DSLR / mirrorless / compact / film).
+      other -> the facet as written (tripod, drone, gimbal, action camera),
+               '' for 'unknown'.
+    """
+    ident = card.get("identity", {}) or {}
+    cat = (ident.get("category") or "").strip().lower()
+    sub = (ident.get("subcategory") or "").replace("-", " ").replace("_", " ").strip()
+    if cat == "lens":
+        name = ident.get("display_name") or ident.get("model") or ""
+        return "Zoom" if _FOCAL_RANGE.search(name) else "Prime"
+    if cat == "body" or sub.lower() in ("", "unknown"):
+        return ""
+    # "Drone · Drone", "Action cam · Action camera": a subtype that only
+    # restates the category adds nothing.
+    a, b = re.sub(r"[^a-z]", "", sub.lower()), re.sub(r"[^a-z]", "", cat)
+    if a.startswith(b) or b.startswith(a):
+        return ""
+    return sub.title()
+
+
 def card_name(card):
     """The product's display name — question-form headings need it in helper
     sections that only receive the card."""
@@ -1297,8 +1334,8 @@ def render_page(card, image_url=None, surface_map=None):
     ident = card["identity"]
     name = ident["display_name"]
     brand = ident.get("brand", "")
-    subcat = (ident.get("subcategory") or "").title()
-    cat = (ident.get("category") or "").title()
+    subcat = display_subtype(card)
+    cat = (ident.get("category") or "").replace("_", " ").title()
     year = ident.get("year_introduced") or ""
     descriptor = " · ".join([x for x in [brand, f"{subcat} {cat}".strip(), str(year)] if x])
     # "Also known as" — one readable spelling per other name, none the title
@@ -1824,7 +1861,7 @@ def teaser_entry(card):
         "display_name": ident["display_name"],
         "brand": ident.get("brand", ""),
         "category": (ident.get("category") or "").title(),
-        "subcategory": (ident.get("subcategory") or "").title(),
+        "subcategory": display_subtype(card),
         "image_thumb": ident.get("image_thumb") or card.get("image_thumb") or "",
         "source_count": card.get("freshness", {}).get("source_count", len(card.get("sources", []))),
         "confidence": card.get("confidence", {}).get("overall", "unknown"),
@@ -2822,9 +2859,7 @@ def _brand_teaser_card(card):
     name = card_name(card)
     img = (ident.get("image_hero") or ident.get("image_thumb")
            or card.get("image_thumb") or "")
-    sub = (ident.get("subcategory") or "").replace("-", " ").strip()
-    sub = "" if sub in ("", "unknown") else sub.title()
-    meta = sub or (ident.get("category") or "").title()
+    meta = display_subtype(card) or (ident.get("category") or "").replace("_", " ").title()
     if img:
         media = (f'<a class="card-image" href="/cards/{esc(cid)}/">'
                  f'<img src="{esc(img)}" alt="{esc(name)}" loading="lazy"></a>')

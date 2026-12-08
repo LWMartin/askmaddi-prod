@@ -12,10 +12,36 @@ let _manifestCache = null;
 // card's own lowercase category. Order here is only a fallback — the buckets
 // follow the manifest, which build_site already groups body -> lens -> support.
 const CATEGORY_META = {
-    body: { id: 'cat-bodies', label: 'Bodies' },
-    lens: { id: 'cat-lenses', label: 'Lenses' },
-    support: { id: 'cat-support', label: 'Support' },
+    body: { id: 'cat-bodies', label: 'Bodies', one: 'Body', noun: 'bodies' },
+    lens: { id: 'cat-lenses', label: 'Lenses', one: 'Lens', noun: 'lenses' },
+    support: { id: 'cat-support', label: 'Support', one: 'Support', noun: 'support items' },
+    drone: { id: 'cat-drones', label: 'Drones', one: 'Drone', noun: 'drones' },
+    action_cam: { id: 'cat-action-cams', label: 'Action cams', one: 'Action cam', noun: 'action cams' },
+    gimbal: { id: 'cat-gimbals', label: 'Gimbals', one: 'Gimbal', noun: 'gimbals' },
+    flash: { id: 'cat-flash', label: 'Flash', one: 'Flash', noun: 'flashes' },
 };
+
+// Tiles shown per category before "Show all": the full grid made the homepage
+// a ~45,000px scroll (2026-12-08). The rest render on demand, in place.
+// Four on a phone, where the grid is one column.
+const SECTION_PREVIEW = (typeof matchMedia === 'function'
+    && matchMedia('(max-width: 640px)').matches) ? 4 : 8;
+
+// Mirror of build_site.retailer_from_url for the client-rendered tiles: the
+// beacon needs data-retailer to attribute a click (the gateway whitelists too).
+function retailerOf(url) {
+    let host = '';
+    try { host = new URL(url, location.href).hostname.toLowerCase(); } catch (e) { return 'other'; }
+    if (host === 'prf.hn' || host.endsWith('.prf.hn') || host.endsWith('adorama.com')) return 'adorama';
+    if (host.endsWith('ebay.com')) return 'ebay';
+    if (host.endsWith('amazon.com')) return 'amazon';
+    return 'other';
+}
+
+function prettyCategory(cat) {
+    const meta = CATEGORY_META[(cat || '').toLowerCase()];
+    return meta ? meta.one : (cat || '').replace(/_/g, ' ');
+}
 
 /**
  * Load the card manifest (cached after first fetch).
@@ -75,7 +101,7 @@ function renderAxisBar(axis) {
                     <div class="bar-pos" style="width: ${posPct}%"></div>
                     <div class="bar-neg" style="width: ${negPct}%"></div>
                 </div>
-                <span class="axis-pct" title="${grounded}" aria-label="${grounded}">${posPct}%</span>
+                <span class="axis-pct" title="${grounded}" aria-label="${grounded}"><b class="pct-pos">${posPct}</b><i>/</i><b class="pct-neu">${neuPct}</b><i>/</i><b class="pct-neg">${negPct}</b></span>
             </div>
         </div>
     `;
@@ -85,7 +111,7 @@ function renderAxisBar(axis) {
  * Format price for display. Returns "Check price" if zero/null.
  */
 function formatPrice(price) {
-    if (!price || price <= 0) return 'Check price';
+    if (!price || price <= 0) return '';
     return '$' + price.toLocaleString('en-US', { maximumFractionDigits: 0 });
 }
 
@@ -101,8 +127,13 @@ function renderTeaserCard(card, opts = {}) {
         ? `<img src="${card.image_thumb}" alt="${card.display_name}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><div class="image-placeholder" style="display:none">📷</div>`
         : `<div class="image-placeholder">📷</div>`;
 
-    const newLabel = formatPrice(card.pricing?.new_price);
-    const usedLabel = formatPrice(card.pricing?.used_price);
+    // "$699 new" / "$525 used" when priced; otherwise a plain verb rather than
+    // the old "Check price new" (a price word with no price).
+    const newPrice = formatPrice(card.pricing?.new_price);
+    const usedPrice = formatPrice(card.pricing?.used_price);
+    const newLabel = newPrice ? `${newPrice} new` : 'Check price';
+    const usedLabel = usedPrice ? `${usedPrice} used` : 'See used';
+    const cat = (card.category || 'unknown').toLowerCase();
 
     const newUrl = card.pricing?.new_url || '#';
     const usedUrl = card.pricing?.used_url || '#';
@@ -114,7 +145,7 @@ function renderTeaserCard(card, opts = {}) {
     const amazonUrl = card.pricing?.amazon_url || '';
     const amazonBtn = amazonUrl
         ? `<a href="${amazonUrl}" target="_blank" rel="nofollow noopener sponsored"
-              data-out data-retailer="amazon" class="btn-affiliate btn-buy-amazon">
+              data-out data-retailer="amazon" data-category="${cat}" class="btn-affiliate btn-buy-amazon">
                See price on Amazon
            </a>`
         : '';
@@ -128,18 +159,21 @@ function renderTeaserCard(card, opts = {}) {
             </div>
             <div class="card-body">
                 <h3 class="product-name">${card.display_name}</h3>
-                <p class="product-meta">${card.brand} · ${card.category} · ${card.subcategory}</p>
+                <p class="product-meta">${[card.brand, prettyCategory(card.category), card.subcategory].filter(Boolean).join(' · ')}</p>
 
                 <div class="axes-list">
                     ${axes}
                 </div>
+                ${axes ? '<p class="axis-legend">% <span class="pct-pos">positive</span> / <span class="pct-neu">neutral</span> / <span class="pct-neg">negative</span></p>' : ''}
 
                 <div class="card-actions">
-                    <a href="${newUrl}" target="_blank" rel="noopener" class="btn-affiliate btn-buy-new">
-                        ${newLabel} new
+                    <a href="${newUrl}" target="_blank" rel="nofollow noopener sponsored" class="btn-affiliate btn-buy-new"
+                       data-out data-retailer="${retailerOf(newUrl)}" data-category="${cat}">
+                        ${newLabel}
                     </a>
-                    <a href="${usedUrl}" target="_blank" rel="noopener" class="btn-affiliate btn-buy-used">
-                        ${usedLabel} used
+                    <a href="${usedUrl}" target="_blank" rel="nofollow noopener sponsored" class="btn-affiliate btn-buy-used"
+                       data-out data-retailer="${retailerOf(usedUrl)}" data-category="${cat}">
+                        ${usedLabel}
                     </a>
                     ${amazonBtn}
                 </div>
@@ -198,15 +232,31 @@ export async function renderCardGrid(containerSelector) {
         <div class="hero-feature">${renderTeaserCard(hero, { hero: true })}</div>
         <hr class="hero-rule">`;
 
-    const sectionsHtml = buckets.map(b => `
+    const sectionsHtml = buckets.map(b => {
+        const more = b.cards.length - SECTION_PREVIEW;
+        const noun = (CATEGORY_META[b.key] || {}).noun || b.label.toLowerCase();
+        return `
         <section class="cat-section" id="${b.id}">
             <h3 class="cat-heading">${b.label}</h3>
-            <div class="card-grid">${b.cards.map(c => renderTeaserCard(c)).join('')}</div>
-        </section>`).join('');
+            <div class="card-grid">${b.cards.slice(0, SECTION_PREVIEW).map(c => renderTeaserCard(c)).join('')}</div>
+            ${more > 0 ? `<button type="button" class="cat-more" data-cat-key="${b.key}">Show all ${b.cards.length} ${noun}</button>` : ''}
+        </section>`;
+    }).join('');
 
     section.innerHTML =
         '<h2 class="section-heading">Recent review comparisons</h2>'
         + navHtml + heroHtml + sectionsHtml;
+
+    // "Show all": render the rest of that section in place, then drop the button.
+    section.querySelectorAll('.cat-more').forEach(btn => {
+        btn.addEventListener('click', () => {
+            const b = byKey[btn.getAttribute('data-cat-key')];
+            const grid = btn.previousElementSibling;
+            grid.insertAdjacentHTML('beforeend',
+                b.cards.slice(SECTION_PREVIEW).map(c => renderTeaserCard(c)).join(''));
+            btn.remove();
+        });
+    });
 
     _initScrollSpy(section);
     _initToTop();

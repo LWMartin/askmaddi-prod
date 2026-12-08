@@ -1,0 +1,22 @@
+{
+ "_description": "Casing/format-only display-name corrections for 14 cards minted or rebuilt after the 2026-11-17 pass (identity not in question: every name is the one the card's own review titles use). Lens raw names (e.g. 'Canon 400mm f5.6') are NOT here: those are held-identity rows that need the per-card identity settled first. Same tool and checks as 2026-11-17-display-names.json: tools/rename_cards.py.",
+ "rule_approved_by": "Lee, 2026-11-18",
+ "rows_derived_on": "2026-12-08",
+ "rows_applied_by": "Lee, on the box (dry run first)",
+ "renames": [
+  {"slug": "canon-eos-20d", "old": "Canon eos 20d", "new": "Canon EOS 20D"},
+  {"slug": "canon-powershot-sx50", "old": "Canon powershot sx50", "new": "Canon PowerShot SX50 HS"},
+  {"slug": "canon-powershot-sx710", "old": "Canon powershot sx710", "new": "Canon PowerShot SX710 HS"},
+  {"slug": "fujifilm-x-e5", "old": "Fujifilm x e5", "new": "Fujifilm X-E5"},
+  {"slug": "fujifilm-x-h1", "old": "Fujifilm x h1", "new": "Fujifilm X-H1"},
+  {"slug": "hasselblad-500-cm", "old": "Hasselblad 500 cm", "new": "Hasselblad 500C/M"},
+  {"slug": "hasselblad-x1d-ii", "old": "Hasselblad x1d ii", "new": "Hasselblad X1D II 50C"},
+  {"slug": "manfrotto-546b-aluminum-professional-video", "old": "Manfrotto 546b aluminum professional video", "new": "Manfrotto 546B Aluminum Professional Video Tripod"},
+  {"slug": "nikon-d3200", "old": "Nikon d3200", "new": "Nikon D3200"},
+  {"slug": "nikon-z70", "old": "Nikon z70", "new": "Nikon Z70"},
+  {"slug": "nikon-zf", "old": "Nikon zf", "new": "Nikon Zf"},
+  {"slug": "om-system-om-1-ii", "old": "OM SYSTEM om 1 ii", "new": "OM System OM-1 Mark II"},
+  {"slug": "sony-a7s-ii", "old": "Sony a7s ii", "new": "Sony A7S II"},
+  {"slug": "sony-rx10-ii", "old": "Sony rx10 ii", "new": "Sony RX10 II"}
+ ]
+}
