@@ -1,0 +1,23 @@
+{
+ "_description": "Display names for the 2026-12-08 lens-coverage re-points, applied AFTER tools/fix_wrong_listing.py --plan tools/rename_plans/2026-12-08-lens-repoint.json (which clears the old Adorama pins, so the rename's price-identity check has nothing to withdraw). Same tool and checks as 2026-11-17-display-names.json.",
+ "rule_approved_by": "Lee, 2026-11-18",
+ "rows_derived_on": "2026-12-08",
+ "rows_applied_by": "Lee, on the box (dry run first)",
+ "renames": [
+  {
+   "slug": "sony-85mm-f1-4",
+   "old": "Sony FE 85mm f/1.4 GM",
+   "new": "Sony FE 85mm f/1.4 GM II"
+  },
+  {
+   "slug": "sony-70-200mm-f2-8",
+   "old": "Sony FE 70-200mm f/2.8 GM OSS II",
+   "new": "Sony FE 70-200mm f/2.8 GM OSS"
+  },
+  {
+   "slug": "sirui-15mm-f1-6",
+   "old": "Sirui 15mm f1.6",
+   "new": "Sirui Aurora 15mm f/1.6"
+  }
+ ]
+}

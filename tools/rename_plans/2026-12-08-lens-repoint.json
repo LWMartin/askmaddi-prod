@@ -1,0 +1,34 @@
+{
+ "_description": "Lens-coverage re-points (registry v1.29.0, 2026-12-08), by the 11-18 rule Lee approved: the reviews decide only when unanimous or one product holds a majority of at least 6 matching the slug's focal length and aperture; no other card covers these products. Two cards carry a live Adorama product pin matched to the OLD product, which fix_wrong_listing clears (receipt under pricing.withdrawn_pin); the next price_writeback run can re-pin through the corrected part number. Then tools/rename_cards.py with 2026-12-08-lens-names.json. Part numbers: SEL85F14GM2 (Sony product pages), SEL70200GM (Sony's gen-I FE 70-200mm F2.8 GM OSS); the Sirui Aurora 15mm part number is not verified, so that row unbinds only.",
+ "rule_approved_by": "Lee, 2026-11-18",
+ "rows_derived_on": "2026-12-08",
+ "rows_applied_by": "Lee, on the box (dry run first)",
+ "repoints": [
+  {
+   "slug": "sony-85mm-f1-4",
+   "expect_item": "117496863062",
+   "expect_mpn": "",
+   "mpn": "SEL85F14GM2",
+   "new_name": "Sony FE 85mm f/1.4 GM II",
+   "expect_new_pin": "https://www.adorama.com/sony-fe-85-mm-f-1-4-gm-lens/p/iso8514gm",
+   "reason": "reviews 12 of 16 named are the FE 85mm f/1.4 GM II; listing and new-price pin were the FE 85mm f/1.4 GM (gen I)"
+  },
+  {
+   "slug": "sony-70-200mm-f2-8",
+   "expect_item": "204784953230",
+   "expect_mpn": "SEL70200GM2",
+   "mpn": "SEL70200GM",
+   "new_name": "Sony FE 70-200mm f/2.8 GM OSS",
+   "expect_new_pin": "https://www.adorama.com/sony-fe-70-200-mm-f-2-8-gm-oss-ii-lens/p/iso70200gm2",
+   "reason": "reviews 4/4 are the FE 70-200mm f/2.8 GM OSS (gen I); listing and new-price pin were the GM OSS II"
+  },
+  {
+   "slug": "sirui-15mm-f1-6",
+   "expect_item": "820137297525",
+   "expect_mpn": null,
+   "mpn": null,
+   "new_name": "Sirui Aurora 15mm f/1.6",
+   "reason": "reviews 9 of 15 named are the Aurora 15mm f/1.6 autofocus prime; listing was a used Vision Prime 1 15mm T1.6 cine lens"
+  }
+ ]
+}
