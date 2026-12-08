@@ -98,7 +98,67 @@ def listing_matches(title, tokens):
     t_nospace = re.sub(r"[\s\-]+", "", t)
     if any(bad in t for bad in TITLE_BLACKLIST):
         return False
+    if boundary_enabled():
+        return all(token_matches(t, tok, tokens) for tok in tokens)
     return all(tok in t or re.sub(r"[\s\-]+", "", tok) in t_nospace for tok in tokens)
+
+
+# ── Model-code boundary (2026-12-08) ─────────────────────────────────────────
+# The containment test above lets a model code match INSIDE a longer one once
+# spaces and hyphens are gone: the nikon-z70 card (camera unshipped) showed
+# "from $869 used" over 34 listings because 'z70' is inside 'nikkorz70200'
+# (Z 70-200 lenses and Z 7-family kits), and the same containment reads 'z7'
+# in 'Z 7II' and 'a7' in 'A7R IV'. A token carrying a DIGIT (a model code) is
+# now matched like phantom-ops alias_boundary: separator-tolerant exactly as
+# before (spaces/hyphens between any characters), but an occurrence counts only
+# if what follows it is not
+#   - a glued letter or digit, unless that continuation is another of the
+#     query's own tokens ('Sony A7 IV' still matches 'A7IV');
+#   - a hyphen and a digit (a range: 'Z 70-200');
+#   - a generation suffix ('II'..'X', 'Mark II') that is not a query token
+#     ('Z7 II' is the successor).
+# Word tokens without a digit keep containment (plurals, 'carbon' in 'carbon
+# fiber'). New subset of old: it only ever drops listings. Ships OFF until the
+# box measure passes (tools/measure_used_boundary.py; pre-registration in
+# phantom-ops claude/notes/2026-12-08-askmaddi-used-price-boundary-
+# preregistration.md). MADDI_USED_BOUNDARY=1 turns it on.
+BOUNDARY_ENV = "MADDI_USED_BOUNDARY"
+_GEN_SUFFIX = re.compile(r"^[\s\-]*(?:(?:mark|mk)[\s\-.]*(?:ii|iii|iv|v|vi|vii|viii|ix|x|\d{1,2})"
+                         r"|ii|iii|iv|v|vi|vii|viii|ix|x)(?![a-z0-9])")
+
+
+def boundary_enabled():
+    import os
+    return os.environ.get(BOUNDARY_ENV, "0") == "1"
+
+
+def _tok_re(tok):
+    chars = re.sub(r"[\s\-]+", "", tok)
+    return re.compile(r"[\s\-]*".join(re.escape(c) for c in chars)) if chars else None
+
+
+def token_matches(t, tok, tokens):
+    """Does token `tok` occur in lowercased title `t` (see block comment)?"""
+    if not re.search(r"\d", tok):
+        return tok in t or re.sub(r"[\s\-]+", "", tok) in re.sub(r"[\s\-]+", "", t)
+    rx = _tok_re(tok)
+    if rx is None:
+        return False
+    others = [_tok_re(o) for o in tokens if o != tok]
+    others = [o for o in others if o is not None]
+    own_words = {re.sub(r"[\s\-]+", "", o) for o in tokens}
+    for m in rx.finditer(t):
+        rest = t[m.end():]
+        if rest[:1].isalnum():
+            if not any(o.match(rest) for o in others):
+                continue                    # glued into a longer code
+        elif re.match(r"-\d", rest):
+            continue                        # a range: 'z 70-200'
+        g = _GEN_SUFFIX.match(rest)
+        if g and re.sub(r"[\s\-.]+", "", g.group(0)) not in own_words:
+            continue                        # names the successor
+        return True
+    return False
 
 
 def parse_price(item):
@@ -184,7 +244,14 @@ def main():
     ap.add_argument("--from-json", default=None,
                     help="dir of {card_id}.json gateway-shaped fixtures (offline/test)")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--capture", default=None,
+                    help="also write each gateway response to DIR/{card_id}.json "
+                         "(the --from-json shape), for offline measurement")
+    ap.add_argument("--sleep", type=float, default=0.0,
+                    help="seconds between gateway calls (politeness on one-off runs)")
     args = ap.parse_args()
+    if args.capture:
+        Path(args.capture).mkdir(parents=True, exist_ok=True)
 
     cards = sorted(Path(args.cards_dir).glob("*.json"))
     if not cards:
@@ -207,6 +274,13 @@ def main():
             except Exception as e:
                 print(f"  ! {path.stem}: gateway fetch failed ({type(e).__name__}: {e})")
                 continue
+            if args.capture:
+                (Path(args.capture) / f"{path.stem}.json").write_text(
+                    json.dumps({"query": query, "items": items}, ensure_ascii=False),
+                    encoding="utf-8")
+            if args.sleep:
+                import time
+                time.sleep(args.sleep)
         if refresh_card(path, items, dry_run=args.dry_run):
             changed += 1
 

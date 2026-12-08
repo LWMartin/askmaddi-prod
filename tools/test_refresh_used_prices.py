@@ -164,3 +164,64 @@ def test_blacklist_gains_empty_box_class():
     """The 2026-07-16 poison class now filters price bands too."""
     import refresh_used_prices as rup
     assert "empty box" in rup.TITLE_BLACKLIST
+
+
+# ── Model-code boundary (2026-12-08, MADDI_USED_BOUNDARY) ─────────────────────
+import os  # noqa: E402
+import pytest  # noqa: E402
+
+BOUNDARY_CASES = [
+    # (query, title, matches with the boundary ON)
+    ("Nikon Z70", "Nikon Z70 Mirrorless Camera Body", True),
+    ("Nikon Z70", "Nikon Z 7II body + NIKKOR Z 70-200mm f/2.8", False),   # the live $869
+    ("Nikon Z70", "Nikon Nikkor Z 70-200mm f/2.8 VR S", False),
+    ("Nikon Z70", "Nikon Z70 + 16-50mm kit", True),
+    ("Nikon Z7", "Nikon Z 7II Mirrorless", False),
+    ("Nikon Z7", "Nikon Z7 II body", False),
+    ("Nikon Z7", "Nikon Z 7 FX body", True),
+    ("Sony A7 IV", "Sony A7IV body", True),            # glued into the next query token
+    ("Sony A7 IV", "Sony A7R IV body", False),
+    ("Fujifilm X100V", "Fujifilm X100VI", False),
+    ("Canon EOS R5", "Canon EOS R5 Mark II", False),
+    ("Sony FE 70-200mm f/2.8 GM OSS", "Sony FE 70-200 mm f/2.8 GM OSS lens", True),
+    ("Canon RF 50mm f/1.2L", "Canon RF 50mm f1.2L USM", True),
+    ("Peak Design Travel Tripod carbon", "Peak Design Travel Tripod Carbon Fiber", True),
+]
+
+
+@pytest.mark.parametrize("query,title,want", BOUNDARY_CASES)
+def test_boundary_on(monkeypatch, query, title, want):
+    monkeypatch.setenv("MADDI_USED_BOUNDARY", "1")
+    assert listing_matches(title, significant_tokens(query)) is want
+
+
+def test_boundary_is_off_by_default_and_off_keeps_containment(monkeypatch):
+    monkeypatch.delenv("MADDI_USED_BOUNDARY", raising=False)
+    assert listing_matches("Nikon Nikkor Z 70-200mm f/2.8 VR S", significant_tokens("Nikon Z70"))
+
+
+@pytest.mark.parametrize("query,title,_", BOUNDARY_CASES)
+def test_boundary_only_ever_drops(monkeypatch, query, title, _):
+    """ON is a subset of OFF: a title ON admits, OFF admitted too."""
+    toks = significant_tokens(query)
+    monkeypatch.setenv("MADDI_USED_BOUNDARY", "1")
+    on = listing_matches(title, toks)
+    monkeypatch.setenv("MADDI_USED_BOUNDARY", "0")
+    assert not on or listing_matches(title, toks)
+
+
+def test_measure_tool_reports_flips(tmp_path):
+    import measure_used_boundary as mub
+    cards, cap = tmp_path / "cards", tmp_path / "cap"
+    cards.mkdir(), cap.mkdir()
+    (cards / "nikon-z70.json").write_text(json.dumps(
+        {"identity": {"display_name": "Nikon Z70"}, "pricing": {}}))
+    it = lambda n, p: {"name": n, "price": str(p), "currency": "USD", "condition": "Used"}
+    (cap / "nikon-z70.json").write_text(json.dumps({"query": "Nikon Z70", "items": [
+        it("Nikon Z 7II body + NIKKOR Z 70-200mm f/2.8", 1900),
+        it("Nikon Nikkor Z 70-200mm f/2.8 VR S", 1700),
+        it("Nikon Z7 w/ Z 70-200 f4", 1500), it("Nikon Z70 body", 2100)]}))
+    [r] = mub.measure(cards, cap)
+    assert r["off_bands"] and not r["on_bands"]              # newly gated
+    assert len(r["dropped"]) == 3 and not r["added"]
+    assert os.environ.get("MADDI_USED_BOUNDARY") is None     # switch restored
