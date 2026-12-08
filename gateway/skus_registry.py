@@ -932,6 +932,79 @@ def unbind_listing(slug, expect_item_id, provenance, path=SKUS_PATH):
     return 'unbound'
 
 
+# What a DEAD listing takes with it: only the things that point AT the listing.
+_DEAD_LISTING_IDENTITY_FIELDS = ('price_seen',)
+
+
+def retire_dead_listing(slug, expect_item_id, provenance, path=SKUS_PATH):
+    """Take an ENDED eBay listing off a spine entry, keeping its photo.
+
+    The sibling of unbind_listing for the other way a listing goes bad
+    (2026-12-08: image_health_check found 74 spine listings answering getItem
+    404). unbind_listing is for a WRONG-PRODUCT listing, so it clears the
+    listing's photo, catalog image and title with it. A dead listing was the
+    RIGHT product: its photo still shows the right thing, and the card keeps
+    serving it until a live listing replaces it (or eBay purges the image,
+    which image_health_check reports as dead-url). Clearing it here would
+    blank a correct hero for nothing.
+
+    Cleared: marketplace_ids.ebay_legacy_item_id, affiliate.ebay_epn_url,
+    identity.price_seen (a price from a listing that no longer exists).
+    Kept: identity.{image, image_catalog, image_provenance, market_title},
+    marketplace_ids.ebay_epid (a catalog id, not a listing), and everything
+    product-level.
+
+    The receipt lands on `unbound_listings` with reason 'dead-listing', so the
+    existing readers all do the right thing with no change: rebind_firewall
+    and bind_listing refuse that item id, and tools/bind_listing.py
+    --all-unbound selects the entry (receipt + empty slot) and binds a live
+    listing that STATES the part number — writing its photo over the old one.
+
+    COMPARE-AND-SWAP on the bound listing, as unbind_listing. The caller is
+    responsible for having confirmed the 404; this door only writes.
+
+    Returns 'retired' | 'stale-expect' | 'no-listing' | 'missing-slug'. Atomic.
+    """
+    registry = load_registry(path)
+    skus = registry.setdefault('skus', {})
+    entry = skus.get(slug)
+    if entry is None:
+        return 'missing-slug'
+    current = str(get_marketplace_id(entry, 'ebay_legacy_item_id') or '').strip()
+    if not current:
+        return 'no-listing'
+    if current != str(expect_item_id or '').strip():
+        return 'stale-expect'
+
+    epid = get_marketplace_id(entry, 'ebay_epid') or ''
+    identity = entry.setdefault('identity', {})
+    ids = entry.setdefault('marketplace_ids', {})
+    # An old-shape entry kept its catalog id on identity.epid; creating the
+    # marketplace_ids block would hide it from get_marketplace_id. Carry it.
+    ids.setdefault('ebay_epid', epid)
+    affiliate = entry.setdefault('affiliate', {})
+    receipt = {
+        'item_id': current,
+        'epid': epid,
+        'affiliate_url': affiliate.get('ebay_epn_url', ''),
+        'reason': 'dead-listing',
+        'kept_photo': True,
+        'unbound_at': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()),
+    }
+    for field in _DEAD_LISTING_IDENTITY_FIELDS:
+        if field in identity:
+            receipt[field] = identity.pop(field)
+    receipt.update(dict(provenance or {}))
+    receipt['reason'] = 'dead-listing'   # provenance may annotate, never relabel
+    identity.pop('legacy_item_id', None)  # old-shape shadow of the item id
+    ids['ebay_legacy_item_id'] = ''
+    affiliate['ebay_epn_url'] = ''
+    entry.setdefault('unbound_listings', []).append(receipt)
+    registry['as_of'] = time.strftime('%Y-%m-%d', time.gmtime())
+    _atomic_write(registry, path)
+    return 'retired'
+
+
 def cleared_gtin_set(entry):
     """The digit-normalised GTINs a human cleared off this entry (clear_gtin
     receipts). Every GTIN writer refuses these — the firewall that keeps a
