@@ -88,9 +88,17 @@ def condition_slug(cond):
     return "pre_owned"  # unknown-but-not-new: bucket conservatively
 
 
+class _Tokens(list):
+    """The required tokens, carrying every word of the query (`words`, one-letter
+    words included) for the model-code boundary's glue and suffix tests."""
+    words = None
+
+
 def significant_tokens(query):
     toks = [t.lower() for t in re.split(r"[\s/|]+", query) if len(t) >= 2]
-    return [t for t in toks if t not in TOKEN_STOPWORDS]
+    out = _Tokens(t for t in toks if t not in TOKEN_STOPWORDS)
+    out.words = [w for w in re.split(r"[\s/|]+", (query or "").lower()) if w]
+    return out
 
 
 def listing_matches(title, tokens):
@@ -99,7 +107,8 @@ def listing_matches(title, tokens):
     if any(bad in t for bad in TITLE_BLACKLIST):
         return False
     if boundary_enabled():
-        return all(token_matches(t, tok, tokens) for tok in tokens)
+        words = getattr(tokens, "words", None) or query_words(tokens)
+        return all(token_matches(t, tok, tokens, words) for tok in tokens)
     return all(tok in t or re.sub(r"[\s\-]+", "", tok) in t_nospace for tok in tokens)
 
 
@@ -123,8 +132,11 @@ def listing_matches(title, tokens):
 # phantom-ops claude/notes/2026-12-08-askmaddi-used-price-boundary-
 # preregistration.md). MADDI_USED_BOUNDARY=1 turns it on.
 BOUNDARY_ENV = "MADDI_USED_BOUNDARY"
-_GEN_SUFFIX = re.compile(r"^[\s\-]*(?:(?:mark|mk)[\s\-.]*(?:ii|iii|iv|v|vi|vii|viii|ix|x|\d{1,2})"
-                         r"|ii|iii|iv|v|vi|vii|viii|ix|x)(?![a-z0-9])")
+# v2 (2026-12-08, after the v1 box measure FAILED at 62.5 % precision): bare 'x'
+# is not a suffix ("X Series", "X mount"); 'mark x' still is.
+_GEN_SUFFIX = re.compile(r"^[\s\-]*(?:(mark|mk)[\s\-.]*(ii|iii|iv|v|vi|vii|viii|ix|x|\d{1,2})"
+                         r"|(ii|iii|iv|v|vi|vii|viii|ix))(?![a-z0-9])")
+_RANGE_TAIL = re.compile(r"-(\d+)")
 
 
 def boundary_enabled():
@@ -137,26 +149,55 @@ def _tok_re(tok):
     return re.compile(r"[\s\-]*".join(re.escape(c) for c in chars)) if chars else None
 
 
-def token_matches(t, tok, tokens):
-    """Does token `tok` occur in lowercased title `t` (see block comment)?"""
+def query_words(tokens_or_query):
+    """Every fragment of the query, one-letter words included (v1 lost the
+    'v' of 'Sony A7 V' and the 's' of 'Z 35mm f/1.8 S' to significant_tokens)."""
+    if isinstance(tokens_or_query, str):
+        parts = re.split(r"[\s/|]+", tokens_or_query.lower())
+    else:
+        parts = [w for t in tokens_or_query for w in re.split(r"[\s/|]+", t.lower())]
+    return [w for w in parts if w]
+
+
+def _is_model_code(tok):
+    """A letter and a digit, and neither an f-number ('f2.8') nor a focal
+    length ('150mm'): 'z70', 'r6', 'a7', 'x-t30', 'om-1'."""
+    return (bool(re.search(r"\d", tok)) and bool(re.search(r"[a-z]", tok))
+            and not re.match(r"f\d", tok) and not re.search(r"\d+mm$", tok))
+
+
+def token_matches(t, tok, tokens, words=None):
+    """Does token `tok` occur in lowercased title `t` (see block comment)?
+    `words`: the query's words (query_words); defaults to the tokens' own."""
     if not re.search(r"\d", tok):
         return tok in t or re.sub(r"[\s\-]+", "", tok) in re.sub(r"[\s\-]+", "", t)
     rx = _tok_re(tok)
     if rx is None:
         return False
-    others = [_tok_re(o) for o in tokens if o != tok]
-    others = [o for o in others if o is not None]
-    own_words = {re.sub(r"[\s\-]+", "", o) for o in tokens}
+    words = [w for w in (words or query_words(tokens))]
+    own = {re.sub(r"[\s\-]+", "", w) for w in words}
+    others = [r for r in (_tok_re(w) for w in words
+                          if re.sub(r"[\s\-]+", "", w) != re.sub(r"[\s\-]+", "", tok))
+              if r is not None]
     for m in rx.finditer(t):
-        rest = t[m.end():]
+        before, rest = t[:m.start()], t[m.end():]
+        # range END ('400mm' inside '100-400mm'): only if the start is a query word
+        if tok[:1].isdigit():
+            b = re.search(r"(\d+)-$", before)
+            if b and b.group(1) not in own:
+                continue
         if rest[:1].isalnum():
             if not any(o.match(rest) for o in others):
                 continue                    # glued into a longer code
-        elif re.match(r"-\d", rest):
-            continue                        # a range: 'z 70-200'
+        else:
+            r = _RANGE_TAIL.match(rest)
+            if r and _is_model_code(tok) and r.group(1) not in own:
+                continue                    # a range: 'z 70-200'
         g = _GEN_SUFFIX.match(rest)
-        if g and re.sub(r"[\s\-.]+", "", g.group(0)) not in own_words:
-            continue                        # names the successor
+        if g:
+            numeral = g.group(2) or g.group(3)
+            if numeral not in own:
+                continue                    # names the successor
         return True
     return False
 

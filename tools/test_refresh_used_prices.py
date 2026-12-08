@@ -186,6 +186,26 @@ BOUNDARY_CASES = [
     ("Sony FE 70-200mm f/2.8 GM OSS", "Sony FE 70-200 mm f/2.8 GM OSS lens", True),
     ("Canon RF 50mm f/1.2L", "Canon RF 50mm f1.2L USM", True),
     ("Peak Design Travel Tripod carbon", "Peak Design Travel Tripod Carbon Fiber", True),
+    # v1 box-measure failures (62.5 % precision), each a v2 change:
+    ("Canon EOS R6 Mark II", "Canon EOS R6 Mark II Mirrorless Camera (Body Only)", True),
+    ("Canon EOS R6 Mark II", "Canon EOS R6 Mark III Mirrorless 32.5MP", False),
+    ("Sony A7S III", "MINT - Sony A7S Mark III 3 Mirrorless Camera Body", True),
+    ("Sigma 10 18mm f2.8", "Sigma 10-18mm F2.8 DC DN Contemporary for L Mount", True),
+    ("Canon 18 150mm f3.5", "Canon EF-M 18-150mm f3.5-6.3 IS STM Lens #801", True),
+    ("Sony FE 100-400mm f/4.5 GM OSS", "Sony FE 100-400mm f4.5-5.6 GM OSS Lens SEL100400GM", True),
+    ("Sony A7 V", "Sony Alpha A7 V ILCE-7M5 33MP Mirrorless Camera Body Only - A7V", True),
+    ("Sony A7 V", "Sony a7R V 61MP Mirrorless Digital Camera - Black (Body Only)", False),
+    ("Sony A7 V", "Sony a7 IV body", False),
+    ("Nikon NIKKOR Z 35mm f/1.8 S", "Nikon Nikkor Z 35mm F/1.8S brilliant optics", True),
+    ("Nikon NIKKOR Z 35mm f/1.8 S", "Nikon AF-S NIKKOR 35mm f/1.8G ED DSLR Lens", False),
+    ("Hasselblad 500C/M", "Hasselblad 500CM C/M Body Medium Format Camera", True),
+    ("Fujifilm X-E3", "Fujifilm X-E3 X Series 24.3MP Mirrorless Camera Black", True),
+    ("Fujifilm XF 27mm f/2.8", "Fujifilm Super EBC XF 27mm f/2.8 X mount Lens", True),
+    # v2 range end: a prime's focal length inside a zoom's range
+    ("Sony FE 400mm f/4.5 GM OSS", "Sony FE 100-400mm f4.5-5.6 GM OSS Lens SEL100400GM", False),
+    ("Canon 400mm f5.6", "Canon RF100-400mm F5.6-8 is USM Lens", False),
+    ("Nikon 200mm f2", "Nikon AF-S NIKKOR 70-200mm f2.8E FL ED VR Lens", False),
+    ("Nikon 70 200mm f4", "Nikon Nikkor AF-S 70-200mm f4 G VR ED IF Lens", True),
 ]
 
 

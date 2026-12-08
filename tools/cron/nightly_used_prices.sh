@@ -55,8 +55,12 @@ if [ "$FENCE" -eq 3 ]; then
     echo "$(date -Iseconds) proceeding over pipeline-owned dirt (will bank via bot_push)"
 fi
 
-# Stage 1: fetch
-if ! python3 tools/refresh_used_prices.py --cards-dir data/cards/ --gateway "$GATEWAY"; then
+# Stage 1: fetch. --capture keeps tonight's gateway responses (replaced each
+# night, no extra calls) so a matcher change can be measured offline on real
+# listings: tools/measure_used_boundary.py --capture "$CAPTURE" (2026-12-08).
+CAPTURE="/home/askmaddi/.askmaddi-bot/used_capture"
+rm -rf "$CAPTURE"
+if ! python3 tools/refresh_used_prices.py --cards-dir data/cards/ --gateway "$GATEWAY" --capture "$CAPTURE"; then
     echo "$(date -Iseconds) ABORT: refresh_used_prices failed"
     python3 - "$SIGNAL_DIR" <<'PYEOF'
 import json, sys, time
