@@ -468,6 +468,13 @@ def _merge_enrichment(existing, entry):
     if prior_spec_surface and not entry.get('spec_surface'):
         entry['spec_surface'] = prior_spec_surface
 
+    # AUTHORED facet correction (correct_facet, 2026-12-08): the reviewed facet
+    # and its receipt are terminal against a machine pass.
+    prior_facet_prov = existing.get('facet_provenance')
+    if prior_facet_prov:
+        entry['facet'] = get_facet(existing)
+        entry['facet_provenance'] = prior_facet_prov
+
     # GTIN anchor + receipt
     old_gtin = get_gtin(existing)
     old_prov = old_identity.get('gtin_provenance')
@@ -1017,6 +1024,49 @@ def correct_brand(slug, new_brand, provenance, expect_brand, path=SKUS_PATH):
     prov.setdefault('corrected_from', identity.get('brand'))
     identity['brand'] = new_brand
     identity['brand_provenance'] = prov
+    registry['as_of'] = time.strftime('%Y-%m-%d', time.gmtime())
+    _atomic_write(registry, path)
+    return 'corrected'
+
+
+# Roles a spine entry may carry (`facet`). The build reads the facet to pick
+# the extraction vocabulary and the card category (2026-12-01 ruling: "spine
+# facet decides build category"), so a wrong facet re-extracts a camera with
+# lens axes or an action cam with body axes.
+FACETS = frozenset({'body', 'lens', 'support', 'drone', 'action_cam', 'gimbal', 'flash'})
+
+
+def correct_facet(slug, new_facet, provenance, expect_facet, path=SKUS_PATH):
+    """Overwrite a WRONG facet with a reviewed correction (2026-12-08).
+
+    Demand mints take the facet from eBay's category, and eBay files action
+    cams, a lens (Olympus 17mm f/1.2) and cinema bodies under "Digital
+    Cameras" / camcorders. This is the correction door for that class, the
+    same COMPARE-AND-SWAP as correct_brand: lands only if the current facet
+    equals `expect_facet`, else 'stale-expect'. Records `facet_provenance`
+    (with corrected_from), which _merge_enrichment carries across a listing
+    rotation; the facet itself survives because resolve re-reads the standing
+    entry's facet.
+
+    Returns 'corrected' | 'stale-expect' | 'no-op' | 'missing-slug'. Atomic.
+    """
+    new_facet = str(new_facet or '').strip()
+    if new_facet not in FACETS:
+        raise ValueError(f'unknown facet {new_facet!r}; known: {sorted(FACETS)}')
+    registry = load_registry(path)
+    entry = (registry.setdefault('skus', {})).get(slug)
+    if entry is None:
+        return 'missing-slug'
+    current = str(get_facet(entry) or '').strip()
+    if current != str(expect_facet or '').strip():
+        return 'stale-expect'
+    if current == new_facet:
+        return 'no-op'
+    prov = dict(provenance or {})
+    prov.setdefault('corrected_from', current)
+    entry['facet'] = new_facet
+    entry.pop('category', None)          # old-shape twin must not disagree
+    entry['facet_provenance'] = prov
     registry['as_of'] = time.strftime('%Y-%m-%d', time.gmtime())
     _atomic_write(registry, path)
     return 'corrected'

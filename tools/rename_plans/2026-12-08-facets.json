@@ -1,0 +1,15 @@
+{
+ "_description": "Facet corrections found by the 2026-12-08 body-type review: three products filed as camera bodies (eBay lists them under Digital Cameras) and one cinema body filed as an action cam (eBay camcorders). Each card must then be re-extracted with its correct vocabulary: tools/requeue_rebuild.py --slug <slug> (zero fetch). Applied with tools/correct_facets.py.",
+ "rows_derived_on": "2026-12-08",
+ "rows_applied_by": "Lee, on the box (dry run first)",
+ "corrections": [
+  {"slug": "dji-osmo-action-4", "old": "body", "new": "action_cam",
+   "reason": "DJI Osmo Action 4 is an action camera (eBay title: 'DJI Osmo Action 4 - Action Camera')"},
+  {"slug": "insta360-go-ultra-4k-action", "old": "body", "new": "action_cam",
+   "reason": "Insta360 GO Ultra is an action camera (eBay title: '... 4K Action Camera ...')"},
+  {"slug": "olympus-17mm-f1-2", "old": "body", "new": "lens",
+   "reason": "M.Zuiko Digital ED 17mm F1.2 PRO is a lens (MPN V311100BU000)"},
+  {"slug": "sony-fx6", "old": "action_cam", "new": "body",
+   "reason": "Sony FX6 is a full-frame E-mount Cinema Line body (eBay title: 'Sony FX6 Full-Frame Cinema Video Camera Body'), the FX3's larger sibling"}
+ ]
+}
