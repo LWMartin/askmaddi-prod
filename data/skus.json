@@ -11546,7 +11546,7 @@
       "gtin": "00027242895294",
       "marketplace_ids": {
         "ebay_epid": "",
-        "ebay_legacy_item_id": "117496863062",
+        "ebay_legacy_item_id": "",
         "amazon_asin": null
       },
       "unspsc": null,
@@ -11556,7 +11556,7 @@
       },
       "identity": {
         "brand": "SONY",
-        "mpn": "",
+        "mpn": "SEL85F14GM2",
         "gtin_provenance": {
           "chosen_source": "product.gtins",
           "conflict": false,
@@ -11591,17 +11591,15 @@
             }
           ]
         },
-        "market_title": "Sony FE 85mm f1.4 GM Lens Used Fair",
-        "image": "https://i.ebayimg.com/images/g/87cAAeSwr0dq5j0E/s-l1600.jpg",
-        "image_catalog": "https://i.ebayimg.com/images/g/DRIAAOSwglJeTjnt/s-l640.jpg",
-        "price_seen": {
-          "value": "629.99",
-          "currency": "USD",
-          "as_of": "2026-11-01T04:04:13Z"
+        "mpn_provenance": {
+          "method": "wrong-listing-correction",
+          "reason": "reviews 12 of 16 named are the FE 85mm f/1.4 GM II; listing and new-price pin were the FE 85mm f/1.4 GM (gen I)",
+          "tool": "fix_wrong_listing",
+          "corrected_from": ""
         }
       },
       "affiliate": {
-        "ebay_epn_url": "https://www.ebay.com/itm/117496863062?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "ebay_epn_url": "",
         "amazon_asin": null
       },
       "needs_review": true,
@@ -11609,8 +11607,27 @@
       "minted_needs_review": false,
       "resolved_at": "2026-11-01T04:04:13Z",
       "overrides": {
-        "display_name": "Sony FE 85mm f/1.4 GM"
-      }
+        "display_name": "Sony FE 85mm f/1.4 GM II"
+      },
+      "unbound_listings": [
+        {
+          "item_id": "117496863062",
+          "epid": "",
+          "affiliate_url": "https://www.ebay.com/itm/117496863062?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+          "unbound_at": "2026-12-08T14:59:41Z",
+          "market_title": "Sony FE 85mm f1.4 GM Lens Used Fair",
+          "image": "https://i.ebayimg.com/images/g/87cAAeSwr0dq5j0E/s-l1600.jpg",
+          "image_catalog": "https://i.ebayimg.com/images/g/DRIAAOSwglJeTjnt/s-l640.jpg",
+          "price_seen": {
+            "value": "629.99",
+            "currency": "USD",
+            "as_of": "2026-11-01T04:04:13Z"
+          },
+          "method": "unbind-wrong-product",
+          "reason": "reviews 12 of 16 named are the FE 85mm f/1.4 GM II; listing and new-price pin were the FE 85mm f/1.4 GM (gen I)",
+          "tool": "fix_wrong_listing"
+        }
+      ]
     },
     "canon-200-400mm-f4": {
       "contamination_key": "canon-200-400mm-f4",
@@ -34539,7 +34556,7 @@
       "gtin": "00027242923768",
       "marketplace_ids": {
         "ebay_epid": "",
-        "ebay_legacy_item_id": "204784953230",
+        "ebay_legacy_item_id": "",
         "amazon_asin": null
       },
       "unspsc": null,
@@ -34549,7 +34566,7 @@
       },
       "identity": {
         "brand": "Sony",
-        "mpn": "SEL70200GM2",
+        "mpn": "SEL70200GM",
         "gtin_provenance": {
           "chosen_source": "product.gtins",
           "conflict": false,
@@ -34584,17 +34601,15 @@
             }
           ]
         },
-        "market_title": "Sony FE 70-200mm f/2.8 GM OSS II Lens - SEL70200GM2 - G Master - Full-Frame NEW",
-        "image": "https://i.ebayimg.com/images/g/vlMAAOSwzUxj66W4/s-l1600.jpg",
-        "image_catalog": "https://i.ebayimg.com/images/g/sdQAAOSwNwJjYNaz/s-l640.jpg",
-        "price_seen": {
-          "value": "2239.00",
-          "currency": "USD",
-          "as_of": "2026-09-12T06:00:23Z"
+        "mpn_provenance": {
+          "method": "wrong-listing-correction",
+          "reason": "reviews 4/4 are the FE 70-200mm f/2.8 GM OSS (gen I); listing and new-price pin were the GM OSS II",
+          "tool": "fix_wrong_listing",
+          "corrected_from": "SEL70200GM2"
         }
       },
       "affiliate": {
-        "ebay_epn_url": "https://www.ebay.com/itm/204784953230?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2B0NYs8OX3wqm0SfKp9Wr5qvF5xHwy0Pp0ctb%2BiQIDOtG92B%2Bvzj0CPteVVYhEylXoupNerBLQn5r%2BKZgeKNHEunx8K936tPXEeuPRNkzVObywq9JsEot4FkfOjsJOi5KmAAZgQVsp4rdLnbua0RyOA71hdx4YcrpYX3wwwKdUinvDSRtHF6cE2LnBQFeQV3ck%3D",
+        "ebay_epn_url": "",
         "amazon_asin": null
       },
       "needs_review": true,
@@ -34602,8 +34617,27 @@
       "minted_needs_review": false,
       "resolved_at": "2026-09-12T06:00:23Z",
       "overrides": {
-        "display_name": "Sony FE 70-200mm f/2.8 GM OSS II"
-      }
+        "display_name": "Sony FE 70-200mm f/2.8 GM OSS"
+      },
+      "unbound_listings": [
+        {
+          "item_id": "204784953230",
+          "epid": "",
+          "affiliate_url": "https://www.ebay.com/itm/204784953230?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2B0NYs8OX3wqm0SfKp9Wr5qvF5xHwy0Pp0ctb%2BiQIDOtG92B%2Bvzj0CPteVVYhEylXoupNerBLQn5r%2BKZgeKNHEunx8K936tPXEeuPRNkzVObywq9JsEot4FkfOjsJOi5KmAAZgQVsp4rdLnbua0RyOA71hdx4YcrpYX3wwwKdUinvDSRtHF6cE2LnBQFeQV3ck%3D",
+          "unbound_at": "2026-12-08T14:59:41Z",
+          "market_title": "Sony FE 70-200mm f/2.8 GM OSS II Lens - SEL70200GM2 - G Master - Full-Frame NEW",
+          "image": "https://i.ebayimg.com/images/g/vlMAAOSwzUxj66W4/s-l1600.jpg",
+          "image_catalog": "https://i.ebayimg.com/images/g/sdQAAOSwNwJjYNaz/s-l640.jpg",
+          "price_seen": {
+            "value": "2239.00",
+            "currency": "USD",
+            "as_of": "2026-09-12T06:00:23Z"
+          },
+          "method": "unbind-wrong-product",
+          "reason": "reviews 4/4 are the FE 70-200mm f/2.8 GM OSS (gen I); listing and new-price pin were the GM OSS II",
+          "tool": "fix_wrong_listing"
+        }
+      ]
     },
     "nikon-10-20mm-f4-5": {
       "contamination_key": "nikon-10-20mm-f4-5",
@@ -62865,7 +62899,7 @@
       "gtin": null,
       "marketplace_ids": {
         "ebay_epid": "",
-        "ebay_legacy_item_id": "820137297525",
+        "ebay_legacy_item_id": "",
         "amazon_asin": null
       },
       "unspsc": null,
@@ -62875,29 +62909,49 @@
       },
       "identity": {
         "brand": "Sirui",
-        "mpn": "",
+        "mpn": "AU15-E",
         "gtin_provenance": {
           "chosen_source": null,
           "conflict": false,
           "observations": []
         },
-        "market_title": "Unused Sirui Vision Prime 1 15mm T1.6 Cine Lens Grey Lens for Canon EF #045",
-        "image": "https://i.ebayimg.com/images/g/29wAAeSwh9Bqq5NE/s-l1600.jpg",
-        "image_catalog": "",
-        "price_seen": {
-          "value": "890.80",
-          "currency": "USD",
-          "as_of": "2026-11-04T04:04:19Z"
+        "mpn_provenance": {
+          "method": "wrong-listing-correction",
+          "reason": "part number for the Aurora 15mm f/1.6 (Sony E), verified at Sirui's store and B&H; the Vision Prime listing was unbound 2026-12-08",
+          "tool": "fix_wrong_listing",
+          "corrected_from": ""
         }
       },
       "affiliate": {
-        "ebay_epn_url": "https://www.ebay.com/itm/820137297525?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FVdP1S%2Fz2pq0QPfJkIDpx9b607hXh%2Bl5yl1tnP6kf%2BEsPRbA7TaGxPqwIA0J0PWou3D2%2Fcb8TttMnIcNhaboqH0y0Ae%2FDdEymec362q9Q4WNj8GRTKab6BsjJVMeU5XVuUALLfK4k8WPf5PfYNhTGhsChLCi78nwOX42DAb%2BMaQuidei0UTSjbc6x8bkP19Cc%3D",
+        "ebay_epn_url": "",
         "amazon_asin": null
       },
       "needs_review": true,
       "source": "generated",
       "minted_needs_review": true,
-      "resolved_at": "2026-11-04T04:04:19Z"
+      "resolved_at": "2026-11-04T04:04:19Z",
+      "unbound_listings": [
+        {
+          "item_id": "820137297525",
+          "epid": "",
+          "affiliate_url": "https://www.ebay.com/itm/820137297525?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FVdP1S%2Fz2pq0QPfJkIDpx9b607hXh%2Bl5yl1tnP6kf%2BEsPRbA7TaGxPqwIA0J0PWou3D2%2Fcb8TttMnIcNhaboqH0y0Ae%2FDdEymec362q9Q4WNj8GRTKab6BsjJVMeU5XVuUALLfK4k8WPf5PfYNhTGhsChLCi78nwOX42DAb%2BMaQuidei0UTSjbc6x8bkP19Cc%3D",
+          "unbound_at": "2026-12-08T14:59:41Z",
+          "market_title": "Unused Sirui Vision Prime 1 15mm T1.6 Cine Lens Grey Lens for Canon EF #045",
+          "image": "https://i.ebayimg.com/images/g/29wAAeSwh9Bqq5NE/s-l1600.jpg",
+          "image_catalog": "",
+          "price_seen": {
+            "value": "890.80",
+            "currency": "USD",
+            "as_of": "2026-11-04T04:04:19Z"
+          },
+          "method": "unbind-wrong-product",
+          "reason": "reviews 9 of 15 named are the Aurora 15mm f/1.6 autofocus prime; listing was a used Vision Prime 1 15mm T1.6 cine lens",
+          "tool": "fix_wrong_listing"
+        }
+      ],
+      "overrides": {
+        "display_name": "Sirui Aurora 15mm f/1.6"
+      }
     },
     "skydio-2-accessories": {
       "contamination_key": "skydio-2-accessories",
