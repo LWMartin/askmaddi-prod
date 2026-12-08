@@ -70,8 +70,31 @@ EBAY_DELETION_ENDPOINT = os.environ.get('EBAY_DELETION_ENDPOINT', '')
 app = Flask(__name__)
 CORS(app)
 
+# --- Client address (2026-12-08) ---
+# The gateway listens on 127.0.0.1 only; every public request arrives through
+# exactly ONE hop, Apache, whose mod_proxy appends the address it saw to
+# X-Forwarded-For. Without this, every visitor's remote_addr was 127.0.0.1 and
+# the per-visitor limit below was one bucket shared by the whole site.
+# x_for=1 trusts ONLY the last entry — the one Apache wrote — so a client
+# cannot pick its own key by sending a forged X-Forwarded-For (Apache appends
+# after it). Behind Cloudflare that entry is the edge IP until Apache runs
+# mod_remoteip with Cloudflare's ranges; after that it is the visitor.
+# Nothing here logs the address (privacy line unchanged).
+from werkzeug.middleware.proxy_fix import ProxyFix
+app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1)
+
 # --- Rate Limiting ---
-# Try flask-limiter if available (installed on VPS), degrade gracefully
+# Try flask-limiter if available (installed on VPS), degrade gracefully.
+# Per-visitor limits sit on every route that spends an UPSTREAM call (eBay
+# Browse API) and on the two that write data. Limits are sized to a human:
+# a search is one click/Enter (frontend has no search-as-you-type) and fires
+# one /ebay/search (+ one more on "show more"). In-memory storage is per
+# gunicorn worker, so the effective ceiling is limit x workers — acceptable
+# for a politeness guard; this is not an accounting system.
+SEARCH_LIMIT = "20 per minute;300 per hour"
+PING_LIMIT = "60 per minute"
+SUBSCRIBE_LIMIT = "5 per minute;20 per hour"
+PROXY_LIMIT = "30 per minute"
 try:
     from flask_limiter import Limiter
     from flask_limiter.util import get_remote_address
@@ -83,6 +106,37 @@ try:
     HAS_LIMITER = True
 except ImportError:
     HAS_LIMITER = False
+
+
+def is_local_caller():
+    """True for a request that did NOT come through Apache.
+
+    Apache always adds X-Forwarded-For; the gateway binds 127.0.0.1, so a
+    request without it can only be the box itself — the nightly used-price
+    refresh, stamp_used_depth and image_health_check all call
+    http://127.0.0.1:5001 directly. Those run their own pacing and must never
+    be throttled by a visitor-sized limit.
+    """
+    return 'X-Forwarded-For' not in request.headers
+
+
+def rate_limit(spec):
+    """limiter.limit(spec) when flask-limiter is present, else a no-op."""
+    if HAS_LIMITER:
+        return limiter.limit(spec)
+    return lambda f: f
+
+
+if HAS_LIMITER:
+    limiter.request_filter(is_local_caller)
+
+    @app.errorhandler(429)
+    def _rate_limited(e):
+        # JSON so the frontend's response.json() fails into its normal error
+        # path rather than choking on an HTML page. Carries both result keys
+        # the search routes use, so renderers see an empty list.
+        return jsonify({'error': 'rate limited — please wait a moment',
+                        'items': [], 'results': [], 'sections': []}), 429
 
 # --- Headless Fetcher ---
 # Chrome required on host. Lazy-init on first headless request.
@@ -318,12 +372,9 @@ def _proxy_handler():
 
 
 # Apply rate limiting if available
-if HAS_LIMITER:
-    proxy_fetch = app.route('/proxy', methods=['POST'])(
-        limiter.limit("30 per minute")(_proxy_handler)
-    )
-else:
-    proxy_fetch = app.route('/proxy', methods=['POST'])(_proxy_handler)
+proxy_fetch = app.route('/proxy', methods=['POST'])(
+    rate_limit(PROXY_LIMIT)(_proxy_handler)
+)
 
 
 @app.route('/ebay/deletion', methods=['GET', 'POST'])
@@ -355,6 +406,7 @@ def ebay_deletion():
 
 
 @app.route('/ebay/search', methods=['GET'])
+@rate_limit(SEARCH_LIMIT)
 def ebay_search():
     """Server-side eBay product search via the Browse API.
 
@@ -380,6 +432,7 @@ def ebay_search():
 
 
 @app.route('/search', methods=['GET'])
+@rate_limit(SEARCH_LIMIT)
 def precise_search():
     """Lane A — precise product research over eBay (Used) + Adorama (New).
 
@@ -432,6 +485,7 @@ def adorama_search():
 
 
 @app.route('/ebay/resolve', methods=['GET'])
+@rate_limit(SEARCH_LIMIT)
 def ebay_resolve():
     """Lossless identity capture for ONE tapped eBay item (demand-factory Stage 1).
 
@@ -543,6 +597,7 @@ def ebay_resolve():
 
 
 @app.route('/ping', methods=['POST'])
+@rate_limit(PING_LIMIT)
 def analytics_ping():
     """Anonymous analytics — category only, never the query.
 
@@ -572,6 +627,7 @@ def analytics_ping():
 
 
 @app.route('/subscribe', methods=['POST'])
+@rate_limit(SUBSCRIBE_LIMIT)
 def subscribe():
     """Email capture — the vault (maddi-distribution v2.0 Phase 0).
 

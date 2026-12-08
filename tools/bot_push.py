@@ -97,7 +97,10 @@ GATE_GATEWAY_SUITES = "tools/ gateway/"
 #   - `requests` was NOT listed despite being a hard module-level import in
 #     three gateway/ files, so gateway_capable() could answer True for an
 #     interpreter where collection would still fail.
-GATEWAY_DEPS = ("flask", "flask_cors", "requests")
+#   - `werkzeug` (2026-12-08): app_production imports ProxyFix from it at
+#     module level. It ships with flask (a hard flask dependency), so any
+#     interpreter that has flask has it — listed because the import is real.
+GATEWAY_DEPS = ("flask", "flask_cors", "requests", "werkzeug")
 
 
 def _pytest_args(suites: str) -> str:
