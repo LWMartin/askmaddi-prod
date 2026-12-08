@@ -68,7 +68,7 @@ def test_non_promoted_record_is_skipped(tmp_path):
     q = tmp_path / 'wq.json'
     work_queue.enroll('sony-a7r', 'Sony A7R', 'body', path=q)
     ok, why = rr.inspect('sony-a7r', q)
-    assert not ok and 'not promoted' in why
+    assert not ok and 'not promoted or rejected' in why
 
 
 def test_missing_triples_blocks(tmp_path, monkeypatch):
@@ -150,3 +150,29 @@ def test_build_root_is_overridable(tmp_path, monkeypatch):
     rr.main(['--slug', 'sony-a7r', '--queue-path', str(q),
              '--build-root', str(spool)])
     assert rr.triples_dir('sony-a7r') == spool / 'sony-a7r' / 'triples'
+
+
+def test_rejected_record_reopens_as_zero_fetch_extract(tmp_path, monkeypatch):
+    """2026-12-08: a rebuild declined at /admin because its facet was wrong
+    keeps its evidence; the fix is a re-read with the corrected vocabulary."""
+    q = _promoted(tmp_path, slug='olympus-17mm-f1-2')
+    data = work_queue.load_queue(q)
+    data['queue']['olympus-17mm-f1-2']['state'] = 'rejected'
+    q.write_text(__import__('json').dumps(data), encoding='utf-8')
+    _with_triples(monkeypatch, tmp_path)
+    ok, why = rr.inspect('olympus-17mm-f1-2', q)
+    assert ok and why.startswith('rejected')
+    rr.main(['--slug', 'olympus-17mm-f1-2', '--queue-path', str(q), '--apply'])
+    rec = work_queue.load_queue(q)['queue']['olympus-17mm-f1-2']
+    assert (rec['state'], rec.get('resume_stage'), rec.get('requeued_from')) == \
+        ('resolved', 'extract', 'rejected')
+
+
+def test_plain_requeue_is_still_a_full_rebuild(tmp_path):
+    q = _promoted(tmp_path, slug='x')
+    data = work_queue.load_queue(q)
+    data['queue']['x']['state'] = 'failed'
+    data['queue']['x']['resume_stage'] = 'extract'
+    q.write_text(__import__('json').dumps(data), encoding='utf-8')
+    rec = work_queue.requeue('x', path=q)
+    assert 'resume_stage' not in rec

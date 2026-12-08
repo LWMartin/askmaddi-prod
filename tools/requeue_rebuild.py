@@ -105,12 +105,15 @@ def inspect(slug, path):
     if record is None:
         return False, 'no work-queue record'
     state = record.get('state')
-    if state != 'promoted':
-        return False, f'state is {state!r}, not promoted'
+    # 'rejected' (2026-12-08): a rebuild declined at /admin/publish still has
+    # its evidence in the spool; when the cause was the facet, the fix is the
+    # same zero-fetch re-read. The live card stays up throughout.
+    if state not in ('promoted', 'rejected'):
+        return False, f'state is {state!r}, not promoted or rejected'
     tdir = triples_dir(slug)
     if not tdir.is_dir():
         return False, f'no cached triples at {tdir} (would burn an attempt)'
-    return True, f'promoted, triples cached at {tdir}'
+    return True, f'{state}, triples cached at {tdir}'
 
 
 def main(argv=None):
@@ -161,9 +164,13 @@ def main(argv=None):
         return 1
 
     print()
+    queue = (work_queue.load_queue(path).get('queue') or {})
     for slug in ready:
-        rec = work_queue.requeue_promoted(slug, resume_stage='extract',
-                                          path=path)
+        if queue[slug].get('state') == 'rejected':
+            rec = work_queue.requeue(slug, resume_stage='extract', path=path)
+        else:
+            rec = work_queue.requeue_promoted(slug, resume_stage='extract',
+                                              path=path)
         print(f"  requeued {slug:24} state={rec['state']} "
               f"resume={rec.get('resume_stage')} from={rec.get('requeued_from')}")
 

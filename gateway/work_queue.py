@@ -683,7 +683,7 @@ def mark_proxy_quota(slug, detail, *, path=WORK_QUEUE_PATH, now=None):
 _REQUEUEABLE = ('failed', 'rejected', 'corpus_thin', 'needs_category')
 
 
-def requeue(slug, *, path=WORK_QUEUE_PATH):
+def requeue(slug, *, path=WORK_QUEUE_PATH, resume_stage=None):
     """Deliberately re-open a terminal (`failed` or `rejected`) record to `resolved`.
 
     The escape hatch for "the upstream bug is fixed, try this SKU again" — whether
@@ -693,8 +693,19 @@ def requeue(slug, *, path=WORK_QUEUE_PATH):
     attempts and re-queues for a fresh build. Only a terminal record can be
     requeued — re-opening an in-flight record is meaningless.
 
+    `resume_stage` (2026-12-08): None (default) is the full rebuild this always
+    was. 'extract' re-reads the CACHED triples with the current gates and
+    vocabulary, zero fetch: the shape for a rejected card whose evidence was
+    fine but whose facet was wrong (re-read, don't re-gather). The caller
+    verifies the triples exist first, as for requeue_promoted.
+
     Returns the record. Raises KeyError if absent, ValueError if not terminal.
     """
+    if resume_stage is not None and resume_stage not in _REBUILD_RESUME_STAGES:
+        raise ValueError(
+            f"resume_stage {resume_stage!r} not in {_REBUILD_RESUME_STAGES} "
+            f"(or None for a full rebuild)."
+        )
     queue = load_queue(path)
     q = queue.get('queue', {})
     record = q.get(slug)
@@ -710,6 +721,8 @@ def requeue(slug, *, path=WORK_QUEUE_PATH):
     record['state'] = 'resolved'
     record['build_attempts'] = 0
     record.pop('resume_stage', None)
+    if resume_stage not in (None, 'fetch'):
+        record['resume_stage'] = resume_stage
     record['transient_retries'] = 0
     record['cooldown_until'] = None
     record['reject_reason'] = None
