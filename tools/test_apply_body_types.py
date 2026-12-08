@@ -73,7 +73,7 @@ def test_refuses_a_value_outside_the_vocabulary(tmp_path):
 
 def test_committed_rulings_use_only_the_vocabulary_and_name_live_cards():
     rulings = json.loads(DEFAULT_REVIEWED.read_text())["rulings"]
-    assert len(rulings) == 36
+    assert len(rulings) == 37
     assert {v for v in rulings.values() if v} <= {"Mirrorless", "DSLR", "Compact", "Film",
                                                   "Medium format"}
     for slug in rulings:
@@ -92,7 +92,7 @@ def test_repo_corpus_dry_run(tmp_path):
     derive(cards, spine, str(tmp_path / "none-*.json"), None, plan, out=_W())
     c = run(plan, DEFAULT_REVIEWED, cards, spine, apply=True, out=_W())
     assert c["missing"] == 0
-    assert c["written"] == 7 + 32                 # 7 film + 32 non-null rulings
+    assert c["written"] == 6 + 34                 # 6 film (d3200 ruled DSLR) + 34 non-null rulings
     for slug, want in (("sony-fx2", "Mirrorless"), ("canon-eos-5d", "DSLR"),
                        ("minolta-maxxum-70", "Film")):
         assert json.loads((cards / f"{slug}.json").read_text())["identity"]["body_type"] == want
