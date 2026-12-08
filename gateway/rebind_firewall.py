@@ -91,15 +91,86 @@ _REL_TEMPLATE = (r'\b(?:for|fits|compatible\s+with)\s+(?:the\s+|my\s+)?'
 PRICE_COLLAPSE_RATIO = 0.30
 
 
+# "ISSUE" (2026-12-08): sellers flag a faulty unit with a bare "ISSUE" ("DJI
+# Osmo Action 4 4K Action Camera ... ISSUE", "GoPro Max ... CHDHZ-202 ISSUE").
+# Not a plain FATAL_WORD because good listings say the opposite ("works great,
+# no issues"), so a negation directly before it cancels it. Measured over the
+# spine's 1,044 bound/unbound listing titles: 1 hit, the faulty GoPro Max.
+# "READ" was measured too and deliberately NOT added: 14 correct bound listings
+# use it ("READ! NEAR MINT", "Read Details Tested!").
+_ISSUE_RE = re.compile(r'(?<!\bno )(?<!\bzero )(?<!\bwithout )\bissues?\b')
+
+
 def is_junk_title(title):
-    """True if the title hard-reads as not-the-product: junk phrase or
-    fatal condition word. Accessory nouns do NOT fire here (2026-07-18)."""
+    """True if the title hard-reads as not-the-product: junk phrase, fatal
+    condition word, or an un-negated "issue". Accessory nouns do NOT fire here
+    (2026-07-18)."""
     t = (title or '').lower()
     if not t:
         return False
     if any(p in t for p in JUNK_PHRASES):
         return True
+    if _ISSUE_RE.search(t):
+        return True
     return any(rx.search(t) for rx in _FATAL_RES)
+
+
+# ─── Mount contradiction (2026-12-08) ──────────────────────────────────────
+# A mount-specific card ("yongnuo-yn-565ex-flash-canon") offered a listing
+# "YN565EX Speedlite Flash for Nikon": the part number is the same for every
+# mount, so the part-number rule cannot see it. The card's own identity names
+# its system; the listing's "for <system>" names another.
+# Shared mounts are ONE family, so a Panasonic L-mount lens "for Leica L" or a
+# Minolta lens "for Sony" never fires. Only "for/fits <system>" counts as a
+# listing's claim — "Leica L mount" in passing claims nothing — and a card
+# that names no system (most Sigma/Tamron cards) is never judged.
+# Measured over the spine's 1,044 listing titles: 0 hits; fires on the
+# Yongnuo proposal of 2026-12-08.
+MOUNT_FAMILIES = {
+    'canon': {'canon'}, 'nikon': {'nikon'}, 'sony': {'sony'},
+    'minolta': {'sony'},
+    'fujifilm': {'fuji'}, 'fuji': {'fuji'}, 'pentax': {'pentax'},
+    'leica': {'leica-l', 'leica-m'}, 'panasonic': {'leica-l', 'mft'},
+    'l mount': {'leica-l'}, 'l-mount': {'leica-l'},
+    'olympus': {'mft'}, 'om system': {'mft'}, 'hasselblad': {'hasselblad'},
+}
+_SYS_TOK = '|'.join(sorted((re.escape(k) for k in MOUNT_FAMILIES),
+                           key=len, reverse=True))
+_SYS_ONE = re.compile(r'\b(' + _SYS_TOK + r')\b')
+_SYS_CLAIM = re.compile(r'\b(?:for|fits)\s+(?:the\s+)?((?:(?:' + _SYS_TOK +
+                        r')[\s/,&+-]*(?:and\s+|or\s+)?)+)')
+
+
+def _families(text):
+    out = set()
+    for m in _SYS_ONE.finditer((text or '').lower()):
+        out |= MOUNT_FAMILIES[m.group(1)]
+    return out
+
+
+def _card_families(existing):
+    """Mount families the STANDING card names in its own identity."""
+    ident = existing.get('identity') or {}
+    over = existing.get('overrides') or {}
+    parts = [str(existing.get('contamination_key') or '').replace('-', ' '),
+             existing.get('vendor') or '', existing.get('model') or '',
+             over.get('display_name') or '', ident.get('display_name') or '']
+    return _families(' '.join(parts))
+
+
+def _claimed_families(title):
+    out = set()
+    for m in _SYS_CLAIM.finditer((title or '').lower()):
+        out |= _families(m.group(1))
+    return out
+
+
+def is_mount_contradiction(existing, title):
+    """True when the card names a system and the listing is offered "for" a
+    system in none of the card's mount families."""
+    card = _card_families(existing)
+    claim = _claimed_families(title)
+    return bool(card) and bool(claim) and not (card & claim)
 
 
 def has_accessory_vocab(title):
@@ -210,6 +281,9 @@ def assess(existing, entry):
         hard = True
     if is_relational_reject(title, _anchor_phrases(existing)):
         signals.append('relational_for')
+        hard = True
+    if is_mount_contradiction(existing, title):
+        signals.append('mount_contradiction')
         hard = True
 
     # A listing a human took off this entry as the wrong product

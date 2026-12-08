@@ -468,3 +468,61 @@ def test_a_listing_taken_off_cannot_come_straight_back():
     out = fw.assess(old, _entry(legacy='358393938452'))
     assert out['verdict'] == 'reject' and 'unbound_listing' in out['signals']
     assert fw.assess(old, _entry(legacy='123'))['verdict'] == 'pass'
+
+
+# ── 2026-12-08: un-negated "issue" + mount contradiction ─────────────────────
+# Both measured over the spine's 1,044 bound/unbound listing titles before
+# landing: "issue" hit 1 (a faulty GoPro Max), the mount rule hit 0.
+
+@pytest.mark.parametrize('title, expect', [
+    ('DJI Osmo Action 4 4K Action Camera CP.OS.00000269.01 ISSUE', True),
+    ('GoPro Max 360 Action Camera Only CHDHZ-202 ISSUE', True),
+    ('Sony A7 III body - minor issue with dial', True),
+    ('Sony A7 III body, works great, no issues', False),
+    ('Nikon Z6 zero issues, low shutter count', False),
+    ('Fuji X-T4 without issue', False),
+    # READ measured and deliberately not a rule: good listings use it.
+    ('DJI Air 2S Drone DA2SUE1 READ', False),
+    ('READ!【NEAR MINT】Nikon FE2 Film Camera 35mm SLR Body Only', False),
+])
+def test_issue_marker(title, expect):
+    assert fw.is_junk_title(title) is expect
+
+
+def _card(key, vendor, model):
+    return {'contamination_key': key, 'vendor': vendor, 'model': model,
+            'identity': {'brand': vendor}}
+
+
+YONGNUO_CANON = _card('yongnuo-yn-565ex-flash-canon', 'Yongnuo', 'yn 565ex flash canon')
+
+
+@pytest.mark.parametrize('card, title, expect', [
+    # the 2026-12-08 proposal: same part number for every mount
+    (YONGNUO_CANON, 'Yongnuo YN565EX Speedlite Flash for Nikon i-TTL Shoe Mount', True),
+    (YONGNUO_CANON, 'Yongnuo YN565EX II TTL Speedlite Flash for Canon w Box', False),
+    (YONGNUO_CANON, 'Yongnuo Speedlite YN560 IV for Nikon Canon', False),
+    # shared mounts are one family
+    (_card('panasonic-lumix-s-26mm', 'Panasonic', 'lumix s 26mm'),
+     'PANASONIC LUMIX S 26mm F8 (S-R26) for Leica L mount -Near Mint-', False),
+    (_card('panasonic-lumix-s-26mm', 'Panasonic', 'lumix s 26mm'),
+     'Panasonic Lumix S 26mm F/8 MF Lens for Canon RF', True),
+    # a card that names no system is never judged
+    (_card('sigma-24-70mm-f2-8', 'Sigma', '24 70mm f2.8'),
+     'Sigma 24-70mm F2.8 EX DG HSM Full-Frame Zoom Lens for Canon EF Mount', False),
+    # a listing that claims nothing is never judged
+    (_card('sony-a7c', 'Sony', 'A7C'), 'Sony a7C Mirrorless Camera (Silver) ILCE7C/S', False),
+    # an adapter offered on a body card
+    (_card('sony-a7c', 'Sony', 'A7C'), 'Metabones Speed Booster for Canon EF to Sony E', True),
+])
+def test_mount_contradiction(card, title, expect):
+    assert fw.is_mount_contradiction(card, title) is expect
+
+
+def test_mount_contradiction_is_a_hard_reject_in_assess():
+    fresh = {'identity': {'market_title': 'Yongnuo YN565EX Speedlite Flash for Nikon',
+                          'mpn': ''},
+             'marketplace_ids': {'ebay_legacy_item_id': '147720316238'}}
+    out = fw.assess(YONGNUO_CANON, fresh)
+    assert out['verdict'] == 'reject' and out['hard'] is True
+    assert 'mount_contradiction' in out['signals']
