@@ -2151,6 +2151,15 @@ def write_sitemap(out_dir, cards, guides=None, brands=None, vs_slugs=None,
     return path
 
 
+def out_attrs(url, card):
+    """data-retailer + data-category for a data-out anchor — the rest of the
+    beacon contract. A bare data-out is still counted, but as retailer 'other'
+    and the page's category, so brand/guide clicks were indistinguishable
+    (2026-12-08)."""
+    cat = ((card.get("identity") or {}).get("category") or "unknown").strip().lower()
+    return f'data-retailer="{retailer_from_url(url)}" data-category="{esc(cat)}"'
+
+
 def retailer_from_url(url):
     """'amazon' | 'ebay' | 'adorama' | 'other' from a CTA href's hostname.
 
@@ -2542,9 +2551,9 @@ def render_guide(guide, cards_by_id, bands=None):
             ctas = (
                 f'<div class="g-ctas">'
                 f'<a class="btn-affiliate btn-buy-new" href="{esc(nu)}" target="_blank" '
-                f'rel="nofollow noopener sponsored" data-out>{esc(nl)} →</a>'
+                f'rel="nofollow noopener sponsored" data-out {out_attrs(nu, card)}>{esc(nl)} →</a>'
                 f'<a class="btn-affiliate btn-buy-used" href="{esc(uu)}" target="_blank" '
-                f'rel="nofollow noopener sponsored" data-out>{esc(ul)} →</a></div>')
+                f'rel="nofollow noopener sponsored" data-out {out_attrs(uu, card)}>{esc(ul)} →</a></div>')
         name_html = (
             f'<a class="g-name" href="/cards/{esc(cid)}/">{esc(row.get("display_name"))}</a>'
             if card else f'<span class="g-name">{esc(row.get("display_name"))}</span>')
@@ -2832,9 +2841,9 @@ def _brand_teaser_card(card):
         f'<div class="product-meta">{esc(meta)}</div>'
         f'<div class="card-actions">'
         f'<a class="btn-affiliate btn-buy-new" href="{esc(nu)}" target="_blank" '
-        f'rel="nofollow noopener sponsored" data-out>{esc(nl)} →</a>'
+        f'rel="nofollow noopener sponsored" data-out {out_attrs(nu, card)}>{esc(nl)} →</a>'
         f'<a class="btn-affiliate btn-buy-used" href="{esc(uu)}" target="_blank" '
-        f'rel="nofollow noopener sponsored" data-out>{esc(ul)} →</a>'
+        f'rel="nofollow noopener sponsored" data-out {out_attrs(uu, card)}>{esc(ul)} →</a>'
         f'</div></div></div>')
 
 

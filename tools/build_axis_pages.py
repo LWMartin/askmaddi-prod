@@ -24,6 +24,8 @@ import html
 import json
 from pathlib import Path
 
+import page_commerce as PC
+
 MIN_SOURCES = 3
 MIN_MENTIONS = 8
 MAX_QUOTES = 3
@@ -158,16 +160,17 @@ h1{{font-size:1.4rem}} .ax-counts{{color:#333;background:#f6f6f6;padding:.6rem .
 {crumb}
 </script>
 </head>
-<body>
+<body data-category="{esc(PC.page_category(card))}">
 <p class="ax-crumb"><a href="/cards/{esc(cid)}/">{esc(product)}</a> &rsaquo; {esc(aspect)}</p>
 <h1>{esc(product)}: {esc(aspect)}</h1>
 <p class="ax-counts"><b>{pos}</b> positive &middot; <b>{neu}</b> mixed &middot; <b>{neg}</b> critical
 mentions across <b>{nsrc}</b> sources.</p>
+{PC.retail_strip(card)}
 {q_html}
 <p class="ax-more">Read the full sourced terrain: <a href="/cards/{esc(cid)}/">{esc(product)} review</a>.</p>
 <p class="ax-note">Counts are drawn from the sources we track and reflect what reviewers said,
 not a score &mdash; AskMaddi charts the terrain, it does not rate.</p>
-</body>
+{PC.measure_tags()}</body>
 </html>
 """
 

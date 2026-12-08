@@ -28,6 +28,8 @@ import html
 import json
 from pathlib import Path
 
+import page_commerce as PC
+
 # Cumulative ceilings: a $400 body appears on under-500 AND under-1000, the
 # convention every "best under $X" list uses. Chosen off the live distribution
 # (53/75/90/94 cards <= 500/1000/2000/3000) so no page is thin.
@@ -108,17 +110,27 @@ def _breadcrumb_jsonld(base_url, h1, canonical):
     }
 
 
-def _render(base_url, slug, title, h1, intro, rows, back=None):
+def _render(base_url, slug, title, h1, intro, rows, back=None, cards_by_id=None):
     canonical = abs_url(base_url, f"/under/{slug}/")
     jsonld = json.dumps(_itemlist_jsonld(base_url, canonical, h1, rows),
                         indent=2, ensure_ascii=False).replace("</", "<\\/")
     crumb = json.dumps(_breadcrumb_jsonld(base_url, h1, canonical),
                        indent=2, ensure_ascii=False).replace("</", "<\\/")
+    cards_by_id = cards_by_id or {}
+
+    def _shop(cid, ch):
+        card = cards_by_id.get(cid)
+        return PC.row_price_link(card, ch) if card else ""
+
     items = "\n".join(
         f'    <li><a href="{esc(abs_url(base_url, f"/cards/{cid}/"))}">{esc(nm)}</a>'
-        f' <span class="pb-price">{esc(_money(price))} <em>{esc(ch)}</em></span></li>'
+        f' <span class="pb-price">{esc(_money(price))} <em>{esc(ch)}</em>{_shop(cid, ch)}</span></li>'
         for cid, nm, price, ch in rows
     )
+    first = next((cards_by_id[cid] for cid, _n, _p, _c in rows if cid in cards_by_id), None)
+    has_shop = first is not None
+    strip_css = f"<style>{PC.ROW_CSS}</style>\n" if has_shop else ""
+    disclosure = (f'<p class="pb-note">{PC.DISCLOSURE}</p>\n' if has_shop else "")
     back_html = (f'<p class="pb-back"><a href="{esc(back[0])}">&larr; {esc(back[1])}</a></p>'
                  if back else "")
     return f"""<!DOCTYPE html>
@@ -144,8 +156,8 @@ ul.pb-list{{list-style:none;padding:0}} ul.pb-list li{{padding:.5rem 0;border-bo
 <script type="application/ld+json">
 {crumb}
 </script>
-</head>
-<body>
+{strip_css}</head>
+<body data-category="{esc(PC.page_category(first) if first else 'unknown')}">
 {back_html}
 <h1>{esc(h1)}</h1>
 <p class="pb-intro">{esc(intro)}</p>
@@ -155,7 +167,7 @@ ul.pb-list{{list-style:none;padding:0}} ul.pb-list li{{padding:.5rem 0;border-bo
 <p class="pb-note">Prices are the lowest currently-tracked buyable price (new, open-box, or
 used) and refresh nightly &mdash; a listing here reports fit and price, not a ranking. Follow any product for
 its full sourced review terrain.</p>
-</body>
+{disclosure}{PC.measure_tags()}</body>
 </html>
 """
 
@@ -169,6 +181,7 @@ def build_pages(cards, guides, out_dir, base_url):
 
     priced = []
     price_by_id = {}
+    cards_by_id = {c["card_id"]: c for c in cards if c.get("card_id")}
     for c in cards:
         p, ch = card_price(c)
         if p is None:
@@ -179,7 +192,8 @@ def build_pages(cards, guides, out_dir, base_url):
     def _write(slug, title, h1, intro, rows, back=None):
         d = out / "under" / slug
         d.mkdir(parents=True, exist_ok=True)
-        (d / "index.html").write_text(_render(base_url, slug, title, h1, intro, rows, back),
+        (d / "index.html").write_text(_render(base_url, slug, title, h1, intro, rows, back,
+                                              cards_by_id),
                                       encoding="utf-8")
         urls.append(f"{base_url.rstrip('/')}/under/{slug}/")
         hub_entries.append((f"/under/{slug}/", h1, len(rows)))
@@ -259,7 +273,7 @@ A budget list reports fit and price; it is not a ranking.</p>
 <ul>
 {_links(guide_rows)}
 </ul>
-</body></html>
+{PC.measure_tags()}</body></html>
 """
         (out / "under").mkdir(parents=True, exist_ok=True)
         (out / "under" / "index.html").write_text(body, encoding="utf-8")

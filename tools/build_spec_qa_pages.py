@@ -20,6 +20,8 @@ import sys
 from html import escape as _html_escape
 from pathlib import Path
 
+import page_commerce as PC
+
 ROOT = Path(__file__).resolve().parent.parent
 
 SITE_NAME = 'AskMaddi'
@@ -186,18 +188,19 @@ def render_spec_qa_page(card, base_url, pairs):
 {jsonld}
   </script>
 </head>
-<body>
+<body data-category="{esc(PC.page_category(card))}">
   <div class="container">
     <article class="spec-qa-page">
       <h1 class="spec-qa-title">{esc(name)} — spec questions and answers</h1>
       <p class="spec-qa-intro">Factual answers to common spec questions about the {esc(name)}, drawn only from its published specifications.</p>
+      {PC.retail_strip(card)}
       {items_html}
     </article>
     <footer class="card-footer">
       <a href="{esc(card_url)}">← Full {esc(name)} details</a>
     </footer>
   </div>
-</body>
+{PC.measure_tags()}</body>
 </html>
 """
 

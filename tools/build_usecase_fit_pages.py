@@ -7,12 +7,15 @@ this is the reverse direction of a /gear-for/<guide-id>/ ranking page, so a
 card can point back at every guide it appears in without ever crowning it
 "best" in one of them. A card that appears in no guide is skipped entirely.
 
-Standalone module: does not import build_site, so it can run against any
+Does not depend on build_site's global BASE_URL or CSS, so it runs against any
 `cards` / `guides` list shaped the way build_site.load_cards/load_guides
-produce them, without depending on build_site's global BASE_URL or CSS.
+produce them. The one build_site dependency is the retailer strip, taken via
+page_commerce (2026-12-08) so the CTA doctrine has a single source.
 """
 import html
 from pathlib import Path
+
+import page_commerce as PC
 
 BANNED_PHRASES = ("best", "top", "#1", "winner", "worth it")
 
@@ -59,14 +62,15 @@ def _render_card_page(card, memberships, base_url):
 <title>{title}</title>
 <link rel="canonical" href="{esc(canonical)}">
 </head>
-<body>
+<body data-category="{esc(PC.page_category(card))}">
 <p><a href="/cards/{esc(cid)}/">&larr; Back to {esc(name)}</a></p>
 <h1>Use-case fit: {esc(name)}</h1>
+{PC.retail_strip(card)}
 <p>Sourced use-case guides that {esc(name)} appears in:</p>
 <ul>
 {items}
 </ul>
-</body>
+{PC.measure_tags()}</body>
 </html>
 """
 
@@ -94,7 +98,7 @@ def _render_hub_page(entries, base_url):
 <ul>
 {rows}
 </ul>
-</body>
+{PC.measure_tags()}</body>
 </html>
 """
 

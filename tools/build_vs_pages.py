@@ -22,6 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'tools'))
 
 import build_site as B  # noqa: E402
+import page_commerce as PC  # noqa: E402
 
 
 DISCLOSURE_TEXT = ("Disclosure: We earn a commission when you buy through "
@@ -92,9 +93,11 @@ def _product_jsonld(card):
     return obj
 
 
-def _cta_html(label, url):
-    return (f'<a class="btn-affiliate" href="{B.esc(url)}" target="_blank" '
-            f'rel="nofollow noopener sponsored">{B.esc(label)} →</a>')
+def _cta_html(label, url, category="unknown"):
+    # data-out / data-retailer / data-category: the beacon.js contract, so a
+    # click here is counted like a card-page click (2026-12-08; before this the
+    # vs CTAs were invisible to analytics_log).
+    return PC.cta_anchor(label, url, category, "btn-affiliate")
 
 
 def _axis_row_html(axis):
@@ -184,16 +187,16 @@ def render_vs_page(card_a, card_b, image_a=None, image_b=None):
         <div class="vs-product">
           <h2>{B.esc(name_a)}</h2>
           <div class="vs-cta-row">
-            {_cta_html(new_label_a, new_url_a)}
-            {_cta_html(used_label_a, used_url_a)}
+            {_cta_html(new_label_a, new_url_a, PC.page_category(card_a))}
+            {_cta_html(used_label_a, used_url_a, PC.page_category(card_a))}
           </div>
           <a class="vs-dossier-link" href="/cards/{B.esc(card_a['card_id'])}/">Full {B.esc(name_a)} review →</a>
         </div>
         <div class="vs-product">
           <h2>{B.esc(name_b)}</h2>
           <div class="vs-cta-row">
-            {_cta_html(new_label_b, new_url_b)}
-            {_cta_html(used_label_b, used_url_b)}
+            {_cta_html(new_label_b, new_url_b, PC.page_category(card_b))}
+            {_cta_html(used_label_b, used_url_b, PC.page_category(card_b))}
           </div>
           <a class="vs-dossier-link" href="/cards/{B.esc(card_b['card_id'])}/">Full {B.esc(name_b)} review →</a>
         </div>
@@ -217,7 +220,7 @@ def render_vs_page(card_a, card_b, image_a=None, image_b=None):
     </footer>
 
   </div>
-</body>
+{PC.measure_tags()}</body>
 </html>
 """
 
@@ -467,8 +470,7 @@ def render_vs_index(pairs):
       <a href="/mission.html">Our method</a>
     </footer>
   </div>
-  <script src="/js/beacon.js" defer></script>
-</body>
+{PC.measure_tags()}</body>
 </html>
 """
 

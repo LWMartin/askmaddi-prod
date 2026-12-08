@@ -22,6 +22,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_site import esc, card_name, _source_reviewer_map, _reviewer_from_source_id, SITE_NAME  # noqa: E402
+import page_commerce as PC  # noqa: E402
 
 # polarity_agreement < this = the aggregator's own "contested" cutoff (verified
 # against data/cards/*.json: contested=True iff polarity_agreement <= 0.596,
@@ -256,7 +257,7 @@ def _render_card_page(card, base_url):
   <link rel="stylesheet" href="/css/cards-detail.css">
   <style>{_PAGE_CSS}</style>
 </head>
-<body data-page="where-they-split-card">
+<body data-page="where-they-split-card" data-category="{esc(PC.page_category(card))}">
   <div class="container">
     <header class="header-compact">
       <a href="/" class="logo-title"><img src="/images/logo.png" alt="{SITE_NAME}" class="site-logo">{SITE_NAME}</a>
@@ -274,6 +275,7 @@ def _render_card_page(card, base_url):
         where coverage of the {esc(name)} diverged or criticized it — sourced and
         attributed, not scored.</p>
       </section>
+      {PC.retail_strip(card)}
       {body_sections}
     </article>
 
@@ -283,7 +285,7 @@ def _render_card_page(card, base_url):
       <a href="/where-they-split/">All divergence reports</a>
     </footer>
   </div>
-</body>
+{PC.measure_tags()}</body>
 </html>
 """
     return html, canonical
@@ -383,7 +385,7 @@ def _render_hub(entries, base_url):
       <a href="/">← Back to {SITE_NAME}</a>
     </footer>
   </div>
-</body>
+{PC.measure_tags()}</body>
 </html>
 """
 
