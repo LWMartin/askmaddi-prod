@@ -88,10 +88,23 @@ def run(slug, expect_item, reason, mpn=None, expect_mpn=None, apply=False,
     ident = entry.get('identity') or {}
     norm = lambda v: ''.join(ch for ch in str(v or '').lower() if ch.isalnum())
     bound = str(skus_registry.get_marketplace_id(entry, 'ebay_legacy_item_id') or '')
+    # ALREADY UNBOUND (2026-12-08): a re-point row applied without a verified part
+    # number (sirui-15mm-f1-6) unbinds only; the part number follows later as the
+    # same row. The listing is then gone, so the bound-listing swap cannot hold —
+    # but the spine's own unbind receipt for that exact item proves the unbind
+    # landed. Accepted only with the receipt and an empty bound slot; the part
+    # number swap is then STRICT (current must equal expect_mpn), so a dry run
+    # and an apply agree and a re-run refuses instead of rewriting.
+    receipts = {str(r.get('item_id')) for r in entry.get('unbound_listings') or []}
+    already_unbound = bound == '' and str(expect_item) in receipts
     problems = []
-    if bound != str(expect_item):
+    if bound != str(expect_item) and not already_unbound:
         problems.append(f'bound listing is {bound!r}, not {expect_item!r}')
-    if mpn is not None and norm(ident.get('mpn')) not in (norm(expect_mpn), norm(mpn)):
+    if already_unbound and mpn is None and expect_new_pin is None:
+        problems.append(f'listing {expect_item} already unbound and no part number given: '
+                        f'nothing to write')
+    ok_mpns = (norm(expect_mpn),) if already_unbound else (norm(expect_mpn), norm(mpn))
+    if mpn is not None and norm(ident.get('mpn')) not in ok_mpns:
         problems.append(f'mpn is {ident.get("mpn")!r}, not {expect_mpn!r}')
     if expect_new_pin is not None:
         import price_writeback
@@ -113,7 +126,10 @@ def run(slug, expect_item, reason, mpn=None, expect_mpn=None, apply=False,
     if not apply:
         if mpn is not None:
             print(f'would correct mpn {ident.get("mpn")!r} -> {mpn!r}', file=out)
-        print(f'would unbind listing {expect_item} ("{ident.get("market_title")}")', file=out)
+        if already_unbound:
+            print(f'listing {expect_item} already unbound (receipt on the spine)', file=out)
+        else:
+            print(f'would unbind listing {expect_item} ("{ident.get("market_title")}")', file=out)
         if expect_new_pin is not None:
             print(f'would clear the card\'s new-price pin {expect_new_pin}', file=out)
         print('DRY RUN — re-run with --apply', file=out)
@@ -124,11 +140,14 @@ def run(slug, expect_item, reason, mpn=None, expect_mpn=None, apply=False,
         print(f'correct_mpn: {r}', file=out)
         if r not in ('corrected', 'no-op'):
             return 1
-    r = skus_registry.unbind_listing(slug, expect_item, prov_unbind, path=path)
-    print(f'unbind_listing: {r}', file=out)
+    if already_unbound:
+        print(f'unbind_listing: already (receipt for {expect_item})', file=out)
+    else:
+        r = skus_registry.unbind_listing(slug, expect_item, prov_unbind, path=path)
+        print(f'unbind_listing: {r}', file=out)
     after = skus_registry.load_registry(path)['skus'][slug]
     print(f'{slug} after: {json.dumps(_show(after), ensure_ascii=False)}', file=out)
-    if r != 'unbound':
+    if not already_unbound and r != 'unbound':
         return 1
     if expect_new_pin is not None:
         import time

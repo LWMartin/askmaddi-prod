@@ -141,3 +141,75 @@ def test_repoint_dry_run_names_the_pin_and_writes_nothing(tmp_path):
     assert f.run(path=p, out=W(), **args) == 0
     assert "would clear the card's new-price pin" in ''.join(lines)
     assert p.read_text() == spine0 and cp.read_text() == card0
+
+
+# ── already-unbound row: the part number follows the unbind (2026-12-08) ─────
+PLANS = Path(__file__).resolve().parent / 'rename_plans'
+
+
+def _sirui_after_unbind(tmp_path):
+    """The real sirui-15mm-f1-6 entry, frozen before the 12-08 re-point, put
+    through that plan's own unbind-only row — the state the box now holds."""
+    entry = json.loads(FROZEN.read_text())['entries']['sirui-15mm-f1-6']
+    p = tmp_path / 'skus.json'
+    p.write_text(json.dumps({'version': '0.1.0', 'skus': {'sirui-15mm-f1-6': entry}}))
+    rows = json.loads((PLANS / '2026-12-08-lens-repoint.json').read_text())['repoints']
+    row = next(r for r in rows if r['slug'] == 'sirui-15mm-f1-6')
+    assert row['mpn'] is None
+    assert f.run(row['slug'], row['expect_item'], row['reason'], None, None,
+                 apply=True, path=p, cards_dir=tmp_path) == 0
+    e = json.loads(p.read_text())['skus']['sirui-15mm-f1-6']
+    assert e['marketplace_ids']['ebay_legacy_item_id'] == '' and e['identity']['mpn'] == ''
+    return p
+
+
+def test_mpn_plan_dry_run_names_the_receipt_and_writes_nothing(tmp_path):
+    p = _sirui_after_unbind(tmp_path)
+    before = p.read_text()
+    lines = []
+
+    class W:
+        def write(self, s): lines.append(s)
+    assert f.run_plan(PLANS / '2026-12-08-sirui-mpn.json', path=p, out=W(),
+                      cards_dir=tmp_path) == 0
+    text = ''.join(lines)
+    assert "would correct mpn '' -> 'AU15-E'" in text
+    assert 'already unbound (receipt on the spine)' in text
+    assert p.read_text() == before
+
+
+def test_mpn_plan_apply_sets_the_part_number_and_keeps_the_receipt(tmp_path):
+    p = _sirui_after_unbind(tmp_path)
+    assert f.run_plan(PLANS / '2026-12-08-sirui-mpn.json', apply=True, path=p,
+                      cards_dir=tmp_path) == 0
+    e = json.loads(p.read_text())['skus']['sirui-15mm-f1-6']
+    assert e['identity']['mpn'] == 'AU15-E'
+    assert e['identity']['mpn_provenance']['corrected_from'] == ''
+    assert [r['item_id'] for r in e['unbound_listings']] == ['820137297525']
+    # a re-run refuses (strict swap: the part number is no longer '') and writes nothing
+    before = p.read_text()
+    assert f.run_plan(PLANS / '2026-12-08-sirui-mpn.json', apply=True, path=p,
+                      cards_dir=tmp_path) == 1
+    assert p.read_text() == before
+
+
+def test_already_unbound_needs_the_receipt_for_that_item(tmp_path):
+    p = _sirui_after_unbind(tmp_path)
+    before = p.read_text()
+    args = dict(slug='sirui-15mm-f1-6', reason='r', mpn='AU15-E', expect_mpn='')
+    assert f.run(expect_item='999', apply=True, path=p, **args) == 1   # no receipt for 999
+    assert f.run(expect_item='820137297525', apply=True, path=p,
+                 **dict(args, mpn=None, expect_mpn=None)) == 1         # nothing to write
+    assert p.read_text() == before
+
+
+def test_already_unbound_swap_is_strict(tmp_path):
+    # before the unbind, an mpn already at the target passes the screen (old rule);
+    # after it, only the named wrong value does — so dry run and apply agree.
+    p = _sirui_after_unbind(tmp_path)
+    reg = json.loads(p.read_text())
+    reg['skus']['sirui-15mm-f1-6']['identity']['mpn'] = 'AU15-E'
+    p.write_text(json.dumps(reg))
+    before = p.read_text()
+    assert f.run('sirui-15mm-f1-6', '820137297525', 'r', 'AU15-E', '', path=p) == 1
+    assert p.read_text() == before
