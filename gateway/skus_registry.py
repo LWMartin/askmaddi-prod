@@ -1030,7 +1030,8 @@ def correct_brand(slug, new_brand, provenance, expect_brand, path=SKUS_PATH):
 # of this repo, and the set is safe to duplicate precisely BECAUSE it does not
 # grow with the catalogue. Axes, facts, labels and aliases vary by product type
 # and must never be copied; identity does not — a drone and a tripod carry
-# these same nine fields. Adding a vertical does not touch this.
+# these same ten fields. Adding a vertical does not touch this. (body_type,
+# added 2026-12-08, is identity for every camera body and None elsewhere.)
 #
 # WHY A GATE EXISTS AT ALL (2026-07-29): `overrides` is the top layer of the
 # card-identity merge (spec maddi-images-on-spine, D1/D3), and that merge is
@@ -1040,6 +1041,7 @@ def correct_brand(slug, new_brand, provenance, expect_brand, path=SKUS_PATH):
 # in, and it would have surfaced in the reader-facing identity block. The
 # route restricted; nothing structural did. This is the structural half.
 CARD_IDENTITY_FIELDS = frozenset({
+    'body_type',
     'display_name', 'brand', 'model', 'sku_alt_names',
     'category', 'subcategory', 'year_introduced',
     'image_thumb', 'image_source',

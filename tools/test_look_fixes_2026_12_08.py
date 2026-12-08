@@ -85,3 +85,19 @@ def test_homepage_tile_contract():
     v_idx = re.search(r"js/cards\.js\?v=(\d+)", idx).group(1)
     v_app = re.search(r"\./cards\.js\?v=(\d+)", app).group(1)
     assert v_idx == v_app
+
+
+def test_body_shows_its_authored_type_only():
+    c = _card("body", "mirrorless", "Nikon D780")
+    assert B.display_subtype(c) == ""                       # eBay-map facet is not a type
+    c["identity"]["body_type"] = "DSLR"
+    assert B.display_subtype(c) == "DSLR"
+    c["identity"]["body_type"] = "Rangefinder"              # outside the ruled vocabulary
+    assert B.display_subtype(c) == ""
+
+
+def test_hero_reads_type_camera():
+    card = json.loads((ROOT / "data/cards/nikon-d780.json").read_text())
+    card["identity"]["body_type"] = "DSLR"
+    html = B.render_page(card)
+    assert "DSLR Camera" in html and "Mirrorless" not in html.split("<body", 1)[1][:4000]

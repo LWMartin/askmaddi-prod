@@ -347,6 +347,8 @@ def pct_triple(pos, neu, neg):
 
 # Two focal lengths joined by a dash or (slug-style) a space, ending in mm. The
 # lookbehind stops an aperture's digits ("f1.4 21mm") reading as a range start.
+BODY_TYPES = ("Mirrorless", "DSLR", "Compact", "Film", "Medium format")
+
 _FOCAL_RANGE = re.compile(r"(?<![\w./])\d+(?:\.\d+)?\s*(?:-|\u2013|\s)\s*\d+(?:\.\d+)?\s*mm", re.I)
 
 
@@ -361,8 +363,9 @@ def display_subtype(card):
 
       lens  -> derived from the name: a focal RANGE ("70-200mm", "18 150mm")
                is a zoom, a single focal length is a prime.
-      body  -> '' until a body type is authored (no rule in hand separates
-               DSLR / mirrorless / compact / film).
+      body  -> identity.body_type, the AUTHORED type (Lee-ruled vocabulary
+               2026-12-08: Mirrorless, DSLR, Compact, Film, Medium format;
+               tools/apply_body_types.py); '' when a body has none.
       other -> the facet as written (tripod, drone, gimbal, action camera),
                '' for 'unknown'.
     """
@@ -372,7 +375,10 @@ def display_subtype(card):
     if cat == "lens":
         name = ident.get("display_name") or ident.get("model") or ""
         return "Zoom" if _FOCAL_RANGE.search(name) else "Prime"
-    if cat == "body" or sub.lower() in ("", "unknown"):
+    if cat == "body":
+        bt = (ident.get("body_type") or "").strip()
+        return bt if bt in BODY_TYPES else ""
+    if sub.lower() in ("", "unknown"):
         return ""
     # "Drone · Drone", "Action cam · Action camera": a subtype that only
     # restates the category adds nothing.
@@ -1347,6 +1353,8 @@ def render_page(card, image_url=None, surface_map=None):
     brand = ident.get("brand", "")
     subcat = display_subtype(card)
     cat = (ident.get("category") or "").replace("_", " ").title()
+    if cat == "Body" and subcat:
+        cat = "Camera"          # "Compact Camera", not "Compact Body"
     year = ident.get("year_introduced") or ""
     descriptor = " · ".join([x for x in [brand, f"{subcat} {cat}".strip(), str(year)] if x])
     # "Also known as" — one readable spelling per other name, none the title
