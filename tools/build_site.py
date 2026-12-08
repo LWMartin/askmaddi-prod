@@ -966,13 +966,24 @@ _SPEC_LABEL_OVERRIDES = {
     "iso": "ISO", "gtin": "GTIN", "mpn": "MPN", "af": "AF", "ois": "OIS",
     "ibis": "IBIS", "nd": "ND", "led": "LED", "usb": "USB", "hdmi": "HDMI",
     "fps": "FPS", "mp": "MP", "ev": "EV", "id": "ID",
+    "evf": "EVF", "lcd": "LCD", "io": "I/O", "gps": "GPS", "nfc": "NFC",
+    "cipa": "CIPA", "4k": "4K", "8k": "8K",
 }
+
+# A slot slug ends in its unit ("focal_length_mm", "lcd_resolution_dots"), but
+# the value already carries it ("70-200 mm"), so the label read "Focal Length
+# Mm". A trailing unit word is dropped from the LABEL only (2026-12-08).
+_SPEC_LABEL_UNIT_SUFFIX = {"mm", "g", "kg", "ms", "mp", "dots", "s", "sec",
+                           "w", "v", "mah", "wh", "fps", "in", "cm", "pct",
+                           "deg", "min", "km", "m"}
 
 
 def _spec_label(slug):
     """Humanize a spec slug (e.g. 'sensor_resolution' -> 'Sensor Resolution',
     'iso' -> 'ISO'). Known acronyms keep their canonical casing."""
     words = str(slug).replace("_", " ").replace("-", " ").split()
+    if len(words) > 1 and words[-1].lower() in _SPEC_LABEL_UNIT_SUFFIX:
+        words = words[:-1]
     return " ".join(_SPEC_LABEL_OVERRIDES.get(w.lower(), w.capitalize())
                     for w in words) or str(slug)
 
