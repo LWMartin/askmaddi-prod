@@ -136,7 +136,11 @@ def run(skus_path='data/skus.json', card=None, commit=False,
         out(f"    VERDICT: {verdict}"
             + (f"  ->  GTIN {res['gtin']}" if res['gtin'] else ""))
 
-        if verdict in WRITE_VERDICTS:
+        if verdict in WRITE_VERDICTS and res['gtin'] and \
+                skus_registry._is_cleared_gtin(entry, res['gtin']):
+            out("    WRITE:   refused — that GTIN is on the entry's cleared_gtins "
+                "(clear_gtin firewall)")
+        elif verdict in WRITE_VERDICTS:
             if commit:
                 status = skus_registry.set_gtin(
                     slug, res['gtin'], res['gtin_provenance'], path=skus_path)

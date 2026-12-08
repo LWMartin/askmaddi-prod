@@ -1,0 +1,73 @@
+{
+ "_description": "Wrong-product GTIN class (2026-12-08). An eBay resolve stamps the GTIN from the same listing it binds, and unbind_listing deliberately leaves product-level anchors, so every wrong-listing fix left the wrong product's GTIN on the spine, where it is the first identity join (search_identity) and a dedup key (find_by_product_identity). Row 1 is the full Nikon Z70 fix (part number, unbind, GTIN). Rows 2-8 clear the GTIN on the earlier re-points whose GTIN came from the unbound listing (or, canon-50mm-f1-2, from a second pass on the wrong part number); sony-a7-v is NOT here: its GTIN was checked against the A7 V at correction. Cleared GTINs go to a cleared_gtins receipt that set_gtin, adjudicate_gtin and every resolve refuse; tools/secondpass_gtin.py re-derives each from the corrected part number. Then tools/rename_cards.py with 2026-12-08-z70-name.json.",
+ "rule": "a GTIN stamped by a listing proven to be another product is cleared unless independently verified (correct_mpn doctrine: a contaminated anchor is worse than absent)",
+ "rows_derived_on": "2026-12-08",
+ "rows_applied_by": "Lee, on the box (dry run first)",
+ "repoints": [
+  {
+   "slug": "nikon-z70",
+   "expect_item": "206642264954",
+   "expect_mpn": "Z7IIBKUS",
+   "mpn": "2029",
+   "expect_gtin": "00018208016532",
+   "new_name": "Nikon Z70",
+   "reason": "card and all 43 sources are the Nikon Z70 (announced 2026-12-02, ships mid-December, so no Z70 listing existed); the bound listing, part number Z7IIBKUS, ePID and GTIN 018208016532 (Nikon item ref 01653 = Z 7II body) are the Z 7II. Z70 body part number 2029 per Nikon USA (/p/z70/2029) and B&H (MFR #2029)"
+  },
+  {
+   "slug": "sony-100mm-f2-8",
+   "expect_item": "206517553059",
+   "expect_mpn": null,
+   "mpn": null,
+   "expect_gtin": "00027242904286",
+   "reason": "GTIN stamped by the 2026-09-03 resolve of the FE 100mm f/2.8 STF GM OSS listing unbound 2026-11-18; no independent evidence it is the Macro GM's"
+  },
+  {
+   "slug": "sony-85mm-f1-4",
+   "expect_item": "117496863062",
+   "expect_mpn": null,
+   "mpn": null,
+   "expect_gtin": "00027242895294",
+   "reason": "GTIN stamped by the 2026-11-01 resolve of the FE 85mm f/1.4 GM (gen I) listing unbound 2026-12-08; card is the GM II"
+  },
+  {
+   "slug": "nikon-24mm-f1-8",
+   "expect_item": "800609844773",
+   "expect_mpn": null,
+   "mpn": null,
+   "expect_gtin": "00018208200573",
+   "reason": "Nikon item ref 20057 is not the card's part number 20080 (Z 24mm f/1.8 S); stamped from the AF-S 24mm f/1.8G listing unbound 2026-11-18. Rule checked 31/31 on the spine's known-good Nikon entries"
+  },
+  {
+   "slug": "fujifilm-x100v",
+   "expect_item": "388493594970",
+   "expect_mpn": null,
+   "mpn": null,
+   "expect_gtin": "00074101209587",
+   "reason": "GTIN stamped by the 2026-09-15 resolve of the X100VI listing unbound 2026-11-18; card is the X100V (16642939)"
+  },
+  {
+   "slug": "sigma-85mm-f1-2",
+   "expect_item": "377396218049",
+   "expect_mpn": null,
+   "mpn": null,
+   "expect_gtin": "00085126321567",
+   "reason": "Sigma lens digits 321 are not the card's 323 (85mm F1.2 DG, 323965); stamped from the Zhongyi Mitakon listing's catalog product unbound 2026-11-18. Rule checked 10/10 on known-good Sigma entries"
+  },
+  {
+   "slug": "sony-70-200mm-f2-8",
+   "expect_item": "204784953230",
+   "expect_mpn": null,
+   "mpn": null,
+   "expect_gtin": "00027242923768",
+   "reason": "027242923768 is the SEL70200GM2 (distributor record); stamped from the GM OSS II listing unbound 2026-12-08; card is the gen-I SEL70200GM"
+  },
+  {
+   "slug": "canon-50mm-f1-2",
+   "expect_item": "407274669438",
+   "expect_mpn": null,
+   "mpn": null,
+   "expect_gtin": "00082300005800",
+   "reason": "recovered 2026-11-09 by the GTIN second pass searching 'Canon 1257B002', the EF 50mm f/1.2L part number corrected to the RF 2959C002 on 2026-11-18"
+  }
+ ]
+}

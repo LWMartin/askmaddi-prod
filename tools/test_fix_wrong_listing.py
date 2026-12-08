@@ -213,3 +213,84 @@ def test_already_unbound_swap_is_strict(tmp_path):
     before = p.read_text()
     assert f.run('sirui-15mm-f1-6', '820137297525', 'r', 'AU15-E', '', path=p) == 1
     assert p.read_text() == before
+
+
+# ── expect_gtin (2026-12-08): the wrong listing's GTIN comes off too ──────────
+Z70_FROZEN = Path(__file__).resolve().parent / 'fixtures' / 'clear_gtin_z70_entry.json'
+Z70 = dict(slug='nikon-z70', expect_item='206642264954', mpn='2029', expect_mpn='Z7IIBKUS',
+           reason='listing, part number and GTIN are the Z 7II', expect_gtin='00018208016532')
+
+
+def _z70(tmp_path):
+    entry = json.loads(Z70_FROZEN.read_text())['nikon-z70']
+    p = tmp_path / 'skus.json'
+    p.write_text(json.dumps({'version': '0.1.0', 'skus': {'nikon-z70': entry}}))
+    return p
+
+
+def test_z70_row_dry_run_writes_nothing(tmp_path):
+    p = _z70(tmp_path)
+    before = p.read_text()
+    assert f.run(path=p, **Z70) == 0
+    assert p.read_text() == before
+
+
+def test_z70_row_applies_mpn_unbind_and_gtin(tmp_path):
+    import skus_registry
+    p = _z70(tmp_path)
+    assert f.run(path=p, apply=True, **Z70) == 0
+    e = json.loads(p.read_text())['skus']['nikon-z70']
+    assert e['identity']['mpn'] == '2029'
+    assert e['marketplace_ids'] == dict(e['marketplace_ids'], ebay_legacy_item_id='', ebay_epid='')
+    assert skus_registry.get_gtin(e) is None
+    assert e['cleared_gtins'][0]['gtin'] == '00018208016532'
+    assert e['unbound_listings'][0]['item_id'] == '206642264954'
+    before = p.read_text()
+    assert f.run(path=p, apply=True, **Z70) == 1      # re-run refused
+    assert p.read_text() == before
+
+
+def test_z70_row_refuses_a_different_gtin(tmp_path):
+    p = _z70(tmp_path)
+    before = p.read_text()
+    assert f.run(path=p, apply=True, **dict(Z70, expect_gtin='00018208015917')) == 1
+    assert p.read_text() == before
+
+
+def test_gtin_only_row_on_an_already_unbound_entry(tmp_path):
+    """The six earlier re-points: listing unbound and part number corrected
+    long ago; the row names only the listing (receipt) and the GTIN."""
+    import skus_registry
+    p = _z70(tmp_path)
+    assert f.run(path=p, apply=True, **dict(Z70, expect_gtin=None)) == 0
+    assert skus_registry.get_gtin(json.loads(p.read_text())['skus']['nikon-z70'])
+    row = dict(slug='nikon-z70', expect_item='206642264954', mpn=None, expect_mpn=None,
+               reason='GTIN is the Z 7II', expect_gtin='018208016532')
+    before = p.read_text()
+    assert f.run(path=p, **row) == 0 and p.read_text() == before     # dry run
+    assert f.run(path=p, apply=True, **row) == 0
+    e = json.loads(p.read_text())['skus']['nikon-z70']
+    assert skus_registry.get_gtin(e) is None and e['identity']['mpn'] == '2029'
+    assert f.run(path=p, apply=True, **row) == 1                     # gone -> refused
+
+
+def test_gtin_only_row_after_a_correct_listing_was_rebound(tmp_path):
+    """sony-100mm-f2-8 and four more: wrong listing unbound, the right one bound
+    later by bind_listing (which never writes a GTIN). The receipt proves the
+    unbind; the GTIN still comes off. A part-number row stays strict."""
+    import skus_registry
+    p = _z70(tmp_path)
+    assert f.run(path=p, apply=True, **dict(Z70, expect_gtin=None)) == 0
+    reg = json.loads(p.read_text())
+    reg['skus']['nikon-z70']['marketplace_ids']['ebay_legacy_item_id'] = '555'
+    p.write_text(json.dumps(reg))
+    strict = dict(Z70, mpn='2029X', expect_mpn='2029', expect_gtin=None)
+    assert f.run(path=p, apply=True, **strict) == 1                   # mpn row: strict
+    row = dict(slug='nikon-z70', expect_item='206642264954', mpn=None, expect_mpn=None,
+               reason='GTIN is the Z 7II', expect_gtin='00018208016532')
+    assert f.run(path=p, apply=True, **row) == 0
+    e = json.loads(p.read_text())['skus']['nikon-z70']
+    assert skus_registry.get_gtin(e) is None
+    assert e['marketplace_ids']['ebay_legacy_item_id'] == '555'      # right listing kept
+    row_wrong_receipt = dict(row, expect_item='1')
+    assert f.run(path=p, apply=True, **row_wrong_receipt) == 1

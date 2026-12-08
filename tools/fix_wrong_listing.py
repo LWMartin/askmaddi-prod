@@ -49,6 +49,7 @@ def _show(entry):
     ident = entry.get('identity') or {}
     return {
         'mpn': ident.get('mpn'),
+        'gtin': skus_registry.get_gtin(entry),
         'item_id': skus_registry.get_marketplace_id(entry, 'ebay_legacy_item_id'),
         'market_title': ident.get('market_title'),
         'image_catalog': ident.get('image_catalog'),
@@ -73,8 +74,14 @@ def _card_pin(cards_dir, slug):
 
 def run(slug, expect_item, reason, mpn=None, expect_mpn=None, apply=False,
         path=skus_registry.SKUS_PATH, out=sys.stdout, expect_new_pin=None,
-        cards_dir=CARDS_DIR):
-    """expect_new_pin: the Adorama destination (e.g. 'https://www.adorama.com/
+        cards_dir=CARDS_DIR, expect_gtin=None):
+    """expect_gtin (2026-12-08): the wrong product's GTIN the spine carries now.
+    The resolve that bound the wrong listing stamped its GTIN from that listing,
+    and unbind leaves product-level anchors alone, so it is cleared with
+    skus_registry.clear_gtin (compare-and-swap, receipt, firewall). A row may
+    name only expect_gtin for an entry whose listing was unbound earlier.
+
+    expect_new_pin: the Adorama destination (e.g. 'https://www.adorama.com/
     canon-ef-50-mm-f-1-2l-usm-lens/p/ca5012afu') the card is pinned to now. A pin
     matched by the OLD part number is void once the part number is corrected,
     so it is cleared with price_writeback.clear_new_pin — compare-and-swap like
@@ -96,16 +103,25 @@ def run(slug, expect_item, reason, mpn=None, expect_mpn=None, apply=False,
     # number swap is then STRICT (current must equal expect_mpn), so a dry run
     # and an apply agree and a re-run refuses instead of rewriting.
     receipts = {str(r.get('item_id')) for r in entry.get('unbound_listings') or []}
-    already_unbound = bound == '' and str(expect_item) in receipts
+    # A GTIN-ONLY row (2026-12-08) is proved by the unbind receipt alone: the
+    # wrong listing is off the entry, and bind_listing may since have bound the
+    # RIGHT one (sony-100mm-f2-8 and four more) without touching the GTIN. Rows
+    # that change the part number or a pin keep the empty-slot requirement.
+    gtin_only = mpn is None and expect_new_pin is None and expect_gtin is not None
+    already_unbound = (bound == '' or gtin_only) and str(expect_item) in receipts
     problems = []
     if bound != str(expect_item) and not already_unbound:
         problems.append(f'bound listing is {bound!r}, not {expect_item!r}')
-    if already_unbound and mpn is None and expect_new_pin is None:
+    if already_unbound and mpn is None and expect_new_pin is None and expect_gtin is None:
         problems.append(f'listing {expect_item} already unbound and no part number given: '
                         f'nothing to write')
     ok_mpns = (norm(expect_mpn),) if already_unbound else (norm(expect_mpn), norm(mpn))
     if mpn is not None and norm(ident.get('mpn')) not in ok_mpns:
         problems.append(f'mpn is {ident.get("mpn")!r}, not {expect_mpn!r}')
+    if expect_gtin is not None:
+        g = lambda v: ''.join(ch for ch in str(v or '') if ch.isdigit()).lstrip('0')
+        if g(skus_registry.get_gtin(entry)) != g(expect_gtin) or not g(expect_gtin):
+            problems.append(f'gtin is {skus_registry.get_gtin(entry)!r}, not {expect_gtin!r}')
     if expect_new_pin is not None:
         import price_writeback
         _, card, pinned = _card_pin(cards_dir, slug)
@@ -130,6 +146,8 @@ def run(slug, expect_item, reason, mpn=None, expect_mpn=None, apply=False,
             print(f'listing {expect_item} already unbound (receipt on the spine)', file=out)
         else:
             print(f'would unbind listing {expect_item} ("{ident.get("market_title")}")', file=out)
+        if expect_gtin is not None:
+            print(f'would clear gtin {skus_registry.get_gtin(entry)!r} (receipt + firewall)', file=out)
         if expect_new_pin is not None:
             print(f'would clear the card\'s new-price pin {expect_new_pin}', file=out)
         print('DRY RUN — re-run with --apply', file=out)
@@ -145,10 +163,17 @@ def run(slug, expect_item, reason, mpn=None, expect_mpn=None, apply=False,
     else:
         r = skus_registry.unbind_listing(slug, expect_item, prov_unbind, path=path)
         print(f'unbind_listing: {r}', file=out)
+        if r != 'unbound':
+            return 1
+    if expect_gtin is not None:
+        rg = skus_registry.clear_gtin(
+            slug, expect_gtin, {'method': 'clear-wrong-product-gtin', 'reason': reason,
+                                'tool': 'fix_wrong_listing'}, path=path)
+        print(f'clear_gtin: {rg}', file=out)
+        if rg != 'cleared':
+            return 1
     after = skus_registry.load_registry(path)['skus'][slug]
     print(f'{slug} after: {json.dumps(_show(after), ensure_ascii=False)}', file=out)
-    if not already_unbound and r != 'unbound':
-        return 1
     if expect_new_pin is not None:
         import time
         import price_writeback
@@ -172,7 +197,8 @@ def run_plan(plan_path, apply=False, path=skus_registry.SKUS_PATH, out=sys.stdou
         print(f"── {row['slug']}", file=out)
         rc = run(row['slug'], row['expect_item'], row['reason'], row.get('mpn'),
                  row.get('expect_mpn'), apply, path=path, out=out,
-                 expect_new_pin=row.get('expect_new_pin'), cards_dir=cards_dir)
+                 expect_new_pin=row.get('expect_new_pin'), cards_dir=cards_dir,
+                 expect_gtin=row.get('expect_gtin'))
         worst = max(worst, rc)
     print(f"\n{len(rows)} row(s); worst exit {worst}", file=out)
     return worst
@@ -181,7 +207,8 @@ def run_plan(plan_path, apply=False, path=skus_registry.SKUS_PATH, out=sys.stdou
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument('--plan', help='a JSON file with a `repoints` list of rows '
-                                   '{slug, expect_item, reason, mpn, expect_mpn}')
+                                   '{slug, expect_item, reason, mpn, expect_mpn, '
+                                   'expect_gtin, expect_new_pin}')
     ap.add_argument('--slug')
     ap.add_argument('--expect-item',
                     help='the wrong listing\'s eBay item id, as on the spine now')

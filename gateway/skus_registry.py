@@ -475,6 +475,20 @@ def _merge_enrichment(existing, entry):
         entry['facet'] = get_facet(existing)
         entry['facet_provenance'] = prior_facet_prov
 
+    # CLEARED GTINs (clear_gtin doctrine, 2026-12-08): receipts of anchors a
+    # human proved were another product's. Carried across every replace, and
+    # an incoming resolve carrying one arrives empty-handed: its anchor and
+    # receipt are dropped before the anchor rules below run.
+    prior_cleared = existing.get('cleared_gtins')
+    if prior_cleared:
+        seen_c = {r.get('gtin') for r in (entry.get('cleared_gtins') or [])}
+        entry['cleared_gtins'] = list(entry.get('cleared_gtins') or []) + [
+            r for r in prior_cleared if r.get('gtin') not in seen_c]
+    if _is_cleared_gtin(entry, get_gtin(entry)):
+        entry['gtin'] = None
+        identity.pop('gtin', None)
+        identity.pop('gtin_provenance', None)
+
     # GTIN anchor + receipt
     old_gtin = get_gtin(existing)
     old_prov = old_identity.get('gtin_provenance')
@@ -681,6 +695,8 @@ def set_gtin(slug, gtin, provenance, path=SKUS_PATH):
     existing_prov = identity.get('gtin_provenance')
     if isinstance(existing_prov, dict) and existing_prov.get('adjudications'):
         return 'skipped-adjudicated'
+    if _is_cleared_gtin(entry, gtin):
+        return 'skipped-cleared'   # clear_gtin firewall: a human took it off
 
     entry['gtin'] = gtin
     identity.pop('gtin', None)      # single anchor location, no stale shadow
@@ -914,6 +930,73 @@ def unbind_listing(slug, expect_item_id, provenance, path=SKUS_PATH):
     registry['as_of'] = time.strftime('%Y-%m-%d', time.gmtime())
     _atomic_write(registry, path)
     return 'unbound'
+
+
+def cleared_gtin_set(entry):
+    """The digit-normalised GTINs a human cleared off this entry (clear_gtin
+    receipts). Every GTIN writer refuses these — the firewall that keeps a
+    proven-wrong anchor from walking back in."""
+    return {re.sub(r'\D', '', str(r.get('gtin') or '')).lstrip('0')
+            for r in (entry.get('cleared_gtins') or [])} - {''}
+
+
+def _is_cleared_gtin(entry, gtin):
+    g = re.sub(r'\D', '', str(gtin or '')).lstrip('0')
+    return bool(g) and g in cleared_gtin_set(entry)
+
+
+def clear_gtin(slug, expect_gtin, provenance, path=SKUS_PATH):
+    """Take a WRONG-PRODUCT GTIN off a spine entry, keeping a receipt.
+
+    unbind_listing leaves product-level anchors alone by design, but an eBay
+    resolve stamps the GTIN from the SAME listing it binds (item aspect or the
+    listing's catalog product). When that listing was another product, the
+    GTIN is that product's too: nikon-z70 carried the Z 7II's 018208016532
+    (Nikon's item reference 01653 is the Z 7II body; the Z70 is 2029), and
+    the 2026-11-18 / 12-08 re-points left six more (audited 2026-12-08). A
+    contaminated anchor is worse than absent (correct_mpn doctrine): the GTIN
+    is the first join in search_identity and a dedup key in
+    find_by_product_identity, so it routes the other product's feed rows and
+    price onto this card and collides with the real product on a mint.
+
+    CLEAR, not correct: the replacement is not hand-typed. With the anchor null
+    the GTIN second pass selects the entry again and re-derives it from the
+    corrected part number through its four-clause gate.
+
+    COMPARE-AND-SWAP on the digit-normalised anchor; a changed anchor returns
+    'stale-expect'. The anchor and its identity.gtin_provenance move into a
+    receipt on `cleared_gtins` (top-level, carried across every replace like
+    unbound_listings). set_gtin, adjudicate_gtin and _merge_enrichment refuse
+    a cleared GTIN, so no later resolve or sweep can stamp it back.
+
+    Returns 'cleared' | 'stale-expect' | 'no-gtin' | 'missing-slug'. Atomic.
+    """
+    registry = load_registry(path)
+    skus = registry.setdefault('skus', {})
+    entry = skus.get(slug)
+    if entry is None:
+        return 'missing-slug'
+    current = get_gtin(entry)
+    if not current:
+        return 'no-gtin'
+    norm = lambda v: re.sub(r'\D', '', str(v or '')).lstrip('0')
+    if norm(current) != norm(expect_gtin) or not norm(expect_gtin):
+        return 'stale-expect'
+
+    identity = entry.setdefault('identity', {})
+    receipt = {
+        'gtin': current,
+        'gtin_provenance': identity.pop('gtin_provenance', None),
+        'cleared_at': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()),
+    }
+    receipt.update(dict(provenance or {}))
+    entry['gtin'] = None
+    identity.pop('gtin', None)          # old-shape shadow
+    entry.setdefault('cleared_gtins', []).append(receipt)
+    entry['needs_review'] = True
+    registry['as_of'] = time.strftime('%Y-%m-%d', time.gmtime())
+    _atomic_write(registry, path)
+    return 'cleared'
 
 
 def bind_listing(slug, resolved, provenance, path=SKUS_PATH):
@@ -1343,7 +1426,7 @@ def adjudicate_gtin(slug, action, gtin=None, reason=None, actor='admin',
 
     if action == 'assign':
         evidenced = _evidenced_gtins(prov)
-        if not gtin or gtin not in evidenced:
+        if not gtin or gtin not in evidenced or _is_cleared_gtin(entry, gtin):
             return 'gtin-not-evidenced'
         event['gtin'] = gtin
         entry['gtin'] = gtin            # the null->value upgrade, human path
