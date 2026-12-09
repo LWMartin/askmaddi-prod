@@ -28,8 +28,17 @@ APPLY IS COMPARE-AND-SWAP per row: written only if the card still holds the
 plan's `old` AND the spine still picks the plan's `new` — what was reviewed is
 what lands. A spine with no photo never blanks a card ('spine-empty', skipped).
 
-Run on the box as askmaddi from /opt/askmaddi-prod. The nightly rebuild fires
-on any data/cards diff and banks it (nightly_used_prices.sh stage 2).
+Run on the box as askmaddi from /opt/askmaddi-prod — the DRY RUN too. Card data
+is /opt-live (9/02 design): 7 card files are skip-worktree on the box, so their
+GitHub copies are stale and git cannot see the difference. A plan built from a
+clone carries stale `old` values for them; compare-and-swap refuses those rows
+(hasselblad-500-cm, 2026-12-09), but the plan is still wrong. Generate the plan
+where the data lives:
+
+  sudo -u askmaddi /usr/bin/python3 tools/reanchor_images.py --plan-out /tmp/plan.json
+
+The nightly rebuild fires on any data/cards diff and banks it
+(nightly_used_prices.sh stage 2); skip-worktree cards stay box-only by design.
 
 py3.9-safe, stdlib only.
 """
