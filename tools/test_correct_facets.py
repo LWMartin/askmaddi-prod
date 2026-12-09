@@ -52,10 +52,17 @@ def test_correction_survives_a_listing_rotation():
 def test_committed_plan_against_the_live_spine(tmp_path):
     spine = tmp_path / "skus.json"
     shutil.copy(ROOT / "data" / "skus.json", spine)
+    # STATE-AGNOSTIC (2026-12-09): this reads the live spine, which on the box
+    # already carries the applied plan. Pinning "ok 4, already 0" failed the
+    # nightly gate the morning after Lee applied it — the test broke BECAUSE the
+    # plan worked. The invariant is that every row is either still to do or
+    # done, never refused, whatever the spine's state.
     c = run(PLAN, spine, apply=False, out=_W())
-    assert c == {"ok": 4, "already": 0, "refused": 0, "written": 0}
+    assert c["refused"] == 0 and c["written"] == 0
+    assert c["ok"] + c["already"] == 4
+    todo = c["ok"]
     c = run(PLAN, spine, apply=True, out=_W())
-    assert c["written"] == 4
+    assert c["written"] == todo
     sk = json.loads(spine.read_text())["skus"]
     assert sk["olympus-17mm-f1-2"]["facet"] == "lens" and sk["sony-fx6"]["facet"] == "body"
     assert run(PLAN, spine, apply=True, out=_W())["already"] == 4

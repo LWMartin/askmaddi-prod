@@ -54,6 +54,15 @@ def test_frozen_registry_ids_map_to_their_human_category():
         verdict = ecm.reconcile(facet, cid)
         if verdict == 'ok':
             continue
+        elif verdict == 'drift' and (e.get('facet_provenance') or {}).get('corrected_from'):
+            # A REVIEWED correction (skus_registry.correct_facet, 2026-12-08)
+            # overrules eBay's filing on purpose: eBay files the Olympus 17mm
+            # f/1.2 lens under Digital Cameras (31388). Its eBay id is a true
+            # record of the LISTING, its facet a true record of the PRODUCT —
+            # this pair is not seed ground truth, so it is loud, not breaking.
+            # Unreviewed drift still fails below. (Failed the nightly gate
+            # 2026-12-09, the morning after the correction was applied.)
+            notices.append((slug, cid, facet, mapped))
         elif verdict == 'drift':
             contradictions.append((slug, cid, facet, mapped))
         else:  # 'notice' — unmapped id or vertical facet the map does not own

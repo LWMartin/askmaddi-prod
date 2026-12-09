@@ -92,7 +92,11 @@ def test_repo_corpus_dry_run(tmp_path):
     derive(cards, spine, str(tmp_path / "none-*.json"), None, plan, out=_W())
     c = run(plan, DEFAULT_REVIEWED, cards, spine, apply=True, out=_W())
     assert c["missing"] == 0
-    assert c["written"] == 6 + 34                 # 6 film (d3200 ruled DSLR) + 34 non-null rulings
+    # 6 film (d3200 ruled DSLR) + 34 non-null rulings, each either written now
+    # or already in place. STATE-AGNOSTIC (2026-12-09): the box's cards carry
+    # the applied rulings, and "written == 40" failed the nightly gate the
+    # morning after Lee applied them.
+    assert c["written"] + c["already"] == 6 + 34
     for slug, want in (("sony-fx2", "Mirrorless"), ("canon-eos-5d", "DSLR"),
                        ("minolta-maxxum-70", "Film")):
         assert json.loads((cards / f"{slug}.json").read_text())["identity"]["body_type"] == want
