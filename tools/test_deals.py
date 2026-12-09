@@ -1,0 +1,162 @@
+"""Tests for deals.py + build_deals_page.py — Adorama coupon deals.
+
+The email fixture is the real 2026-12-09 Adorama email, verbatim.
+"""
+import json
+from datetime import date
+
+import build_deals_page as BD
+import deals as D
+
+EMAIL = """Fujifilm instax mini Evo Cinema 3-in-1 Hybrid Instant Camera, Bundle with Daylight 20 Exposure Film Pack, 32GB microSDHC Memory Card and OTG Card Reader
+
+
+
+
+
+Orig Price: $409.00
+
+Price After Coupon Code: $299.00
+
+Coupon Code: ADORAMA110
+
+Link: https://www.adorama.com/fujifilm-instax-mini-evo-cinema-instant-camera/p/fjimnevocia
+
+COPY ENTIRE LINK
+
+Link with Tracking: https://prf.hn/click/camref:1101l5Pw9q/creativeref:1011l227819
+
+Partnerize Creative ID: 1011l227819
+"""
+TODAY = date(2026, 12, 9)
+
+
+def _deal(**kw):
+    e, problems = D.parse_email(EMAIL)
+    assert not problems
+    e["sent_on"] = "2026-12-09"
+    e.update(kw)
+    return e
+
+
+def _row(sku="fjimnevocia", price="409.00", condition="N", stock="In Stock"):
+    return {"product_url": f"https://www.adorama.com/x/p/{sku}", "price": price,
+            "condition": condition, "stock_status": stock}
+
+
+def _snap(tmp_path, rows, day="2026-12-09"):
+    store = tmp_path / "store"
+    store.mkdir(exist_ok=True)
+    (store / f"{day}.jsonl").write_text("\n".join(json.dumps(r) for r in rows) + "\n")
+    return store
+
+
+# ── parsing ────────────────────────────────────────────────────────────────
+def test_parses_the_real_email():
+    e, problems = D.parse_email(EMAIL)
+    assert problems == []
+    assert e["title"].startswith("Fujifilm instax mini Evo Cinema")
+    assert (e["orig_price"], e["deal_price"]) == (409.0, 299.0)
+    assert e["coupon_code"] == "ADORAMA110"
+    assert e["sku"] == "fjimnevocia"
+    assert e["affiliate_url"] == "https://prf.hn/click/camref:1101l5Pw9q/creativeref:1011l227819"
+    assert e["creative_id"] == "1011l227819"
+
+
+def test_refuses_a_link_off_our_account_and_a_non_saving():
+    bad = EMAIL.replace("camref:1101l5Pw9q", "camref:999xyz").replace("$299.00", "$409.00")
+    _, problems = D.parse_email(bad)
+    assert any("our account" in p for p in problems)
+    assert any("not below the original" in p for p in problems)
+
+
+def test_refuses_an_email_missing_the_code():
+    _, problems = D.parse_email(EMAIL.replace("Coupon Code: ADORAMA110", ""))
+    assert "missing coupon_code" in problems
+
+
+def test_sku_of_reads_wrapped_and_plain_urls():
+    assert D.sku_of("https://www.adorama.com/a-b/p/CA1428AF2U") == "ca1428af2u"
+    assert D.sku_of("https://adorama.prf.hn/click/camref:1/destination:"
+                    "https%3A%2F%2Fwww.adorama.com%2Fx%2Fp%2Fnk5018afdu") == "nk5018afdu"
+    assert D.sku_of("https://prf.hn/click/camref:1101l5Pw9q/creativeref:1011l227819") == ""
+
+
+def test_repaste_replaces_and_resets_the_clock():
+    old = _deal(sent_on="2026-11-20")
+    new = _deal(sent_on="2026-12-09")
+    out = D.add_deal([old], new)
+    assert len(out) == 1 and out[0]["sent_on"] == "2026-12-09"
+
+
+# ── the nightly check ──────────────────────────────────────────────────────
+def _judge(tmp_path, deals, rows, day="2026-12-09", today=TODAY):
+    store = _snap(tmp_path, rows, day)
+    snap = D.snapshot_rows(store, {d["sku"] for d in deals}, today)
+    return D.judge(deals, today, snap)
+
+
+def test_live_when_listed_in_stock_at_the_original_price(tmp_path):
+    live, hidden = _judge(tmp_path, [_deal()], [_row()])
+    assert [d["sku"] for d in live] == ["fjimnevocia"] and hidden == []
+    assert live[0]["expires_on"] == "2026-12-23"
+
+
+def test_cap_is_14_days(tmp_path):
+    live, _ = _judge(tmp_path, [_deal(sent_on="2026-11-25")], [_row()])   # day 14: shown
+    assert len(live) == 1
+    live, hidden = _judge(tmp_path, [_deal(sent_on="2026-11-24")], [_row()])  # day 15: hidden
+    assert live == [] and "cap 14" in hidden[0]["reason"]
+
+
+def test_hidden_when_absent_out_of_stock_or_used(tmp_path):
+    for rows in ([], [_row(stock="Out of Stock")], [_row(condition="U")], [_row(sku="other")]):
+        live, hidden = _judge(tmp_path, [_deal()], rows)
+        assert live == [] and "not listed New and in stock" in hidden[0]["reason"]
+
+
+def test_hidden_when_adorama_moved_the_list_price(tmp_path):
+    live, hidden = _judge(tmp_path, [_deal()], [_row(price="379.00")])
+    assert live == [] and "no longer matches" in hidden[0]["reason"]
+    live, _ = _judge(tmp_path, [_deal()], [_row(price="409.95")])   # within $1
+    assert len(live) == 1
+
+
+def test_fails_closed_without_a_fresh_snapshot(tmp_path):
+    live, hidden = _judge(tmp_path, [_deal()], [_row()], day="2026-12-05")
+    assert live == [] and "older than 2 days" in hidden[0]["reason"]
+    snap = D.snapshot_rows(tmp_path / "nowhere", {"fjimnevocia"}, TODAY)
+    live, hidden = D.judge([_deal()], TODAY, snap)
+    assert live == [] and "no fresh feed snapshot" in hidden[0]["reason"]
+
+
+# ── the page ───────────────────────────────────────────────────────────────
+def _build(tmp_path, deals, rows, today=TODAY):
+    dp = tmp_path / "deals.json"
+    dp.write_text(json.dumps({"deals": deals}))
+    store = _snap(tmp_path, rows)
+    out = tmp_path / "browser"
+    BD.build(str(dp), str(store), str(out), today)
+    return out / "deals"
+
+
+def test_page_shows_code_prices_and_honest_meta(tmp_path):
+    d = _build(tmp_path, [_deal()], [_row()])
+    html = (d / "index.html").read_text()
+    assert "ADORAMA110" in html and "$299" in html and "list $409" in html
+    assert "save $110 (27%)" in html
+    assert "Adorama sent us this code on Dec 9, 2026" in html
+    assert "comes down by Dec 23, 2026" in html
+    assert 'href="https://prf.hn/click/camref:1101l5Pw9q/creativeref:1011l227819"' in html
+    assert 'rel="nofollow noopener sponsored" data-out data-retailer="adorama"' in html
+    assert '<header class="header-compact">' in html and '<footer class="card-footer">' in html
+    assert json.loads((d / "live.json").read_text())["deals"][0]["sku"] == "fjimnevocia"
+
+
+def test_page_empty_state_and_no_rewrite_when_unchanged(tmp_path):
+    d = _build(tmp_path, [_deal(sent_on="2026-11-01")], [_row()])
+    page = d / "index.html"
+    assert "No live deals right now" in page.read_text()
+    before = page.stat().st_mtime_ns
+    _build(tmp_path, [_deal(sent_on="2026-11-01")], [_row()])
+    assert page.stat().st_mtime_ns == before      # unchanged page is not rewritten

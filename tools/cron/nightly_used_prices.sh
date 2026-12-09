@@ -81,13 +81,24 @@ fi
 # lanes in one commit. Never aborts the night (the used lane already succeeded).
 bash tools/cron/refresh_new_prices.sh || true
 
+# Stage 1c: /deals/ — Adorama coupon deals still holding tonight (tools/deals.py:
+# 14-day cap, listed New + in stock, list price unchanged, against the feed
+# snapshot refresh_new_prices just read). Runs EVERY night, not only on a card
+# diff, because a deal ages out on the calendar. Writes browser/deals/ only when
+# the live set changes; a change is banked below even on a no-price night.
+# NON-FATAL: a deals hiccup must never abort the price night.
+python3 tools/build_deals_page.py || echo "$(date -Iseconds) deals: WARN build_deals_page failed"
+DEALS_DIRTY=0
+[ -n "$(git status --porcelain -uall -- browser/deals/)" ] && DEALS_DIRTY=1
+
 # Stage 2: rebuild ONLY if a card actually changed
 if git diff --quiet -- data/cards/; then
-    if [ "$FENCE" -eq 3 ]; then
+    if [ "$FENCE" -eq 3 ] || [ "$DEALS_DIRTY" -eq 1 ]; then
         # No price movement, but the tree carries pipeline-owned writes
         # (resolve rotations, provenance, sweep rescues, publish strands).
         # Stranding them re-arms tomorrow's preflight and wedges the
         # auto-pull the day a pull touches those paths — bank them now.
+        # A changed /deals/ page (a deal went live or aged out) is banked here too.
         echo "$(date -Iseconds) no price changes — banking carried pipeline-owned writes"
         bash tools/bot_push.sh \
             --job cron_used_prices \

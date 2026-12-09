@@ -52,5 +52,7 @@ def close_page():
             '      <a href="/mission.html">Our method</a>\n'
             '      <span>·</span>\n'
             '      <a href="/why.html">Why AskMaddi</a>\n'
+            '      <span>·</span>\n'
+            '      <a href="/deals/">Deals</a>\n'
             '    </footer>\n'
             '  </div>\n')
