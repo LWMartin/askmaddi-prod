@@ -3,7 +3,7 @@ import { Extractor } from './extractor.js';
 import { Deduper } from './deduper.js';
 import { Ranker } from './ranker.js';
 import { UI } from './ui.js';
-import { loadManifest, matchCards, renderMatchedCards } from './cards.js?v=8';
+import { loadManifest, matchCards, renderMatchedCards } from './cards.js?v=9';
 import { arrangeResults, parsePriceConstraint, priceConstraintLabel } from './precise.js?v=7';
 
 // === Lane A precise-search switch (2026-08-27) ===

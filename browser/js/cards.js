@@ -314,13 +314,58 @@ const CATEGORY_INTENT = {
     body: ['body'], bodies: ['body'], mirrorless: ['body'], dslr: ['body'], slr: ['body'],
     lens: ['lens'], lenses: ['lens'],
     tripod: ['support'], tripods: ['support'], support: ['support'], monopod: ['support'],
-    gimbal: ['action_cam'], drone: ['action_cam'], action: ['action_cam'],
+    // drones / gimbals / flashes are their own card categories (they were once
+    // folded into action_cam; "dji drone" then surfaced Osmo action cams, not drones)
+    gimbal: ['gimbal'], gimbals: ['gimbal'], drone: ['drone'], drones: ['drone'],
+    flash: ['flash'], flashes: ['flash'], speedlight: ['flash'],
+    action: ['action_cam'],
 };
+
+// Kinds of product we do NOT card: accessories, consumables, and the instant /
+// print lines. A query whose head is one of these is asking for THAT thing, so
+// a brand or a stray word ("fujifilm", "mini") must not pull in review cards:
+// "film for fujifilm instax mini" once showed all 28 Fujifilm cards. Words that
+// also describe cameras ("light", "screen", "grip", "kit", "mic") are left out
+// on purpose: "low light camera" and "flip screen camera" are camera queries.
+const UNCARDED_KINDS = new Set([
+    'film', 'films', 'instax', 'polaroid', 'printer', 'printers', 'paper', 'ink',
+    'strap', 'straps', 'battery', 'batteries', 'charger', 'chargers',
+    'cap', 'caps', 'hood', 'hoods', 'filter', 'filters', 'adapter', 'adapters',
+    'bag', 'bags', 'backpack', 'backpacks', 'case', 'cases', 'cage', 'cages',
+    'plate', 'plates', 'cable', 'cables', 'memory', 'sd', 'sdxc', 'microsd',
+    'cfexpress', 'card', 'cards', 'protector', 'protectors', 'cleaning',
+]);
+
+// What a query is asking for. With "for" ("film for fujifilm instax mini"), the
+// thing sought is BEFORE it and the product it fits is AFTER it; without "for",
+// the sought thing is the query itself. A query is FOREIGN when the sought part
+// names an uncarded kind and its head word (last non-number word) is not a kind
+// we card: "film camera" asks for a camera, "lens cap" asks for a cap.
+function queryIntent(qTokens) {
+    const forAt = qTokens.indexOf('for');
+    const sought = forAt > 0 ? qTokens.slice(0, forAt) : qTokens;
+    const host = forAt > 0 ? qTokens.slice(forAt + 1) : [];
+    const words = sought.filter(t => !/^\d+$/.test(t));
+    const head = words[words.length - 1] || '';
+    const foreign = !CATEGORY_INTENT[head] && sought.some(t => UNCARDED_KINDS.has(t));
+    return { foreign, host };
+}
 
 export function matchCards(query, manifest) {
     if (!manifest || !manifest.cards || !query) return [];
 
-    const qTokens = (query.toLowerCase().match(/[a-z0-9]+/g) || []);
+    let qTokens = (query.toLowerCase().match(/[a-z0-9]+/g) || []);
+
+    // A foreign query (an accessory / consumable we don't card) shows a card
+    // only for the exact product it FITS, named by model after "for"
+    // ("battery for sony a7 iv" -> the A7 IV card); never a brand-wide or
+    // loose-word match, and nothing at all without a "for <model>".
+    const intent = queryIntent(qTokens);
+    if (intent.foreign) {
+        query = intent.host.join(' ');      // empty host -> no model token -> []
+        qTokens = intent.host;
+        if (!qTokens.some(t => /[a-z]/.test(t) && /\d/.test(t))) return [];
+    }
 
     // Brand agreement: if the query names a brand we card, ONLY that brand's
     // cards qualify — so "sony full frame camera" never surfaces a GoPro card.
