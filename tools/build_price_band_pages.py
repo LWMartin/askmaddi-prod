@@ -29,6 +29,7 @@ import json
 from pathlib import Path
 
 import page_commerce as PC
+import page_shell as PS
 
 # Cumulative ceilings: a $400 body appears on under-500 AND under-1000, the
 # convention every "best under $X" list uses. Chosen off the live distribution
@@ -143,9 +144,8 @@ def _render(base_url, slug, title, h1, intro, rows, back=None, cards_by_id=None)
 <meta name="description" content="{esc(intro)}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:url" content="{esc(canonical)}">
-<style>
-body{{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:820px;margin:0 auto;padding:1.5rem;line-height:1.5}}
-h1{{font-size:1.5rem}} .pb-intro{{color:#444}}
+{PS.head_assets()}<style>
+.pb-intro{{color:#444}}
 ul.pb-list{{list-style:none;padding:0}} ul.pb-list li{{padding:.5rem 0;border-bottom:1px solid #eee;display:flex;justify-content:space-between;gap:1rem}}
 .pb-price{{color:#333;white-space:nowrap}} .pb-price em{{color:#888;font-style:normal;font-size:.85em}}
 .pb-note{{color:#888;font-size:.85rem;margin-top:1.5rem}}
@@ -158,7 +158,7 @@ ul.pb-list{{list-style:none;padding:0}} ul.pb-list li{{padding:.5rem 0;border-bo
 </script>
 {strip_css}</head>
 <body data-category="{esc(PC.page_category(first) if first else 'unknown')}">
-{back_html}
+{PS.open_page()}{back_html}
 <h1>{esc(h1)}</h1>
 <p class="pb-intro">{esc(intro)}</p>
 <ul class="pb-list">
@@ -167,7 +167,7 @@ ul.pb-list{{list-style:none;padding:0}} ul.pb-list li{{padding:.5rem 0;border-bo
 <p class="pb-note">Prices are the lowest currently-tracked buyable price (new, open-box, or
 used) and refresh nightly &mdash; a listing here reports fit and price, not a ranking. Follow any product for
 its full sourced review terrain.</p>
-{disclosure}{PC.measure_tags()}</body>
+{disclosure}{PS.close_page()}{PC.measure_tags()}</body>
 </html>
 """
 
@@ -257,12 +257,11 @@ def build_pages(cards, guides, out_dir, base_url):
 <title>Gear by price — under $X | AskMaddi</title>
 <link rel="canonical" href="{esc(canonical)}">
 <meta name="description" content="Browse cameras and lenses by budget: what we track under each price ceiling, and our use-case guides filtered to your budget.">
-<style>body{{font-family:system-ui,sans-serif;max-width:820px;margin:0 auto;padding:1.5rem;line-height:1.5}}
-h1{{font-size:1.5rem}}h2{{font-size:1.1rem;margin-top:1.5rem}}ul{{list-style:none;padding:0}}
+{PS.head_assets()}<style>ul{{list-style:none;padding:0}}
 li{{padding:.4rem 0;border-bottom:1px solid #eee;display:flex;justify-content:space-between}}
 .pb-price{{color:#888;font-size:.85em}}</style></head>
 <body>
-<h1>Gear by budget</h1>
+{PS.open_page()}<h1>Gear by budget</h1>
 <p>What we currently track under each price ceiling &mdash; prices refresh nightly.
 A budget list reports fit and price; it is not a ranking.</p>
 <h2>By category</h2>
@@ -273,7 +272,7 @@ A budget list reports fit and price; it is not a ranking.</p>
 <ul>
 {_links(guide_rows)}
 </ul>
-{PC.measure_tags()}</body></html>
+{PS.close_page()}{PC.measure_tags()}</body></html>
 """
         (out / "under").mkdir(parents=True, exist_ok=True)
         (out / "under" / "index.html").write_text(body, encoding="utf-8")

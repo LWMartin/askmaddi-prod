@@ -16,6 +16,7 @@ import html
 from pathlib import Path
 
 import page_commerce as PC
+import page_shell as PS
 
 BANNED_PHRASES = ("best", "top", "#1", "winner", "worth it")
 
@@ -61,16 +62,16 @@ def _render_card_page(card, memberships, base_url):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{title}</title>
 <link rel="canonical" href="{esc(canonical)}">
-</head>
+{PS.head_assets()}</head>
 <body data-category="{esc(PC.page_category(card))}">
-<p><a href="/cards/{esc(cid)}/">&larr; Back to {esc(name)}</a></p>
+{PS.open_page()}<p><a href="/cards/{esc(cid)}/">&larr; Back to {esc(name)}</a></p>
 <h1>Use-case fit: {esc(name)}</h1>
 {PC.retail_strip(card)}
 <p>Sourced use-case guides that {esc(name)} appears in:</p>
 <ul>
 {items}
 </ul>
-{PC.measure_tags()}</body>
+{PS.close_page()}{PC.measure_tags()}</body>
 </html>
 """
 
@@ -91,14 +92,14 @@ def _render_hub_page(entries, base_url):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Use-case fit index | AskMaddi</title>
 <link rel="canonical" href="{esc(canonical)}">
-</head>
+{PS.head_assets()}</head>
 <body>
-<h1>Use-case fit</h1>
+{PS.open_page()}<h1>Use-case fit</h1>
 <p>Every card and the sourced use-case guides it appears in.</p>
 <ul>
 {rows}
 </ul>
-{PC.measure_tags()}</body>
+{PS.close_page()}{PC.measure_tags()}</body>
 </html>
 """
 

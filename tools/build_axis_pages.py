@@ -25,6 +25,7 @@ import json
 from pathlib import Path
 
 import page_commerce as PC
+import page_shell as PS
 
 MIN_SOURCES = 3
 MIN_MENTIONS = 8
@@ -146,9 +147,8 @@ def render_axis_page(card, ax, base_url):
 <meta name="description" content="{esc(f'What reviewers say about the {product} {aspect.lower()}: {pos} positive, {neu} mixed, {neg} critical mentions across {nsrc} sources.')}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:url" content="{esc(canonical)}">
-<style>
-body{{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:0 auto;padding:1.5rem;line-height:1.55}}
-h1{{font-size:1.4rem}} .ax-counts{{color:#333;background:#f6f6f6;padding:.6rem .8rem;border-radius:6px;display:inline-block}}
+{PS.head_assets()}<style>
+.ax-counts{{color:#333;background:#f6f6f6;padding:.6rem .8rem;border-radius:6px;display:inline-block}}
 .ax-counts b{{font-weight:600}} .ax-q{{margin:1rem 0;padding-left:1rem;border-left:3px solid #ddd}}
 .ax-q blockquote{{margin:0;color:#222}} .ax-q figcaption{{color:#888;font-size:.85rem;margin-top:.3rem}}
 .ax-more a{{font-weight:600}} .ax-note{{color:#888;font-size:.85rem;margin-top:1.5rem}}
@@ -161,7 +161,7 @@ h1{{font-size:1.4rem}} .ax-counts{{color:#333;background:#f6f6f6;padding:.6rem .
 </script>
 </head>
 <body data-category="{esc(PC.page_category(card))}">
-<p class="ax-crumb"><a href="/cards/{esc(cid)}/">{esc(product)}</a> &rsaquo; {esc(aspect)}</p>
+{PS.open_page()}<p class="ax-crumb"><a href="/cards/{esc(cid)}/">{esc(product)}</a> &rsaquo; {esc(aspect)}</p>
 <h1>{esc(product)}: {esc(aspect)}</h1>
 <p class="ax-counts"><b>{pos}</b> positive &middot; <b>{neu}</b> mixed &middot; <b>{neg}</b> critical
 mentions across <b>{nsrc}</b> sources.</p>
@@ -170,7 +170,7 @@ mentions across <b>{nsrc}</b> sources.</p>
 <p class="ax-more">Read the full sourced terrain: <a href="/cards/{esc(cid)}/">{esc(product)} review</a>.</p>
 <p class="ax-note">Counts are drawn from the sources we track and reflect what reviewers said,
 not a score &mdash; AskMaddi charts the terrain, it does not rate.</p>
-{PC.measure_tags()}</body>
+{PS.close_page()}{PC.measure_tags()}</body>
 </html>
 """
 
