@@ -80,6 +80,8 @@
 .on-sale-was { color: var(--color-text-muted); text-decoration: line-through; }
 .on-sale-now { font-weight: 700; color: var(--color-text); }
 .on-sale-drop { font-weight: 600; color: var(--color-success); }
+.deal-badge-code { font-family: ui-monospace, Menlo, monospace; font-weight: 700; letter-spacing: .03em; }
+.deal-badge a { font-weight: 600; }
 .hero-actions {
     display: flex;
     gap: var(--space-sm);

@@ -160,3 +160,46 @@ def test_page_empty_state_and_no_rewrite_when_unchanged(tmp_path):
     before = page.stat().st_mtime_ns
     _build(tmp_path, [_deal(sent_on="2026-11-01")], [_row()])
     assert page.stat().st_mtime_ns == before      # unchanged page is not rewritten
+
+
+# ── the card badge (build_site) ────────────────────────────────────────────
+import build_site as B
+
+
+def _card(cid, new_url=""):
+    return {"card_id": cid, "pricing": {"current_new_url": new_url} if new_url else {}}
+
+
+def _live(tmp_path, deals):
+    p = tmp_path / "live.json"
+    p.write_text(json.dumps({"deals": deals}))
+    return p
+
+
+def test_overlay_matches_exact_sku_or_card_id_only(tmp_path):
+    live = _live(tmp_path, [_deal(), _deal(sku="zz9", coupon_code="X", card_id="nikon-z8")])
+    cards = [
+        _card("instax", "https://adorama.prf.hn/click/camref:1101l5Pw9q/destination:"
+                        "https%3A%2F%2Fwww.adorama.com%2Ffuji-x%2Fp%2FFJIMNEVOCIA"),
+        _card("nikon-z8"),
+        _card("near-miss", "https://www.adorama.com/fuji-x/p/fjimnevociab"),
+        _card("no-price"),
+    ]
+    B.apply_deals_overlay(cards, live)
+    got = {c["card_id"]: c.get("deal", {}).get("coupon_code") for c in cards}
+    assert got == {"instax": "ADORAMA110", "nikon-z8": "X", "near-miss": None, "no-price": None}
+
+
+def test_overlay_absent_file_is_a_no_op(tmp_path):
+    cards = [_card("instax", "https://www.adorama.com/x/p/fjimnevocia")]
+    B.apply_deals_overlay(cards, tmp_path / "missing.json")
+    assert "deal" not in cards[0]
+
+
+def test_badge_renders_code_and_prices_and_degrades_on_bad_data():
+    html = B.deal_badge({"deal": _deal()})
+    assert "ADORAMA110" in html and "$299" in html and "$409" in html
+    assert 'href="/deals/"' in html
+    assert B.deal_badge({}) == ""
+    assert B.deal_badge({"deal": _deal(deal_price=409.0)}) == ""   # not a saving
+    assert B.deal_badge({"deal": {"coupon_code": "X"}}) == ""        # missing prices

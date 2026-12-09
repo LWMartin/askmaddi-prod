@@ -958,6 +958,32 @@ def on_sale_badge(card):
     )
 
 
+
+def deal_badge(card):
+    """A live Adorama coupon deal for this product (tools/deals.py; set by
+    apply_deals_overlay from browser/deals/live.json, which the nightly deals
+    step rewrites only when the live set changes, and a change triggers this
+    rebuild — so the badge comes down with the deal). Absent -> ''."""
+    deal = card.get("deal")
+    if not isinstance(deal, dict):
+        return ""
+    try:
+        now, was = float(deal["deal_price"]), float(deal["orig_price"])
+        code = str(deal["coupon_code"])
+    except (KeyError, TypeError, ValueError):
+        return ""
+    if not (0 < now < was) or not code:
+        return ""
+    return (
+        f'<p class="on-sale-badge deal-badge" role="status">'
+        f'<span class="on-sale-flag">Coupon</span> '
+        f'<span class="on-sale-now">${now:,.0f}</span> with code '
+        f'<span class="deal-badge-code">{esc(code)}</span> at Adorama '
+        f'<span class="on-sale-was">${was:,.0f}</span> '
+        f'<a href="/deals/">details</a>'
+        f'</p>'
+    )
+
 # ─── Specs (product-forward; honest about absence) ──────────────────────────
 # Specs are a facts-pipeline output (fact-pipeline §3). On an external card they
 # live under `facts.specs` as a {slug: FactValue} map — FactValue is the dict
@@ -1470,7 +1496,7 @@ def render_page(card, image_url=None, surface_map=None):
 
     sources_html = sources_section(card.get("sources", []) or [])
     price_html = price_history_section(card)
-    on_sale_html = on_sale_badge(card)
+    on_sale_html = on_sale_badge(card) + deal_badge(card)
     specs_html = specs_section(card)
 
     # Key Axes header only renders if at least one non-empty lead axis survives.
@@ -2144,6 +2170,41 @@ def apply_on_sale_registry(cards):
                            "affiliate_url": entry.get("affiliate_url")}
     return cards
 
+
+
+def _adorama_sku(url):
+    """Adorama SKU (the /p/<sku> tail, lowercased) of a possibly prf.hn-wrapped
+    product URL — the same reading tools/deals.py uses for the feed match."""
+    u = urllib.parse.unquote(url or "")
+    u = u.split("destination:", 1)[-1].split("?")[0].split("#")[0].rstrip("/")
+    m = re.search(r"/p/([A-Za-z0-9_-]+)$", u)
+    return m.group(1).lower() if m else ""
+
+
+def apply_deals_overlay(cards, live_path):
+    """Attach a live Adorama coupon deal to the card for the same product.
+
+    Match is EXACT: the deal's `card_id`, else its Adorama SKU equal to the SKU
+    of the card's own Adorama link (pricing.current_new_url / affiliate_url) —
+    never a name match. live.json is written by tools/build_deals_page.py from
+    the nightly feed check; absent or unreadable -> no card shows a deal."""
+    try:
+        live = json.loads(Path(live_path).read_text(encoding="utf-8")).get("deals", [])
+    except (OSError, ValueError, AttributeError):
+        return cards
+    by_id = {d["card_id"]: d for d in live if isinstance(d, dict) and d.get("card_id")}
+    by_sku = {d["sku"]: d for d in live if isinstance(d, dict) and d.get("sku")}
+    for card in cards:
+        deal = by_id.get(card.get("card_id"))
+        if deal is None:
+            pr = card.get("pricing") or {}
+            for url in (pr.get("current_new_url"), pr.get("affiliate_url")):
+                deal = by_sku.get(_adorama_sku(url))
+                if deal:
+                    break
+        if deal:
+            card["deal"] = deal
+    return cards
 
 def card_lastmod(card):
     """Most recent observation date for a card: max(content build, price fetch).
@@ -3443,6 +3504,7 @@ def main():
     apply_hero_registry(cards)
     apply_selfhost_registry(cards)   # de-eBay floor; clean hero above already won
     apply_on_sale_registry(cards)
+    apply_deals_overlay(cards, Path(args.output_dir) / "deals" / "live.json")
 
     written = []
 
