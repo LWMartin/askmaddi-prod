@@ -73,7 +73,7 @@ def test_refuses_a_value_outside_the_vocabulary(tmp_path):
 
 def test_committed_rulings_use_only_the_vocabulary_and_name_live_cards():
     rulings = json.loads(DEFAULT_REVIEWED.read_text())["rulings"]
-    assert len(rulings) == 37
+    assert len(rulings) == 38              # 37 of 2026-12-08 + panasonic-lumix-gh5-ii (12-09)
     assert {v for v in rulings.values() if v} <= {"Mirrorless", "DSLR", "Compact", "Film",
                                                   "Medium format"}
     for slug in rulings:
@@ -92,11 +92,11 @@ def test_repo_corpus_dry_run(tmp_path):
     derive(cards, spine, str(tmp_path / "none-*.json"), None, plan, out=_W())
     c = run(plan, DEFAULT_REVIEWED, cards, spine, apply=True, out=_W())
     assert c["missing"] == 0
-    # 6 film (d3200 ruled DSLR) + 34 non-null rulings, each either written now
+    # 6 film (d3200 ruled DSLR) + 35 non-null rulings (gh5-ii added 12-09), each either written now
     # or already in place. STATE-AGNOSTIC (2026-12-09): the box's cards carry
     # the applied rulings, and "written == 40" failed the nightly gate the
     # morning after Lee applied them.
-    assert c["written"] + c["already"] == 6 + 34
+    assert c["written"] + c["already"] == 6 + 35
     for slug, want in (("sony-fx2", "Mirrorless"), ("canon-eos-5d", "DSLR"),
                        ("minolta-maxxum-70", "Film")):
         assert json.loads((cards / f"{slug}.json").read_text())["identity"]["body_type"] == want
