@@ -1198,6 +1198,131 @@
       "rank": 9
     },
     {
+      "card_id": "sony-16-55mm-f2-8",
+      "display_name": "Sony E 16-55mm f/2.8 G",
+      "rankable": true,
+      "score": 3.9,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "optical_performance",
+          "weight": 3,
+          "s": 0.5,
+          "pos": 5,
+          "neg": 1,
+          "total": 8,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 1.5,
+          "top_sources": [
+            {
+              "source_id": "cameralabs-sony-e-16-55mm-f2-8-g-review",
+              "url": "https://www.cameralabs.com/sony-e-16-55mm-f2-8-g-review/",
+              "witness": "firsthand",
+              "quote": "In my tests so far (and I hope to do more) the optical quality is outstanding in terms of detail across the."
+            },
+            {
+              "source_id": "casualphotophile-com-2021-02-24-sony-e-16-55mm-f-2-8-g-lens-review",
+              "url": "https://casualphotophile.com/2021/02/24/sony-e-16-55mm-f-2-8-g-lens-review/",
+              "witness": "unattested",
+              "quote": "The Sony 16-55mm f2.8 G demonstrates exceptional sharpness across the entire focal range."
+            },
+            {
+              "source_id": "opticallimits-sony-sony-e-16-55mm-f-2-8-g-review",
+              "url": "https://opticallimits.com/sony/sony-e-16-55mm-f-2-8-g-review/",
+              "witness": "unattested",
+              "quote": "apertures and throughout the zoom range.&nbsp; The borders &amp; corners are also superb in the low to mid-range.&nbsp;There&#8217;s a slight drop at 55mm, but the."
+            }
+          ],
+          "axis_display": "Optical Performance"
+        },
+        {
+          "axis": "handling",
+          "weight": 2,
+          "s": 1.0,
+          "pos": 1,
+          "neg": 0,
+          "total": 1,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 2.0,
+          "top_sources": [
+            {
+              "source_id": "casualphotophile-com-2021-02-24-sony-e-16-55mm-f-2-8-g-lens-review",
+              "url": "https://casualphotophile.com/2021/02/24/sony-e-16-55mm-f-2-8-g-lens-review/",
+              "witness": "unattested",
+              "quote": "Both zoom and focus rings glide smoothly with tough, grippy rubber overlays and smart spacing."
+            }
+          ],
+          "axis_display": "Handling"
+        },
+        {
+          "axis": "bokeh",
+          "weight": 1,
+          "s": 0.4,
+          "pos": 3,
+          "neg": 1,
+          "total": 5,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.4,
+          "top_sources": [
+            {
+              "source_id": "cameralabs-sony-e-16-55mm-f2-8-g-review",
+              "url": "https://www.cameralabs.com/sony-e-16-55mm-f2-8-g-review/",
+              "witness": "unattested",
+              "quote": "you to shoot in low light and achieve attractive shallow depth-of-field effects and the rendering looks good - sharp where you want it and buttery."
+            },
+            {
+              "source_id": "opticallimits-sony-sony-e-16-55mm-f-2-8-g-review",
+              "url": "https://opticallimits.com/sony/sony-e-16-55mm-f-2-8-g-review/",
+              "witness": "unattested",
+              "quote": "Bokeh The Sony E 16-55mm f/2.8 G may be fast by APS-C standards, but in terms of bokeh, it behaves more."
+            }
+          ],
+          "axis_display": "Bokeh"
+        },
+        {
+          "axis": "color_rendition",
+          "weight": 1,
+          "s": 0.0,
+          "pos": 1,
+          "neg": 1,
+          "total": 2,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.0,
+          "top_sources": [
+            {
+              "source_id": "casualphotophile-com-2021-02-24-sony-e-16-55mm-f-2-8-g-lens-review",
+              "url": "https://casualphotophile.com/2021/02/24/sony-e-16-55mm-f-2-8-g-lens-review/",
+              "witness": "unattested",
+              "quote": "The absence of OIS presented minor challenges but remained manageable in fairly well-lit areas.Close focus and color rendering."
+            }
+          ],
+          "axis_display": "Color Rendition"
+        }
+      ],
+      "missing_axes": [
+        "af_performance"
+      ],
+      "thin_axes": [
+        "optical_performance",
+        "handling",
+        "bokeh",
+        "color_rendition"
+      ],
+      "flags": [
+        "missing weighted axes: af_performance",
+        "thin (< 15 claims): optical_performance, handling, bokeh, color_rendition"
+      ],
+      "rank": 10
+    },
+    {
       "card_id": "olympus-45mm-f1-8",
       "display_name": "Olympus M.Zuiko Digital 45mm f/1.8",
       "rankable": true,
@@ -1320,7 +1445,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh, color_rendition"
       ],
-      "rank": 10
+      "rank": 11
     },
     {
       "card_id": "viltrox-35mm-f1-4",
@@ -1456,7 +1581,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, bokeh, color_rendition"
       ],
-      "rank": 11
+      "rank": 12
     },
     {
       "card_id": "sigma-28-45mm-f1-8",
@@ -1608,7 +1733,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): color_rendition"
       ],
-      "rank": 12
+      "rank": 13
     },
     {
       "card_id": "sony-50mm-f1-4",
@@ -1760,7 +1885,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): color_rendition"
       ],
-      "rank": 13
+      "rank": 14
     },
     {
       "card_id": "fujifilm-27mm-f2-8",
@@ -1873,7 +1998,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh, color_rendition"
       ],
-      "rank": 14
+      "rank": 15
     },
     {
       "card_id": "sigma-16-28mm-f2-8",
@@ -1977,7 +2102,7 @@
         "missing weighted axes: color_rendition, af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh"
       ],
-      "rank": 15
+      "rank": 16
     },
     {
       "card_id": "olympus-45mm-f1-2",
@@ -2129,7 +2254,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): color_rendition"
       ],
-      "rank": 16
+      "rank": 17
     },
     {
       "card_id": "sigma-14-24mm-f2-8",
@@ -2282,7 +2407,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): bokeh, color_rendition"
       ],
-      "rank": 17
+      "rank": 18
     },
     {
       "card_id": "canon-45mm-f1-2",
@@ -2434,7 +2559,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): color_rendition"
       ],
-      "rank": 18
+      "rank": 19
     },
     {
       "card_id": "nikon-35mm-f1-4",
@@ -2532,7 +2657,7 @@
         "missing weighted axes: color_rendition, af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh"
       ],
-      "rank": 19
+      "rank": 20
     },
     {
       "card_id": "sigma-50mm-f1-4",
@@ -2674,7 +2799,128 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, bokeh, color_rendition"
       ],
-      "rank": 20
+      "rank": 21
+    },
+    {
+      "card_id": "fujifilm-16-55mm-f2-8",
+      "display_name": "Fujifilm XF 16-55mm f/2.8 R LM WR",
+      "rankable": true,
+      "score": 3.1071,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "optical_performance",
+          "weight": 3,
+          "s": 0.4167,
+          "pos": 29,
+          "neg": 9,
+          "total": 48,
+          "confidence": "low",
+          "contested": false,
+          "thin": false,
+          "contribution": 1.25,
+          "top_sources": [
+            {
+              "source_id": "youtube-christopher-frost-fuji-xf-16-55mm-f28-r-lm-wr-lens-review-with-samples",
+              "url": "https://www.youtube.com/watch?v=xLygsiMlErU",
+              "witness": "firsthand",
+              "quote": "on a 24 map Fuji xt20 inner camera Corrections are turned on at 16 a MM and f2.8 the lens is brilliantly sharp in the middle of the image with great contrast over in the corners we see very good sharpness although notice…"
+            },
+            {
+              "source_id": "youtube-eren-sarigul-fuji-16-55mm-f28-review-ultimate-all-rounder-with-samples",
+              "url": "https://www.youtube.com/watch?v=RJfvhW9S7SE",
+              "witness": "firsthand",
+              "quote": "let's get into the review and as you guys know i don't like to get into all the technical details of the lens you guys can check those out on the internet and i don't like pixel peeping or zooming in a million percent in…"
+            },
+            {
+              "source_id": "youtube-the-hybrid-shooter-fujifilm-xf-16-55mm-f28-r-lm-wr-review-with-fujifilm-x-t4",
+              "url": "https://www.youtube.com/watch?v=ZpMfSS48uPU",
+              "witness": "firsthand",
+              "quote": "means that we will try to find out whether it is sharp enough for a very demanding 26 megapixel sensor how well it can autofocus in video and how does it work with inbound image stabilization in xd4 16-55 offers 22 to 82…"
+            }
+          ],
+          "axis_display": "Optical Performance"
+        },
+        {
+          "axis": "handling",
+          "weight": 2,
+          "s": 0.7143,
+          "pos": 5,
+          "neg": 0,
+          "total": 7,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 1.4286,
+          "top_sources": [
+            {
+              "source_id": "youtube-eren-sarigul-fuji-16-55mm-f28-review-ultimate-all-rounder-with-samples",
+              "url": "https://www.youtube.com/watch?v=RJfvhW9S7SE",
+              "witness": "firsthand",
+              "quote": "it comes to the general feel when you're using it the aperture ring is nice and firm it's nice and easy to turn it's a lot better than the one you'll find on the 10 to 24 which is a bit loose in my opinion and also on th…"
+            },
+            {
+              "source_id": "admiringlight-blog-review-fujifilm-fujinon-xf-16-55mm-f2-8-r-lm-wr",
+              "url": "https://admiringlight.com/blog/review-fujifilm-fujinon-xf-16-55mm-f2-8-r-lm-wr/",
+              "witness": "unattested",
+              "quote": "despite the large size, the lens is well constructed and handles decently on a Fuji body with a substantial grip."
+            },
+            {
+              "source_id": "youtube-the-hybrid-shooter-fujifilm-xf-16-55mm-f28-r-lm-wr-review-with-fujifilm-x-t4",
+              "url": "https://www.youtube.com/watch?v=ZpMfSS48uPU",
+              "witness": "unattested",
+              "quote": "preferred way of changing aperture you can also set it to auto position or control the aperture in camera the zoom ring is very smooth and the resistance is completely linear without any rubbing it is sufficiently white …"
+            }
+          ],
+          "axis_display": "Handling"
+        },
+        {
+          "axis": "bokeh",
+          "weight": 1,
+          "s": 0.4286,
+          "pos": 5,
+          "neg": 2,
+          "total": 7,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.4286,
+          "top_sources": [
+            {
+              "source_id": "youtube-christopher-frost-fuji-xf-16-55mm-f28-r-lm-wr-lens-review-with-samples",
+              "url": "https://www.youtube.com/watch?v=xLygsiMlErU",
+              "witness": "firsthand",
+              "quote": "focus backgrounds too however although a lot of reviews out there have found it to be a very sharp lens it would be fair to say the critical reaction to it has been slightly muted mostly due to its very large size huge p…"
+            },
+            {
+              "source_id": "youtube-the-hybrid-shooter-fujifilm-xf-16-55mm-f28-r-lm-wr-review-with-fujifilm-x-t4",
+              "url": "https://www.youtube.com/watch?v=ZpMfSS48uPU",
+              "witness": "firsthand",
+              "quote": "quite punchy at f 4.2 full frame equivalent it can't completely knock out the background unless you are very close to the subject the bokeh in most situations is quite neutral and pleasant if there is a lot of texture in…"
+            },
+            {
+              "source_id": "admiringlight-blog-review-fujifilm-fujinon-xf-16-55mm-f2-8-r-lm-wr",
+              "url": "https://admiringlight.com/blog/review-fujifilm-fujinon-xf-16-55mm-f2-8-r-lm-wr/",
+              "witness": "unattested",
+              "quote": "good bokeh for the most part, truly stunning contrast and controls distortion amazingly well."
+            }
+          ],
+          "axis_display": "Bokeh"
+        }
+      ],
+      "missing_axes": [
+        "color_rendition",
+        "af_performance"
+      ],
+      "thin_axes": [
+        "handling",
+        "bokeh"
+      ],
+      "flags": [
+        "missing weighted axes: color_rendition, af_performance",
+        "thin (< 15 claims): handling, bokeh"
+      ],
+      "rank": 22
     },
     {
       "card_id": "pentax-45mm-f2-8",
@@ -2816,7 +3062,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, bokeh, color_rendition"
       ],
-      "rank": 21
+      "rank": 23
     },
     {
       "card_id": "leica-50mm-f2",
@@ -2968,7 +3214,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling"
       ],
-      "rank": 22
+      "rank": 24
     },
     {
       "card_id": "sigma-17-40mm-f1-8",
@@ -3120,7 +3366,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): color_rendition"
       ],
-      "rank": 23
+      "rank": 25
     },
     {
       "card_id": "sigma-35mm-f1-4",
@@ -3262,7 +3508,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, bokeh, color_rendition"
       ],
-      "rank": 24
+      "rank": 26
     },
     {
       "card_id": "leica-50mm-f1-4",
@@ -3414,7 +3660,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): color_rendition"
       ],
-      "rank": 25
+      "rank": 27
     },
     {
       "card_id": "nikon-35mm-f1-2",
@@ -3563,7 +3809,7 @@
       "flags": [
         "missing weighted axes: af_performance"
       ],
-      "rank": 26
+      "rank": 28
     },
     {
       "card_id": "leica-35mm-f2",
@@ -3712,7 +3958,7 @@
       "flags": [
         "missing weighted axes: af_performance"
       ],
-      "rank": 27
+      "rank": 29
     },
     {
       "card_id": "sigma-15mm-f1-4",
@@ -3864,7 +4110,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): color_rendition"
       ],
-      "rank": 28
+      "rank": 30
     },
     {
       "card_id": "sony-35mm-f2-8",
@@ -4005,7 +4251,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): bokeh, color_rendition"
       ],
-      "rank": 29
+      "rank": 31
     },
     {
       "card_id": "sigma-45mm-f2-8",
@@ -4157,7 +4403,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): color_rendition"
       ],
-      "rank": 30
+      "rank": 32
     },
     {
       "card_id": "fujifilm-16mm-f2-8",
@@ -4311,11 +4557,11 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, bokeh, color_rendition"
       ],
-      "rank": 31
+      "rank": 33
     },
     {
       "card_id": "sirui-15mm-f1-6",
-      "display_name": "Sirui 15mm f1.6",
+      "display_name": "Sirui Aurora 15mm f/1.6",
       "rankable": true,
       "score": 2.635,
       "mention_boost": 0.0,
@@ -4463,7 +4709,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): color_rendition"
       ],
-      "rank": 32
+      "rank": 34
     },
     {
       "card_id": "sirui-35mm-f1-8",
@@ -4616,7 +4862,153 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, color_rendition"
       ],
-      "rank": 33
+      "rank": 35
+    },
+    {
+      "card_id": "sigma-20-60mm-f2-8",
+      "display_name": "Sigma 20-60mm f/2.8-4 DG Contemporary",
+      "rankable": true,
+      "score": 2.5904,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "optical_performance",
+          "weight": 3,
+          "s": 0.4321,
+          "pos": 49,
+          "neg": 14,
+          "total": 81,
+          "confidence": "low",
+          "contested": false,
+          "thin": false,
+          "contribution": 1.2963,
+          "top_sources": [
+            {
+              "source_id": "youtube-adorama-sigma-20-60mm-f28-4-tested-across-4-states-in-5-days-matteo-banfo",
+              "url": "https://www.youtube.com/watch?v=1NIhNmRovv8",
+              "witness": "firsthand",
+              "quote": "Wide angle is all the way to 20 mm and for architecture that was probably one of my favorite things about this lens."
+            },
+            {
+              "source_id": "youtube-christopher-frost-sigma-20-60mm-f28-4-dg-c-camera-lens-review",
+              "url": "https://www.youtube.com/watch?v=zK-zN_KQP5U",
+              "witness": "firsthand",
+              "quote": "How do you again everyone, and today I'll be reviewing the living daylights out of another brand new Sigma lens, this time a zoom lens designed for full-frame mirrorless cameras >> [music] >> and with an extra wide angle…"
+            },
+            {
+              "source_id": "youtube-dustin-abbott-sigma-20-60mm-f28-4-c-review-your-new-favorite-tiny-zoom-has-arrived",
+              "url": "https://www.youtube.com/watch?v=vxzRgDOLP7g",
+              "witness": "firsthand",
+              "quote": "The MTF chart at 20 mm looks really solid with a very sharp center, a very strong mid-frame, and then a dip into the corners where we're averaging out somewhere near about 50% or right below."
+            }
+          ],
+          "axis_display": "Optical Performance"
+        },
+        {
+          "axis": "handling",
+          "weight": 2,
+          "s": 0.5,
+          "pos": 10,
+          "neg": 2,
+          "total": 16,
+          "confidence": "low",
+          "contested": false,
+          "thin": false,
+          "contribution": 1.0,
+          "top_sources": [
+            {
+              "source_id": "digitalcameraworld-cameras-lenses-sigma-20-60mm-f-2-8-4-dg-contemporary-review",
+              "url": "https://www.digitalcameraworld.com/cameras/lenses/sigma-20-60mm-f-2-8-4-dg-contemporary-review",
+              "witness": "firsthand",
+              "quote": "feels right at home on the very compact Panasonic Lumix S9 full-frame body, with which I tested it."
+            },
+            {
+              "source_id": "amateurphotographer-review-sigma-20-60mm-f2-8-4-dg-review",
+              "url": "https://amateurphotographer.com/review/sigma-20-60mm-f2-8-4-dg-review/",
+              "witness": "unattested",
+              "quote": "rings provides positive grip when mounting or removing the lens."
+            },
+            {
+              "source_id": "petapixel-2026-09-12-sigma-20-60mm-f-2-8-4-dg-contemporary-review-versatility-is",
+              "url": "https://petapixel.com/2026/09/12/sigma-20-60mm-f-2-8-4-dg-contemporary-review-versatility-is-a-virtue/",
+              "witness": "unattested",
+              "quote": "Sigma 20-60mm f/2.8-4 DG Contemporary: How It Feels This is a wonderfully."
+            }
+          ],
+          "axis_display": "Handling"
+        },
+        {
+          "axis": "bokeh",
+          "weight": 1,
+          "s": 0.2941,
+          "pos": 9,
+          "neg": 4,
+          "total": 17,
+          "confidence": "low",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.2941,
+          "top_sources": [
+            {
+              "source_id": "youtube-dustin-abbott-sigma-20-60mm-f28-4-c-review-your-new-favorite-tiny-zoom-has-arrived",
+              "url": "https://www.youtube.com/watch?v=vxzRgDOLP7g",
+              "witness": "firsthand",
+              "quote": "I can see this being the kind of lens that goes on a lot of people's cameras and rarely comes off because it's good for a lot of subjects and it's reasonably priced."
+            },
+            {
+              "source_id": "youtube-jacek-sopotnicki-jack-sputnik-sigma-20-60mm-f28-4-review-the-perfect-travel-lens",
+              "url": "https://www.youtube.com/watch?v=gqsP3_6U4gk",
+              "witness": "firsthand",
+              "quote": "It's a brilliant travel lens and I'm on Bali right now and what you see behind me are rice fields."
+            },
+            {
+              "source_id": "amateurphotographer-review-sigma-20-60mm-f2-8-4-dg-review",
+              "url": "https://amateurphotographer.com/review/sigma-20-60mm-f2-8-4-dg-review/",
+              "witness": "unattested",
+              "quote": "which produce a near-circular aperture , with the aim of delivering attractive bokeh."
+            }
+          ],
+          "axis_display": "Bokeh"
+        },
+        {
+          "axis": "color_rendition",
+          "weight": 1,
+          "s": 0.0,
+          "pos": 1,
+          "neg": 1,
+          "total": 2,
+          "confidence": "low",
+          "contested": true,
+          "thin": true,
+          "contribution": 0.0,
+          "top_sources": [
+            {
+              "source_id": "youtube-christopher-frost-sigma-20-60mm-f28-4-dg-c-camera-lens-review",
+              "url": "https://www.youtube.com/watch?v=zK-zN_KQP5U",
+              "witness": "firsthand",
+              "quote": "Zoom in all the way to 60 mm and we do get much lower contrast and some magenta color fringing."
+            },
+            {
+              "source_id": "youtube-dustin-abbott-sigma-20-60mm-f28-4-c-review-your-new-favorite-tiny-zoom-has-arrived",
+              "url": "https://www.youtube.com/watch?v=vxzRgDOLP7g",
+              "witness": "firsthand",
+              "quote": "Here we can see that colors are nice and rich."
+            }
+          ],
+          "axis_display": "Color Rendition"
+        }
+      ],
+      "missing_axes": [
+        "af_performance"
+      ],
+      "thin_axes": [
+        "color_rendition"
+      ],
+      "flags": [
+        "missing weighted axes: af_performance",
+        "thin (< 15 claims): color_rendition"
+      ],
+      "rank": 36
     },
     {
       "card_id": "canon-22mm-f2",
@@ -4770,7 +5162,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, bokeh, color_rendition"
       ],
-      "rank": 34
+      "rank": 37
     },
     {
       "card_id": "sony-16-25mm-f2-8",
@@ -4911,7 +5303,159 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): bokeh, color_rendition"
       ],
-      "rank": 35
+      "rank": 38
+    },
+    {
+      "card_id": "sigma-28-105mm-f2-8",
+      "display_name": "Sigma 28 105mm f2.8",
+      "rankable": true,
+      "score": 2.4622,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "optical_performance",
+          "weight": 3,
+          "s": 0.2745,
+          "pos": 58,
+          "neg": 30,
+          "total": 102,
+          "confidence": "low",
+          "contested": false,
+          "thin": false,
+          "contribution": 0.8235,
+          "top_sources": [
+            {
+              "source_id": "youtube-arthur-r-the-one-done-lens-sigma-28-105mm-f28-dg-dn-art",
+              "url": "https://www.youtube.com/watch?v=VMoIxutt9fg",
+              "witness": "firsthand",
+              "quote": "and I kind of just stood behind all of them and zoomed in and stole much of their shots and the results really speak for themselves that Zoom is extra versatile optically there's a lot to like here sharpness is superb co…"
+            },
+            {
+              "source_id": "youtube-christopher-frost-sigma-28-105mm-f28-dg-dn-art-lens-review",
+              "url": "https://www.youtube.com/watch?v=N3-vGIUBJOw",
+              "witness": "firsthand",
+              "quote": "its 42 map fullframe sensor in camera correction are turned on for this test the reason I like testing on a 42 megap sensor by the way is that it's a lovely happy medium between a 24 or 33 map Sony camera and a higher re…"
+            },
+            {
+              "source_id": "youtube-dustin-abbott-sigma-28-105mm-f28-dn-art-review-the-ultimate-zoom",
+              "url": "https://www.youtube.com/watch?v=fXTXYbFB2No",
+              "witness": "firsthand",
+              "quote": "In terms of the optics, I tested on a 61 megapixel A7R Mark II, and my crops are shown at 200% here."
+            }
+          ],
+          "axis_display": "Optical Performance"
+        },
+        {
+          "axis": "handling",
+          "weight": 2,
+          "s": 0.5333,
+          "pos": 20,
+          "neg": 4,
+          "total": 30,
+          "confidence": "low",
+          "contested": true,
+          "thin": false,
+          "contribution": 1.0667,
+          "top_sources": [
+            {
+              "source_id": "youtube-benj-haisch-sigma-28-105mm-f28-the-best-zoom-lens-ever",
+              "url": "https://www.youtube.com/watch?v=ObtaPRATTCY",
+              "witness": "firsthand",
+              "quote": "there but that would be my assumption uh and it all feels really good it's also an art lens so you're going to be getting these custom function buttons you have an aperture ring uh declick and clicked aperture and then t…"
+            },
+            {
+              "source_id": "youtube-christopher-frost-sigma-28-105mm-f28-dg-dn-art-lens-review",
+              "url": "https://www.youtube.com/watch?v=N3-vGIUBJOw",
+              "witness": "firsthand",
+              "quote": "really get nowadays very impressive The Lens comes with one of sigma's good quality padded carry cases as well as this nice lockable lens Hood with a rubber trim its filter thread size is a large 82 mm and it does not ha…"
+            },
+            {
+              "source_id": "youtube-gerald-undone-sigma-28-105mm-f28-lens-review-funky-flawless",
+              "url": "https://www.youtube.com/watch?v=5eqDuCnpVJQ",
+              "witness": "firsthand",
+              "quote": "And the aperture ring also has a feature I like, which is a lock to help you keep the lens in the A-position if you want to control it on the camera without it accidentally, you know, going to f/4."
+            }
+          ],
+          "axis_display": "Handling"
+        },
+        {
+          "axis": "bokeh",
+          "weight": 1,
+          "s": 0.2083,
+          "pos": 13,
+          "neg": 8,
+          "total": 24,
+          "confidence": "low",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.2083,
+          "top_sources": [
+            {
+              "source_id": "youtube-christopher-frost-sigma-28-105mm-f28-dg-dn-art-lens-review",
+              "url": "https://www.youtube.com/watch?v=N3-vGIUBJOw",
+              "witness": "firsthand",
+              "quote": "when you're zoomed in and generally apart from that the Boker is fairly smooth and finally related to B comes longitudinal chromatic aberration it's rather noticeable at f/2.8 and F4 although I've certainly seen worse th…"
+            },
+            {
+              "source_id": "youtube-gerald-undone-sigma-28-105mm-f28-lens-review-funky-flawless",
+              "url": "https://www.youtube.com/watch?v=5eqDuCnpVJQ",
+              "witness": "firsthand",
+              "quote": "And again, one more shot so we can see the extent of the cat's eye, which isn't too bad at all, which is why in those other shots you didn't really have that much of a swirly look because the bokeh for better or worse is…"
+            },
+            {
+              "source_id": "youtube-petapixel-sigma-28-105mm-f28-dg-dn-art-review-the-ideal-wedding-and-event-lens",
+              "url": "https://www.youtube.com/watch?v=rg7WXi8jRpI",
+              "witness": "firsthand",
+              "quote": "of field kind of work I'm going to do this a little bit backwards from I normally do it I'm actually going to start talking about the transitions from INF Focus to out of focus which I actually find really quite pleasing…"
+            }
+          ],
+          "axis_display": "Bokeh"
+        },
+        {
+          "axis": "color_rendition",
+          "weight": 1,
+          "s": 0.3636,
+          "pos": 6,
+          "neg": 2,
+          "total": 11,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.3636,
+          "top_sources": [
+            {
+              "source_id": "youtube-cvp-the-ultimate-affordable-zoom-lens-sigma-28-105mm-f28-dg-dn-art-e-l-mount",
+              "url": "https://www.youtube.com/watch?v=ogt5F3pN9jo",
+              "witness": "firsthand",
+              "quote": "28 105 it has pretty consistent performance throughout its focal range our outter Focus highlights have a little bit of texture to them but no onion skinning and an overcorrected defined edge with a slight glow in the co…"
+            },
+            {
+              "source_id": "youtube-dustin-abbott-sigma-28-105mm-f28-dn-art-review-the-ultimate-zoom",
+              "url": "https://www.youtube.com/watch?v=fXTXYbFB2No",
+              "witness": "firsthand",
+              "quote": "The rendering here though, I would say, is good, but not exceptionally good."
+            },
+            {
+              "source_id": "youtube-gerald-undone-sigma-28-105mm-f28-lens-review-funky-flawless",
+              "url": "https://www.youtube.com/watch?v=5eqDuCnpVJQ",
+              "witness": "firsthand",
+              "quote": "And if we zoom in right here, first of all, we can see the frame looks predominantly black and white, which is great news because otherwise you would see, you know, opposite colors like pink and green or red and blue."
+            }
+          ],
+          "axis_display": "Color Rendition"
+        }
+      ],
+      "missing_axes": [
+        "af_performance"
+      ],
+      "thin_axes": [
+        "color_rendition"
+      ],
+      "flags": [
+        "missing weighted axes: af_performance",
+        "thin (< 15 claims): color_rendition"
+      ],
+      "rank": 39
     },
     {
       "card_id": "canon-24mm-f2-8",
@@ -5063,7 +5607,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): color_rendition"
       ],
-      "rank": 36
+      "rank": 40
     },
     {
       "card_id": "viltrox-40mm-f2-5",
@@ -5209,7 +5753,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): color_rendition"
       ],
-      "rank": 37
+      "rank": 41
     },
     {
       "card_id": "nikon-50mm-f1-8",
@@ -5334,7 +5878,159 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh, color_rendition"
       ],
-      "rank": 38
+      "rank": 42
+    },
+    {
+      "card_id": "fujifilm-50-140mm-f2-8",
+      "display_name": "Fujifilm XF 50-140mm f/2.8 R LM OIS WR",
+      "rankable": true,
+      "score": 2.1594,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "optical_performance",
+          "weight": 3,
+          "s": 0.3803,
+          "pos": 43,
+          "neg": 16,
+          "total": 71,
+          "confidence": "low",
+          "contested": false,
+          "thin": false,
+          "contribution": 1.1408,
+          "top_sources": [
+            {
+              "source_id": "admiringlight-blog-review-fujifilm-fujinon-xf-50-140mm-f2-8-r-lm-ois-wr",
+              "url": "https://admiringlight.com/blog/review-fujifilm-fujinon-xf-50-140mm-f2-8-r-lm-ois-wr/",
+              "witness": "firsthand",
+              "quote": "five stops on the 18-135mm, I was able to get sharp shots somewhat consistently at 1/6 second at 140mm on the 50-140mm."
+            },
+            {
+              "source_id": "youtube-andrea-livieri-fujifilm-xf-50-140mm-f28-my-best-lens-for-landscape-photography-4-years-r",
+              "url": "https://www.youtube.com/watch?v=kTD3GGZDv4M",
+              "witness": "firsthand",
+              "quote": "will have understood that this is a not an in-depth technical review but because i know that some of you like to see some example with a 100 crop i shot a sequence of images to show how the sharpness of this lens changes…"
+            },
+            {
+              "source_id": "youtube-chris-perkles-5-reasons-why-you-need-the-fujifilm-xf-50-140mm-f28-wr-ois-4k",
+              "url": "https://www.youtube.com/watch?v=sYI9PnJERM0",
+              "witness": "firsthand",
+              "quote": "to a lot further down with just numbers hopefully fujifilm brings optical image stabilization light to all those other lenses this would be very awesome part free image quality fuji lands an image quality what should I s…"
+            }
+          ],
+          "axis_display": "Optical Performance"
+        },
+        {
+          "axis": "handling",
+          "weight": 2,
+          "s": 0.0732,
+          "pos": 18,
+          "neg": 15,
+          "total": 41,
+          "confidence": "low",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.1463,
+          "top_sources": [
+            {
+              "source_id": "youtube-andrea-livieri-fujifilm-xf-50-140mm-f28-my-best-lens-for-landscape-photography-4-years-r",
+              "url": "https://www.youtube.com/watch?v=kTD3GGZDv4M",
+              "witness": "firsthand",
+              "quote": "have for example with the 16 55 millimeters or other zoom lenses the third one the last one is the focus ring which i don't use quite often and in my opinion like with other fuji lenses to make a major focus change the n…"
+            },
+            {
+              "source_id": "youtube-chris-perkles-5-reasons-why-you-need-the-fujifilm-xf-50-140mm-f28-wr-ois-4k",
+              "url": "https://www.youtube.com/watch?v=sYI9PnJERM0",
+              "witness": "firsthand",
+              "quote": "it would be really cool if would you book made like f 1.8 zoom lens after all you can take great portraits with this lens but I rather would prefer that 56 millimeter 1.2 or the 9 millimeter lens I'm just a prime guy for…"
+            },
+            {
+              "source_id": "youtube-dustin-abbott-fujinon-xf-50-140mm-f28-ois-definitive-review-4k",
+              "url": "https://www.youtube.com/watch?v=VZHmK-m5Y5c",
+              "witness": "firsthand",
+              "quote": "few quirks of the lens let's jump in and let's take a look so first of all while this is in many ways a beautifully built lens there are a few little annoyances into it that i do want to highlight before we deal with som…"
+            }
+          ],
+          "axis_display": "Handling"
+        },
+        {
+          "axis": "bokeh",
+          "weight": 1,
+          "s": 0.65,
+          "pos": 15,
+          "neg": 2,
+          "total": 20,
+          "confidence": "low",
+          "contested": false,
+          "thin": false,
+          "contribution": 0.65,
+          "top_sources": [
+            {
+              "source_id": "youtube-dustin-abbott-fujinon-xf-50-140mm-f28-ois-definitive-review-4k",
+              "url": "https://www.youtube.com/watch?v=VZHmK-m5Y5c",
+              "witness": "firsthand",
+              "quote": "xt4 sensor now i do find bokeh to be pretty good from this lens um you know nice and soft here we can see in this image where we've got mostly background vocab that it's you know bled away and become really nice and soft…"
+            },
+            {
+              "source_id": "youtube-iamtongue-fujifilm-xf-50-140mm-f28-lens-review-in-2021-is-it-worth-it-one-of-my-favourit",
+              "url": "https://www.youtube.com/watch?v=RPaqBh7s24k",
+              "witness": "firsthand",
+              "quote": "to get some serious buttery out of focus blur i find the bokeh to be very pleasing it just melts right off giving your subject some serious subject isolation the images coming out looks fantastic and it is sharp wide ope…"
+            },
+            {
+              "source_id": "youtube-ian-worth-fujifilm-50-140mm-f28-lens-review-after-5-years-of-constant-use",
+              "url": "https://www.youtube.com/watch?v=CaHqjj9c92g",
+              "witness": "firsthand",
+              "quote": "10 stop and a three stop filter on the front of the camera there and that's allowing us to get a 60 second exposure meaning we can smooth the water out completely to create a very minimal shot and it definitely suits a s…"
+            }
+          ],
+          "axis_display": "Bokeh"
+        },
+        {
+          "axis": "color_rendition",
+          "weight": 1,
+          "s": 0.2222,
+          "pos": 5,
+          "neg": 3,
+          "total": 9,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.2222,
+          "top_sources": [
+            {
+              "source_id": "youtube-dustin-abbott-fujinon-xf-50-140mm-f28-ois-definitive-review-4k",
+              "url": "https://www.youtube.com/watch?v=VZHmK-m5Y5c",
+              "witness": "firsthand",
+              "quote": "little bit better contrast in the lighting conditions here i do think that the boquete and the color are very nice here and here's another here and once again you know good but not exceptional result but the global look …"
+            },
+            {
+              "source_id": "youtube-iamtongue-fujifilm-xf-50-140mm-f28-lens-review-in-2021-is-it-worth-it-one-of-my-favourit",
+              "url": "https://www.youtube.com/watch?v=RPaqBh7s24k",
+              "witness": "firsthand",
+              "quote": "desert and australia some of my favorite images came from this lens there's a magic to it the colors are good the contrast is good the autofocusing you'll get out of this is really good also it's just a slight below of t…"
+            },
+            {
+              "source_id": "youtube-jared-polin-fuji-xf-50-140mm-f28-lens-review-sniff-test",
+              "url": "https://www.youtube.com/watch?v=fJAfv0BIgM8",
+              "witness": "firsthand",
+              "quote": "its vibrant its colorful which is similar to vibrant and it's fast focusing and it has the OIS so pretty good I like what I was able to get out of it oh and I also just realized I skipped and didn't mention that this wou…"
+            }
+          ],
+          "axis_display": "Color Rendition"
+        }
+      ],
+      "missing_axes": [
+        "af_performance"
+      ],
+      "thin_axes": [
+        "color_rendition"
+      ],
+      "flags": [
+        "missing weighted axes: af_performance",
+        "thin (< 15 claims): color_rendition"
+      ],
+      "rank": 43
     },
     {
       "card_id": "canon-40mm-f2-8",
@@ -5481,7 +6177,154 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, color_rendition"
       ],
-      "rank": 39
+      "rank": 44
+    },
+    {
+      "card_id": "tamron-17-70mm-f2-8",
+      "display_name": "Tamron 17 70mm f2.8",
+      "rankable": true,
+      "score": 2.1379,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "optical_performance",
+          "weight": 3,
+          "s": 0.1622,
+          "pos": 37,
+          "neg": 25,
+          "total": 74,
+          "confidence": "low",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.4865,
+          "top_sources": [
+            {
+              "source_id": "youtube-chance-talks-cameras-tamron-17-70mm-f28-review-almost-perfect-but-not-quite",
+              "url": "https://www.youtube.com/watch?v=cYtPAKCXjfY",
+              "witness": "firsthand",
+              "quote": "Again, like I said, I usually shoot primes, and it's not going to be as good as a prime lens in terms of just pure sharpness and everything, but I found it to be pretty impressive at 17 mm, the brightest end of the filte…"
+            },
+            {
+              "source_id": "youtube-dpreview-tv-tamron-17-70mm-f28-review-a-great-all-around-zoom-for-sony-aps-c-cameras",
+              "url": "https://www.youtube.com/watch?v=LjEXdUPlg_M",
+              "witness": "firsthand",
+              "quote": "make this a very appealing video lens all right let's look at sharpness so first off we're gonna take a look at the 17 mil focal length on this lens i mean i found it to be very good i mean even wide open at 2.8 we're ge…"
+            },
+            {
+              "source_id": "youtube-dustin-abbott-tamron-17-70mm-f28-vc-rxd-for-fuji-x-review-still-a-system-seller",
+              "url": "https://www.youtube.com/watch?v=coFOvnqe5TA",
+              "witness": "firsthand",
+              "quote": "Then also, how they handle the rigors of a much higher resolution point, namely in the X-H2, which I've used for this review, how it handles the 40 megapixels of resolution, which is at this point in terms of the amount …"
+            }
+          ],
+          "axis_display": "Optical Performance"
+        },
+        {
+          "axis": "handling",
+          "weight": 2,
+          "s": 0.2857,
+          "pos": 6,
+          "neg": 2,
+          "total": 14,
+          "confidence": "low",
+          "contested": true,
+          "thin": true,
+          "contribution": 0.5714,
+          "top_sources": [
+            {
+              "source_id": "youtube-terrywarfield-do-not-buy-the-tamron-17-70mm-f28-until-you-watch-this",
+              "url": "https://www.youtube.com/watch?v=EfeM5w45ZrY",
+              "witness": "firsthand",
+              "quote": "because it's loose and i don't like them loose i really wish there was more dampening in the focus ring the zone ring however is nice and as you see the barrel does extend while turning it there are no switches or button…"
+            },
+            {
+              "source_id": "youtube-dpreview-tv-tamron-17-70mm-f28-review-a-great-all-around-zoom-for-sony-aps-c-cameras",
+              "url": "https://www.youtube.com/watch?v=LjEXdUPlg_M",
+              "witness": "unattested",
+              "quote": "or video the manual focus on this lens the ring does feel kind of loosey-goosey and very light there's not a lot of dampening that's pretty typical of a lens like this however for videographers there's almost zero breath…"
+            },
+            {
+              "source_id": "youtube-dustin-abbott-tamron-17-70mm-f28-vc-rxd-for-fuji-x-review-still-a-system-seller",
+              "url": "https://www.youtube.com/watch?v=coFOvnqe5TA",
+              "witness": "unattested",
+              "quote": "It allows you, particularly if you're operating with a body without image stabilization or IBIS inside, it does allow you to really get much better handheld results for either stills and for video, making it a viable len…"
+            }
+          ],
+          "axis_display": "Handling"
+        },
+        {
+          "axis": "bokeh",
+          "weight": 1,
+          "s": 0.08,
+          "pos": 12,
+          "neg": 10,
+          "total": 25,
+          "confidence": "low",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.08,
+          "top_sources": [
+            {
+              "source_id": "youtube-dpreview-tv-tamron-17-70mm-f28-review-a-great-all-around-zoom-for-sony-aps-c-cameras",
+              "url": "https://www.youtube.com/watch?v=LjEXdUPlg_M",
+              "witness": "firsthand",
+              "quote": "let's talk about the bokeh on this lens now jordan wanted me to say that the bokeh is broken but it's just not that bad it's not great though either let's put it into context so here's the positives first off i didn't fi…"
+            },
+            {
+              "source_id": "youtube-dustin-abbott-tamron-17-70mm-f28-vc-rxd-for-fuji-x-review-still-a-system-seller",
+              "url": "https://www.youtube.com/watch?v=coFOvnqe5TA",
+              "witness": "firsthand",
+              "quote": "You can see that in a real-world shot here of my bees, you can see that while focus is good and there is some detail there, contrast is really not fantastic."
+            },
+            {
+              "source_id": "youtube-richard-wong-tamron-17-70mm-f28-di-iii-a-vc-rxd-review-fujifilm-x",
+              "url": "https://www.youtube.com/watch?v=R-c0HsWu6W0",
+              "witness": "firsthand",
+              "quote": "maximum aperture it is quite easy to achieve shallow depth of field effect either when you are shooting at the telephoto end of the lens or shooting close-up photos and that allows you to dissolve the background into bok…"
+            }
+          ],
+          "axis_display": "Bokeh"
+        },
+        {
+          "axis": "color_rendition",
+          "weight": 1,
+          "s": 1.0,
+          "pos": 2,
+          "neg": 0,
+          "total": 2,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 1.0,
+          "top_sources": [
+            {
+              "source_id": "youtube-island-portraits-tamron-17-70mm-f28-review-in-2025-still-the-best-all-around-lens-tamron",
+              "url": "https://www.youtube.com/watch?v=qvOumFyYiA0",
+              "witness": "firsthand",
+              "quote": "The color rendering is natural, and the contrast is actually pretty impressive, and I rarely find myself correcting much in post."
+            },
+            {
+              "source_id": "youtube-dustin-abbott-tamron-17-70mm-f28-vc-rxd-for-fuji-x-review-still-a-system-seller",
+              "url": "https://www.youtube.com/watch?v=coFOvnqe5TA",
+              "witness": "unattested",
+              "quote": "That's a fairly creamy-looking shot, and obviously some rich color capture."
+            }
+          ],
+          "axis_display": "Color Rendition"
+        }
+      ],
+      "missing_axes": [
+        "af_performance"
+      ],
+      "thin_axes": [
+        "handling",
+        "color_rendition"
+      ],
+      "flags": [
+        "missing weighted axes: af_performance",
+        "thin (< 15 claims): handling, color_rendition"
+      ],
+      "rank": 45
     },
     {
       "card_id": "sony-28mm-f2",
@@ -5611,7 +6454,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, bokeh, color_rendition"
       ],
-      "rank": 40
+      "rank": 46
     },
     {
       "card_id": "sigma-19mm-f2-8",
@@ -5759,7 +6602,159 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, bokeh, color_rendition"
       ],
-      "rank": 41
+      "rank": 47
+    },
+    {
+      "card_id": "sigma-50-120mm-f2-8",
+      "display_name": "Sigma 50 120mm f2.8",
+      "rankable": true,
+      "score": 2.0302,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "optical_performance",
+          "weight": 3,
+          "s": 0.2719,
+          "pos": 60,
+          "neg": 29,
+          "total": 114,
+          "confidence": "low",
+          "contested": false,
+          "thin": false,
+          "contribution": 0.8158,
+          "top_sources": [
+            {
+              "source_id": "youtube-adorama-sigma-50-120mm-f28-dc-os-contemporary-a-compact-aps-c-telephoto-zoom-sal-dalia",
+              "url": "https://www.youtube.com/watch?v=sDCYsn_XdTQ",
+              "witness": "firsthand",
+              "quote": "And honestly, the first thing I want to know is not how sharp it is."
+            },
+            {
+              "source_id": "youtube-antonio-perandrés-tecnotullus-sigma-50-120mm-f28-is-this-telephoto-lens-worth-it-for-son",
+              "url": "https://www.youtube.com/watch?v=IujuXP0rmrY",
+              "witness": "firsthand",
+              "quote": "But the optical quality is exquisite, starting at f/2.8, and this is a typical characteristic of Sigma lenses and the Sigma Contemporary lenses that I am tired of testing; this one hasn't been a bad surprise, but one mor…"
+            },
+            {
+              "source_id": "youtube-bobby-tonelli-sigma-50-120mm-f28-do-you-really-need-more",
+              "url": "https://www.youtube.com/watch?v=GsTk84AZnWE",
+              "witness": "firsthand",
+              "quote": "Again, it's like 28 30 megapixels, so you're going to get some decent resolution out of it, but I've got no complaints at all."
+            }
+          ],
+          "axis_display": "Optical Performance"
+        },
+        {
+          "axis": "handling",
+          "weight": 2,
+          "s": 0.2667,
+          "pos": 22,
+          "neg": 10,
+          "total": 45,
+          "confidence": "low",
+          "contested": false,
+          "thin": false,
+          "contribution": 0.5333,
+          "top_sources": [
+            {
+              "source_id": "petapixel-2026-10-08-sigma-50-120mm-f-2-8-contemporary-review-youll-want-to-take",
+              "url": "https://petapixel.com/2026/10/08/sigma-50-120mm-f-2-8-contemporary-review-youll-want-to-take-this-lens-everywhere/",
+              "witness": "firsthand",
+              "quote": "I also wish there were a lock to keep the aperture ring from constantly slipping."
+            },
+            {
+              "source_id": "youtube-antonio-perandrés-tecnotullus-sigma-50-120mm-f28-is-this-telephoto-lens-worth-it-for-son",
+              "url": "https://www.youtube.com/watch?v=IujuXP0rmrY",
+              "witness": "firsthand",
+              "quote": "We have a first ring which is the zoom, which I must highlight one thing, besides the fact that, well, the feel is very good when working with it, is that in a quarter turn, I have from 50 to 120 here."
+            },
+            {
+              "source_id": "youtube-cal-takes-photos-sigma-50120mm-f28-review-the-telephoto-id-actually-carry",
+              "url": "https://www.youtube.com/watch?v=-RavrnH2Xqo",
+              "witness": "firsthand",
+              "quote": "But the reality is lenses like this tend to be very big, bulky and heavy, and not something that works for me in my personal or my professional career."
+            }
+          ],
+          "axis_display": "Handling"
+        },
+        {
+          "axis": "bokeh",
+          "weight": 1,
+          "s": 0.3061,
+          "pos": 25,
+          "neg": 10,
+          "total": 49,
+          "confidence": "low",
+          "contested": false,
+          "thin": false,
+          "contribution": 0.3061,
+          "top_sources": [
+            {
+              "source_id": "youtube-camera-centre-uk-sigma-50-120mm-f28-review-compact-aps-c-telephoto-lens",
+              "url": "https://www.youtube.com/watch?v=b2k-uHdBtQ4",
+              "witness": "firsthand",
+              "quote": "Going on from there, it's an 11-bladed rounded aperture, so the bokeh is actually really kind of you know, we're complimentary to the shots in which you take with it."
+            },
+            {
+              "source_id": "youtube-camera-centre-uk-sigma-50-120mm-f28-vs-ff-70-200mm-f28",
+              "url": "https://www.youtube.com/watch?v=1E2RZpQYETA",
+              "witness": "firsthand",
+              "quote": ">> Blurring on this lens, the bokeh that this lens has, I always thought was difficult [music] to attain on a crop sensor."
+            },
+            {
+              "source_id": "youtube-dustin-abbott-sigma-50-120mm-f28-dc-os-review-it-just-makes-sense",
+              "url": "https://www.youtube.com/watch?v=-ATJNYmNCU8",
+              "witness": "firsthand",
+              "quote": "As far as the bokeh quality, we've seen a few shots already, but I find you really need like with many zoom lenses, you need a good ratio."
+            }
+          ],
+          "axis_display": "Bokeh"
+        },
+        {
+          "axis": "color_rendition",
+          "weight": 1,
+          "s": 0.375,
+          "pos": 5,
+          "neg": 2,
+          "total": 8,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.375,
+          "top_sources": [
+            {
+              "source_id": "youtube-michael-sladek-photography-sigma-50-120mm-f28-first-look-review",
+              "url": "https://www.youtube.com/watch?v=dAdqaO3n53E",
+              "witness": "firsthand",
+              "quote": "Uh, I like all the glass buildings and reflecting on each other and some colors you get."
+            },
+            {
+              "source_id": "youtube-pav-sz-sigma-50-120mm-f28-this-is-why-aps-c-exists",
+              "url": "https://www.youtube.com/watch?v=PCbzBjVi0vo",
+              "witness": "firsthand",
+              "quote": "The images have loads of color and contrast and that classic Sigma look that I've come to expect from their lenses."
+            },
+            {
+              "source_id": "youtube-christopher-frost-sigma-50-120mm-f28-dc-os-lens-review",
+              "url": "https://www.youtube.com/watch?v=Cy3WCpPdqX8",
+              "witness": "unattested",
+              "quote": "And interestingly, contrast actually looks a little higher than it was in the middle, although the eagle-eyed among you will notice a little touch of color fringing here as well."
+            }
+          ],
+          "axis_display": "Color Rendition"
+        }
+      ],
+      "missing_axes": [
+        "af_performance"
+      ],
+      "thin_axes": [
+        "color_rendition"
+      ],
+      "flags": [
+        "missing weighted axes: af_performance",
+        "thin (< 15 claims): color_rendition"
+      ],
+      "rank": 48
     },
     {
       "card_id": "sony-12-24mm-f2-8",
@@ -5906,7 +6901,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): bokeh, color_rendition"
       ],
-      "rank": 42
+      "rank": 49
     },
     {
       "card_id": "fujifilm-23mm-f1-4",
@@ -6042,7 +7037,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, bokeh, color_rendition"
       ],
-      "rank": 43
+      "rank": 50
     },
     {
       "card_id": "nikon-50mm-f2",
@@ -6179,7 +7174,7 @@
       "flags": [
         "missing weighted axes: af_performance"
       ],
-      "rank": 44
+      "rank": 51
     },
     {
       "card_id": "canon-35mm-f1-4",
@@ -6327,7 +7322,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, bokeh, color_rendition"
       ],
-      "rank": 45
+      "rank": 52
     },
     {
       "card_id": "canon-16-35mm-f2-8",
@@ -6446,7 +7441,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh, color_rendition"
       ],
-      "rank": 46
+      "rank": 53
     },
     {
       "card_id": "sigma-23mm-f1-4",
@@ -6598,7 +7593,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): color_rendition"
       ],
-      "rank": 47
+      "rank": 54
     },
     {
       "card_id": "sony-50mm-f1-2",
@@ -6713,7 +7708,113 @@
         "missing weighted axes: color_rendition, af_performance",
         "thin (< 15 claims): handling, bokeh"
       ],
-      "rank": 48
+      "rank": 55
+    },
+    {
+      "card_id": "canon-17-55mm-f2-8",
+      "display_name": "Canon EF-S 17-55mm f/2.8 IS USM",
+      "rankable": true,
+      "score": 1.622,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "optical_performance",
+          "weight": 3,
+          "s": 0.3158,
+          "pos": 18,
+          "neg": 6,
+          "total": 38,
+          "confidence": "low",
+          "contested": false,
+          "thin": false,
+          "contribution": 0.9474,
+          "top_sources": [
+            {
+              "source_id": "photoreview-reviews-dslr-lenses-dslr-lenses-aps-c-canon-ef-s-17-55mm-f-2-8-is-us",
+              "url": "https://www.photoreview.com.au/reviews/dslr-lenses/dslr-lenses-aps-c/canon-ef-s-17-55mm-f-2-8-is-usm-lens/",
+              "witness": "unattested",
+              "quote": "simultaneously with the JPEGs, resolution comfortably exceeded expectations for the review camera&#8217;s sensor."
+            }
+          ],
+          "axis_display": "Optical Performance"
+        },
+        {
+          "axis": "handling",
+          "weight": 2,
+          "s": 0.1429,
+          "pos": 2,
+          "neg": 1,
+          "total": 7,
+          "confidence": "low",
+          "contested": true,
+          "thin": true,
+          "contribution": 0.2857,
+          "top_sources": [
+            {
+              "source_id": "photoreview-reviews-dslr-lenses-dslr-lenses-aps-c-canon-ef-s-17-55mm-f-2-8-is-us",
+              "url": "https://www.photoreview.com.au/reviews/dslr-lenses/dslr-lenses-aps-c/canon-ef-s-17-55mm-f-2-8-is-usm-lens/",
+              "witness": "unattested",
+              "quote": "Build and Ergonomics Although not up to the standards of Canon&#8217;s L-grade lenses, despite."
+            }
+          ],
+          "axis_display": "Handling"
+        },
+        {
+          "axis": "bokeh",
+          "weight": 1,
+          "s": 0.2222,
+          "pos": 4,
+          "neg": 2,
+          "total": 9,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.2222,
+          "top_sources": [
+            {
+              "source_id": "photoreview-reviews-dslr-lenses-dslr-lenses-aps-c-canon-ef-s-17-55mm-f-2-8-is-us",
+              "url": "https://www.photoreview.com.au/reviews/dslr-lenses/dslr-lenses-aps-c/canon-ef-s-17-55mm-f-2-8-is-usm-lens/",
+              "witness": "unattested",
+              "quote": "A rounded seven-blade diaphragm contributes to a pleasing bokeh in shots with a shallow depth."
+            }
+          ],
+          "axis_display": "Bokeh"
+        },
+        {
+          "axis": "color_rendition",
+          "weight": 1,
+          "s": 0.1667,
+          "pos": 2,
+          "neg": 1,
+          "total": 6,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.1667,
+          "top_sources": [
+            {
+              "source_id": "web-web-20060307113632id_-http-wwwthe-digital-picturecom80-reviews-canon-ef-s-17",
+              "url": "https://web.archive.org/web/20060307113632id_/http://www.the-digital-picture.com:80/Reviews/Canon-EF-S-17-55mm-f-2.8-IS-USM-Lens-Review.aspx",
+              "witness": "firsthand",
+              "quote": "reflections off lens element surfaces to deliver crisp, undistorted images with natural colour balance.\" &nbsp; I expect the Canon EF-S 17-55mm f/2.8 IS USM Lens'."
+            }
+          ],
+          "axis_display": "Color Rendition"
+        }
+      ],
+      "missing_axes": [
+        "af_performance"
+      ],
+      "thin_axes": [
+        "handling",
+        "bokeh",
+        "color_rendition"
+      ],
+      "flags": [
+        "missing weighted axes: af_performance",
+        "thin (< 15 claims): handling, bokeh, color_rendition"
+      ],
+      "rank": 56
     },
     {
       "card_id": "sigma-20mm-f1-4",
@@ -6816,7 +7917,7 @@
         "missing weighted axes: color_rendition, af_performance",
         "thin (< 15 claims): handling, bokeh"
       ],
-      "rank": 49
+      "rank": 57
     },
     {
       "card_id": "sony-11mm-f1-8",
@@ -6962,7 +8063,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): color_rendition"
       ],
-      "rank": 50
+      "rank": 58
     },
     {
       "card_id": "canon-32mm-f1-4",
@@ -7039,7 +8140,7 @@
         "missing weighted axes: handling, color_rendition, af_performance",
         "thin (< 15 claims): optical_performance, bokeh"
       ],
-      "rank": 51
+      "rank": 59
     },
     {
       "card_id": "sigma-30mm-f1-4",
@@ -7148,7 +8249,7 @@
         "missing weighted axes: color_rendition, af_performance",
         "thin (< 15 claims): handling, bokeh"
       ],
-      "rank": 52
+      "rank": 60
     },
     {
       "card_id": "canon-24mm-f1-4",
@@ -7266,7 +8367,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, bokeh, color_rendition"
       ],
-      "rank": 53
+      "rank": 61
     },
     {
       "card_id": "leica-35mm-f1-4",
@@ -7415,7 +8516,7 @@
       "flags": [
         "missing weighted axes: af_performance"
       ],
-      "rank": 54
+      "rank": 62
     },
     {
       "card_id": "canon-16-28mm-f2-8",
@@ -7524,7 +8625,7 @@
         "missing weighted axes: color_rendition, af_performance",
         "thin (< 15 claims): handling, bokeh"
       ],
-      "rank": 55
+      "rank": 63
     },
     {
       "card_id": "canon-15mm-f2-8",
@@ -7622,7 +8723,7 @@
         "missing weighted axes: bokeh, af_performance",
         "thin (< 15 claims): optical_performance, handling, color_rendition"
       ],
-      "rank": 56
+      "rank": 64
     },
     {
       "card_id": "nikon-28mm-f2-8",
@@ -7775,7 +8876,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): bokeh, color_rendition"
       ],
-      "rank": 57
+      "rank": 65
     },
     {
       "card_id": "nikon-20mm-f1-8",
@@ -7912,7 +9013,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh, color_rendition"
       ],
-      "rank": 58
+      "rank": 66
     },
     {
       "card_id": "sigma-10-18mm-f2-8",
@@ -8064,7 +9165,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): color_rendition"
       ],
-      "rank": 59
+      "rank": 67
     },
     {
       "card_id": "pentax-11-18mm-f2-8",
@@ -8194,7 +9295,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, bokeh, color_rendition"
       ],
-      "rank": 60
+      "rank": 68
     },
     {
       "card_id": "olympus-25mm-f1-8",
@@ -8319,7 +9420,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh, color_rendition"
       ],
-      "rank": 61
+      "rank": 69
     },
     {
       "card_id": "canon-50mm-f1-2",
@@ -8444,7 +9545,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh, color_rendition"
       ],
-      "rank": 62
+      "rank": 70
     },
     {
       "card_id": "canon-16mm-f2-8",
@@ -8564,7 +9665,7 @@
         "missing weighted axes: color_rendition, af_performance",
         "thin (< 15 claims): bokeh"
       ],
-      "rank": 63
+      "rank": 71
     },
     {
       "card_id": "sigma-16mm-f1-4",
@@ -8689,7 +9790,116 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh, color_rendition"
       ],
-      "rank": 64
+      "rank": 72
+    },
+    {
+      "card_id": "sigma-28-70mm-f2-8",
+      "display_name": "Sigma 28-70mm f/2.8 DG DN Contemporary",
+      "rankable": true,
+      "score": 0.5577,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "optical_performance",
+          "weight": 3,
+          "s": -0.2308,
+          "pos": 6,
+          "neg": 12,
+          "total": 26,
+          "confidence": "low",
+          "contested": false,
+          "thin": false,
+          "contribution": -0.6923,
+          "top_sources": [
+            {
+              "source_id": "cameralabs-sigma-28-70mm-f2-8-dg-dn-review",
+              "url": "https://www.cameralabs.com/sigma-28-70mm-f2-8-dg-dn-review/",
+              "witness": "unattested",
+              "quote": "in a general lens, the Sigma DG DN is sharp in the middle and only softens in the extreme corners with the aperture wide-open, where."
+            },
+            {
+              "source_id": "opticallimits-sony-sony-fe-full-format-sigma-28-70mm-f-2-8-dg-dn-contemporary-re",
+              "url": "https://opticallimits.com/sony/sony-fe-full-format/sigma-28-70mm-f-2-8-dg-dn-contemporary-review/",
+              "witness": "unattested",
+              "quote": "MTF (resolution at 42 megapixels) The image resolution is decent, with a few caveats."
+            },
+            {
+              "source_id": "slrlounge-com-sigma-28-70mm-f-2-8-dg-dn-contemporary-review",
+              "url": "https://www.slrlounge.com/sigma-28-70mm-f-2-8-dg-dn-contemporary-review/",
+              "witness": "unattested",
+              "quote": "The reviewer characterizes it as a miniature version of a popular flagship optic that delivers professional optical performance without the bulk of traditional f/2.8 zooms.Optical performance and sharpness."
+            }
+          ],
+          "axis_display": "Optical Performance"
+        },
+        {
+          "axis": "bokeh",
+          "weight": 1,
+          "s": 0.25,
+          "pos": 6,
+          "neg": 3,
+          "total": 12,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.25,
+          "top_sources": [
+            {
+              "source_id": "cameralabs-sigma-28-70mm-f2-8-dg-dn-review",
+              "url": "https://www.cameralabs.com/sigma-28-70mm-f2-8-dg-dn-review/",
+              "witness": "unattested",
+              "quote": "If youâre shooting closer subjects like portraits, the background rendering can be attractively smooth at f2.8, and while thereâs textures within."
+            },
+            {
+              "source_id": "opticallimits-sony-sony-fe-full-format-sigma-28-70mm-f-2-8-dg-dn-contemporary-re",
+              "url": "https://opticallimits.com/sony/sony-fe-full-format/sigma-28-70mm-f-2-8-dg-dn-contemporary-review/",
+              "witness": "unattested",
+              "quote": "(out of focus blur) Standard zoom lenses are among the most complex designs, and the complexity tends to show up in issues with the bokeh.."
+            },
+            {
+              "source_id": "slrlounge-com-sigma-28-70mm-f-2-8-dg-dn-contemporary-review",
+              "url": "https://www.slrlounge.com/sigma-28-70mm-f-2-8-dg-dn-contemporary-review/",
+              "witness": "unattested",
+              "quote": "Background blur is delivered quite easily, especially when focusing up-close and at f/2.8."
+            }
+          ],
+          "axis_display": "Bokeh"
+        },
+        {
+          "axis": "color_rendition",
+          "weight": 1,
+          "s": 1.0,
+          "pos": 2,
+          "neg": 0,
+          "total": 2,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 1.0,
+          "top_sources": [
+            {
+              "source_id": "slrlounge-com-sigma-28-70mm-f-2-8-dg-dn-contemporary-review",
+              "url": "https://www.slrlounge.com/sigma-28-70mm-f-2-8-dg-dn-contemporary-review/",
+              "witness": "unattested",
+              "quote": "The lens shows minimal color casting compared to name-brand competitors in real-world conditions.Bokeh and aesthetics."
+            }
+          ],
+          "axis_display": "Color Rendition"
+        }
+      ],
+      "missing_axes": [
+        "handling",
+        "af_performance"
+      ],
+      "thin_axes": [
+        "bokeh",
+        "color_rendition"
+      ],
+      "flags": [
+        "missing weighted axes: handling, af_performance",
+        "thin (< 15 claims): bokeh, color_rendition"
+      ],
+      "rank": 73
     },
     {
       "card_id": "canon-50mm-f2-5",
@@ -8739,7 +9949,7 @@
         "missing weighted axes: handling, bokeh, color_rendition, af_performance",
         "thin (< 15 claims): optical_performance"
       ],
-      "rank": 65
+      "rank": 74
     },
     {
       "card_id": "canon-50mm-f1-8",
@@ -8893,7 +10103,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, bokeh, color_rendition"
       ],
-      "rank": 66
+      "rank": 75
     },
     {
       "card_id": "panasonic-25mm-f1-7",
@@ -9046,7 +10256,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, color_rendition"
       ],
-      "rank": 67
+      "rank": 76
     },
     {
       "card_id": "olympus-7-14mm-f2-8",
@@ -9165,7 +10375,142 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh, color_rendition"
       ],
-      "rank": 68
+      "rank": 77
+    },
+    {
+      "card_id": "canon-28-70mm-f2-8",
+      "display_name": "Canon RF 28-70mm f/2.8 IS STM",
+      "rankable": true,
+      "score": 0.0246,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "optical_performance",
+          "weight": 3,
+          "s": 0.0526,
+          "pos": 6,
+          "neg": 5,
+          "total": 19,
+          "confidence": "low",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.1579,
+          "top_sources": [
+            {
+              "source_id": "cameralabs-canon-rf-28-70mm-f2-8-is-stm-review",
+              "url": "https://www.cameralabs.com/canon-rf-28-70mm-f2-8-is-stm-review/",
+              "witness": "firsthand",
+              "quote": "Ok now for a distant quality test, starting at 28mm f2.8, and due to my limited time with the lens so far, Iâve had to."
+            },
+            {
+              "source_id": "opticallimits-canon-canon-rf-canon-rf-28-70mm-f-2-8-is-stm-review",
+              "url": "https://opticallimits.com/canon/canon-rf/canon-rf-28-70mm-f-2-8-is-stm-review/",
+              "witness": "firsthand",
+              "quote": "MTF (resolution) at 45 megapixels The Canon RF 28-70mm f/2.8 IS STM has the weirdest resolution characteristic that we&#8217;ve."
+            },
+            {
+              "source_id": "provideocoalition-review-canon-rf-28-70mm-f2-8-is-stm-lens",
+              "url": "https://www.provideocoalition.com/review-canon-rf-28-70mm-f2-8-is-stm-lens/",
+              "witness": "unattested",
+              "quote": "And speaking of light, sunlight this time, the lens delivers pleasant and sharp sunbursts at all focal lengths.."
+            }
+          ],
+          "axis_display": "Optical Performance"
+        },
+        {
+          "axis": "handling",
+          "weight": 2,
+          "s": 0.0,
+          "pos": 0,
+          "neg": 0,
+          "total": 2,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.0,
+          "top_sources": [
+            {
+              "source_id": "opticallimits-canon-canon-rf-canon-rf-28-70mm-f-2-8-is-stm-review",
+              "url": "https://opticallimits.com/canon/canon-rf/canon-rf-28-70mm-f-2-8-is-stm-review/",
+              "witness": "unattested",
+              "quote": "the zoom ring from its transport position."
+            },
+            {
+              "source_id": "provideocoalition-review-canon-rf-28-70mm-f2-8-is-stm-lens",
+              "url": "https://www.provideocoalition.com/review-canon-rf-28-70mm-f2-8-is-stm-lens/",
+              "witness": "unattested",
+              "quote": "In order to operate the lens you need to &#8220;set the lens to the shooting position.&#8221; Appetizers: The Onion Rings Onion rings take."
+            }
+          ],
+          "axis_display": "Handling"
+        },
+        {
+          "axis": "bokeh",
+          "weight": 1,
+          "s": 0.2,
+          "pos": 5,
+          "neg": 2,
+          "total": 15,
+          "confidence": "low",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.2,
+          "top_sources": [
+            {
+              "source_id": "cameralabs-canon-rf-28-70mm-f2-8-is-stm-review",
+              "url": "https://www.cameralabs.com/canon-rf-28-70mm-f2-8-is-stm-review/",
+              "witness": "unattested",
+              "quote": "potential bokeh, without the cost or heft of higher-end L lenses."
+            },
+            {
+              "source_id": "opticallimits-canon-canon-rf-canon-rf-28-70mm-f-2-8-is-stm-review",
+              "url": "https://opticallimits.com/canon/canon-rf/canon-rf-28-70mm-f-2-8-is-stm-review/",
+              "witness": "unattested",
+              "quote": "f/2.8 f/4 f/5.6 Bokeh The primary reason for preferring a fast standard zoom lens over something like a 24-105mm f/4 is shallow."
+            },
+            {
+              "source_id": "provideocoalition-review-canon-rf-28-70mm-f2-8-is-stm-lens",
+              "url": "https://www.provideocoalition.com/review-canon-rf-28-70mm-f2-8-is-stm-lens/",
+              "witness": "unattested",
+              "quote": "bokeh, on the other hand, is the opposite: mere perfect circles, the treat, look layered and to some, unpleasing, upon blowing up the image."
+            }
+          ],
+          "axis_display": "Bokeh"
+        },
+        {
+          "axis": "color_rendition",
+          "weight": 1,
+          "s": -0.3333,
+          "pos": 0,
+          "neg": 1,
+          "total": 3,
+          "confidence": "low",
+          "contested": true,
+          "thin": true,
+          "contribution": -0.3333,
+          "top_sources": [
+            {
+              "source_id": "opticallimits-canon-canon-rf-canon-rf-28-70mm-f-2-8-is-stm-review",
+              "url": "https://opticallimits.com/canon/canon-rf/canon-rf-28-70mm-f-2-8-is-stm-review/",
+              "witness": "unattested",
+              "quote": "Out-of-focus highlights are fairly nicely rendered near the image center."
+            }
+          ],
+          "axis_display": "Color Rendition"
+        }
+      ],
+      "missing_axes": [
+        "af_performance"
+      ],
+      "thin_axes": [
+        "handling",
+        "color_rendition"
+      ],
+      "flags": [
+        "missing weighted axes: af_performance",
+        "thin (< 15 claims): handling, color_rendition"
+      ],
+      "rank": 78
     },
     {
       "card_id": "nikon-24mm-f1-8",
@@ -9290,7 +10635,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh, color_rendition"
       ],
-      "rank": 69
+      "rank": 79
     },
     {
       "card_id": "voigtlander-21mm-f1-4",
@@ -9421,7 +10766,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh, color_rendition"
       ],
-      "rank": 70
+      "rank": 80
     },
     {
       "card_id": "panasonic-15mm-f1-7",
@@ -9533,7 +10878,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, bokeh, color_rendition"
       ],
-      "rank": 71
+      "rank": 81
     },
     {
       "card_id": "canon-50mm-f1-4",
@@ -9680,7 +11025,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, color_rendition"
       ],
-      "rank": 72
+      "rank": 82
     },
     {
       "card_id": "nikon-35mm-f2-8",
@@ -9771,7 +11116,7 @@
         "missing weighted axes: handling, af_performance",
         "thin (< 15 claims): bokeh, color_rendition"
       ],
-      "rank": 73
+      "rank": 83
     },
     {
       "card_id": "sony-16mm-f1-8",
@@ -9887,7 +11232,7 @@
         "missing weighted axes: color_rendition, af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh"
       ],
-      "rank": 74
+      "rank": 84
     },
     {
       "card_id": "canon-20mm-f2-8",
@@ -10029,7 +11374,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, bokeh, color_rendition"
       ],
-      "rank": 75
+      "rank": 85
     },
     {
       "card_id": "nikon-35mm-f1-8",
@@ -10142,7 +11487,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh, color_rendition"
       ],
-      "rank": 76
+      "rank": 86
     }
   ],
   "excluded": [
@@ -10150,7 +11495,7 @@
       "card_id": "canon-100-400mm-f5-6",
       "display_name": "Canon RF 100-400mm f/5.6-8 IS USM",
       "reasons": [
-        "require focal_length_mm <= 50: got 400",
+        "require focal_length_mm <= 50: got (100, 400)",
         "require max_aperture <= 2.8: got 5.6"
       ]
     },
@@ -10190,17 +11535,9 @@
       ]
     },
     {
-      "card_id": "canon-17-55mm-f2-8",
-      "display_name": "Canon EF-S 17-55mm f/2.8 IS USM",
-      "reasons": [
-        "require focal_length_mm <= 50: got 55"
-      ]
-    },
-    {
       "card_id": "canon-18-150mm-f3-5",
       "display_name": "Canon 18 150mm f3.5",
       "reasons": [
-        "require focal_length_mm <= 50: got 150",
         "require max_aperture <= 2.8: got 3.5"
       ]
     },
@@ -10208,7 +11545,6 @@
       "card_id": "canon-18-200mm-f3-5",
       "display_name": "Canon EF-S 18-200mm f/3.5-5.6 IS",
       "reasons": [
-        "require focal_length_mm <= 50: got 200",
         "require max_aperture <= 2.8: got 3.5"
       ]
     },
@@ -10216,7 +11552,7 @@
       "card_id": "canon-200-400mm-f4",
       "display_name": "Canon EF 200-400mm f/4L IS USM Extender 1.4x",
       "reasons": [
-        "require focal_length_mm <= 50: got 400",
+        "require focal_length_mm <= 50: got (200, 400)",
         "require max_aperture <= 2.8: got 4"
       ]
     },
@@ -10231,7 +11567,6 @@
       "card_id": "canon-28-105mm-f3-5",
       "display_name": "Canon EF 28-105mm f/3.5-4.5 II USM",
       "reasons": [
-        "require focal_length_mm <= 50: got 105",
         "require max_aperture <= 2.8: got 3.5"
       ]
     },
@@ -10239,15 +11574,7 @@
       "card_id": "canon-28-300mm-f3-5",
       "display_name": "Canon 28 300mm f3.5",
       "reasons": [
-        "require focal_length_mm <= 50: got 300",
         "require max_aperture <= 2.8: got 3.5"
-      ]
-    },
-    {
-      "card_id": "canon-28-70mm-f2-8",
-      "display_name": "Canon RF 28-70mm f/2.8 IS STM",
-      "reasons": [
-        "require focal_length_mm <= 50: got 70"
       ]
     },
     {
@@ -10284,14 +11611,14 @@
       "card_id": "canon-70-200mm-f2-8",
       "display_name": "Canon EF 70-200mm f/2.8L USM",
       "reasons": [
-        "require focal_length_mm <= 50: got 200"
+        "require focal_length_mm <= 50: got (70, 200)"
       ]
     },
     {
       "card_id": "canon-70-200mm-f4",
       "display_name": "Canon EF 70-200mm f/4L USM",
       "reasons": [
-        "require focal_length_mm <= 50: got 200",
+        "require focal_length_mm <= 50: got (70, 200)",
         "require max_aperture <= 2.8: got 4"
       ]
     },
@@ -10320,22 +11647,8 @@
       "card_id": "fujifilm-100-200mm-f5-6",
       "display_name": "Fujifilm 100 200mm f5.6",
       "reasons": [
-        "require focal_length_mm <= 50: got 200",
+        "require focal_length_mm <= 50: got (100, 200)",
         "require max_aperture <= 2.8: got 5.6"
-      ]
-    },
-    {
-      "card_id": "fujifilm-16-55mm-f2-8",
-      "display_name": "Fujifilm XF 16-55mm f/2.8 R LM WR",
-      "reasons": [
-        "require focal_length_mm <= 50: got 55"
-      ]
-    },
-    {
-      "card_id": "fujifilm-50-140mm-f2-8",
-      "display_name": "Fujifilm XF 50-140mm f/2.8 R LM OIS WR",
-      "reasons": [
-        "require focal_length_mm <= 50: got 140"
       ]
     },
     {
@@ -10370,7 +11683,7 @@
       "card_id": "nikon-120-300mm-f2-8",
       "display_name": "Nikon NIKKOR Z 120-300mm f/2.8 TC VR S",
       "reasons": [
-        "require focal_length_mm <= 50: got 300"
+        "require focal_length_mm <= 50: got (120, 300)"
       ]
     },
     {
@@ -10414,7 +11727,7 @@
       "card_id": "nikon-70-200mm-f4",
       "display_name": "Nikon 70 200mm f4",
       "reasons": [
-        "require focal_length_mm <= 50: got 200",
+        "require focal_length_mm <= 50: got (70, 200)",
         "require max_aperture <= 2.8: got 4"
       ]
     },
@@ -10422,7 +11735,7 @@
       "card_id": "nikon-70-300mm-f4-5",
       "display_name": "Nikon 70 300mm f4.5",
       "reasons": [
-        "require focal_length_mm <= 50: got 300",
+        "require focal_length_mm <= 50: got (70, 300)",
         "require max_aperture <= 2.8: got 4.5"
       ]
     },
@@ -10458,7 +11771,6 @@
       "card_id": "panasonic-24-105mm-f4",
       "display_name": "Panasonic 24 105mm f4",
       "reasons": [
-        "require focal_length_mm <= 50: got 105",
         "require max_aperture <= 2.8: got 4"
       ]
     },
@@ -10466,14 +11778,14 @@
       "card_id": "panasonic-70-200mm-f2-8",
       "display_name": "Panasonic Lumix S PRO 70-200mm f/2.8 O.I.S.",
       "reasons": [
-        "require focal_length_mm <= 50: got 200"
+        "require focal_length_mm <= 50: got (70, 200)"
       ]
     },
     {
       "card_id": "panasonic-70-200mm-f4",
       "display_name": "Panasonic Lumix S PRO 70-200mm f/4 O.I.S.",
       "reasons": [
-        "require focal_length_mm <= 50: got 200",
+        "require focal_length_mm <= 50: got (70, 200)",
         "require max_aperture <= 2.8: got 4"
       ]
     },
@@ -10503,7 +11815,6 @@
       "card_id": "sigma-16-300mm-f3-5",
       "display_name": "Sigma 16-300mm f/3.5-6.7 DC OS Contemporary",
       "reasons": [
-        "require focal_length_mm <= 50: got 300",
         "require max_aperture <= 2.8: got 3.5"
       ]
     },
@@ -10511,36 +11822,7 @@
       "card_id": "sigma-20-200mm-f3-5",
       "display_name": "Sigma 20 200mm f3.5",
       "reasons": [
-        "require focal_length_mm <= 50: got 200",
         "require max_aperture <= 2.8: got 3.5"
-      ]
-    },
-    {
-      "card_id": "sigma-20-60mm-f2-8",
-      "display_name": "Sigma 20-60mm f/2.8-4 DG Contemporary",
-      "reasons": [
-        "require focal_length_mm <= 50: got 60"
-      ]
-    },
-    {
-      "card_id": "sigma-28-105mm-f2-8",
-      "display_name": "Sigma 28 105mm f2.8",
-      "reasons": [
-        "require focal_length_mm <= 50: got 105"
-      ]
-    },
-    {
-      "card_id": "sigma-28-70mm-f2-8",
-      "display_name": "Sigma 28-70mm f/2.8 DG DN Contemporary",
-      "reasons": [
-        "require focal_length_mm <= 50: got 70"
-      ]
-    },
-    {
-      "card_id": "sigma-50-120mm-f2-8",
-      "display_name": "Sigma 50 120mm f2.8",
-      "reasons": [
-        "require focal_length_mm <= 50: got 120"
       ]
     },
     {
@@ -10568,7 +11850,7 @@
       "card_id": "sony-100-400mm-f4-5",
       "display_name": "Sony FE 100-400mm f/4.5 GM OSS",
       "reasons": [
-        "require focal_length_mm <= 50: got 400",
+        "require focal_length_mm <= 50: got (100, 400)",
         "require max_aperture <= 2.8: got 4.5"
       ]
     },
@@ -10580,17 +11862,9 @@
       ]
     },
     {
-      "card_id": "sony-16-55mm-f2-8",
-      "display_name": "Sony E 16-55mm f/2.8 G",
-      "reasons": [
-        "require focal_length_mm <= 50: got 55"
-      ]
-    },
-    {
       "card_id": "sony-16-70mm-f4",
       "display_name": "Sony Vario-Tessar T* E 16-70mm f/4 ZA OSS",
       "reasons": [
-        "require focal_length_mm <= 50: got 70",
         "require max_aperture <= 2.8: got 4"
       ]
     },
@@ -10598,7 +11872,6 @@
       "card_id": "sony-18-200mm-f3-5",
       "display_name": "Sony E 18-200mm f/3.5-6.3 OSS",
       "reasons": [
-        "require focal_length_mm <= 50: got 200",
         "require max_aperture <= 2.8: got 3.5"
       ]
     },
@@ -10606,7 +11879,6 @@
       "card_id": "sony-20-70mm-f4",
       "display_name": "Sony FE 20-70mm f/4 G",
       "reasons": [
-        "require focal_length_mm <= 50: got 70",
         "require max_aperture <= 2.8: got 4"
       ]
     },
@@ -10614,7 +11886,6 @@
       "card_id": "sony-28-70mm-f3-5",
       "display_name": "Sony FE 28-70mm f/3.5-5.6 OSS",
       "reasons": [
-        "require focal_length_mm <= 50: got 70",
         "require max_aperture <= 2.8: got 3.5"
       ]
     },
@@ -10636,16 +11907,16 @@
     },
     {
       "card_id": "sony-70-200mm-f2-8",
-      "display_name": "Sony FE 70-200mm f/2.8 GM OSS II",
+      "display_name": "Sony FE 70-200mm f/2.8 GM OSS",
       "reasons": [
-        "require focal_length_mm <= 50: got 200"
+        "require focal_length_mm <= 50: got (70, 200)"
       ]
     },
     {
       "card_id": "sony-70-350mm-f4-5",
       "display_name": "Sony E 70-350mm f/4.5-6.3 G OSS",
       "reasons": [
-        "require focal_length_mm <= 50: got 350",
+        "require focal_length_mm <= 50: got (70, 350)",
         "require max_aperture <= 2.8: got 4.5"
       ]
     },
@@ -10658,16 +11929,9 @@
     },
     {
       "card_id": "sony-85mm-f1-4",
-      "display_name": "Sony FE 85mm f/1.4 GM",
+      "display_name": "Sony FE 85mm f/1.4 GM II",
       "reasons": [
         "require focal_length_mm <= 50: got 85"
-      ]
-    },
-    {
-      "card_id": "tamron-17-70mm-f2-8",
-      "display_name": "Tamron 17 70mm f2.8",
-      "reasons": [
-        "require focal_length_mm <= 50: got 70"
       ]
     },
     {
@@ -10718,8 +11982,8 @@
   ],
   "counts": {
     "in_scope": 153,
-    "ranked": 76,
-    "excluded": 74,
+    "ranked": 86,
+    "excluded": 64,
     "pending_backfill": 3
   }
 }

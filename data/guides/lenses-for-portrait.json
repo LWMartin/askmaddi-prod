@@ -4795,7 +4795,7 @@
     },
     {
       "card_id": "sony-85mm-f1-4",
-      "display_name": "Sony FE 85mm f/1.4 GM",
+      "display_name": "Sony FE 85mm f/1.4 GM II",
       "rankable": true,
       "score": 2.1686,
       "mention_boost": 0.0,
@@ -6198,7 +6198,7 @@
     },
     {
       "card_id": "sony-70-200mm-f2-8",
-      "display_name": "Sony FE 70-200mm f/2.8 GM OSS II",
+      "display_name": "Sony FE 70-200mm f/2.8 GM OSS",
       "rankable": true,
       "score": 1.1426,
       "mention_boost": 0.0,
@@ -8279,7 +8279,7 @@
       "display_name": "Canon EF 11-24mm f/4L USM",
       "reasons": [
         "require max_aperture <= 2.8: got 4",
-        "require focal_length_mm >= 50: got 24"
+        "require focal_length_mm >= 50: got (11, 24)"
       ]
     },
     {
@@ -8294,7 +8294,7 @@
       "display_name": "Canon EF-M 15-45mm f/3.5-6.3 IS STM",
       "reasons": [
         "require max_aperture <= 2.8: got 3.5",
-        "require focal_length_mm >= 50: got 45"
+        "require focal_length_mm >= 50: got (15, 45)"
       ]
     },
     {
@@ -8308,14 +8308,14 @@
       "card_id": "canon-16-28mm-f2-8",
       "display_name": "Canon RF 16-28mm f/2.8 IS STM",
       "reasons": [
-        "require focal_length_mm >= 50: got 28"
+        "require focal_length_mm >= 50: got (16, 28)"
       ]
     },
     {
       "card_id": "canon-16-35mm-f2-8",
       "display_name": "Canon EF 16-35mm f/2.8L USM",
       "reasons": [
-        "require focal_length_mm >= 50: got 35"
+        "require focal_length_mm >= 50: got (16, 35)"
       ]
     },
     {
@@ -8605,14 +8605,14 @@
       "card_id": "olympus-7-14mm-f2-8",
       "display_name": "Olympus M.Zuiko Digital ED 7-14mm f/2.8 PRO",
       "reasons": [
-        "require focal_length_mm >= 50: got 14"
+        "require focal_length_mm >= 50: got (7, 14)"
       ]
     },
     {
       "card_id": "om-system-12-40mm-f2-8",
       "display_name": "OM SYSTEM M.Zuiko Digital ED 12-40mm f/2.8 PRO II",
       "reasons": [
-        "require focal_length_mm >= 50: got 40"
+        "require focal_length_mm >= 50: got (12, 40)"
       ]
     },
     {
@@ -8620,7 +8620,7 @@
       "display_name": "OM SYSTEM M.Zuiko Digital ED 14-42mm f/3.5-5.6 EZ",
       "reasons": [
         "require max_aperture <= 2.8: got 3.5",
-        "require focal_length_mm >= 50: got 42"
+        "require focal_length_mm >= 50: got (14, 42)"
       ]
     },
     {
@@ -8662,7 +8662,7 @@
       "card_id": "pentax-11-18mm-f2-8",
       "display_name": "Pentax HD DA* 11-18mm f/2.8 ED DC AW",
       "reasons": [
-        "require focal_length_mm >= 50: got 18"
+        "require focal_length_mm >= 50: got (11, 18)"
       ]
     },
     {
@@ -8690,14 +8690,14 @@
       "card_id": "sigma-10-18mm-f2-8",
       "display_name": "Sigma 10 18mm f2.8",
       "reasons": [
-        "require focal_length_mm >= 50: got 18"
+        "require focal_length_mm >= 50: got (10, 18)"
       ]
     },
     {
       "card_id": "sigma-14-24mm-f2-8",
       "display_name": "Sigma 14-24mm f/2.8 DG HSM Art",
       "reasons": [
-        "require focal_length_mm >= 50: got 24"
+        "require focal_length_mm >= 50: got (14, 24)"
       ]
     },
     {
@@ -8711,7 +8711,7 @@
       "card_id": "sigma-16-28mm-f2-8",
       "display_name": "Sigma 16-28mm f/2.8 DG DN Contemporary",
       "reasons": [
-        "require focal_length_mm >= 50: got 28"
+        "require focal_length_mm >= 50: got (16, 28)"
       ]
     },
     {
@@ -8732,7 +8732,7 @@
       "card_id": "sigma-17-40mm-f1-8",
       "display_name": "Sigma 17-40mm f/1.8 DC Art",
       "reasons": [
-        "require focal_length_mm >= 50: got 40"
+        "require focal_length_mm >= 50: got (17, 40)"
       ]
     },
     {
@@ -8767,7 +8767,7 @@
       "card_id": "sigma-28-45mm-f1-8",
       "display_name": "Sigma 28-45mm f/1.8 DG DN Art",
       "reasons": [
-        "require focal_length_mm >= 50: got 45"
+        "require focal_length_mm >= 50: got (28, 45)"
       ]
     },
     {
@@ -8807,7 +8807,7 @@
     },
     {
       "card_id": "sirui-15mm-f1-6",
-      "display_name": "Sirui 15mm f1.6",
+      "display_name": "Sirui Aurora 15mm f/1.6",
       "reasons": [
         "require focal_length_mm >= 50: got 15"
       ]
@@ -8837,14 +8837,14 @@
       "card_id": "sony-12-24mm-f2-8",
       "display_name": "Sony FE 12-24mm f/2.8 GM",
       "reasons": [
-        "require focal_length_mm >= 50: got 24"
+        "require focal_length_mm >= 50: got (12, 24)"
       ]
     },
     {
       "card_id": "sony-16-25mm-f2-8",
       "display_name": "Sony FE 16-25mm f/2.8 G",
       "reasons": [
-        "require focal_length_mm >= 50: got 25"
+        "require focal_length_mm >= 50: got (16, 25)"
       ]
     },
     {
@@ -8922,7 +8922,7 @@
       "display_name": "Sony FE 8-14mm f/3.5 Fisheye G",
       "reasons": [
         "require max_aperture <= 2.8: got 3.5",
-        "require focal_length_mm >= 50: got 14"
+        "require focal_length_mm >= 50: got (8, 14)"
       ]
     },
     {
@@ -8936,7 +8936,7 @@
       "card_id": "tamron-12-20mm-f2-8",
       "display_name": "Tamron 12-20mm f/2.8",
       "reasons": [
-        "require focal_length_mm >= 50: got 20"
+        "require focal_length_mm >= 50: got (12, 20)"
       ]
     },
     {

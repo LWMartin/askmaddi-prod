@@ -46,7 +46,7 @@
       "display": "Handling"
     }
   ],
-  "profile_notes": "Video / vlogging / hybrid bodies. GATE: require:[] — deliberately no hard gate; a codec/resolution gate would empty the guide given sparse body specs, and many strong hybrids are photo-first bodies with excellent video. Fit is expressed through axis weights. CRUX at 3: video_capability — codec/bit-depth/resolution/frame-rate/log + recording-limit/overheating behaviour, the defining video-body axis. SECONDARY at 2: stabilization (IBIS is what makes handheld vlogging and run-and-gun usable — the top-cited vlogging differentiator) and autofocus_body (reliable CONTINUOUS AF with face/eye tracking is what separates a video-capable body from a frustrating one; stills-grade single-AF is not enough for video). SUPPORTING at 1: evf_lcd (a vari-angle / flip-to-front screen is near-mandatory for solo vlogging and self-recording), connectivity (clean HDMI out, USB-C webcam/streaming, fast file transfer for creators), handling (long handheld takes, front-facing operation). Deliberately UNWEIGHTED (0/omitted): burst_buffer, sensor_performance, image_quality, color_rendition, build, battery_life — real, and some (battery, color/log grading) matter to video, but they are not the primary axes the corpus lets us rank video bodies on, and video_capability already absorbs codec/color-depth. gear_class excludes novelty only. DISTINCT-FINGERPRINT CHECK: unique among the body profiles by leading with video_capability 3 (every other body guide leaves it unweighted) — the video signature; distinct AF emphasis (continuous, not burst) separates it from wildlife. Ratified by Lee 2026-09-15.",
+  "profile_notes": "Video / vlogging / hybrid bodies. GATE: require:[] — deliberately no hard gate; a codec/resolution gate would empty the guide given sparse body specs, and many strong hybrids are photo-first bodies with excellent video. Fit is expressed through axis weights. CRUX at 3: video_capability — codec/bit-depth/resolution/frame-rate/log + recording-limit/overheating behaviour, the defining video-body axis. SECONDARY at 2: stabilization (IBIS is what makes handheld vlogging and run-and-gun usable — the top-cited vlogging differentiator) and autofocus_body (reliable CONTINUOUS AF with face/eye tracking is what separates a video-capable body from a frustrating one; stills-grade single-AF is not enough for video). SUPPORTING at 1: evf_lcd (a vari-angle / flip-to-front screen is near-mandatory for solo vlogging and self-recording), connectivity (clean HDMI out, USB-C webcam/streaming, fast file transfer for creators), handling (long handheld takes, front-facing operation). Deliberately UNWEIGHTED (0/omitted): burst_buffer, sensor_performance, image_quality, color_rendition, build, battery_life — real, and some (battery, color/log grading) matter to video, but they are not the primary axes the corpus lets us rank video bodies on, and video_capability already absorbs codec/color-depth. gear_class excludes novelty only. DISTINCT-FINGERPRINT CHECK: unique among the body profiles by leading with video_capability 3 (every other body guide leaves it unweighted) — the video signature; distinct AF emphasis (continuous, not burst) separates it from wildlife. Ratified by Lee 2026-09-15. Film bodies disqualified (body_type == Film): ruled by Lee 2026-12-08.",
   "ranked": [
     {
       "card_id": "panasonic-lumix-gh5-ii",
@@ -1076,208 +1076,6 @@
       "rank": 5
     },
     {
-      "card_id": "minolta-maxxum-5000",
-      "display_name": "Minolta Maxxum 5000",
-      "rankable": true,
-      "score": 4.3748,
-      "mention_boost": 0.0,
-      "rationale": [
-        {
-          "axis": "video_capability",
-          "weight": 3,
-          "s": 0.6,
-          "pos": 3,
-          "neg": 0,
-          "total": 5,
-          "confidence": "medium",
-          "contested": true,
-          "thin": true,
-          "contribution": 1.8,
-          "top_sources": [
-            {
-              "source_id": "youtube-ike-bowers-minolta-maxxum-5000-overview-sporty-and-high-tech",
-              "url": "https://www.youtube.com/watch?v=YXoPjWuc1K8",
-              "witness": "firsthand",
-              "quote": "uh when i got this camera i was looking up like reviews and stuff that because when i initially got it was not working uh so i was looking up reviews to see what i could find out about it uh and pretty much nothing there…"
-            },
-            {
-              "source_id": "youtube-mostly-vintage-cameras-how-to-use-a-minolta-5000-af-maxxum-5000",
-              "url": "https://www.youtube.com/watch?v=Uo_Zfhrmdgc",
-              "witness": "firsthand",
-              "quote": "old piece of kit now as far as i can tell it's had a hard life so now we've got um order exposure manual exposure a variable output level down to uh what's that 16 output that's pretty cool and back up to full power manu…"
-            },
-            {
-              "source_id": "youtube-gadget-sphere4-minolta-maxxum-5000-best-renewed-35mm-film-camera-for-beginners",
-              "url": "https://www.youtube.com/watch?v=NVD_FpIWljo",
-              "witness": "unattested",
-              "quote": "Ultimately, the OLDCAMS Manulta Maxim 5000 kit is an invitation to slow down, think about each shot, and rediscover the tangible joy of holding a developed negative or print, it's a fantastic entry point for anyone curio…"
-            }
-          ],
-          "axis_display": "Video Capability"
-        },
-        {
-          "axis": "stabilization",
-          "weight": 2,
-          "s": 0.5,
-          "pos": 2,
-          "neg": 0,
-          "total": 4,
-          "confidence": "medium",
-          "contested": false,
-          "thin": true,
-          "contribution": 1.0,
-          "top_sources": [
-            {
-              "source_id": "youtube-mostly-vintage-cameras-how-to-use-a-minolta-5000-af-maxxum-5000",
-              "url": "https://www.youtube.com/watch?v=Uo_Zfhrmdgc",
-              "witness": "firsthand",
-              "quote": "put a lens over 105 min on if so while the camera doesn't have any manual intervention in the program mode you don't have program shift as we would call it today uh it does sort of have an automatic intelligent program w…"
-            }
-          ],
-          "axis_display": "Stabilization"
-        },
-        {
-          "axis": "autofocus_body",
-          "weight": 2,
-          "s": 0.3846,
-          "pos": 6,
-          "neg": 1,
-          "total": 13,
-          "confidence": "medium",
-          "contested": true,
-          "thin": true,
-          "contribution": 0.7692,
-          "top_sources": [
-            {
-              "source_id": "youtube-mostly-vintage-cameras-how-to-use-a-minolta-5000-af-maxxum-5000",
-              "url": "https://www.youtube.com/watch?v=Uo_Zfhrmdgc",
-              "witness": "firsthand",
-              "quote": "left you'll see there's a little light that lights up green when the autofocus has achieved focus autofocus works in program mode and manual mode of course um but here i've got it set to program and autofocus and the lit…"
-            },
-            {
-              "source_id": "youtube-prime-studios-how-to-use-a-minolta-maxxum-5000-35mm-film-camera",
-              "url": "https://www.youtube.com/watch?v=UslYWmBEnyc",
-              "witness": "unattested",
-              "quote": "The camera has a single autofocus point in the middle of the viewfinder which can be used for both auto focus as well as manual focus assist."
-            }
-          ],
-          "axis_display": "Autofocus"
-        },
-        {
-          "axis": "evf_lcd",
-          "weight": 1,
-          "s": 0.25,
-          "pos": 2,
-          "neg": 0,
-          "total": 8,
-          "confidence": "medium",
-          "contested": false,
-          "thin": true,
-          "contribution": 0.25,
-          "top_sources": [
-            {
-              "source_id": "youtube-ike-bowers-minolta-maxxum-5000-overview-sporty-and-high-tech",
-              "url": "https://www.youtube.com/watch?v=YXoPjWuc1K8",
-              "witness": "firsthand",
-              "quote": "camera uh and we'll talk about them and then i'll give you guys my honest thoughts about the camera [Music] okay so i have it pulled up on both screens can you see this screen over here no you can't really i have a secon…"
-            },
-            {
-              "source_id": "youtube-mostly-vintage-cameras-how-to-use-a-minolta-5000-af-maxxum-5000",
-              "url": "https://www.youtube.com/watch?v=Uo_Zfhrmdgc",
-              "witness": "firsthand",
-              "quote": "the viewfinder display so it's a little tricky to film if you find the displays but we'll give it a go let's get to the viewfinder camera so here we're in program mode and we can see that it says p for program uh it disp…"
-            },
-            {
-              "source_id": "youtube-gadget-sphere4-minolta-maxxum-5000-best-renewed-35mm-film-camera-for-beginners",
-              "url": "https://www.youtube.com/watch?v=NVD_FpIWljo",
-              "witness": "unattested",
-              "quote": "It features a clear viewfinder, making composition a joy, and controls are intuitively placed."
-            }
-          ],
-          "axis_display": "EVF & LCD"
-        },
-        {
-          "axis": "connectivity",
-          "weight": 1,
-          "s": 0.0,
-          "pos": 1,
-          "neg": 1,
-          "total": 4,
-          "confidence": "medium",
-          "contested": false,
-          "thin": true,
-          "contribution": 0.0,
-          "top_sources": [
-            {
-              "source_id": "youtube-ike-bowers-minolta-maxxum-5000-overview-sporty-and-high-tech",
-              "url": "https://www.youtube.com/watch?v=YXoPjWuc1K8",
-              "witness": "firsthand",
-              "quote": "pin it in to the little like what you may call it you can't actually just have an electronic flash and it'll be able to read um the camera so that's awesome i would do a little bit of history but i think that those are k…"
-            },
-            {
-              "source_id": "youtube-mostly-vintage-cameras-how-to-use-a-minolta-5000-af-maxxum-5000",
-              "url": "https://www.youtube.com/watch?v=Uo_Zfhrmdgc",
-              "witness": "unattested",
-              "quote": "your head in the ceiling somewhere you could be up to five meters away but there was also an ir1n remote infrared uh remote release of this there was a box that went on top of the camera on the hot shoe and a separate uh…"
-            },
-            {
-              "source_id": "youtube-prime-studios-how-to-use-a-minolta-maxxum-5000-35mm-film-camera",
-              "url": "https://www.youtube.com/watch?v=UslYWmBEnyc",
-              "witness": "unattested",
-              "quote": "The Maxxum 5000 can take a proprietary wired remote which can be plugged into this port on the front of the camera."
-            }
-          ],
-          "axis_display": "Connectivity"
-        },
-        {
-          "axis": "handling",
-          "weight": 1,
-          "s": 0.5556,
-          "pos": 6,
-          "neg": 1,
-          "total": 9,
-          "confidence": "medium",
-          "contested": false,
-          "thin": true,
-          "contribution": 0.5556,
-          "top_sources": [
-            {
-              "source_id": "youtube-ike-bowers-minolta-maxxum-5000-overview-sporty-and-high-tech",
-              "url": "https://www.youtube.com/watch?v=YXoPjWuc1K8",
-              "witness": "firsthand",
-              "quote": "going to do a nice little walk around get ourselves acquainted with the camera so that's what we're going to do right now okay so first of all you have the lens yeah so you got the lens and then you have this little i'm …"
-            },
-            {
-              "source_id": "youtube-mostly-vintage-cameras-how-to-use-a-minolta-5000-af-maxxum-5000",
-              "url": "https://www.youtube.com/watch?v=Uo_Zfhrmdgc",
-              "witness": "unattested",
-              "quote": "want to call it an alter a series and to put it back on again line the red box up and twist all face back forward so looking at the top plate this is where most of the controls are this particular camera is in uh cosmeti…"
-            },
-            {
-              "source_id": "youtube-prime-studios-how-to-use-a-minolta-maxxum-5000-35mm-film-camera",
-              "url": "https://www.youtube.com/watch?v=UslYWmBEnyc",
-              "witness": "unattested",
-              "quote": "You can switch between these two modes by pressing the “P/M” switch on the top left of the camera."
-            }
-          ],
-          "axis_display": "Handling"
-        }
-      ],
-      "missing_axes": [],
-      "thin_axes": [
-        "video_capability",
-        "stabilization",
-        "autofocus_body",
-        "evf_lcd",
-        "connectivity",
-        "handling"
-      ],
-      "flags": [
-        "thin (< 15 claims): video_capability, stabilization, autofocus_body, evf_lcd, connectivity, handling"
-      ],
-      "rank": 6
-    },
-    {
       "card_id": "sony-a7s-iii",
       "display_name": "Sony A7S III",
       "rankable": true,
@@ -1486,7 +1284,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 7
+      "rank": 6
     },
     {
       "card_id": "canon-powershot-s3",
@@ -1618,7 +1416,7 @@
         "missing weighted axes: evf_lcd, connectivity",
         "thin (< 15 claims): video_capability, stabilization, autofocus_body, handling"
       ],
-      "rank": 8
+      "rank": 7
     },
     {
       "card_id": "fujifilm-x100vi",
@@ -1763,7 +1561,7 @@
       "flags": [
         "thin (< 15 claims): video_capability, autofocus_body, connectivity, handling"
       ],
-      "rank": 9
+      "rank": 8
     },
     {
       "card_id": "fujifilm-x-s20",
@@ -1974,7 +1772,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 10
+      "rank": 9
     },
     {
       "card_id": "canon-r5",
@@ -2190,7 +1988,7 @@
       "flags": [
         "thin (< 15 claims): evf_lcd, connectivity"
       ],
-      "rank": 11
+      "rank": 10
     },
     {
       "card_id": "canon-eos-r6-ii",
@@ -2388,7 +2186,7 @@
       "flags": [
         "thin (< 15 claims): evf_lcd, connectivity"
       ],
-      "rank": 12
+      "rank": 11
     },
     {
       "card_id": "nikon-z5-ii",
@@ -2603,7 +2401,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 13
+      "rank": 12
     },
     {
       "card_id": "canon-powershot-sx70",
@@ -2812,7 +2610,7 @@
       "flags": [
         "thin (< 15 claims): autofocus_body"
       ],
-      "rank": 14
+      "rank": 13
     },
     {
       "card_id": "sony-a1",
@@ -3023,7 +2821,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 15
+      "rank": 14
     },
     {
       "card_id": "sony-a7-v",
@@ -3234,7 +3032,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 16
+      "rank": 15
     },
     {
       "card_id": "canon-eos-r50",
@@ -3437,7 +3235,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 17
+      "rank": 16
     },
     {
       "card_id": "canon-r6",
@@ -3652,7 +3450,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 18
+      "rank": 17
     },
     {
       "card_id": "sony-zv-e10",
@@ -3863,7 +3661,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 19
+      "rank": 18
     },
     {
       "card_id": "fujifilm-x-pro3",
@@ -4068,7 +3866,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, autofocus_body, connectivity"
       ],
-      "rank": 20
+      "rank": 19
     },
     {
       "card_id": "sony-a7r",
@@ -4253,7 +4051,7 @@
         "missing weighted axes: stabilization",
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 21
+      "rank": 20
     },
     {
       "card_id": "insta360-go-ultra-4k-action",
@@ -4438,7 +4236,7 @@
         "missing weighted axes: evf_lcd",
         "thin (< 15 claims): autofocus_body"
       ],
-      "rank": 22
+      "rank": 21
     },
     {
       "card_id": "panasonic-lumix-gh6",
@@ -4649,7 +4447,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 23
+      "rank": 22
     },
     {
       "card_id": "sony-a9-ii",
@@ -4860,7 +4658,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 24
+      "rank": 23
     },
     {
       "card_id": "fujifilm-x-t50",
@@ -5075,7 +4873,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 25
+      "rank": 24
     },
     {
       "card_id": "nikon-z7",
@@ -5278,7 +5076,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 26
+      "rank": 25
     },
     {
       "card_id": "panasonic-s1-mirrorless",
@@ -5409,7 +5207,7 @@
       "flags": [
         "thin (< 15 claims): evf_lcd, connectivity, handling"
       ],
-      "rank": 27
+      "rank": 26
     },
     {
       "card_id": "panasonic-lumix-l10",
@@ -5624,7 +5422,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 28
+      "rank": 27
     },
     {
       "card_id": "nikon-d800",
@@ -5810,11 +5608,11 @@
         "missing weighted axes: stabilization",
         "thin (< 15 claims): autofocus_body, connectivity"
       ],
-      "rank": 29
+      "rank": 28
     },
     {
       "card_id": "nikon-z70",
-      "display_name": "Nikon z70",
+      "display_name": "Nikon Z70",
       "rankable": true,
       "score": 2.2222,
       "mention_boost": 0.0,
@@ -6025,7 +5823,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 30
+      "rank": 29
     },
     {
       "card_id": "sony-zv-1",
@@ -6240,11 +6038,11 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 31
+      "rank": 30
     },
     {
       "card_id": "canon-powershot-sx710",
-      "display_name": "Canon powershot sx710",
+      "display_name": "Canon PowerShot SX710 HS",
       "rankable": true,
       "score": 2.2165,
       "mention_boost": 0.0,
@@ -6441,26 +6239,26 @@
       "flags": [
         "thin (< 15 claims): video_capability, stabilization, autofocus_body, evf_lcd, connectivity"
       ],
-      "rank": 32
+      "rank": 31
     },
     {
       "card_id": "olympus-e-m10-iv",
       "display_name": "Olympus OM-D E-M10 Mark IV",
       "rankable": true,
-      "score": 2.1959,
+      "score": 2.1942,
       "mention_boost": 0.0,
       "rationale": [
         {
           "axis": "video_capability",
           "weight": 3,
-          "s": -0.1463,
+          "s": -0.0811,
           "pos": 6,
-          "neg": 12,
-          "total": 41,
+          "neg": 9,
+          "total": 37,
           "confidence": "high",
           "contested": true,
           "thin": false,
-          "contribution": -0.439,
+          "contribution": -0.2432,
           "top_sources": [
             {
               "source_id": "youtube-patrick-rose-olympus-om-d-e-m10-mark-iv-review",
@@ -6486,14 +6284,14 @@
         {
           "axis": "stabilization",
           "weight": 2,
-          "s": 0.5,
-          "pos": 31,
-          "neg": 3,
-          "total": 56,
+          "s": 0.5185,
+          "pos": 30,
+          "neg": 2,
+          "total": 54,
           "confidence": "high",
           "contested": false,
           "thin": false,
-          "contribution": 1.0,
+          "contribution": 1.037,
           "top_sources": [
             {
               "source_id": "youtube-adorama-olympus-om-d-e-m10-mark-iv-hands-on-with-gavin-hoey",
@@ -6519,14 +6317,14 @@
         {
           "axis": "autofocus_body",
           "weight": 2,
-          "s": 0.1852,
-          "pos": 12,
-          "neg": 7,
-          "total": 27,
-          "confidence": "high",
+          "s": 0.1818,
+          "pos": 9,
+          "neg": 5,
+          "total": 22,
+          "confidence": "medium",
           "contested": false,
           "thin": false,
-          "contribution": 0.3704,
+          "contribution": 0.3636,
           "top_sources": [
             {
               "source_id": "youtube-bh-photo-video-pro-audio-olympus-om-d-e-m10-mark-iv-and-m-zuiko-100-400mm-f5-63-lens-han",
@@ -6552,14 +6350,14 @@
         {
           "axis": "evf_lcd",
           "weight": 1,
-          "s": 0.3714,
-          "pos": 19,
+          "s": 0.2143,
+          "pos": 12,
           "neg": 6,
-          "total": 35,
+          "total": 28,
           "confidence": "high",
-          "contested": false,
+          "contested": true,
           "thin": false,
-          "contribution": 0.3714,
+          "contribution": 0.2143,
           "top_sources": [
             {
               "source_id": "youtube-adorama-olympus-om-d-e-m10-mark-iv-hands-on-with-gavin-hoey",
@@ -6585,14 +6383,14 @@
         {
           "axis": "connectivity",
           "weight": 1,
-          "s": 0.1364,
-          "pos": 6,
+          "s": 0.0952,
+          "pos": 5,
           "neg": 3,
-          "total": 22,
+          "total": 21,
           "confidence": "high",
           "contested": true,
           "thin": false,
-          "contribution": 0.1364,
+          "contribution": 0.0952,
           "top_sources": [
             {
               "source_id": "youtube-avp-studios-olympus-om-d-e-m10-mark-iv-review-why-i-purchased-this-camera",
@@ -6618,14 +6416,14 @@
         {
           "axis": "handling",
           "weight": 1,
-          "s": 0.7568,
-          "pos": 29,
+          "s": 0.7273,
+          "pos": 25,
           "neg": 1,
-          "total": 37,
+          "total": 33,
           "confidence": "high",
           "contested": false,
           "thin": false,
-          "contribution": 0.7568,
+          "contribution": 0.7273,
           "top_sources": [
             {
               "source_id": "youtube-avp-studios-olympus-om-d-e-m10-mark-iv-review-why-i-purchased-this-camera",
@@ -6652,7 +6450,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 33
+      "rank": 32
     },
     {
       "card_id": "canon-eos-r1",
@@ -6862,7 +6660,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, connectivity"
       ],
-      "rank": 34
+      "rank": 33
     },
     {
       "card_id": "fujifilm-x-e5",
@@ -7077,7 +6875,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 35
+      "rank": 34
     },
     {
       "card_id": "sony-a7c",
@@ -7292,7 +7090,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 36
+      "rank": 35
     },
     {
       "card_id": "sony-rx10-v",
@@ -7507,7 +7305,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 37
+      "rank": 36
     },
     {
       "card_id": "om-system-om-5",
@@ -7722,7 +7520,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 38
+      "rank": 37
     },
     {
       "card_id": "nikon-z6-iii",
@@ -7937,7 +7735,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 39
+      "rank": 38
     },
     {
       "card_id": "canon-powershot-sx1",
@@ -8086,7 +7884,7 @@
         "missing weighted axes: stabilization, evf_lcd",
         "thin (< 15 claims): autofocus_body, connectivity, handling"
       ],
-      "rank": 40
+      "rank": 39
     },
     {
       "card_id": "fujifilm-x-t4",
@@ -8301,7 +8099,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 41
+      "rank": 40
     },
     {
       "card_id": "dji-osmo-action-4",
@@ -8493,7 +8291,7 @@
       "flags": [
         "thin (< 15 claims): autofocus_body, evf_lcd"
       ],
-      "rank": 42
+      "rank": 41
     },
     {
       "card_id": "sony-a7",
@@ -8704,7 +8502,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 43
+      "rank": 42
     },
     {
       "card_id": "sony-fx3",
@@ -8919,7 +8717,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 44
+      "rank": 43
     },
     {
       "card_id": "nikon-z50-ii",
@@ -9130,7 +8928,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 45
+      "rank": 44
     },
     {
       "card_id": "canon-eos-r6-mark-iii",
@@ -9327,7 +9125,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 46
+      "rank": 45
     },
     {
       "card_id": "fujifilm-x-e4",
@@ -9542,7 +9340,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 47
+      "rank": 46
     },
     {
       "card_id": "nikon-z-30",
@@ -9757,7 +9555,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 48
+      "rank": 47
     },
     {
       "card_id": "fujifilm-x-t2",
@@ -9927,7 +9725,7 @@
         "missing weighted axes: connectivity",
         "thin (< 15 claims): video_capability, stabilization, autofocus_body, evf_lcd"
       ],
-      "rank": 49
+      "rank": 48
     },
     {
       "card_id": "panasonic-lumix-s1ii",
@@ -10138,125 +9936,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 50
-    },
-    {
-      "card_id": "minolta-maxxum-70",
-      "display_name": "Minolta Maxxum 70",
-      "rankable": true,
-      "score": 1.7875,
-      "mention_boost": 0.0,
-      "rationale": [
-        {
-          "axis": "autofocus_body",
-          "weight": 2,
-          "s": 0.5122,
-          "pos": 24,
-          "neg": 3,
-          "total": 41,
-          "confidence": "high",
-          "contested": false,
-          "thin": false,
-          "contribution": 1.0244,
-          "top_sources": [
-            {
-              "source_id": "youtube-oldengguy-minolta-maxxum-7000-with-35-70mm-zoom-lens",
-              "url": "https://www.youtube.com/watch?v=QR5d5u9BS_c",
-              "witness": "firsthand",
-              "quote": "that rear element looks pretty nice and focus is smooth and the this lens has a range of 35 to 70 millimeters here but we can see that there's this macro switch that then allows it to go into this macro zone right here t…"
-            },
-            {
-              "source_id": "youtube-scott-graham-five-reasons-why-i-love-the-minolta-maxxum-7000",
-              "url": "https://www.youtube.com/watch?v=xSsgnwij1rU",
-              "witness": "firsthand",
-              "quote": "does it get much more 80s than that i don't think so um it's quick to focus it has really nice shallow depth of field it's very sharp in the center even wide open it's a great lens and i've tested it on my sony a390 whic…"
-            },
-            {
-              "source_id": "youtube-vintage-camera-digest-the-minolta-maxxum-7000-photography-was-never-the-same",
-              "url": "https://www.youtube.com/watch?v=OKMaGIQPUNY",
-              "witness": "firsthand",
-              "quote": "it was a point and shoot compact film camera and not an SLR first true autofocus SLR was the Polaroid one-step sx70 which used active sonar to achieve Focus but the SLR form we usually think of when we hear those three l…"
-            }
-          ],
-          "axis_display": "Autofocus"
-        },
-        {
-          "axis": "evf_lcd",
-          "weight": 1,
-          "s": 0.4375,
-          "pos": 17,
-          "neg": 3,
-          "total": 32,
-          "confidence": "high",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.4375,
-          "top_sources": [
-            {
-              "source_id": "youtube-lukeisafinename-minolta-maxxum-7000-the-first-autofocus-slr",
-              "url": "https://www.youtube.com/watch?v=irF55hpsGOk",
-              "witness": "firsthand",
-              "quote": "these buttons and look at the lcd screen oh yeah my lcd screen is wrecked somehow it wasn't the last time that i took it out of storage and didn't shoot with it but it still works anyways this camera does have dx reading…"
-            },
-            {
-              "source_id": "youtube-scott-graham-five-reasons-why-i-love-the-minolta-maxxum-7000",
-              "url": "https://www.youtube.com/watch?v=xSsgnwij1rU",
-              "witness": "firsthand",
-              "quote": "got lots of information in the viewfinder it's just missing a frame counter in the viewfinder i do wish it had that but it has a top lcd display which you can see here that shows you what mode you're in uh gives you a fr…"
-            },
-            {
-              "source_id": "youtube-that_canon_guys-reviews-minolta-maxxum-70-35mm-film-slr-camera-reviewtutorial",
-              "url": "https://www.youtube.com/watch?v=EXG3zN0qz8Q",
-              "witness": "firsthand",
-              "quote": "have the film door opening switch which when you pop that obviously pops open I guess I batteries it and then you have the mode dial over here with the function button and they have mode dial over here shutter button LCD…"
-            }
-          ],
-          "axis_display": "EVF & LCD"
-        },
-        {
-          "axis": "handling",
-          "weight": 1,
-          "s": 0.3256,
-          "pos": 20,
-          "neg": 6,
-          "total": 43,
-          "confidence": "high",
-          "contested": false,
-          "thin": false,
-          "contribution": 0.3256,
-          "top_sources": [
-            {
-              "source_id": "youtube-alex-luyckx-the-seventy-minolta-maxxum-70-review",
-              "url": "https://www.youtube.com/watch?v=5WliCwQCTv8",
-              "witness": "firsthand",
-              "quote": "with the 600si returning the idea of some level of physical controls rather than buttons menus and dials the fifth and what i thought was originally the final set of cameras from minolta the seven nine and five returned …"
-            },
-            {
-              "source_id": "youtube-azriel-knight-minolta-maxxum-7000-this-old-camera-14",
-              "url": "https://www.youtube.com/watch?v=DWcu7NCnvEU",
-              "witness": "firsthand",
-              "quote": "on the back holding it and pulling this switch to the left with an SLR autofocus system so fast so accurate and so easy to use that it becomes an extension of your hand and eye and here are the results of my field test t…"
-            },
-            {
-              "source_id": "youtube-lukeisafinename-minolta-maxxum-7000-the-first-autofocus-slr",
-              "url": "https://www.youtube.com/watch?v=irF55hpsGOk",
-              "witness": "firsthand",
-              "quote": "be in possession of one of the cameras with a logo like this you just know you are one of the very few so cameras right you know they got they take pictures and they have controls that let you do all of the things and no…"
-            }
-          ],
-          "axis_display": "Handling"
-        }
-      ],
-      "missing_axes": [
-        "video_capability",
-        "stabilization",
-        "connectivity"
-      ],
-      "thin_axes": [],
-      "flags": [
-        "missing weighted axes: video_capability, stabilization, connectivity"
-      ],
-      "rank": 51
+      "rank": 49
     },
     {
       "card_id": "fujifilm-x-t20",
@@ -10471,7 +10151,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 52
+      "rank": 50
     },
     {
       "card_id": "nikon-d3400",
@@ -10658,7 +10338,7 @@
         "missing weighted axes: stabilization",
         "thin (< 15 claims): video_capability, evf_lcd, connectivity"
       ],
-      "rank": 53
+      "rank": 51
     },
     {
       "card_id": "canon-powershot-sx540",
@@ -10853,11 +10533,11 @@
       "flags": [
         "thin (< 15 claims): stabilization, autofocus_body, evf_lcd, connectivity, handling"
       ],
-      "rank": 54
+      "rank": 52
     },
     {
       "card_id": "canon-eos-20d",
-      "display_name": "Canon eos 20d",
+      "display_name": "Canon EOS 20D",
       "rankable": true,
       "score": 1.6667,
       "mention_boost": 0.0,
@@ -10973,11 +10653,11 @@
         "missing weighted axes: video_capability, stabilization",
         "thin (< 15 claims): autofocus_body, evf_lcd, connectivity, handling"
       ],
-      "rank": 55
+      "rank": 53
     },
     {
       "card_id": "om-system-om-1-ii",
-      "display_name": "OM SYSTEM om 1 ii",
+      "display_name": "OM System OM-1 Mark II",
       "rankable": true,
       "score": 1.6311,
       "mention_boost": 0.0,
@@ -10994,6 +10674,18 @@
           "thin": false,
           "contribution": 0.5841,
           "top_sources": [
+            {
+              "source_id": "youtube-ian-worth-the-om-1-mark-ii-surprised-me-the-lenses-change-everything",
+              "url": "https://www.youtube.com/watch?v=xYswphQwcQ0",
+              "witness": "firsthand",
+              "quote": "Now, I tested the O1 Mark II out a few weeks back in the bird hide there shooting red kites and it coped with it incredibly well."
+            },
+            {
+              "source_id": "youtube-jeven-dovey-do-you-need-full-frame-om-system-om-1-mark-ii",
+              "url": "https://www.youtube.com/watch?v=yp1_ErLtfMM",
+              "witness": "firsthand",
+              "quote": "And so it makes sense that I saw OM system at an overlanding event because this is the type of camera that really works for being in extreme environments."
+            },
             {
               "source_id": "youtube-micro-four-nerds-is-the-om-system-om1ii-worth-the-upgrade-full-review",
               "url": "https://www.youtube.com/watch?v=tIAPlvCd2Zg",
@@ -11016,22 +10708,22 @@
           "contribution": 0.2667,
           "top_sources": [
             {
-              "source_id": "youtube-dave-peck-photography-final-thoughts-on-the-om-system-v-nikon-z-what-did-i-choose",
-              "url": "https://www.youtube.com/watch?v=rGpQCkhyZGY",
-              "witness": "firsthand",
-              "quote": "screen which is really nice the screen is actually beautiful you can do whatever you want with it um which is really useful for street because you can be looking down photographing so people don't know you're doing it ne…"
-            },
-            {
               "source_id": "youtube-jeven-dovey-do-you-need-full-frame-om-system-om-1-mark-ii",
               "url": "https://www.youtube.com/watch?v=yp1_ErLtfMM",
               "witness": "firsthand",
               "quote": "Now, I'm super impressed with this screen and it's for the reason of what's on the screen."
             },
             {
-              "source_id": "photoreview-reviews-mirrorless-cameras-mirrorless-cameras-m43-om-system-om-1-mar",
-              "url": "https://www.photoreview.com.au/reviews/mirrorless-cameras/mirrorless-cameras-m43/om-system-om-1-mark-ii/",
+              "source_id": "youtube-petapixel-om-system-om-1-mark-ii-review-just-a-firmware-upgrade",
+              "url": "https://www.youtube.com/watch?v=zU-yTnBdrUs",
               "witness": "unattested",
-              "quote": "ND will also give them more flexibility in situations with wide brightness ranges."
+              "quote": "a live graduated ND filter and this is really cool because it's not just coming down from the top of the screen you can rotate this you can change the thickness of it move it across the frame it's really cool also this g…"
+            },
+            {
+              "source_id": "youtube-thomas-eisl-om-system-om-1-mark-ii-review-by-thomas-eisl",
+              "url": "https://www.youtube.com/watch?v=O795tk3bFcg",
+              "witness": "unattested",
+              "quote": "Unlike in previous cameras, the viewfinder is located on the very left of the camera, while all major controls are placed on the right."
             }
           ],
           "axis_display": "EVF & LCD"
@@ -11061,10 +10753,10 @@
               "quote": "get and uh it also works for raw and jpeg you will get a composited raw file here which is really nice to work with afterwards so it's quite a powerful feature and I love using it so can this be done in firmware maybe no…"
             },
             {
-              "source_id": "photoreview-reviews-mirrorless-cameras-mirrorless-cameras-m43-om-system-om-1-mar",
-              "url": "https://www.photoreview.com.au/reviews/mirrorless-cameras/mirrorless-cameras-m43/om-system-om-1-mark-ii/",
+              "source_id": "youtube-thomas-eisl-om-system-om-1-mark-ii-review-by-thomas-eisl",
+              "url": "https://www.youtube.com/watch?v=O795tk3bFcg",
               "witness": "unattested",
-              "quote": "(USB Video Class) / UAC (USB Audio Class) connection to a PC, allowing seamless webcam use."
+              "quote": "With the stable smartphone app OIS share available for Android and Apple, the camera can be controlled remotely and even transfer of raw images to the smartphone is a breeze."
             }
           ],
           "axis_display": "Connectivity"
@@ -11082,10 +10774,22 @@
           "contribution": 0.4054,
           "top_sources": [
             {
-              "source_id": "youtube-micro-four-nerds-is-the-om-system-om1ii-worth-the-upgrade-full-review",
-              "url": "https://www.youtube.com/watch?v=tIAPlvCd2Zg",
-              "witness": "unattested",
-              "quote": "well so having access to a graduated filter in camera is really cool and it works really intuitively as well you've just sort of got it on the touch screen and you can swipe it down and put it wherever you want and even …"
+              "source_id": "youtube-ian-worth-what-makes-om-system-cameras-so-hard-to-give-up",
+              "url": "https://www.youtube.com/watch?v=1EyxCqMNP6g",
+              "witness": "firsthand",
+              "quote": "And I think some of these tools that I'm using here on the OM-1 Mark II are really, really well suited to that type of photography because essentially, you're doing your editing in camera, and I think it's just really fu…"
+            },
+            {
+              "source_id": "youtube-petapixel-om-system-om-1-mark-ii-review-just-a-firmware-upgrade",
+              "url": "https://www.youtube.com/watch?v=zU-yTnBdrUs",
+              "witness": "firsthand",
+              "quote": "lot of landscape photographers would love to have highres mode with the grad andd for example that would be awesome or highres mode with live ND I mean that would be a really nice feature to have and that would make this…"
+            },
+            {
+              "source_id": "youtube-todd-dewald-om-system-om-1-mark-ii-full-review-image-quality-autofocus-stabilization-com",
+              "url": "https://www.youtube.com/watch?v=4Faas-xJ7qQ",
+              "witness": "firsthand",
+              "quote": "So, you're able to kind of get a better I feel like for my hand, I'm able to get a better grip on the OM1 Mark II."
             }
           ],
           "axis_display": "Handling"
@@ -11102,7 +10806,7 @@
         "missing weighted axes: video_capability, stabilization",
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 56
+      "rank": 54
     },
     {
       "card_id": "canon-eos-5d",
@@ -11295,7 +10999,7 @@
       "flags": [
         "thin (< 15 claims): video_capability, stabilization, connectivity"
       ],
-      "rank": 57
+      "rank": 55
     },
     {
       "card_id": "canon-eos-r7",
@@ -11510,7 +11214,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 58
+      "rank": 56
     },
     {
       "card_id": "sony-a7s",
@@ -11685,7 +11389,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, connectivity, handling"
       ],
-      "rank": 59
+      "rank": 57
     },
     {
       "card_id": "canon-eos-r8-ii",
@@ -11900,7 +11604,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 60
+      "rank": 58
     },
     {
       "card_id": "canon-powershot-sd800",
@@ -12064,7 +11768,7 @@
         "missing weighted axes: stabilization",
         "thin (< 15 claims): video_capability, autofocus_body, connectivity, handling"
       ],
-      "rank": 61
+      "rank": 59
     },
     {
       "card_id": "sony-a7r-vi",
@@ -12279,7 +11983,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 62
+      "rank": 60
     },
     {
       "card_id": "sony-a9",
@@ -12447,11 +12151,11 @@
       "flags": [
         "thin (< 15 claims): stabilization, handling"
       ],
-      "rank": 63
+      "rank": 61
     },
     {
       "card_id": "fujifilm-x-h1",
-      "display_name": "Fujifilm x h1",
+      "display_name": "Fujifilm X-H1",
       "rankable": true,
       "score": 1.3171,
       "mention_boost": 0.0,
@@ -12662,7 +12366,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 64
+      "rank": 62
     },
     {
       "card_id": "sony-fx2",
@@ -12801,7 +12505,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, autofocus_body, connectivity, handling"
       ],
-      "rank": 65
+      "rank": 63
     },
     {
       "card_id": "fujifilm-x-t30",
@@ -13018,7 +12722,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, autofocus_body, connectivity"
       ],
-      "rank": 66
+      "rank": 64
     },
     {
       "card_id": "canon-powershot-v1",
@@ -13200,7 +12904,7 @@
       "flags": [
         "missing weighted axes: evf_lcd"
       ],
-      "rank": 67
+      "rank": 65
     },
     {
       "card_id": "canon-eos-1d-ii",
@@ -13266,7 +12970,7 @@
         "missing weighted axes: video_capability, stabilization, evf_lcd, connectivity",
         "thin (< 15 claims): autofocus_body, handling"
       ],
-      "rank": 68
+      "rank": 66
     },
     {
       "card_id": "fujifilm-x100f",
@@ -13420,7 +13124,7 @@
         "missing weighted axes: video_capability, stabilization",
         "thin (< 15 claims): autofocus_body, connectivity"
       ],
-      "rank": 69
+      "rank": 67
     },
     {
       "card_id": "canon-eos-r10",
@@ -13589,7 +13293,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, connectivity, handling"
       ],
-      "rank": 70
+      "rank": 68
     },
     {
       "card_id": "sony-a6600",
@@ -13784,7 +13488,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, autofocus_body, evf_lcd, connectivity, handling"
       ],
-      "rank": 71
+      "rank": 69
     },
     {
       "card_id": "panasonic-s1r",
@@ -13984,7 +13688,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, evf_lcd, connectivity, handling"
       ],
-      "rank": 72
+      "rank": 70
     },
     {
       "card_id": "om-system-om-3",
@@ -14180,7 +13884,7 @@
       "flags": [
         "thin (< 15 claims): video_capability, stabilization, autofocus_body, evf_lcd, connectivity, handling"
       ],
-      "rank": 73
+      "rank": 71
     },
     {
       "card_id": "fujifilm-x-t1",
@@ -14331,11 +14035,11 @@
         "missing weighted axes: stabilization",
         "thin (< 15 claims): video_capability, autofocus_body, connectivity"
       ],
-      "rank": 74
+      "rank": 72
     },
     {
       "card_id": "nikon-zf",
-      "display_name": "Nikon zf",
+      "display_name": "Nikon Zf",
       "rankable": true,
       "score": 1.0945,
       "mention_boost": 0.0,
@@ -14534,7 +14238,223 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 75
+      "rank": 73
+    },
+    {
+      "card_id": "fujifilm-x-e3",
+      "display_name": "Fujifilm X-E3",
+      "rankable": true,
+      "score": 1.0644,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "video_capability",
+          "weight": 3,
+          "s": 0.0,
+          "pos": 4,
+          "neg": 4,
+          "total": 29,
+          "confidence": "medium",
+          "contested": false,
+          "thin": false,
+          "contribution": 0.0,
+          "top_sources": [
+            {
+              "source_id": "youtube-dpreview-tv-first-look-fujifilm-x-e3",
+              "url": "https://www.youtube.com/watch?v=ziQY6DSMZ24",
+              "witness": "firsthand",
+              "quote": "full width 4k video meaning there is no additional crop when you want to switch from stills capture to movies in all we like the direction fuji film is taking with the X III particularly with regards to its feature set a…"
+            },
+            {
+              "source_id": "youtube-ken-rockwell-fuji-x-e3-review-4k-uhd",
+              "url": "https://www.youtube.com/watch?v=ZdcJYTVcXQs",
+              "witness": "firsthand",
+              "quote": "look at some of its photographs first here we have a photograph and again I hope you're watching this in real 4k because this looks incredible in real 4k and the only way you can get that with the Apple ecosystem as I us…"
+            },
+            {
+              "source_id": "youtube-muhammad-ahmed-the-fuji-x-e3-made-me-fall-in-love-with-photography-again",
+              "url": "https://www.youtube.com/watch?v=uNLQwlKA3FA",
+              "witness": "firsthand",
+              "quote": "I'm intuitive to use you can only shoot 10 minutes of 4K at one time you can only record while in drive mode when you're in drive mode you can't really set custom white balances so it's just not the best thing to use whi…"
+            }
+          ],
+          "axis_display": "Video Capability"
+        },
+        {
+          "axis": "stabilization",
+          "weight": 2,
+          "s": 0.5,
+          "pos": 5,
+          "neg": 1,
+          "total": 8,
+          "confidence": "medium",
+          "contested": false,
+          "thin": true,
+          "contribution": 1.0,
+          "top_sources": [
+            {
+              "source_id": "youtube-andy-mumford-fujifilm-x-e3-a-practical-comparison-with-the-x-t20",
+              "url": "https://www.youtube.com/watch?v=fg3MuVEoaw4",
+              "witness": "firsthand",
+              "quote": "foreground right into there into this right into the bottom of the image and now when you've got an articulating screen that scrapes you just flip out the screen and it means you don't have to kind of get down on your ha…"
+            },
+            {
+              "source_id": "youtube-kim-alexander-fujifilm-x-e3-in-2026-review-with-real-world-sample-images-fujifilmcamera",
+              "url": "https://www.youtube.com/watch?v=Jv6EJWb-CtA",
+              "witness": "firsthand",
+              "quote": "control over the focusing process with effective focusing AIDS having a dedicated switch for these modes are incredibly handy and efficient besides the switch you can also program the camera to have back button focus in …"
+            },
+            {
+              "source_id": "youtube-the-art-of-photography-the-fujifilm-x-e3-is-incredible",
+              "url": "https://www.youtube.com/watch?v=VjCjp-6lhcA",
+              "witness": "firsthand",
+              "quote": "slowing down the exposure considerably now why would you use this well there was one shot in particular where I was shooting over this pond on one of the clouds to have a slight blur and I wanted the water to kind of jus…"
+            }
+          ],
+          "axis_display": "Stabilization"
+        },
+        {
+          "axis": "autofocus_body",
+          "weight": 2,
+          "s": 0.0645,
+          "pos": 7,
+          "neg": 5,
+          "total": 31,
+          "confidence": "medium",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.129,
+          "top_sources": [
+            {
+              "source_id": "youtube-kim-alexander-fujifilm-x-e3-in-2026-review-with-real-world-sample-images-fujifilmcamera",
+              "url": "https://www.youtube.com/watch?v=Jv6EJWb-CtA",
+              "witness": "firsthand",
+              "quote": "single mode that gives me the best of Two Worlds whether you're shooting or still life or dynamic Street Scene or manually focusing with vintage lenses or manual lenses in general the xc3 got you covered we've been talki…"
+            },
+            {
+              "source_id": "youtube-unicorn-reviews-fujifilm-x-e3-review-its-only-499-these-days",
+              "url": "https://www.youtube.com/watch?v=j2GeqlHE2gE",
+              "witness": "firsthand",
+              "quote": "it simply never annoyed me and it completely slipped my mind so the autofocus has 91 points both contrast and phase detect it even has actual face detector faced with an F in stead of pH and it does a really good job alt…"
+            },
+            {
+              "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-e3",
+              "url": "https://www.photoreview.com.au/reviews/advanced-compact-cameras/interchangeable-lens/fujifilm-x-e3/",
+              "witness": "unattested",
+              "quote": "Hybrid AF system and lets you position the AF point or focus zone virtually anywhere within the image frame."
+            }
+          ],
+          "axis_display": "Autofocus"
+        },
+        {
+          "axis": "evf_lcd",
+          "weight": 1,
+          "s": -0.1429,
+          "pos": 9,
+          "neg": 15,
+          "total": 42,
+          "confidence": "high",
+          "contested": true,
+          "thin": false,
+          "contribution": -0.1429,
+          "top_sources": [
+            {
+              "source_id": "youtube-ken-rockwell-fujifilm-x-e3-tutorial-pro-users-guide-4k-uhd",
+              "url": "https://www.youtube.com/watch?v=fbEQFL7RTY4",
+              "witness": "firsthand",
+              "quote": "data screen only on the rear LCD it won't work through the viewfinder and then you'll get your battery percentage right up there at the top there's an auto lever this little lever here if you have this down in the auto p…"
+            },
+            {
+              "source_id": "youtube-the-art-of-photography-the-fujifilm-x-e3-is-incredible",
+              "url": "https://www.youtube.com/watch?v=VjCjp-6lhcA",
+              "witness": "firsthand",
+              "quote": "a rangefinder and I know it's not actually a rangefinder but the viewfinder in there is amazing the fact that you have several different modes whether you want to just use a straight through optical viewfinder or whether…"
+            },
+            {
+              "source_id": "youtube-thecamerastoretv-fuji-x-e3-hands-on-field-test",
+              "url": "https://www.youtube.com/watch?v=K3J1QHdgWj8",
+              "witness": "firsthand",
+              "quote": "be a big selling feature for people to prefer this you've got the EVF on the top left so some people who find their nose is always getting against the screen might really like having that off to the side it's more of a c…"
+            }
+          ],
+          "axis_display": "EVF & LCD"
+        },
+        {
+          "axis": "connectivity",
+          "weight": 1,
+          "s": 0.1,
+          "pos": 1,
+          "neg": 0,
+          "total": 10,
+          "confidence": "medium",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.1,
+          "top_sources": [
+            {
+              "source_id": "youtube-maarten-heilbron-fujifilm-x-e3-review-detailed-hands-on-not-sponsored",
+              "url": "https://www.youtube.com/watch?v=cv0JUtt6g5E",
+              "witness": "firsthand",
+              "quote": "photos to the phone autumn at the top of the screen you'll see the Bluetooth connection icon and the number of photos that are being transferred now maybe because I'm getting used to it but I find the Fuji menu to be rea…"
+            },
+            {
+              "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-e3",
+              "url": "https://www.photoreview.com.au/reviews/advanced-compact-cameras/interchangeable-lens/fujifilm-x-e3/",
+              "witness": "unattested",
+              "quote": "and portable camera that provides all the necessary shooting controls but can also connect with a smart device for image sharing and remote operation."
+            },
+            {
+              "source_id": "youtube-maarten-heilbron-fujifilm-x-e4-vs-x-e3-ultimate-showdown",
+              "url": "https://www.youtube.com/watch?v=rrKmH-YTpYI",
+              "witness": "unattested",
+              "quote": "as a webcam with the x webcam app and provides usb power control the xc4 has options for the wireless button [Music] in playback the xc4 provides on-screen guidance the xe3 has a favorite selection screen on the xe4 rati…"
+            }
+          ],
+          "axis_display": "Connectivity"
+        },
+        {
+          "axis": "handling",
+          "weight": 1,
+          "s": -0.0217,
+          "pos": 17,
+          "neg": 18,
+          "total": 46,
+          "confidence": "high",
+          "contested": true,
+          "thin": false,
+          "contribution": -0.0217,
+          "top_sources": [
+            {
+              "source_id": "youtube-andy-mumford-fujifilm-x-e3-a-practical-comparison-with-the-x-t20",
+              "url": "https://www.youtube.com/watch?v=fg3MuVEoaw4",
+              "witness": "firsthand",
+              "quote": "on the XT 2 that's not here as well and those controls have been moved in two buttons on the back now if you like the arrange finder styling then you're gonna love this camera now I really do like the wrench either styli…"
+            },
+            {
+              "source_id": "youtube-ken-rockwell-fuji-x-e3-review-4k-uhd",
+              "url": "https://www.youtube.com/watch?v=ZdcJYTVcXQs",
+              "witness": "firsthand",
+              "quote": "I want to shoot it from the side from the top from the bottom I don't care and if it saves me a couple hundred dollars I love it what's beautiful about this is opposed to some of the older Fujifilm it more expensive fuji…"
+            },
+            {
+              "source_id": "youtube-maarten-heilbron-fujifilm-x-e3-review-detailed-hands-on-not-sponsored",
+              "url": "https://www.youtube.com/watch?v=cv0JUtt6g5E",
+              "witness": "firsthand",
+              "quote": "all black or with a silver top panel although the black version is less visible I find the silver to look slightly friendlier the camera is thin and the grip is a little shallow for my hand Fuji has an optional larger gr…"
+            }
+          ],
+          "axis_display": "Handling"
+        }
+      ],
+      "missing_axes": [],
+      "thin_axes": [
+        "stabilization",
+        "connectivity"
+      ],
+      "flags": [
+        "thin (< 15 claims): stabilization, connectivity"
+      ],
+      "rank": 74
     },
     {
       "card_id": "sony-rx100-iii",
@@ -14711,7 +14631,7 @@
       "flags": [
         "thin (< 15 claims): video_capability, stabilization, autofocus_body, connectivity, handling"
       ],
-      "rank": 76
+      "rank": 75
     },
     {
       "card_id": "panasonic-gh3",
@@ -14916,7 +14836,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, autofocus_body, connectivity"
       ],
-      "rank": 77
+      "rank": 76
     },
     {
       "card_id": "fujifilm-x-t10",
@@ -15132,223 +15052,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, connectivity"
       ],
-      "rank": 78
-    },
-    {
-      "card_id": "fujifilm-x-e3",
-      "display_name": "Fujifilm X-E3",
-      "rankable": true,
-      "score": 1.0242,
-      "mention_boost": 0.0,
-      "rationale": [
-        {
-          "axis": "video_capability",
-          "weight": 3,
-          "s": 0.0,
-          "pos": 4,
-          "neg": 4,
-          "total": 29,
-          "confidence": "medium",
-          "contested": false,
-          "thin": false,
-          "contribution": 0.0,
-          "top_sources": [
-            {
-              "source_id": "youtube-dpreview-tv-first-look-fujifilm-x-e3",
-              "url": "https://www.youtube.com/watch?v=ziQY6DSMZ24",
-              "witness": "firsthand",
-              "quote": "full width 4k video meaning there is no additional crop when you want to switch from stills capture to movies in all we like the direction fuji film is taking with the X III particularly with regards to its feature set a…"
-            },
-            {
-              "source_id": "youtube-ken-rockwell-fuji-x-e3-review-4k-uhd",
-              "url": "https://www.youtube.com/watch?v=ZdcJYTVcXQs",
-              "witness": "firsthand",
-              "quote": "look at some of its photographs first here we have a photograph and again I hope you're watching this in real 4k because this looks incredible in real 4k and the only way you can get that with the Apple ecosystem as I us…"
-            },
-            {
-              "source_id": "youtube-muhammad-ahmed-the-fuji-x-e3-made-me-fall-in-love-with-photography-again",
-              "url": "https://www.youtube.com/watch?v=uNLQwlKA3FA",
-              "witness": "firsthand",
-              "quote": "I'm intuitive to use you can only shoot 10 minutes of 4K at one time you can only record while in drive mode when you're in drive mode you can't really set custom white balances so it's just not the best thing to use whi…"
-            }
-          ],
-          "axis_display": "Video Capability"
-        },
-        {
-          "axis": "stabilization",
-          "weight": 2,
-          "s": 0.5,
-          "pos": 5,
-          "neg": 1,
-          "total": 8,
-          "confidence": "medium",
-          "contested": false,
-          "thin": true,
-          "contribution": 1.0,
-          "top_sources": [
-            {
-              "source_id": "youtube-andy-mumford-fujifilm-x-e3-a-practical-comparison-with-the-x-t20",
-              "url": "https://www.youtube.com/watch?v=fg3MuVEoaw4",
-              "witness": "firsthand",
-              "quote": "foreground right into there into this right into the bottom of the image and now when you've got an articulating screen that scrapes you just flip out the screen and it means you don't have to kind of get down on your ha…"
-            },
-            {
-              "source_id": "youtube-kim-alexander-fujifilm-x-e3-in-2026-review-with-real-world-sample-images-fujifilmcamera",
-              "url": "https://www.youtube.com/watch?v=Jv6EJWb-CtA",
-              "witness": "firsthand",
-              "quote": "control over the focusing process with effective focusing AIDS having a dedicated switch for these modes are incredibly handy and efficient besides the switch you can also program the camera to have back button focus in …"
-            },
-            {
-              "source_id": "youtube-the-art-of-photography-the-fujifilm-x-e3-is-incredible",
-              "url": "https://www.youtube.com/watch?v=VjCjp-6lhcA",
-              "witness": "firsthand",
-              "quote": "slowing down the exposure considerably now why would you use this well there was one shot in particular where I was shooting over this pond on one of the clouds to have a slight blur and I wanted the water to kind of jus…"
-            }
-          ],
-          "axis_display": "Stabilization"
-        },
-        {
-          "axis": "autofocus_body",
-          "weight": 2,
-          "s": 0.0312,
-          "pos": 7,
-          "neg": 6,
-          "total": 32,
-          "confidence": "medium",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.0625,
-          "top_sources": [
-            {
-              "source_id": "youtube-kim-alexander-fujifilm-x-e3-in-2026-review-with-real-world-sample-images-fujifilmcamera",
-              "url": "https://www.youtube.com/watch?v=Jv6EJWb-CtA",
-              "witness": "firsthand",
-              "quote": "single mode that gives me the best of Two Worlds whether you're shooting or still life or dynamic Street Scene or manually focusing with vintage lenses or manual lenses in general the xc3 got you covered we've been talki…"
-            },
-            {
-              "source_id": "youtube-unicorn-reviews-fujifilm-x-e3-review-its-only-499-these-days",
-              "url": "https://www.youtube.com/watch?v=j2GeqlHE2gE",
-              "witness": "firsthand",
-              "quote": "it simply never annoyed me and it completely slipped my mind so the autofocus has 91 points both contrast and phase detect it even has actual face detector faced with an F in stead of pH and it does a really good job alt…"
-            },
-            {
-              "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-e3",
-              "url": "https://www.photoreview.com.au/reviews/advanced-compact-cameras/interchangeable-lens/fujifilm-x-e3/",
-              "witness": "unattested",
-              "quote": "Hybrid AF system and lets you position the AF point or focus zone virtually anywhere within the image frame."
-            }
-          ],
-          "axis_display": "Autofocus"
-        },
-        {
-          "axis": "evf_lcd",
-          "weight": 1,
-          "s": -0.1591,
-          "pos": 9,
-          "neg": 16,
-          "total": 44,
-          "confidence": "high",
-          "contested": false,
-          "thin": false,
-          "contribution": -0.1591,
-          "top_sources": [
-            {
-              "source_id": "youtube-ken-rockwell-fujifilm-x-e3-tutorial-pro-users-guide-4k-uhd",
-              "url": "https://www.youtube.com/watch?v=fbEQFL7RTY4",
-              "witness": "firsthand",
-              "quote": "data screen only on the rear LCD it won't work through the viewfinder and then you'll get your battery percentage right up there at the top there's an auto lever this little lever here if you have this down in the auto p…"
-            },
-            {
-              "source_id": "youtube-the-art-of-photography-the-fujifilm-x-e3-is-incredible",
-              "url": "https://www.youtube.com/watch?v=VjCjp-6lhcA",
-              "witness": "firsthand",
-              "quote": "a rangefinder and I know it's not actually a rangefinder but the viewfinder in there is amazing the fact that you have several different modes whether you want to just use a straight through optical viewfinder or whether…"
-            },
-            {
-              "source_id": "youtube-thecamerastoretv-fuji-x-e3-hands-on-field-test",
-              "url": "https://www.youtube.com/watch?v=K3J1QHdgWj8",
-              "witness": "firsthand",
-              "quote": "be a big selling feature for people to prefer this you've got the EVF on the top left so some people who find their nose is always getting against the screen might really like having that off to the side it's more of a c…"
-            }
-          ],
-          "axis_display": "EVF & LCD"
-        },
-        {
-          "axis": "connectivity",
-          "weight": 1,
-          "s": 0.1,
-          "pos": 1,
-          "neg": 0,
-          "total": 10,
-          "confidence": "medium",
-          "contested": false,
-          "thin": true,
-          "contribution": 0.1,
-          "top_sources": [
-            {
-              "source_id": "youtube-maarten-heilbron-fujifilm-x-e3-review-detailed-hands-on-not-sponsored",
-              "url": "https://www.youtube.com/watch?v=cv0JUtt6g5E",
-              "witness": "firsthand",
-              "quote": "photos to the phone autumn at the top of the screen you'll see the Bluetooth connection icon and the number of photos that are being transferred now maybe because I'm getting used to it but I find the Fuji menu to be rea…"
-            },
-            {
-              "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-e3",
-              "url": "https://www.photoreview.com.au/reviews/advanced-compact-cameras/interchangeable-lens/fujifilm-x-e3/",
-              "witness": "unattested",
-              "quote": "and portable camera that provides all the necessary shooting controls but can also connect with a smart device for image sharing and remote operation."
-            },
-            {
-              "source_id": "youtube-maarten-heilbron-fujifilm-x-e4-vs-x-e3-ultimate-showdown",
-              "url": "https://www.youtube.com/watch?v=rrKmH-YTpYI",
-              "witness": "unattested",
-              "quote": "as a webcam with the x webcam app and provides usb power control the xc4 has options for the wireless button [Music] in playback the xc4 provides on-screen guidance the xe3 has a favorite selection screen on the xe4 rati…"
-            }
-          ],
-          "axis_display": "Connectivity"
-        },
-        {
-          "axis": "handling",
-          "weight": 1,
-          "s": 0.0208,
-          "pos": 19,
-          "neg": 18,
-          "total": 48,
-          "confidence": "high",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.0208,
-          "top_sources": [
-            {
-              "source_id": "youtube-andy-mumford-fujifilm-x-e3-a-practical-comparison-with-the-x-t20",
-              "url": "https://www.youtube.com/watch?v=fg3MuVEoaw4",
-              "witness": "firsthand",
-              "quote": "on the XT 2 that's not here as well and those controls have been moved in two buttons on the back now if you like the arrange finder styling then you're gonna love this camera now I really do like the wrench either styli…"
-            },
-            {
-              "source_id": "youtube-ken-rockwell-fuji-x-e3-review-4k-uhd",
-              "url": "https://www.youtube.com/watch?v=ZdcJYTVcXQs",
-              "witness": "firsthand",
-              "quote": "I want to shoot it from the side from the top from the bottom I don't care and if it saves me a couple hundred dollars I love it what's beautiful about this is opposed to some of the older Fujifilm it more expensive fuji…"
-            },
-            {
-              "source_id": "youtube-maarten-heilbron-fujifilm-x-e3-review-detailed-hands-on-not-sponsored",
-              "url": "https://www.youtube.com/watch?v=cv0JUtt6g5E",
-              "witness": "firsthand",
-              "quote": "all black or with a silver top panel although the black version is less visible I find the silver to look slightly friendlier the camera is thin and the grip is a little shallow for my hand Fuji has an optional larger gr…"
-            }
-          ],
-          "axis_display": "Handling"
-        }
-      ],
-      "missing_axes": [],
-      "thin_axes": [
-        "stabilization",
-        "connectivity"
-      ],
-      "flags": [
-        "thin (< 15 claims): stabilization, connectivity"
-      ],
-      "rank": 79
+      "rank": 77
     },
     {
       "card_id": "canon-powershot-sx30",
@@ -15511,7 +15215,7 @@
         "missing weighted axes: evf_lcd",
         "thin (< 15 claims): stabilization, autofocus_body, connectivity"
       ],
-      "rank": 80
+      "rank": 78
     },
     {
       "card_id": "nikon-d780",
@@ -15722,11 +15426,11 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 81
+      "rank": 79
     },
     {
       "card_id": "hasselblad-x1d-ii",
-      "display_name": "Hasselblad x1d ii",
+      "display_name": "Hasselblad X1D II 50C",
       "rankable": true,
       "score": 0.991,
       "mention_boost": 0.0,
@@ -15870,7 +15574,7 @@
         "missing weighted axes: video_capability, stabilization",
         "thin (< 15 claims): autofocus_body, connectivity"
       ],
-      "rank": 82
+      "rank": 80
     },
     {
       "card_id": "nikon-d810",
@@ -16086,7 +15790,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, connectivity"
       ],
-      "rank": 83
+      "rank": 81
     },
     {
       "card_id": "sony-rx100-v",
@@ -16249,7 +15953,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 84
+      "rank": 82
     },
     {
       "card_id": "nikon-d500",
@@ -16402,7 +16106,7 @@
         "missing weighted axes: video_capability, stabilization",
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 85
+      "rank": 83
     },
     {
       "card_id": "sony-a6300",
@@ -16613,7 +16317,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 86
+      "rank": 84
     },
     {
       "card_id": "fujifilm-x-t200",
@@ -16824,7 +16528,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 87
+      "rank": 85
     },
     {
       "card_id": "fujifilm-x100s",
@@ -16965,266 +16669,7 @@
         "missing weighted axes: video_capability, stabilization",
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 88
-    },
-    {
-      "card_id": "kodak-ektar",
-      "display_name": "Kodak Ektar H35",
-      "rankable": true,
-      "score": 0.75,
-      "mention_boost": 0.0,
-      "rationale": [
-        {
-          "axis": "handling",
-          "weight": 1,
-          "s": 0.75,
-          "pos": 19,
-          "neg": 1,
-          "total": 24,
-          "confidence": "high",
-          "contested": false,
-          "thin": false,
-          "contribution": 0.75,
-          "top_sources": [
-            {
-              "source_id": "youtube-anjroo-kodak-ektar-h35-1-year-review",
-              "url": "https://www.youtube.com/watch?v=aZMcZ5BsbAQ",
-              "witness": "firsthand",
-              "quote": "or the most perfectly framed but I absolutely love all of these images whether we're traveling or just day to-day life it's just so fun to have something so easy approachable and unassuming with me at all times and becau…"
-            },
-            {
-              "source_id": "youtube-eclectachrome-kodak-ektar-h35n-half-frame-camera-review-tips",
-              "url": "https://www.youtube.com/watch?v=ucgoNF4_bQE",
-              "witness": "firsthand",
-              "quote": "so there's a small thumb grip on the back of the camera you can see that uh which is pretty comfortable so it's overall it's um it's pretty comfortable to hold I mean you can hold it one-handed like this the flash turns …"
-            },
-            {
-              "source_id": "youtube-jesse-koester-review-kodak-ektar-h35n-the-cheap-little-beast-we-shoot-on-daily",
-              "url": "https://www.youtube.com/watch?v=jJdXsSz9qzM",
-              "witness": "firsthand",
-              "quote": "Because I'm always doing something else, I want to use the camera with one hand, which is totally reasonable because it's so small."
-            }
-          ],
-          "axis_display": "Handling"
-        }
-      ],
-      "missing_axes": [
-        "video_capability",
-        "stabilization",
-        "autofocus_body",
-        "evf_lcd",
-        "connectivity"
-      ],
-      "thin_axes": [],
-      "flags": [
-        "missing weighted axes: video_capability, stabilization, autofocus_body, evf_lcd, connectivity"
-      ],
-      "rank": 89
-    },
-    {
-      "card_id": "minolta-maxxum-7000",
-      "display_name": "Minolta Maxxum 7000",
-      "rankable": true,
-      "score": 0.7094,
-      "mention_boost": 0.0,
-      "rationale": [
-        {
-          "axis": "video_capability",
-          "weight": 3,
-          "s": 0.0,
-          "pos": 1,
-          "neg": 1,
-          "total": 5,
-          "confidence": "medium",
-          "contested": false,
-          "thin": true,
-          "contribution": 0.0,
-          "top_sources": [
-            {
-              "source_id": "youtube-brewerjason-reacting-to-my-first-roll-of-35-mm-film-minolta-maxxum-7000-indianapolis-ind",
-              "url": "https://www.youtube.com/watch?v=MWoBQdQTSLo",
-              "witness": "firsthand",
-              "quote": "up a roll of this from just about any cvs walgreens or meyer throughout america and it'll only set you back about 20 i took that first roll of film down to my local camera shop robert's camera located in downtown indiana…"
-            },
-            {
-              "source_id": "youtube-lukeisafinename-minolta-maxxum-7000-the-first-autofocus-slr",
-              "url": "https://www.youtube.com/watch?v=irF55hpsGOk",
-              "witness": "firsthand",
-              "quote": "half roll so i went out the next day to shoot a full roll of arista as 1600 and then i got ran out [Music] huh weather looks a little bit more favorable today so let's go finish up this roll and run through some ken mirr…"
-            },
-            {
-              "source_id": "youtube-oldengguy-minolta-maxxum-7000-35mm-film-slr-camera-with-50mm-f17-prime-lens",
-              "url": "https://www.youtube.com/watch?v=USzwHaFbxHE",
-              "witness": "firsthand",
-              "quote": "scrap roll of film as well this does not come with it it's just here for testing so open up the camera back and we will load the film right there bring the leader over into this take up area here close the back it pops o…"
-            }
-          ],
-          "axis_display": "Video Capability"
-        },
-        {
-          "axis": "stabilization",
-          "weight": 2,
-          "s": 0.5,
-          "pos": 4,
-          "neg": 0,
-          "total": 8,
-          "confidence": "medium",
-          "contested": false,
-          "thin": true,
-          "contribution": 1.0,
-          "top_sources": [
-            {
-              "source_id": "youtube-robert-bell-your-first-35mm-film-camera-the-legendary-minolta-maxxum-7000",
-              "url": "https://www.youtube.com/watch?v=RDDB8hHEtR0",
-              "witness": "firsthand",
-              "quote": "is a 50mm 1.7 on at the moment very fast lens great for that 85 Vibe but you can see no dials here this is all push button press and the way we operate things is we hold whatever we want to hold and then press these arro…"
-            },
-            {
-              "source_id": "youtube-azriel-knight-minolta-maxxum-7000-this-old-camera-14",
-              "url": "https://www.youtube.com/watch?v=DWcu7NCnvEU",
-              "witness": "unattested",
-              "quote": "setting in manual the top will adjust the shutter and the side will adjust the aperture to use exposure compensation hold the exposure adjustment key while using the arrows at the top you can adjust by up to plus or minu…"
-            },
-            {
-              "source_id": "youtube-vintage-camera-digest-the-minolta-maxxum-7000-photography-was-never-the-same",
-              "url": "https://www.youtube.com/watch?v=OKMaGIQPUNY",
-              "witness": "unattested",
-              "quote": "mode and exposure compensation on the right shoulder the shutter speeds are controlled by two up and down buttons situated Behind These squarish Space Age shutter release the shutter speed range here is 30 seconds to 1 2…"
-            }
-          ],
-          "axis_display": "Stabilization"
-        },
-        {
-          "axis": "autofocus_body",
-          "weight": 2,
-          "s": 0.2727,
-          "pos": 8,
-          "neg": 2,
-          "total": 22,
-          "confidence": "high",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.5455,
-          "top_sources": [
-            {
-              "source_id": "youtube-brewerjason-reacting-to-my-first-roll-of-35-mm-film-minolta-maxxum-7000-indianapolis-ind",
-              "url": "https://www.youtube.com/watch?v=MWoBQdQTSLo",
-              "witness": "firsthand",
-              "quote": "to play around with some of the dynamic range here and the light hitting up here i wish the dog was more lit but um i think we'll be able to do something with this one i'm bummed about i missed the focus here on the tail…"
-            },
-            {
-              "source_id": "youtube-griffen-sander-minolta-maxxum-7000-review-the-dawn-of-autofocus",
-              "url": "https://www.youtube.com/watch?v=iyuns-DBq3I",
-              "witness": "firsthand",
-              "quote": "fiddly but I actually think it's pretty intuitive it's worked really well for me the autofocus only has one phase detection AF point in the center of the frame and while it's about the slowest autofocus I think I've ever…"
-            },
-            {
-              "source_id": "youtube-scott-graham-five-reasons-why-i-love-the-minolta-maxxum-7000",
-              "url": "https://www.youtube.com/watch?v=xSsgnwij1rU",
-              "witness": "firsthand",
-              "quote": "does it get much more 80s than that i don't think so um it's quick to focus it has really nice shallow depth of field it's very sharp in the center even wide open it's a great lens and i've tested it on my sony a390 whic…"
-            }
-          ],
-          "axis_display": "Autofocus"
-        },
-        {
-          "axis": "evf_lcd",
-          "weight": 1,
-          "s": -0.1053,
-          "pos": 5,
-          "neg": 7,
-          "total": 19,
-          "confidence": "medium",
-          "contested": true,
-          "thin": false,
-          "contribution": -0.1053,
-          "top_sources": [
-            {
-              "source_id": "youtube-lukeisafinename-minolta-maxxum-7000-the-first-autofocus-slr",
-              "url": "https://www.youtube.com/watch?v=irF55hpsGOk",
-              "witness": "firsthand",
-              "quote": "these buttons and look at the lcd screen oh yeah my lcd screen is wrecked somehow it wasn't the last time that i took it out of storage and didn't shoot with it but it still works anyways this camera does have dx reading…"
-            },
-            {
-              "source_id": "youtube-scott-graham-five-reasons-why-i-love-the-minolta-maxxum-7000",
-              "url": "https://www.youtube.com/watch?v=xSsgnwij1rU",
-              "witness": "firsthand",
-              "quote": "got lots of information in the viewfinder it's just missing a frame counter in the viewfinder i do wish it had that but it has a top lcd display which you can see here that shows you what mode you're in uh gives you a fr…"
-            },
-            {
-              "source_id": "youtube-vintage-camera-digest-the-minolta-maxxum-7000-photography-was-never-the-same",
-              "url": "https://www.youtube.com/watch?v=OKMaGIQPUNY",
-              "witness": "firsthand",
-              "quote": "in is going to challenge it a bit more and that's sort of what I want to do if you look through the viewfinder of the camera this is what's going to be going on forgive the crappiness of the shot but that is what the cam…"
-            }
-          ],
-          "axis_display": "EVF & LCD"
-        },
-        {
-          "axis": "connectivity",
-          "weight": 1,
-          "s": -1.0,
-          "pos": 0,
-          "neg": 1,
-          "total": 1,
-          "confidence": "low",
-          "contested": false,
-          "thin": true,
-          "contribution": -1.0,
-          "top_sources": [
-            {
-              "source_id": "youtube-vintage-camera-digest-the-minolta-maxxum-7000-photography-was-never-the-same",
-              "url": "https://www.youtube.com/watch?v=OKMaGIQPUNY",
-              "witness": "firsthand",
-              "quote": "a negative but it's nowhere close to what modern cameras offer there's no PC socket that's not a deal breaker though you can just use one of those cheap hot shoe to PC adapters if you really need a PC terminal film rewin…"
-            }
-          ],
-          "axis_display": "Connectivity"
-        },
-        {
-          "axis": "handling",
-          "weight": 1,
-          "s": 0.2692,
-          "pos": 11,
-          "neg": 4,
-          "total": 26,
-          "confidence": "high",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.2692,
-          "top_sources": [
-            {
-              "source_id": "youtube-azriel-knight-minolta-maxxum-7000-this-old-camera-14",
-              "url": "https://www.youtube.com/watch?v=DWcu7NCnvEU",
-              "witness": "firsthand",
-              "quote": "on the back holding it and pulling this switch to the left with an SLR autofocus system so fast so accurate and so easy to use that it becomes an extension of your hand and eye and here are the results of my field test t…"
-            },
-            {
-              "source_id": "youtube-jcreviews-minolta-maxxum-7000-review",
-              "url": "https://www.youtube.com/watch?v=EaeGvDHZCDY",
-              "witness": "firsthand",
-              "quote": "with an autofocus camera and it changed the game forever and [Music] all right guys so i'ma show you some of the modes in here and how to do it it's fairly simple you just hit the mode button right here I'll get a little…"
-            },
-            {
-              "source_id": "youtube-lukeisafinename-minolta-maxxum-7000-the-first-autofocus-slr",
-              "url": "https://www.youtube.com/watch?v=irF55hpsGOk",
-              "witness": "firsthand",
-              "quote": "be in possession of one of the cameras with a logo like this you just know you are one of the very few so cameras right you know they got they take pictures and they have controls that let you do all of the things and no…"
-            }
-          ],
-          "axis_display": "Handling"
-        }
-      ],
-      "missing_axes": [],
-      "thin_axes": [
-        "video_capability",
-        "stabilization",
-        "connectivity"
-      ],
-      "flags": [
-        "thin (< 15 claims): video_capability, stabilization, connectivity"
-      ],
-      "rank": 90
+      "rank": 86
     },
     {
       "card_id": "sony-rx100-ii",
@@ -17411,7 +16856,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, autofocus_body, connectivity"
       ],
-      "rank": 91
+      "rank": 87
     },
     {
       "card_id": "fujifilm-x100v",
@@ -17628,7 +17073,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, autofocus_body, connectivity"
       ],
-      "rank": 92
+      "rank": 88
     },
     {
       "card_id": "nikon-d7500",
@@ -17813,7 +17258,7 @@
         "missing weighted axes: stabilization",
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 93
+      "rank": 89
     },
     {
       "card_id": "canon-eos-550d",
@@ -17998,11 +17443,11 @@
         "missing weighted axes: stabilization",
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 94
+      "rank": 90
     },
     {
       "card_id": "sony-a7s-ii",
-      "display_name": "Sony a7s ii",
+      "display_name": "Sony A7S II",
       "rankable": true,
       "score": 0.628,
       "mention_boost": 0.0,
@@ -18213,11 +17658,11 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 95
+      "rank": 91
     },
     {
       "card_id": "nikon-d3200",
-      "display_name": "Nikon d3200",
+      "display_name": "Nikon D3200",
       "rankable": true,
       "score": 0.5972,
       "mention_boost": 0.0,
@@ -18357,7 +17802,7 @@
         "missing weighted axes: stabilization, evf_lcd",
         "thin (< 15 claims): video_capability, autofocus_body, connectivity, handling"
       ],
-      "rank": 96
+      "rank": 92
     },
     {
       "card_id": "fujifilm-x-pro2",
@@ -18555,61 +18000,7 @@
       "flags": [
         "thin (< 15 claims): video_capability, stabilization"
       ],
-      "rank": 97
-    },
-    {
-      "card_id": "nikon-fe2",
-      "display_name": "Nikon FE2",
-      "rankable": true,
-      "score": 0.5294,
-      "mention_boost": 0.0,
-      "rationale": [
-        {
-          "axis": "handling",
-          "weight": 1,
-          "s": 0.5294,
-          "pos": 20,
-          "neg": 2,
-          "total": 34,
-          "confidence": "high",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.5294,
-          "top_sources": [
-            {
-              "source_id": "youtube-analog-insights-nikon-fm2-nikon-fe2-review",
-              "url": "https://www.youtube.com/watch?v=qlHp0MMT4Hs",
-              "witness": "firsthand",
-              "quote": "to use the camera and any of the other modes you basically need batteries for it to operate correctly and yet what I found interesting is that Nikon's philosophy at the time was that advanced consumers and amateurs are n…"
-            },
-            {
-              "source_id": "youtube-darryl-carey-a-quick-look-at-a-nikon-legend-nikon-fe2-35yrs-old-4k",
-              "url": "https://www.youtube.com/watch?v=sH8DU-rGtuE",
-              "witness": "firsthand",
-              "quote": "lever and there's a little tiny window the town has shots you've taken that's basically the top of the camera now as I said earlier this is a really well made camera this is absolutely solid I paid with the lens a hundre…"
-            },
-            {
-              "source_id": "youtube-david-hancock-nikon-fe2-review-and-sample-photos",
-              "url": "https://www.youtube.com/watch?v=PF4Vhgz5ONk",
-              "witness": "firsthand",
-              "quote": "with it but I look at the camera and I feel nothing for those of you who love this camera I can't find any fault in it and I can't find any fault with loving it or having it be your favorite camera in fact it's a great c…"
-            }
-          ],
-          "axis_display": "Handling"
-        }
-      ],
-      "missing_axes": [
-        "video_capability",
-        "stabilization",
-        "autofocus_body",
-        "evf_lcd",
-        "connectivity"
-      ],
-      "thin_axes": [],
-      "flags": [
-        "missing weighted axes: video_capability, stabilization, autofocus_body, evf_lcd, connectivity"
-      ],
-      "rank": 98
+      "rank": 93
     },
     {
       "card_id": "olympus-17mm-f1-2",
@@ -18660,198 +18051,11 @@
         "missing weighted axes: video_capability, stabilization, evf_lcd, connectivity, handling",
         "thin (< 15 claims): autofocus_body"
       ],
-      "rank": 99
-    },
-    {
-      "card_id": "canon-powershot-s95",
-      "display_name": "Canon PowerShot S95",
-      "rankable": true,
-      "score": 0.4997,
-      "mention_boost": 0.0,
-      "rationale": [
-        {
-          "axis": "video_capability",
-          "weight": 3,
-          "s": -0.125,
-          "pos": 1,
-          "neg": 4,
-          "total": 24,
-          "confidence": "medium",
-          "contested": false,
-          "thin": false,
-          "contribution": -0.375,
-          "top_sources": [
-            {
-              "source_id": "youtube-blueshirtreviews-canon-powershot-s95-review",
-              "url": "https://www.youtube.com/watch?v=9obAK-YMj78",
-              "witness": "firsthand",
-              "quote": "going to take you a little bit so just something to watch out for it also comes with a video mode that shoots HD video at 720p which unfortunately is not the same as some of the other Canon cameras uh that's one of the t…"
-            },
-            {
-              "source_id": "youtube-darth-reptilis-canon-powershot-s95-review-photos-from-oahu-trip",
-              "url": "https://www.youtube.com/watch?v=QhLwkg3kGTo",
-              "witness": "firsthand",
-              "quote": "You can see here, this is my actual filming camera that I'm using to make the majority of this video."
-            },
-            {
-              "source_id": "youtube-jonhobbycollection-canon-powershot-s95-walkthrough",
-              "url": "https://www.youtube.com/watch?v=8WqwhCx7ikA",
-              "witness": "firsthand",
-              "quote": "So likewise for this camera over here we just slowly unbox to you."
-            }
-          ],
-          "axis_display": "Video Capability"
-        },
-        {
-          "axis": "stabilization",
-          "weight": 2,
-          "s": 0.2143,
-          "pos": 5,
-          "neg": 2,
-          "total": 14,
-          "confidence": "medium",
-          "contested": true,
-          "thin": true,
-          "contribution": 0.4286,
-          "top_sources": [
-            {
-              "source_id": "youtube-darth-reptilis-canon-powershot-s95-review-photos-from-oahu-trip",
-              "url": "https://www.youtube.com/watch?v=QhLwkg3kGTo",
-              "witness": "firsthand",
-              "quote": "Additionally, the stabilization technology in the camera was beefed up, significantly countering camera shake effects, as well as a variety of modes that we'll discuss in a second."
-            },
-            {
-              "source_id": "youtube-infosyncvideos-canon-powershot-s95-review",
-              "url": "https://www.youtube.com/watch?v=ZIyg3QeJODM",
-              "witness": "firsthand",
-              "quote": "last year 720p video raw shooting hybrid image stabilization and new scene modes now the Canon PowerShot s95 is one of our favorite cameras to shoot with because of its lens ring located on the front of the body and its …"
-            },
-            {
-              "source_id": "photoreview-reviews-advanced-compact-cameras-fixed-lens-canon-powershot-s95",
-              "url": "https://www.photoreview.com.au/reviews/advanced-compact-cameras/fixed-lens/canon-powershot-s95/",
-              "witness": "unattested",
-              "quote": "The system adds an acceleration sensor that determines the amount of shift-based camera shake to the normal angular velocity sensor and can."
-            }
-          ],
-          "axis_display": "Stabilization"
-        },
-        {
-          "axis": "autofocus_body",
-          "weight": 2,
-          "s": 0.0,
-          "pos": 1,
-          "neg": 1,
-          "total": 7,
-          "confidence": "medium",
-          "contested": false,
-          "thin": true,
-          "contribution": 0.0,
-          "top_sources": [
-            {
-              "source_id": "youtube-stephen-f-photography-is-the-canon-powershot-s95-my-perfect-edc-camera",
-              "url": "https://www.youtube.com/watch?v=rQnPuIp92L0",
-              "witness": "firsthand",
-              "quote": "I think if you were trying to take an outside shot of a lot of people or a quite a wide area, you'd probably struggle."
-            },
-            {
-              "source_id": "photoreview-reviews-advanced-compact-cameras-fixed-lens-canon-powershot-s95",
-              "url": "https://www.photoreview.com.au/reviews/advanced-compact-cameras/fixed-lens/canon-powershot-s95/",
-              "witness": "unattested",
-              "quote": "Face Detect with movie support, Centre and Tracking AF modes; range 5 cm to infinity; macro 5-50 cm Exposure metering/control : TTL metering with Evaluative,."
-            },
-            {
-              "source_id": "youtube-jonhobbycollection-canon-powershot-s95-walkthrough",
-              "url": "https://www.youtube.com/watch?v=8WqwhCx7ikA",
-              "witness": "unattested",
-              "quote": "Then if you see something like this light green color means the object you're taking will be in focus."
-            }
-          ],
-          "axis_display": "Autofocus"
-        },
-        {
-          "axis": "connectivity",
-          "weight": 1,
-          "s": 0.1,
-          "pos": 2,
-          "neg": 1,
-          "total": 10,
-          "confidence": "medium",
-          "contested": false,
-          "thin": true,
-          "contribution": 0.1,
-          "top_sources": [
-            {
-              "source_id": "youtube-stephen-f-photography-is-the-canon-powershot-s95-my-perfect-edc-camera",
-              "url": "https://www.youtube.com/watch?v=rQnPuIp92L0",
-              "witness": "firsthand",
-              "quote": "Talking of being picky, something I didn't know that I wanted in a camera until I got this was the ability to USB charge."
-            },
-            {
-              "source_id": "photoreview-reviews-advanced-compact-cameras-fixed-lens-canon-powershot-s95",
-              "url": "https://www.photoreview.com.au/reviews/advanced-compact-cameras/fixed-lens/canon-powershot-s95/",
-              "witness": "unattested",
-              "quote": "digicam with advanced manual control and raw file support, the S95 comes with improved handling, additional manual controls, 720p HD movie capabilities and Canon&#8217;s HS."
-            },
-            {
-              "source_id": "youtube-jonhobbycollection-unboxing-a-canon-powershot-s95-after-16-years",
-              "url": "https://www.youtube.com/watch?v=XCWaEn3QGHs",
-              "witness": "unattested",
-              "quote": "So, this is using a USB V3 for this camera."
-            }
-          ],
-          "axis_display": "Connectivity"
-        },
-        {
-          "axis": "handling",
-          "weight": 1,
-          "s": 0.3462,
-          "pos": 12,
-          "neg": 3,
-          "total": 26,
-          "confidence": "high",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.3462,
-          "top_sources": [
-            {
-              "source_id": "youtube-darth-reptilis-canon-powershot-s95-review-photos-from-oahu-trip",
-              "url": "https://www.youtube.com/watch?v=QhLwkg3kGTo",
-              "witness": "firsthand",
-              "quote": "After taking it out and looking it over, I started thinking about how digital handheld cameras seem to be on the rise again, which is honestly a great thing that I'm all here for."
-            },
-            {
-              "source_id": "youtube-infosyncvideos-canon-powershot-s95-review",
-              "url": "https://www.youtube.com/watch?v=ZIyg3QeJODM",
-              "witness": "firsthand",
-              "quote": "s95 when it comes to design is its lens ring control when used in conjunction with the rear control dial we get the same type of control that we got on the Canon PowerShot g112 only in a much more compact body this camer…"
-            },
-            {
-              "source_id": "youtube-jonhobbycollection-canon-powershot-s95-walkthrough",
-              "url": "https://www.youtube.com/watch?v=8WqwhCx7ikA",
-              "witness": "firsthand",
-              "quote": "So this is where you can adjust the settings for the camera because now we in program mode right here."
-            }
-          ],
-          "axis_display": "Handling"
-        }
-      ],
-      "missing_axes": [
-        "evf_lcd"
-      ],
-      "thin_axes": [
-        "stabilization",
-        "autofocus_body",
-        "connectivity"
-      ],
-      "flags": [
-        "missing weighted axes: evf_lcd",
-        "thin (< 15 claims): stabilization, autofocus_body, connectivity"
-      ],
-      "rank": 100
+      "rank": 94
     },
     {
       "card_id": "sony-rx10-ii",
-      "display_name": "Sony rx10 ii",
+      "display_name": "Sony RX10 II",
       "rankable": true,
       "score": 0.4003,
       "mention_boost": 0.0,
@@ -19027,7 +18231,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, handling"
       ],
-      "rank": 101
+      "rank": 95
     },
     {
       "card_id": "nikon-d3300",
@@ -19177,7 +18381,7 @@
       "flags": [
         "missing weighted axes: video_capability, stabilization"
       ],
-      "rank": 102
+      "rank": 96
     },
     {
       "card_id": "fujifilm-x-t3",
@@ -19349,61 +18553,7 @@
       "flags": [
         "thin (< 15 claims): video_capability, stabilization, autofocus_body, evf_lcd, connectivity, handling"
       ],
-      "rank": 103
-    },
-    {
-      "card_id": "hasselblad-500-cm",
-      "display_name": "Hasselblad 500C/M",
-      "rankable": true,
-      "score": 0.1579,
-      "mention_boost": 0.0,
-      "rationale": [
-        {
-          "axis": "handling",
-          "weight": 1,
-          "s": 0.1579,
-          "pos": 7,
-          "neg": 4,
-          "total": 19,
-          "confidence": "high",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.1579,
-          "top_sources": [
-            {
-              "source_id": "youtube-alan-brock-images-hasselblad-500cm-review-medium-format-film",
-              "url": "https://www.youtube.com/watch?v=1ygiMjQsUHg",
-              "witness": "firsthand",
-              "quote": "just got this camera specifically for landscape so I'll be interested to hear his uh his results with it but I don't think I would like it for landscapes for people though it is great really solid uh solidly built camera…"
-            },
-            {
-              "source_id": "youtube-benj-haisch-hasselblad-500cm-review-sample-photos",
-              "url": "https://www.youtube.com/watch?v=5kwwBKx2klg",
-              "witness": "firsthand",
-              "quote": "and just be popping these back and forth which makes it a really nice modular system in that way and although it's really slow and clunky one of my favorite things about this camera is looking through this amazing waist …"
-            },
-            {
-              "source_id": "youtube-joe-tobiason-wedding-photographer-the-hasselblad-500-cm-is-it-worth-the-hype",
-              "url": "https://www.youtube.com/watch?v=nQp0kPQc2yI",
-              "witness": "firsthand",
-              "quote": "for sure comment below down there right and tell me how I'm supposed to do that correctly I don't know so now that I've had this thing for a couple half a dozen rolls and stuff does this feel like this camera is the one …"
-            }
-          ],
-          "axis_display": "Handling"
-        }
-      ],
-      "missing_axes": [
-        "video_capability",
-        "stabilization",
-        "autofocus_body",
-        "evf_lcd",
-        "connectivity"
-      ],
-      "thin_axes": [],
-      "flags": [
-        "missing weighted axes: video_capability, stabilization, autofocus_body, evf_lcd, connectivity"
-      ],
-      "rank": 104
+      "rank": 97
     },
     {
       "card_id": "panasonic-s1h",
@@ -19571,7 +18721,161 @@
       "flags": [
         "thin (< 15 claims): autofocus_body, connectivity"
       ],
-      "rank": 105
+      "rank": 98
+    },
+    {
+      "card_id": "canon-powershot-s95",
+      "display_name": "Canon PowerShot S95",
+      "rankable": true,
+      "score": 0.0712,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "video_capability",
+          "weight": 3,
+          "s": -0.125,
+          "pos": 1,
+          "neg": 4,
+          "total": 24,
+          "confidence": "medium",
+          "contested": false,
+          "thin": false,
+          "contribution": -0.375,
+          "top_sources": [
+            {
+              "source_id": "youtube-blueshirtreviews-canon-powershot-s95-review",
+              "url": "https://www.youtube.com/watch?v=9obAK-YMj78",
+              "witness": "firsthand",
+              "quote": "going to take you a little bit so just something to watch out for it also comes with a video mode that shoots HD video at 720p which unfortunately is not the same as some of the other Canon cameras uh that's one of the t…"
+            },
+            {
+              "source_id": "youtube-darth-reptilis-canon-powershot-s95-review-photos-from-oahu-trip",
+              "url": "https://www.youtube.com/watch?v=QhLwkg3kGTo",
+              "witness": "firsthand",
+              "quote": "You can see here, this is my actual filming camera that I'm using to make the majority of this video."
+            },
+            {
+              "source_id": "youtube-jonhobbycollection-canon-powershot-s95-walkthrough",
+              "url": "https://www.youtube.com/watch?v=8WqwhCx7ikA",
+              "witness": "firsthand",
+              "quote": "So likewise for this camera over here we just slowly unbox to you."
+            }
+          ],
+          "axis_display": "Video Capability"
+        },
+        {
+          "axis": "autofocus_body",
+          "weight": 2,
+          "s": 0.0,
+          "pos": 1,
+          "neg": 1,
+          "total": 7,
+          "confidence": "medium",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.0,
+          "top_sources": [
+            {
+              "source_id": "youtube-stephen-f-photography-is-the-canon-powershot-s95-my-perfect-edc-camera",
+              "url": "https://www.youtube.com/watch?v=rQnPuIp92L0",
+              "witness": "firsthand",
+              "quote": "I think if you were trying to take an outside shot of a lot of people or a quite a wide area, you'd probably struggle."
+            },
+            {
+              "source_id": "photoreview-reviews-advanced-compact-cameras-fixed-lens-canon-powershot-s95",
+              "url": "https://www.photoreview.com.au/reviews/advanced-compact-cameras/fixed-lens/canon-powershot-s95/",
+              "witness": "unattested",
+              "quote": "Face Detect with movie support, Centre and Tracking AF modes; range 5 cm to infinity; macro 5-50 cm Exposure metering/control : TTL metering with Evaluative,."
+            },
+            {
+              "source_id": "youtube-jonhobbycollection-canon-powershot-s95-walkthrough",
+              "url": "https://www.youtube.com/watch?v=8WqwhCx7ikA",
+              "witness": "unattested",
+              "quote": "Then if you see something like this light green color means the object you're taking will be in focus."
+            }
+          ],
+          "axis_display": "Autofocus"
+        },
+        {
+          "axis": "connectivity",
+          "weight": 1,
+          "s": 0.1,
+          "pos": 2,
+          "neg": 1,
+          "total": 10,
+          "confidence": "medium",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.1,
+          "top_sources": [
+            {
+              "source_id": "youtube-stephen-f-photography-is-the-canon-powershot-s95-my-perfect-edc-camera",
+              "url": "https://www.youtube.com/watch?v=rQnPuIp92L0",
+              "witness": "firsthand",
+              "quote": "Talking of being picky, something I didn't know that I wanted in a camera until I got this was the ability to USB charge."
+            },
+            {
+              "source_id": "photoreview-reviews-advanced-compact-cameras-fixed-lens-canon-powershot-s95",
+              "url": "https://www.photoreview.com.au/reviews/advanced-compact-cameras/fixed-lens/canon-powershot-s95/",
+              "witness": "unattested",
+              "quote": "digicam with advanced manual control and raw file support, the S95 comes with improved handling, additional manual controls, 720p HD movie capabilities and Canon&#8217;s HS."
+            },
+            {
+              "source_id": "youtube-jonhobbycollection-unboxing-a-canon-powershot-s95-after-16-years",
+              "url": "https://www.youtube.com/watch?v=XCWaEn3QGHs",
+              "witness": "unattested",
+              "quote": "So, this is using a USB V3 for this camera."
+            }
+          ],
+          "axis_display": "Connectivity"
+        },
+        {
+          "axis": "handling",
+          "weight": 1,
+          "s": 0.3462,
+          "pos": 12,
+          "neg": 3,
+          "total": 26,
+          "confidence": "high",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.3462,
+          "top_sources": [
+            {
+              "source_id": "youtube-darth-reptilis-canon-powershot-s95-review-photos-from-oahu-trip",
+              "url": "https://www.youtube.com/watch?v=QhLwkg3kGTo",
+              "witness": "firsthand",
+              "quote": "After taking it out and looking it over, I started thinking about how digital handheld cameras seem to be on the rise again, which is honestly a great thing that I'm all here for."
+            },
+            {
+              "source_id": "youtube-infosyncvideos-canon-powershot-s95-review",
+              "url": "https://www.youtube.com/watch?v=ZIyg3QeJODM",
+              "witness": "firsthand",
+              "quote": "s95 when it comes to design is its lens ring control when used in conjunction with the rear control dial we get the same type of control that we got on the Canon PowerShot g112 only in a much more compact body this camer…"
+            },
+            {
+              "source_id": "youtube-jonhobbycollection-canon-powershot-s95-walkthrough",
+              "url": "https://www.youtube.com/watch?v=8WqwhCx7ikA",
+              "witness": "firsthand",
+              "quote": "So this is where you can adjust the settings for the camera because now we in program mode right here."
+            }
+          ],
+          "axis_display": "Handling"
+        }
+      ],
+      "missing_axes": [
+        "stabilization",
+        "evf_lcd"
+      ],
+      "thin_axes": [
+        "autofocus_body",
+        "connectivity"
+      ],
+      "flags": [
+        "missing weighted axes: stabilization, evf_lcd",
+        "thin (< 15 claims): autofocus_body, connectivity"
+      ],
+      "rank": 99
     },
     {
       "card_id": "panasonic-gh2",
@@ -19756,7 +19060,7 @@
         "missing weighted axes: stabilization",
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 106
+      "rank": 100
     },
     {
       "card_id": "canon-eos-r5-c",
@@ -19960,7 +19264,7 @@
       "flags": [
         "thin (< 15 claims): evf_lcd, connectivity"
       ],
-      "rank": 107
+      "rank": 101
     },
     {
       "card_id": "nikon-z50",
@@ -20143,7 +19447,7 @@
       "flags": [
         "thin (< 15 claims): video_capability, stabilization, autofocus_body, connectivity, handling"
       ],
-      "rank": 108
+      "rank": 102
     },
     {
       "card_id": "nikon-d5600",
@@ -20248,7 +19552,7 @@
         "missing weighted axes: video_capability, stabilization, handling",
         "thin (< 15 claims): autofocus_body, evf_lcd, connectivity"
       ],
-      "rank": 109
+      "rank": 103
     },
     {
       "card_id": "fujifilm-x-e1",
@@ -20413,7 +19717,7 @@
       "flags": [
         "thin (< 15 claims): video_capability, stabilization, autofocus_body, connectivity, handling"
       ],
-      "rank": 110
+      "rank": 104
     },
     {
       "card_id": "sony-rx100-iv",
@@ -20619,7 +19923,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, autofocus_body, connectivity, handling"
       ],
-      "rank": 111
+      "rank": 105
     },
     {
       "card_id": "sony-a6000",
@@ -20830,11 +20134,11 @@
       "flags": [
         "thin (< 15 claims): video_capability, stabilization, connectivity"
       ],
-      "rank": 112
+      "rank": 106
     },
     {
       "card_id": "canon-powershot-sx50",
-      "display_name": "Canon powershot sx50",
+      "display_name": "Canon PowerShot SX50 HS",
       "rankable": true,
       "score": -0.5,
       "mention_boost": 0.0,
@@ -20982,7 +20286,7 @@
         "missing weighted axes: evf_lcd",
         "thin (< 15 claims): stabilization, autofocus_body, connectivity, handling"
       ],
-      "rank": 113
+      "rank": 107
     },
     {
       "card_id": "nikon-z8",
@@ -21141,7 +20445,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, autofocus_body, evf_lcd, connectivity, handling"
       ],
-      "rank": 114
+      "rank": 108
     },
     {
       "card_id": "canon-eos-250d",
@@ -21322,7 +20626,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, autofocus_body, connectivity"
       ],
-      "rank": 115
+      "rank": 109
     },
     {
       "card_id": "nikon-z5",
@@ -21457,7 +20761,7 @@
         "missing weighted axes: connectivity",
         "thin (< 15 claims): video_capability, stabilization, autofocus_body, evf_lcd, handling"
       ],
-      "rank": 116
+      "rank": 110
     },
     {
       "card_id": "hasselblad-x1d",
@@ -21644,7 +20948,7 @@
         "missing weighted axes: stabilization",
         "thin (< 15 claims): video_capability, autofocus_body, connectivity"
       ],
-      "rank": 117
+      "rank": 111
     },
     {
       "card_id": "fujifilm-x-t30-iii",
@@ -21834,15 +21138,58 @@
       "flags": [
         "thin (< 15 claims): video_capability, stabilization, autofocus_body, evf_lcd, connectivity, handling"
       ],
-      "rank": 118
+      "rank": 112
     }
   ],
-  "excluded": [],
+  "excluded": [
+    {
+      "card_id": "hasselblad-500-cm",
+      "display_name": "Hasselblad 500C/M",
+      "reasons": [
+        "disqualify body_type == Film: got Film"
+      ]
+    },
+    {
+      "card_id": "kodak-ektar",
+      "display_name": "Kodak Ektar H35",
+      "reasons": [
+        "disqualify body_type == Film: got Film"
+      ]
+    },
+    {
+      "card_id": "minolta-maxxum-5000",
+      "display_name": "Minolta Maxxum 5000",
+      "reasons": [
+        "disqualify body_type == Film: got Film"
+      ]
+    },
+    {
+      "card_id": "minolta-maxxum-70",
+      "display_name": "Minolta Maxxum 70",
+      "reasons": [
+        "disqualify body_type == Film: got Film"
+      ]
+    },
+    {
+      "card_id": "minolta-maxxum-7000",
+      "display_name": "Minolta Maxxum 7000",
+      "reasons": [
+        "disqualify body_type == Film: got Film"
+      ]
+    },
+    {
+      "card_id": "nikon-fe2",
+      "display_name": "Nikon FE2",
+      "reasons": [
+        "disqualify body_type == Film: got Film"
+      ]
+    }
+  ],
   "pending_backfill": [],
   "counts": {
     "in_scope": 118,
-    "ranked": 118,
-    "excluded": 0,
+    "ranked": 112,
+    "excluded": 6,
     "pending_backfill": 0
   }
 }
