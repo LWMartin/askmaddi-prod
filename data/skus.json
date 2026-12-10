@@ -1,7 +1,7 @@
 {
   "_description": "eBay-resolved canonical identity layer. Bridges to the editorial contamination registry via contamination_key; does not subsume it.",
   "version": "0.1.0",
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "skus": {
     "peak-design-pro-tripod": {
       "contamination_key": "peak-design-pro-tripod",
@@ -73534,7 +73534,22 @@
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-12-03T22:01:04Z"
+      "resolved_at": "2026-12-03T22:01:04Z",
+      "rebind_rejected": {
+        "ts": "2026-12-10T04:48:20Z",
+        "item_id": "960278124470",
+        "title": "HOVERAir X1 Self-Flying Camera Drone – Brand New in Sealed Box",
+        "price_seen": {
+          "value": "229.99",
+          "currency": "USD",
+          "as_of": "2026-12-10T04:48:20Z"
+        },
+        "signals": [
+          "mpn_wiped",
+          "category_flip"
+        ],
+        "hard": false
+      }
     },
     "sony-85mm": {
       "contamination_key": "sony-85mm",
@@ -74803,6 +74818,260 @@
       "source": "resolved",
       "minted_needs_review": false,
       "resolved_at": "2026-12-09T17:17:13Z"
+    },
+    "nikon-70-200mm-f2-8": {
+      "contamination_key": "nikon-70-200mm-f2-8",
+      "vendor": "Nikon",
+      "model": "70 200mm f2.8",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "206753269270",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Nikon",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Nikon Nikkor AF-S 70-200mm f2.8 G II ED VR IF Lens AFS #657",
+        "image": "https://i.ebayimg.com/images/g/fQsAAeSwxQ5rFsvC/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "889.52",
+          "currency": "USD",
+          "as_of": "2026-12-10T06:00:28Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/206753269270?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-10T06:00:28Z"
+    },
+    "sony-a6400": {
+      "contamination_key": "sony-a6400",
+      "vendor": "Sony",
+      "model": "a6400",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "820406855676",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "body",
+      "marketplace_categories": {
+        "ebay_category_id": "31388"
+      },
+      "identity": {
+        "brand": "Sony",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Sony Alpha A6400 24.2MP APS-C Interchangeable Lens Camera Body Only",
+        "image": "https://i.ebayimg.com/images/g/ipkAAeSw4XtrCgT4/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "549.99",
+          "currency": "USD",
+          "as_of": "2026-12-10T04:03:05Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/820406855676?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-10T04:03:05Z"
+    },
+    "sigma-12mm-f1-4": {
+      "contamination_key": "sigma-12mm-f1-4",
+      "vendor": "Sigma",
+      "model": "12mm f1.4",
+      "gtin": "00198983416656",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "206753720762",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Sigma",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": "aspect",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "198983416656",
+              "gtin14": "00198983416656",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Sigma 12mm f/1.4 DC Contemporary For Canon RF APS-C",
+        "image": "https://i.ebayimg.com/images/g/aVcAAeSwIcJrFwWr/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "549.99",
+          "currency": "USD",
+          "as_of": "2026-12-10T06:00:56Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/206753720762?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-10T06:00:56Z"
+    },
+    "hoverair-zero-zero-robotics-hoverair-x1-plus-selfie": {
+      "contamination_key": "hoverair-zero-zero-robotics-hoverair-x1-plus-selfie",
+      "vendor": "HoverAir",
+      "model": "Zero Zero Robotics HoverAir X1 Plus Selfie",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "198764329160",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "drone",
+      "marketplace_categories": {
+        "ebay_category_id": "179697"
+      },
+      "identity": {
+        "brand": "HoverAir X1",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "HoverAir X1 (Zero Zero Robotics) Self-Flying Camera Drone",
+        "image": "https://i.ebayimg.com/images/g/oDwAAeSwJshq6BdJ/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "207.50",
+          "currency": "USD",
+          "as_of": "2026-12-10T04:49:04Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/198764329160?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8Yp%2FM5i0CEd%2FazlRadR9QVSxdl17eoM3S3xE6uoTY6ggFBR1%2FRwUji3ne2SIKFtRW8baZRdWVdkHI8xSNrLGw3Mace6XTBGDFWgGJr2AcNnIVkhQQUcnYii0GPUxLQZdy%2FA4txdTM7b4yfPQNdtBZcfERuFNA%2FtgrZQFcU2VNCMaOcleRn%2B4L3yl1GLHu4040%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-10T04:49:04Z"
+    },
+    "pentax-55-100mm-f4-5": {
+      "contamination_key": "pentax-55-100mm-f4-5",
+      "vendor": "Pentax",
+      "model": "55 100mm f4.5",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "920229924951",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "PENTAX",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "[Top Mint] Pentax 55-100mm f4.5 SMC Pentax 67 Zoom Lens for Pentax 67",
+        "image": "https://i.ebayimg.com/images/g/Ul4AAeSw4flrF0Nr/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "675.00",
+          "currency": "USD",
+          "as_of": "2026-12-10T06:01:25Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/920229924951?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-10T06:01:25Z"
+    },
+    "manfrotto-section-carbon-fiber-twin": {
+      "contamination_key": "manfrotto-section-carbon-fiber-twin",
+      "vendor": "Manfrotto",
+      "model": "section carbon fiber twin",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "307307204494",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "support",
+      "marketplace_categories": {
+        "ebay_category_id": "30093"
+      },
+      "identity": {
+        "brand": "Manfrotto",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "*New no Box* Manfrotto MT055CX3 carbon fibre legs Canadian Warranty Brown Colour",
+        "image": "https://i.ebayimg.com/images/g/MQEAAeSwlfprCw~w/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "279.83",
+          "currency": "USD",
+          "as_of": "2026-12-10T06:02:40Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/307307204494?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FGw8AgceuCRQwGMP1eqvf6p3FeNXsVMd1oXg3FxKSUOzkx%2FDAohhvFxCaOFPEN5bxOFeS2ySGVAwT5%2FX31Omqpe18llqkeU%2BkhPUDmLE6oOSkAqoL%2BLvKtVvbtVmey5T7NEF7yI2geE1GWyupygYNC0Vxx1sC5YgnsZGxtAR9YoYCH%2FYYj1NsMoPLzv%2FTG1AI%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-10T06:02:40Z"
     }
   },
   "substrate": [
