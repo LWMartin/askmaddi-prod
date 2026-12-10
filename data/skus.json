@@ -16451,7 +16451,7 @@
       },
       "identity": {
         "brand": "Autel Robotics",
-        "mpn": "EVO LITE 6K & EVO LITE 640T",
+        "mpn": "102003166",
         "gtin_provenance": {
           "chosen_source": null,
           "conflict": true,
@@ -16568,7 +16568,13 @@
         },
         "market_title": "Autel Robotics EVO Lite 6K Enterprise / EVO Lite 640T Enterprise",
         "image": "https://i.ebayimg.com/images/g/bEkAAeSwDhxqcBA4/s-l1600.jpg",
-        "image_catalog": ""
+        "image_catalog": "",
+        "mpn_provenance": {
+          "method": "wrong-listing-correction",
+          "reason": "mpn named two drones; Autel package code for the 640T Enterprise Standard Package (Adorama MFR, Drone Nerds SKU, UPC 889520217453)",
+          "tool": "fix_wrong_listing",
+          "corrected_from": "EVO LITE 6K & EVO LITE 640T"
+        }
       },
       "affiliate": {
         "ebay_epn_url": "",
