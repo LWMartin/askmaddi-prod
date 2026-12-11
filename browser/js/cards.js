@@ -401,6 +401,81 @@ export function matchCards(query, manifest) {
  * Render matched cards in the search results area.
  * Call this from the results state when cards match the query.
  */
+// ─── Gear guides in search ────────────────────────────────────────────────
+// cards-manifest.json carries `guides` (build_site --manifest): one per
+// /gear-for/ page, with its use-case name and the kind it ranks (body | lens).
+// A search names a guide's use case -> link that guide above the review cards
+// ("camera for street photography" -> Cameras for Street Photography).
+// Triggers are the words of the guide's OWN name and id — never its search
+// aliases, whose generic words ("compact", "low", "light") span several
+// guides. "action" is not a trigger: it names action cameras (Osmo Action);
+// "sports" still reaches Sports & Action.
+const GUIDE_GENERIC = new Set(['cameras', 'camera', 'lenses', 'lens', 'for', 'and',
+    'photography', 'action']);
+const stem = w => (w.length > 3 && w.endsWith('s') ? w.slice(0, -1) : w);
+
+export function matchGuides(query, manifest) {
+    const guides = (manifest && manifest.guides) || [];
+    if (!query || !guides.length) return [];
+    const qTokens = query.toLowerCase().match(/[a-z0-9]+/g) || [];
+    if (queryIntent(qTokens).foreign) return [];
+    const qStems = new Set(qTokens.map(stem));
+    // The kinds the query asks for; none named -> any kind of guide fits.
+    const kinds = new Set();
+    for (const t of qTokens) {
+        for (const c of (CATEGORY_INTENT[t] || [])) kinds.add(c);
+    }
+    const out = [];
+    for (const g of guides) {
+        if (kinds.size && !kinds.has(g.kind)) continue;
+        const words = `${g.name} ${g.topic}`.toLowerCase().match(/[a-z0-9]+/g) || [];
+        const triggers = words.filter(w => !GUIDE_GENERIC.has(w)).map(stem);
+        if (triggers.some(w => qStems.has(w))) out.push(g);
+    }
+    return out;
+}
+
+// A use-case search ("best lens for street") once showed every lens card the
+// category filter let through (153). When the query names a guide's use case
+// and no model number, the cards shown are that guide's top-ranked ones, in
+// its rank order, kept to the brand the query names (if any).
+export function queryHasModel(query) {
+    return (String(query).toLowerCase().match(/[a-z0-9]+/g) || [])
+        .some(t => /[a-z]/.test(t) && /\d/.test(t));
+}
+
+export function guideCards(guides, query, manifest, limit = 8) {
+    const byId = new Map(((manifest && manifest.cards) || []).map(c => [c.card_id, c]));
+    const brands = new Set(((manifest && manifest.cards) || [])
+        .map(c => (c.brand || '').toLowerCase()).filter(Boolean));
+    const qBrands = (String(query).toLowerCase().match(/[a-z0-9]+/g) || [])
+        .filter(t => brands.has(t));
+    const out = [], seen = new Set();
+    for (const g of guides) {
+        for (const id of (g.ranked || [])) {
+            const c = byId.get(id);
+            if (!c || seen.has(id)) continue;
+            if (qBrands.length && !qBrands.includes((c.brand || '').toLowerCase())) continue;
+            seen.add(id);
+            out.push(c);
+        }
+    }
+    return out.slice(0, limit);
+}
+
+export function renderMatchedGuides(guides, containerSelector) {
+    const container = document.querySelector(containerSelector);
+    if (!container) return;
+    if (!guides.length) { container.style.display = 'none'; container.innerHTML = ''; return; }
+    const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    container.style.display = 'block';
+    container.innerHTML = guides.map(g =>
+        `<a class="guide-callout" href="${esc(g.url)}">` +
+        `<span class="guide-callout-label">Gear guide</span> ` +
+        `<span class="guide-callout-title">${esc(g.title)}</span> ` +
+        `<span class="guide-callout-sub">ranked on reviewer evidence →</span></a>`).join('');
+}
+
 export function renderMatchedCards(cards, containerSelector) {
     const container = document.querySelector(containerSelector);
     if (!container || !cards.length) {

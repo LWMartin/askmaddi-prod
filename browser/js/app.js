@@ -3,7 +3,8 @@ import { Extractor } from './extractor.js';
 import { Deduper } from './deduper.js';
 import { Ranker } from './ranker.js';
 import { UI } from './ui.js';
-import { loadManifest, matchCards, renderMatchedCards } from './cards.js?v=9';
+import { loadManifest, matchCards, renderMatchedCards, matchGuides, renderMatchedGuides,
+    guideCards, queryHasModel } from './cards.js?v=10';
 import { arrangeResults, parsePriceConstraint, priceConstraintLabel } from './precise.js?v=7';
 
 // === Lane A precise-search switch (2026-08-27) ===
@@ -119,7 +120,14 @@ class AskMaddi {
         
         // === WIN 1: Instant card matches ===
         // Check card manifest FIRST — zero latency, shows results immediately
-        const matchedCards = matchCards(query, this.cardManifest);
+        // A use-case query ("camera for street photography") gets the guide's
+        // top-ranked cards; a model query ("sony a7 iv") keeps exact matching.
+        const matchedGuides = matchGuides(query, this.cardManifest);
+        let matchedCards = matchCards(query, this.cardManifest);
+        if (matchedGuides.length && !queryHasModel(query)) {
+            const fromGuides = guideCards(matchedGuides, query, this.cardManifest);
+            if (fromGuides.length) matchedCards = fromGuides;
+        }
         
         // Switch to results state IMMEDIATELY (not after scraper completes)
         const sites = Object.entries(this.manifests.sites);
@@ -154,6 +162,9 @@ class AskMaddi {
             amz.style.display = 'inline';
         }
         
+        // Gear guide for the use case the query names (above the cards)
+        renderMatchedGuides(matchedGuides, '#matched-guides');
+
         // Show matched review cards instantly (user sees content in <100ms)
         if (matchedCards.length > 0) {
             renderMatchedCards(matchedCards, '#matched-cards');

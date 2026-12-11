@@ -1704,6 +1704,7 @@ def render_page(card, image_url=None, surface_map=None):
 
   </div>
   <script src="/js/beacon.js" defer></script>
+  <script src="/js/deals-badge.js" defer></script>
   <script src="/js/share.js" defer></script>
 </body>
 </html>
@@ -2205,6 +2206,33 @@ def apply_deals_overlay(cards, live_path):
         if deal:
             card["deal"] = deal
     return cards
+
+
+GUIDE_SEARCH_TOP = 24  # enough rank depth that a brand-filtered use-case search still fills its 8
+
+
+def guide_search_entries(guides):
+    """The gear guides as the search box needs them (cards.js matchGuides):
+    one per built /gear-for/ page, with the kind it ranks, its own name words
+    as triggers, and its top GUIDE_SEARCH_TOP rankable card_ids in rank order.
+    A guide without applies_to body|lens is left out."""
+    out = []
+    for g in guides or []:
+        gid = g.get("id") or ""
+        kinds = [k for k in (g.get("applies_to") or []) if k in ("body", "lens")]
+        if not gid or not kinds:
+            continue
+        kind = kinds[0]
+        name = g.get("display_name") or gid
+        topic = re.sub(r"^(cameras|lenses)-for-", "", gid).replace("-", " ")
+        noun = "Lenses" if kind == "lens" else "Cameras"
+        ranked = sorted((r for r in g.get("ranked") or []
+                         if isinstance(r, dict) and r.get("rankable") and r.get("card_id")),
+                        key=lambda r: r.get("rank") or 10**6)
+        out.append({"id": gid, "name": name, "topic": topic, "kind": kind,
+                    "title": f"{noun} for {name}", "url": f"/gear-for/{gid}/",
+                    "ranked": [r["card_id"] for r in ranked[:GUIDE_SEARCH_TOP]]})
+    return out
 
 def card_lastmod(card):
     """Most recent observation date for a card: max(content build, price fetch).
@@ -2760,6 +2788,7 @@ def render_guide(guide, cards_by_id, bands=None):
     </footer>
   </div>
   <script src="/js/beacon.js" defer></script>
+  <script src="/js/deals-badge.js" defer></script>
 </body>
 </html>
 """
@@ -3060,6 +3089,7 @@ def render_brand_page(brand):
     </footer>
   </div>
   <script src="/js/beacon.js" defer></script>
+  <script src="/js/deals-badge.js" defer></script>
 </body>
 </html>
 """
@@ -3154,6 +3184,7 @@ def render_brands_index(brands):
     </footer>
   </div>
   <script src="/js/beacon.js" defer></script>
+  <script src="/js/deals-badge.js" defer></script>
 </body>
 </html>
 """
@@ -3443,6 +3474,7 @@ def render_guides_index(guides):
     </footer>
   </div>
   <script src="/js/beacon.js" defer></script>
+  <script src="/js/deals-badge.js" defer></script>
 </body>
 </html>
 """
@@ -3661,6 +3693,7 @@ def main():
         manifest = {
             "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "cards": [teaser_entry(c) for c in order_cards_for_grid(cards)],
+            "guides": guide_search_entries(guides),
         }
         mpath = out / "cards-manifest.json"
         mpath.write_text(json.dumps(manifest, indent=2), encoding="utf-8")

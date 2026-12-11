@@ -157,6 +157,7 @@
             </header>
 
             <!-- Matched review cards (shown when search matches existing cards) -->
+            <div id="matched-guides" style="display: none;"></div>
             <div id="matched-cards" style="display: none;"></div>
 
             <div class="results-header">
@@ -269,9 +270,9 @@
     </footer>
 
     <script src="js/beacon.js" defer></script>
-    <script type="module" src="js/app.js?v=9"></script>
+    <script type="module" src="js/app.js?v=10"></script>
     <script type="module">
-        import { renderCardGrid } from './js/cards.js?v=9';
+        import { renderCardGrid } from './js/cards.js?v=10';
         renderCardGrid('#card-grid');
 
         // Wire persistent search bars on results/error states to the main search
@@ -324,5 +325,6 @@
         });
         observer.observe(document.body, { subtree: true, attributes: true, attributeFilter: ['class'] });
     </script>
+  <script src="/js/deals-badge.js" defer></script>
 </body>
 </html>

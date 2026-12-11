@@ -966,3 +966,14 @@ body {
 .browse-nav a:hover { border-color:var(--color-primary); color:var(--color-primary-dark); box-shadow:var(--shadow-card); transform:translateY(-2px); }
 .browse-nav a .browse-ico { font-size:17px; line-height:1; }
 @media (max-width:600px){ .browse-nav { flex-direction:column; align-items:stretch; } .browse-nav a { justify-content:center; } }
+
+/* Gear-guide callout above search results (cards.js renderMatchedGuides) */
+#matched-guides { margin: 0 0 1rem; }
+.guide-callout { display: block; padding: .7rem .9rem; margin: .5rem 0; border-radius: 10px;
+  border: 1px solid var(--color-border-light, #e7e2dc); background: #fdf3ee;
+  text-decoration: none; color: inherit; }
+.guide-callout:hover { border-color: #e07a50; }
+.guide-callout-label { font-size: .7rem; font-weight: 700; letter-spacing: .06em;
+  text-transform: uppercase; color: #c45a2c; margin-right: .35rem; }
+.guide-callout-title { font-weight: 700; }
+.guide-callout-sub { color: #8a8580; font-size: .85rem; }

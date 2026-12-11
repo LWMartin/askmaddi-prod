@@ -78,6 +78,8 @@ def row_price_link(card, channel):
 
 
 def measure_tags():
-    """Cloudflare Web Analytics + beacon.js (outbound clicks, AI referrals).
+    """Cloudflare Web Analytics + beacon.js (outbound clicks, AI referrals)
+    + deals-badge.js (the /deals/ starburst, shown only while a deal is live).
     Goes just before </body>."""
-    return B.cf_beacon_tag() + '  <script src="/js/beacon.js" defer></script>\n'
+    return (B.cf_beacon_tag() + '  <script src="/js/beacon.js" defer></script>\n'
+            + '  <script src="/js/deals-badge.js" defer></script>\n')
