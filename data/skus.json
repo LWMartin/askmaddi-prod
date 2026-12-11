@@ -1,7 +1,7 @@
 {
   "_description": "eBay-resolved canonical identity layer. Bridges to the editorial contamination registry via contamination_key; does not subsume it.",
   "version": "0.1.0",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "skus": {
     "peak-design-pro-tripod": {
       "contamination_key": "peak-design-pro-tripod",
@@ -7887,8 +7887,8 @@
       "model": "s1 mirrorless",
       "gtin": "00885170357006",
       "marketplace_ids": {
-        "ebay_epid": "20032262707",
-        "ebay_legacy_item_id": "",
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "147721804699",
         "amazon_asin": null
       },
       "unspsc": null,
@@ -7898,7 +7898,7 @@
       },
       "identity": {
         "brand": "Panasonic",
-        "mpn": "DCS1BODY",
+        "mpn": "",
         "gtin_provenance": {
           "chosen_source": "product.gtins",
           "conflict": false,
@@ -7933,18 +7933,23 @@
             }
           ]
         },
-        "market_title": "Panasonic LUMIX DC-S1 24.2 MP Mirrorless Digital Camera - Black (Body Only)",
-        "image": "https://i.ebayimg.com/images/g/IpwAAeSwrj5qkHf9/s-l1600.jpg",
-        "image_catalog": "https://i.ebayimg.com/images/g/6~0AAOSwn1JeUoFT/s-l640.jpg"
+        "market_title": "Panasonic Lumix DC-S1 24.2MP Mirrorless Digital L-Mount Camera Body #559",
+        "image": "https://i.ebayimg.com/images/g/ts0AAeSwZeNrGc7I/s-l1600.jpg",
+        "image_catalog": "https://i.ebayimg.com/images/g/6~0AAOSwn1JeUoFT/s-l640.jpg",
+        "price_seen": {
+          "value": "780.03",
+          "currency": "USD",
+          "as_of": "2026-12-11T08:04:41Z"
+        }
       },
       "affiliate": {
-        "ebay_epn_url": "",
+        "ebay_epn_url": "https://www.ebay.com/itm/147721804699?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BPV6bnvJvzwVZUzn5IX6TWp0eXLM1dZU61hDUKoRPQ0Qg%2BMZeAFNXnG9h1Ez3j2T02ojhNXmVscmgGGx6W%2FkBVou1QOUToecYOAvnPIH42y%2FRfy2sc0z%2BsAvSygk6V46Yc8eYj3g14QLemgX0XKDBSCK7iAPfpOHih323ziRpcInD51%2B8AkPrbmrl6MvlvaXk%3D",
         "amazon_asin": null
       },
       "needs_review": true,
-      "source": "generated",
-      "minted_needs_review": true,
-      "resolved_at": "2026-08-27T22:42:27Z",
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-11T08:04:41Z",
       "overrides": {
         "display_name": "Panasonic Lumix DC-S1",
         "body_type": "Mirrorless"
@@ -75072,6 +75077,137 @@
       "source": "generated",
       "minted_needs_review": true,
       "resolved_at": "2026-12-10T06:02:40Z"
+    },
+    "godox-v850-ii-flash": {
+      "contamination_key": "godox-v850-ii-flash",
+      "vendor": "Godox",
+      "model": "v850 ii flash",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "147330138646",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "48515"
+      },
+      "identity": {
+        "brand": "Godox",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Godox V850II 2.4G TTL Flash Speedlite +Gift",
+        "image": "https://i.ebayimg.com/images/g/hjEAAOSwBVZeev56/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "139.00",
+          "currency": "USD",
+          "as_of": "2026-12-11T08:03:50Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/147330138646?var=445743431202&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2Fln9AWSKLu3gUNAREanxWKRiopCqldBD1DhwDxR4T9%2F%2BF7hkHGiN0HCwr3ihhxcx2tcPSNCDyzsOIksICWo97BVPOBPmwgthyYT2TCG0CMQNJo7tuv6Sv5g%2BPMdrgLIrtxzpsh1mcuvOh2LRsI4ZyGmFKYzuRROqDugSX1cFepBjP8aqGWp5BQYzkO2MReuQA%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-11T08:03:50Z"
+    },
+    "contax-tla-280-electronic-flash": {
+      "contamination_key": "contax-tla-280-electronic-flash",
+      "vendor": "Contax",
+      "model": "tla 280 electronic flash",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "147690311551",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "124850"
+      },
+      "identity": {
+        "brand": "Contax",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Contax TLA 280 TTL Flash TLA280-Mint #185",
+        "image": "https://i.ebayimg.com/images/g/6ukAAeSwW-5rAOGd/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "61.79",
+          "currency": "USD",
+          "as_of": "2026-12-11T08:04:15Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/147690311551?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-11T08:04:15Z"
+    },
+    "panasonic-lumix-fz80d": {
+      "contamination_key": "panasonic-lumix-fz80d",
+      "vendor": "Panasonic",
+      "model": "lumix fz80d",
+      "gtin": "00885170432253",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "820436242345",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "body",
+      "marketplace_categories": {
+        "ebay_category_id": "31388"
+      },
+      "identity": {
+        "brand": "Panasonic",
+        "mpn": "DC-FZ80D-K",
+        "gtin_provenance": {
+          "chosen_source": "aspect",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "885170432253",
+              "gtin14": "00885170432253",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Panasonic - LUMIX FZ80D DC-FZ80DP-K 18.1 Megapixels 4K Digital Camera",
+        "image": "https://i.ebayimg.com/images/g/Xz4AAeSwWJFrEu4o/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "375.00",
+          "currency": "USD",
+          "as_of": "2026-12-11T10:02:45Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/820436242345?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8wjgy2wkMrw3Sw9xm6vVQwfjS%2BSxOrsm9rWtbBu%2F9PN3DbdZhYpNTppGGWytKVBnFkwtVPfvPDzzpEiG0v%2B966h5kr9vqkMWaI003y%2FEhiN72FucGMrYCI6H2K0fiT1WImeL1eq4sNvwSyNSJax0BNjTjlTNo1HI0TuLclaZmFNsjkasGflC1axUytZNJGHgA%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-11T10:02:45Z"
     }
   },
   "substrate": [
