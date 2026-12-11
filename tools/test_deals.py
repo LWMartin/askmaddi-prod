@@ -232,25 +232,22 @@ OUR = ("https://adorama.prf.hn/click/camref:1101l5Pw9q/creativeref:1110l15401/de
        "https%3A%2F%2Fwww.adorama.com%2Fx%2Fp%2Ffjimnevocia")
 
 
-def test_parses_the_binocular_email_and_its_window():
+def test_parses_the_binocular_email_and_ignores_its_date_line(tmp_path):
     e, problems = D.parse_email(BINOC)
     assert problems == []
     assert e["title"].startswith("Fujinon Techno-Stabi 16x28")       # "Save $400 on the" dropped
     assert (e["orig_price"], e["deal_price"], e["sku"]) == (949.0, 549.0, "fu600022987")
-    assert e["window_mmdd"] == [11, 27, 11, 30]
-    assert D.resolve_window([11, 27, 11, 30], date(2026, 12, 11)) == ("2026-11-27", "2026-11-30")
-    assert D.resolve_window([12, 28, 1, 3], date(2027, 1, 2)) == ("2026-12-28", "2027-01-03")
-    assert "window_mmdd" not in D.parse_email(EMAIL)[0]               # no window line, none read
-
-
-def test_add_resolves_the_window_to_ends_on(tmp_path, capsys):
     em = tmp_path / "e.txt"
     em.write_text(BINOC)
     dp = tmp_path / "deals.json"
-    assert D.main(["add", "--email", str(em), "--sent-on", "2026-11-27",
+    assert D.main(["add", "--email", str(em), "--sent-on", "2026-12-09",
                    "--deals", str(dp), "--apply"]) == 0
     (d,) = json.loads(dp.read_text())["deals"]
-    assert (d["starts_on"], d["ends_on"]) == ("2026-11-27", "2026-11-30")
+    assert "ends_on" not in d                 # "11/27-11/30" rode on a Dec 9 email: not a window
+    assert D.main(["add", "--email", str(em), "--sent-on", "2026-12-09", "--ends-on",
+                   "2026-12-20", "--deals", str(dp), "--apply"]) == 0
+    (d,) = json.loads(dp.read_text())["deals"]
+    assert d["ends_on"] == "2026-12-20"       # set by hand only
 
 
 def test_a_stated_end_hides_the_deal_after_it(tmp_path):

@@ -9,8 +9,8 @@ shown only while ALL of these hold (otherwise hidden, with the reason):
 
   1. age      — sent on or after today minus MAX_AGE_DAYS (Lee 2026-12-09: 14);
                 re-pasting the same deal from a newer email resets the clock;
-                and not past a promotion end the email states ("11/27-11/30"
-                -> ends_on, 2026-12-11), when it states one
+                and not past an end date set by hand with --ends-on (a date
+                line in the email is never read as one; see add)
   2. snapshot — a feed snapshot no older than MAX_SNAPSHOT_AGE_DAYS exists
                 (no snapshot = fail closed: nothing is shown, nothing guessed)
   3. listed   — the product (its Adorama SKU, the /p/<sku> tail) is in that
@@ -93,31 +93,10 @@ def parse_email(text):
         a = entry["affiliate_url"]
         if not urllib.parse.urlparse(a).netloc.lower().endswith("prf.hn") or CAMREF not in a:
             problems.append(f"tracked link is not a prf.hn link on our account ({CAMREF})")
-    w = re.search(r"(?<![\d/])(\d{1,2})/(\d{1,2})\s*[-\u2013\u2014]\s*(\d{1,2})/(\d{1,2})(?![\d/])", text)
-    if w:
-        entry["window_mmdd"] = [int(w.group(1)), int(w.group(2)), int(w.group(3)), int(w.group(4))]
     o, d = entry.get("orig_price"), entry.get("deal_price")
     if o is not None and d is not None and not (0 < d < o):
         problems.append(f"price after code ${d:g} is not below the original ${o:g}")
     return entry, problems
-
-
-def resolve_window(mmdd, around):
-    """[m1, d1, m2, d2] from an email ("11/27-11/30") -> (starts_on, ends_on)
-    ISO dates in the year that puts the window nearest `around` (the date the
-    email was sent); an end month before the start month crosses New Year."""
-    m1, d1, m2, d2 = mmdd
-    best = None
-    for y in (around.year - 1, around.year, around.year + 1):
-        try:
-            start = date(y, m1, d1)
-            end = date(y + (1 if (m2, d2) < (m1, d1) else 0), m2, d2)
-        except ValueError:
-            return None
-        dist = 0 if start <= around <= end else min(abs((around - start).days), abs((around - end).days))
-        if best is None or dist < best[0]:
-            best = (dist, start, end)
-    return best[1].isoformat(), best[2].isoformat()
 
 
 def load_deals(path=DEALS_PATH):
@@ -255,8 +234,8 @@ def main(argv=None):
     a.add_argument("--sent-on", default=date.today().isoformat(),
                    help="date Adorama sent it, YYYY-MM-DD (default today)")
     a.add_argument("--card-id", default="", help="our card for this product, if any")
-    a.add_argument("--ends-on", default="", help="promotion end date YYYY-MM-DD, when the "
-                   "email states one (a 'MM/DD-MM/DD' line in the email is read automatically)")
+    a.add_argument("--ends-on", default="", help="promotion end date YYYY-MM-DD, only when "
+                   "Adorama clearly states one (never inferred from a date line in the email)")
     a.add_argument("--deals", default=str(DEALS_PATH))
     a.add_argument("--apply", action="store_true", help="write data/deals.json (default: dry run)")
     args = ap.parse_args(argv)
@@ -268,15 +247,15 @@ def main(argv=None):
     except ValueError:
         problems.append(f"--sent-on {args.sent_on!r} is not YYYY-MM-DD")
     entry["sent_on"] = args.sent_on
-    window = entry.pop("window_mmdd", None)
+    # An end date is set ONLY by hand (--ends-on). A date-range line in the
+    # email is NOT read: on 2026-12-11 a "11/27-11/30" line rode on emails Lee
+    # received Dec 9, so it was not the promotion window.
     if args.ends_on:
-        entry["ends_on"] = args.ends_on
-    elif window and not problems:
-        resolved = resolve_window(window, date.fromisoformat(args.sent_on))
-        if resolved:
-            entry["starts_on"], entry["ends_on"] = resolved
-        else:
-            problems.append(f"window {window} is not a real date range")
+        try:
+            date.fromisoformat(args.ends_on)
+            entry["ends_on"] = args.ends_on
+        except ValueError:
+            problems.append(f"--ends-on {args.ends_on!r} is not YYYY-MM-DD")
     if args.card_id:
         entry["card_id"] = args.card_id
     print(json.dumps(entry, indent=2))
