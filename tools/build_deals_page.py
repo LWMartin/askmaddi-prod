@@ -40,6 +40,10 @@ DEALS_CSS = (
     "background:#fdf3ee}"
     ".deal-meta{color:#8a8580;font-size:.8rem;margin:.6rem 0 0}"
     ".deal .mc-btns{margin-top:.75rem}"
+    ".deal::after{content:'';display:block;clear:both}"
+    ".deal-img{float:right;width:150px;height:150px;object-fit:contain;margin:0 0 .5rem 1rem;"
+    "background:#fff;border-radius:8px}"
+    "@media (max-width:600px){.deal-img{float:none;display:block;width:100%;height:200px;margin:0 0 .75rem}}"
     ".deal-review{display:inline-block;margin-top:.5rem;font-weight:600}"
 )
 
@@ -58,18 +62,27 @@ def render_deal(d):
     pct = round(save / d["orig_price"] * 100)
     review = (f'<a class="deal-review" href="/cards/{B.esc(d["card_id"])}/">'
               f'Our sourced review →</a>' if d.get("card_id") else "")
-    link = PC.cta_anchor("See it at Adorama", d["affiliate_url"],
+    link = PC.cta_anchor("See it at Adorama", d.get("link_url") or d["affiliate_url"],
                          d.get("category") or "deal", "mc-btn mc-new")
+    img = (f'<img class="deal-img" src="{B.esc(d["image_url"])}" alt="{B.esc(d["title"])}" '
+           f'loading="lazy" referrerpolicy="no-referrer">' if d.get("image_url") else "")
+    if d.get("ends_on"):
+        when = (f"Adorama's promotion runs through {_fmt_date(d['ends_on'])}; this deal comes "
+                f"down then. We check the listing and its list price against Adorama's feed "
+                f"every night.")
+    else:
+        when = (f"Codes carry no end date, so if it's refused at checkout, the promotion has "
+                f"ended. We check the listing and its list price against Adorama's feed every "
+                f"night; this deal comes down by {_fmt_date(d['expires_on'])}.")
     return f"""
       <section class="deal">
+        {img}
         <h2>{B.esc(d["title"])}</h2>
         <p class="deal-price">{_money(d["deal_price"])} with code <span class="deal-code">{B.esc(d["coupon_code"])}</span>
           <span class="deal-was">list {_money(d["orig_price"])} · save {_money(save)} ({pct}%)</span></p>
         <div class="mc-btns">{link}</div>
         {review}
-        <p class="deal-meta">Adorama sent us this code on {_fmt_date(d["sent_on"])}. Codes carry no
-          end date, so if it's refused at checkout, the promotion has ended. We check the listing and
-          its list price against Adorama's feed every night; this deal comes down by {_fmt_date(d["expires_on"])}.</p>
+        <p class="deal-meta">Adorama sent us this code on {_fmt_date(d["sent_on"])}. {when}</p>
       </section>"""
 
 

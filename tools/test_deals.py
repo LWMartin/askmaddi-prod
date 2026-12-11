@@ -203,3 +203,78 @@ def test_badge_renders_code_and_prices_and_degrades_on_bad_data():
     assert B.deal_badge({}) == ""
     assert B.deal_badge({"deal": _deal(deal_price=409.0)}) == ""   # not a saving
     assert B.deal_badge({"deal": {"coupon_code": "X"}}) == ""        # missing prices
+
+
+# ── 2026-12-11: stated windows, feed image, our tracked link ───────────────
+BINOC = """Save $400 on the Fujinon Techno-Stabi 16x28 Waterproof Porro Prism Binoculars with 4 Degree Angle of View
+
+
+
+
+
+Orig Price: $949
+
+Price After Coupon Code: $549
+
+Coupon Code: ADORAMA400
+
+Link: https://www.adorama.com/fujinon-16-x-28-techno-stabi-image-stabilized-binoculars/p/fu600022987?
+
+COPY ENTIRE LINK
+
+Link with Tracking: https://prf.hn/click/camref:1101l5Pw9q/creativeref:1011l227818
+
+Partnerize Creative ID: 1011l227818
+
+11/27-11/30
+"""
+OUR = ("https://adorama.prf.hn/click/camref:1101l5Pw9q/creativeref:1110l15401/destination:"
+       "https%3A%2F%2Fwww.adorama.com%2Fx%2Fp%2Ffjimnevocia")
+
+
+def test_parses_the_binocular_email_and_its_window():
+    e, problems = D.parse_email(BINOC)
+    assert problems == []
+    assert e["title"].startswith("Fujinon Techno-Stabi 16x28")       # "Save $400 on the" dropped
+    assert (e["orig_price"], e["deal_price"], e["sku"]) == (949.0, 549.0, "fu600022987")
+    assert e["window_mmdd"] == [11, 27, 11, 30]
+    assert D.resolve_window([11, 27, 11, 30], date(2026, 12, 11)) == ("2026-11-27", "2026-11-30")
+    assert D.resolve_window([12, 28, 1, 3], date(2027, 1, 2)) == ("2026-12-28", "2027-01-03")
+    assert "window_mmdd" not in D.parse_email(EMAIL)[0]               # no window line, none read
+
+
+def test_add_resolves_the_window_to_ends_on(tmp_path, capsys):
+    em = tmp_path / "e.txt"
+    em.write_text(BINOC)
+    dp = tmp_path / "deals.json"
+    assert D.main(["add", "--email", str(em), "--sent-on", "2026-11-27",
+                   "--deals", str(dp), "--apply"]) == 0
+    (d,) = json.loads(dp.read_text())["deals"]
+    assert (d["starts_on"], d["ends_on"]) == ("2026-11-27", "2026-11-30")
+
+
+def test_a_stated_end_hides_the_deal_after_it(tmp_path):
+    deal = _deal(sent_on="2026-11-27", ends_on="2026-11-30")
+    live, _ = _judge(tmp_path, [deal], [_row()], day="2026-11-30", today=date(2026, 11, 30))
+    assert live and live[0]["expires_on"] == "2026-11-30"              # last day: still up
+    live, hidden = _judge(tmp_path, [deal], [_row()], day="2026-12-01", today=date(2026, 12, 1))
+    assert live == [] and "promotion ended 2026-11-30" in hidden[0]["reason"]
+
+
+def test_live_deal_takes_image_and_our_link_from_the_feed_row(tmp_path):
+    row = dict(_row(), product_url=OUR, image_url="http://www.adorama.com/images/x.jpg")
+    live, _ = _judge(tmp_path, [_deal()], [row])
+    assert live[0]["link_url"] == OUR                                  # our creative, exact product
+    assert live[0]["image_url"] == "https://www.adorama.com/images/x.jpg"
+    other = dict(row, product_url="https://www.adorama.com/x/p/fjimnevocia")   # not tracked
+    live, _ = _judge(tmp_path, [_deal()], [other])
+    assert live[0]["link_url"] == _deal()["affiliate_url"]             # falls back to the email's
+
+
+def test_page_shows_image_window_and_uses_our_link(tmp_path):
+    row = dict(_row(), product_url=OUR, image_url="https://img/x.jpg")
+    d = _build(tmp_path, [_deal(ends_on="2026-12-15")], [row])
+    html = (d / "index.html").read_text()
+    assert '<img class="deal-img" src="https://img/x.jpg"' in html
+    assert f'href="{OUR}"' in html
+    assert "runs through Dec 15, 2026" in html and "carry no end date" not in html

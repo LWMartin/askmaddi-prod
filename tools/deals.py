@@ -8,7 +8,9 @@ pulls, is whether the email's numbers still describe the product. A deal is
 shown only while ALL of these hold (otherwise hidden, with the reason):
 
   1. age      — sent on or after today minus MAX_AGE_DAYS (Lee 2026-12-09: 14);
-                re-pasting the same deal from a newer email resets the clock
+                re-pasting the same deal from a newer email resets the clock;
+                and not past a promotion end the email states ("11/27-11/30"
+                -> ends_on, 2026-12-11), when it states one
   2. snapshot — a feed snapshot no older than MAX_SNAPSHOT_AGE_DAYS exists
                 (no snapshot = fail closed: nothing is shown, nothing guessed)
   3. listed   — the product (its Adorama SKU, the /p/<sku> tail) is in that
@@ -69,6 +71,7 @@ def parse_email(text):
     entry, problems = {}, []
     title = next((ln.strip() for ln in text.splitlines()
                   if ln.strip() and not _LABEL.match(ln)), "")
+    title = re.sub(r"^Save\s+\$[\d,.]+\s+on\s+(the\s+)?", "", title, flags=re.I)  # the product, not the pitch
     if title:
         entry["title"] = title
     else:
@@ -90,10 +93,31 @@ def parse_email(text):
         a = entry["affiliate_url"]
         if not urllib.parse.urlparse(a).netloc.lower().endswith("prf.hn") or CAMREF not in a:
             problems.append(f"tracked link is not a prf.hn link on our account ({CAMREF})")
+    w = re.search(r"(?<![\d/])(\d{1,2})/(\d{1,2})\s*[-\u2013\u2014]\s*(\d{1,2})/(\d{1,2})(?![\d/])", text)
+    if w:
+        entry["window_mmdd"] = [int(w.group(1)), int(w.group(2)), int(w.group(3)), int(w.group(4))]
     o, d = entry.get("orig_price"), entry.get("deal_price")
     if o is not None and d is not None and not (0 < d < o):
         problems.append(f"price after code ${d:g} is not below the original ${o:g}")
     return entry, problems
+
+
+def resolve_window(mmdd, around):
+    """[m1, d1, m2, d2] from an email ("11/27-11/30") -> (starts_on, ends_on)
+    ISO dates in the year that puts the window nearest `around` (the date the
+    email was sent); an end month before the start month crosses New Year."""
+    m1, d1, m2, d2 = mmdd
+    best = None
+    for y in (around.year - 1, around.year, around.year + 1):
+        try:
+            start = date(y, m1, d1)
+            end = date(y + (1 if (m2, d2) < (m1, d1) else 0), m2, d2)
+        except ValueError:
+            return None
+        dist = 0 if start <= around <= end else min(abs((around - start).days), abs((around - end).days))
+        if best is None or dist < best[0]:
+            best = (dist, start, end)
+    return best[1].isoformat(), best[2].isoformat()
 
 
 def load_deals(path=DEALS_PATH):
@@ -139,6 +163,27 @@ def snapshot_rows(store, wanted, today):
     return sdate, index
 
 
+def _https(url):
+    """An image URL safe to put on an https page; '' when there is none."""
+    u = str(url or "").strip()
+    if u.startswith("//"):
+        u = "https:" + u
+    if u.startswith("http://"):
+        u = "https://" + u[len("http://"):]
+    return u if u.startswith("https://") else ""
+
+
+def our_link(feed_url, email_url):
+    """The link a deal's button uses: the feed row's own tracked deep link when
+    it is a prf.hn link on our account (it carries the site-wide creative ID
+    and the exact product as its destination, so it lands where we checked),
+    else the tracked link from Adorama's email."""
+    f = str(feed_url or "")
+    if "prf.hn/click" in f and CAMREF in f and sku_of(f):
+        return f
+    return email_url
+
+
 def _feed_price(row):
     try:
         return float(str(row.get("price") or "").replace("$", "").replace(",", ""))
@@ -168,6 +213,15 @@ def judge(deals, today, snapshot):
         if age > MAX_AGE_DAYS:
             hide(f"sent {age} days ago (cap {MAX_AGE_DAYS})")
             continue
+        ends = d.get("ends_on")
+        if ends:
+            try:
+                if today > date.fromisoformat(ends):
+                    hide(f"promotion ended {ends} (stated in Adorama's email)")
+                    continue
+            except ValueError:
+                hide(f"bad ends_on {ends!r}")
+                continue
         if sdate is None:
             hide(f"no fresh feed snapshot: {index}")
             continue
@@ -182,7 +236,13 @@ def judge(deals, today, snapshot):
             continue
         # no check date on the row: it would change every night and turn the
         # page into a daily heartbeat commit; the page says "checked nightly"
-        live.append(dict(d, expires_on=(sent + timedelta(days=MAX_AGE_DAYS)).isoformat()))
+        cap = sent + timedelta(days=MAX_AGE_DAYS)
+        if ends:
+            cap = min(cap, date.fromisoformat(ends))
+        row = next((r for r in rows if abs((_feed_price(r) or -1) - orig) <= PRICE_TOLERANCE), rows[0])
+        live.append(dict(d, expires_on=cap.isoformat(),
+                         image_url=_https(row.get("image_url")),
+                         link_url=our_link(row.get("product_url"), d.get("affiliate_url"))))
     live.sort(key=lambda d: (d["sent_on"], d["title"]), reverse=True)
     return live, hidden
 
@@ -195,6 +255,8 @@ def main(argv=None):
     a.add_argument("--sent-on", default=date.today().isoformat(),
                    help="date Adorama sent it, YYYY-MM-DD (default today)")
     a.add_argument("--card-id", default="", help="our card for this product, if any")
+    a.add_argument("--ends-on", default="", help="promotion end date YYYY-MM-DD, when the "
+                   "email states one (a 'MM/DD-MM/DD' line in the email is read automatically)")
     a.add_argument("--deals", default=str(DEALS_PATH))
     a.add_argument("--apply", action="store_true", help="write data/deals.json (default: dry run)")
     args = ap.parse_args(argv)
@@ -206,6 +268,15 @@ def main(argv=None):
     except ValueError:
         problems.append(f"--sent-on {args.sent_on!r} is not YYYY-MM-DD")
     entry["sent_on"] = args.sent_on
+    window = entry.pop("window_mmdd", None)
+    if args.ends_on:
+        entry["ends_on"] = args.ends_on
+    elif window and not problems:
+        resolved = resolve_window(window, date.fromisoformat(args.sent_on))
+        if resolved:
+            entry["starts_on"], entry["ends_on"] = resolved
+        else:
+            problems.append(f"window {window} is not a real date range")
     if args.card_id:
         entry["card_id"] = args.card_id
     print(json.dumps(entry, indent=2))
