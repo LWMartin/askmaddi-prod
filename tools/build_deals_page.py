@@ -58,7 +58,7 @@ def _money(x):
 
 
 def render_deal(d):
-    save = d["orig_price"] - d["deal_price"]
+    save = round(d["orig_price"] - d["deal_price"], 2)   # 749.95-349.95 is 400.00000000000006
     pct = round(save / d["orig_price"] * 100)
     review = (f'<a class="deal-review" href="/cards/{B.esc(d["card_id"])}/">'
               f'Our sourced review →</a>' if d.get("card_id") else "")
@@ -122,6 +122,11 @@ def build(deals_path, store, out_dir, today):
     wanted = {d.get("sku") for d in deals if d.get("sku")}
     sdate, index = D.snapshot_rows(store, wanted, today) if wanted else (None, "no deals")
     live, hidden = D.judge(deals, today, (sdate, index))
+    # A photo we host ourselves (browser/images/deals/<sku>.webp, added by hand)
+    # wins over the feed's image link: it can't break or change under us.
+    for d in live:
+        if (Path(out_dir) / "images" / "deals" / f"{d.get('sku')}.webp").is_file():
+            d["image_url"] = f"/images/deals/{d['sku']}.webp"
     out = Path(out_dir) / "deals"
     out.mkdir(parents=True, exist_ok=True)
     page = render_page(live)

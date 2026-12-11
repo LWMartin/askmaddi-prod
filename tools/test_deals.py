@@ -275,3 +275,18 @@ def test_page_shows_image_window_and_uses_our_link(tmp_path):
     assert '<img class="deal-img" src="https://img/x.jpg"' in html
     assert f'href="{OUR}"' in html
     assert "runs through Dec 15, 2026" in html and "carry no end date" not in html
+
+
+def test_self_hosted_photo_wins_over_the_feed_image(tmp_path):
+    row = dict(_row(), image_url="https://img/feed.jpg")
+    (tmp_path / "browser" / "images" / "deals").mkdir(parents=True)
+    (tmp_path / "browser" / "images" / "deals" / "fjimnevocia.webp").write_bytes(b"RIFF")
+    d = _build(tmp_path, [_deal()], [row])
+    html = (d / "index.html").read_text()
+    assert 'src="/images/deals/fjimnevocia.webp"' in html and "img/feed.jpg" not in html
+
+
+def test_saving_is_rounded_to_cents(tmp_path):
+    deal = _deal(orig_price=749.95, deal_price=349.95)
+    html = (_build(tmp_path, [deal], [_row(price="749.95")]) / "index.html").read_text()
+    assert "save $400 (53%)" in html
