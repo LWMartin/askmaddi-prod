@@ -1,7 +1,7 @@
 {
   "_description": "eBay-resolved canonical identity layer. Bridges to the editorial contamination registry via contamination_key; does not subsume it.",
   "version": "0.1.0",
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "skus": {
     "peak-design-pro-tripod": {
       "contamination_key": "peak-design-pro-tripod",
@@ -71514,7 +71514,7 @@
       "gtin": null,
       "marketplace_ids": {
         "ebay_epid": "",
-        "ebay_legacy_item_id": "960262910165",
+        "ebay_legacy_item_id": "307332287747",
         "amazon_asin": null
       },
       "unspsc": null,
@@ -71524,29 +71524,29 @@
       },
       "identity": {
         "brand": "Nikon",
-        "mpn": "20061",
+        "mpn": "",
         "gtin_provenance": {
           "chosen_source": null,
           "conflict": false,
           "observations": []
         },
-        "market_title": "** EXCELLENT ** Nikon AF-P Nikkor 70-300mm F/4.5-6.3G ED DX Zoom Lens",
-        "image": "https://i.ebayimg.com/images/g/mkIAAeSwOPZrD2k9/s-l1600.jpg",
+        "market_title": "Nikon AF-S NIKKOR 70-300mm F/4.5-5.6 VR ED G Lens for Full Frame FX F-mount EXC",
+        "image": "https://i.ebayimg.com/images/g/aGYAAeSw8XZrHbpn/s-l1600.jpg",
         "image_catalog": "",
         "price_seen": {
-          "value": "129.99",
+          "value": "168.15",
           "currency": "USD",
-          "as_of": "2026-12-05T04:01:10Z"
+          "as_of": "2026-12-13T08:01:22Z"
         }
       },
       "affiliate": {
-        "ebay_epn_url": "https://www.ebay.com/itm/960262910165?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "ebay_epn_url": "https://www.ebay.com/itm/307332287747?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
         "amazon_asin": null
       },
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-12-07T18:10:24Z"
+      "resolved_at": "2026-12-13T08:01:22Z"
     },
     "sky-watcher-skywatchr-eq8-tripod-sold": {
       "contamination_key": "sky-watcher-skywatchr-eq8-tripod-sold",
@@ -75492,6 +75492,533 @@
       "source": "resolved",
       "minted_needs_review": false,
       "resolved_at": "2026-12-12T08:00:54Z"
+    },
+    "panasonic-lumix-shx1": {
+      "contamination_key": "panasonic-lumix-shx1",
+      "vendor": "Panasonic",
+      "model": "lumix shx1",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "306682161613",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "body",
+      "marketplace_categories": {
+        "ebay_category_id": "31388"
+      },
+      "identity": {
+        "brand": "Panasonic",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Panasonic LUMIX DMC-G1 Camera BODY ONLY + accessories, original box",
+        "image": "https://i.ebayimg.com/images/g/IPIAAeSw7kZpUfyE/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "85.00",
+          "currency": "USD",
+          "as_of": "2026-12-13T08:00:29Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/306682161613?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8tL1qV1DaVve2dLaeYLcIz3uHO3rKWXibSATEwzNg0cx%2BQWf%2B2pyTFr1GcrF4RqfsNkz4nqo7sKKusUvcGn03GGX3e8A1fnhKVMWKo6bROzr5Z7qj9h9HLp1l1dyTufmkX6TXoAdrGeT8Oz4w871RGB%2B1Y5YY6DPlcSOwGvFK221w0gP9biDEHxH4tAJngh8E%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-13T08:00:29Z"
+    },
+    "olympus-150-400mm-f4-5": {
+      "contamination_key": "olympus-150-400mm-f4-5",
+      "vendor": "Olympus",
+      "model": "150 400mm f4.5",
+      "gtin": "04545350054175",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "820452258486",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "OM SYSTEM",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": "aspect",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "4545350054175",
+              "gtin14": "04545350054175",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "OM SYSTEM M.Zuiko Digital ED 150-400mm F/4.5 TC1.25x IS PRO -Near Mint- #318",
+        "image": "https://i.ebayimg.com/images/g/biQAAeSwKSVrF7ku/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "5434.00",
+          "currency": "USD",
+          "as_of": "2026-12-13T08:00:45Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/820452258486?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9joueYEMM6GJo1d6ZNHT40BMsIyq2dqpBmbNgbEW2yWSA97QEU1VWqJRrMgLIA8y92COqJ4hbxhsE2jvAfrGQLt3ImGC83el0gBy8Gyb4h4hlW47VHL5ub2tDRn4%2BUShB%2FCmqfLQg4Wk5oJdRpxyUIUJuMOGzuHu%2BZCKQsZbjo%2FteVZAWe%2FgIiugAryr18zeM%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-13T08:00:45Z"
+    },
+    "nebula-5100-axis-lite-handheld": {
+      "contamination_key": "nebula-5100-axis-lite-handheld",
+      "vendor": "Nebula",
+      "model": "5100 axis lite handheld",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "336289417855",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "support",
+      "marketplace_categories": {
+        "ebay_category_id": "30097"
+      },
+      "identity": {
+        "brand": "Nebula",
+        "mpn": "VDXNEFPNE510",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Nebula 5100 3-Axis Lite Handheld Gimbal with Built-In Encoder - SKU#1983808",
+        "image": "https://i.ebayimg.com/images/g/iaAAAeSwozxrHD3F/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "82.00",
+          "currency": "USD",
+          "as_of": "2026-12-13T08:02:50Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/336289417855?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-13T08:02:50Z"
+    },
+    "defy-g2x-gimbal": {
+      "contamination_key": "defy-g2x-gimbal",
+      "vendor": "Defy",
+      "model": "g2x gimbal",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "267181669892",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "172511"
+      },
+      "identity": {
+        "brand": "DEFY",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "DEFY G2X 3-axis Camera Gimbal",
+        "image": "https://i.ebayimg.com/images/g/X5EAAOSw1U5ny3nX/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "100.00",
+          "currency": "USD",
+          "as_of": "2026-12-13T08:03:12Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/267181669892?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-13T08:03:12Z"
+    },
+    "came-tv-dual-arm-gimbal-stabilizer": {
+      "contamination_key": "came-tv-dual-arm-gimbal-stabilizer",
+      "vendor": "Came-TV",
+      "model": "dual arm gimbal stabilizer",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "236328830661",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "support",
+      "marketplace_categories": {
+        "ebay_category_id": "30097"
+      },
+      "identity": {
+        "brand": "Came-TV",
+        "mpn": "VDXCAGS13",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "CAME-TV Dual-Arm Gimbal Stabilizer Vest - (3-13 lb Payload) SKU#1961508",
+        "image": "https://i.ebayimg.com/images/g/C0gAAeSwDS9rHC-G/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "257.00",
+          "currency": "USD",
+          "as_of": "2026-12-13T08:03:37Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/236328830661?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-13T08:03:37Z"
+    },
+    "canon-powershot-elph-180": {
+      "contamination_key": "canon-powershot-elph-180",
+      "vendor": "Canon",
+      "model": "powershot elph 180",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "227486578773",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "body",
+      "marketplace_categories": {
+        "ebay_category_id": "31388"
+      },
+      "identity": {
+        "brand": "Canon",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "CANON Powershot ELPH 180 20MP Digital Camera - GOOD CONDITION - TESTED",
+        "image": "https://i.ebayimg.com/images/g/CzQAAeSwTU5qDl7z/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "214.97",
+          "currency": "USD",
+          "as_of": "2026-12-13T08:04:04Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/227486578773?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-13T08:04:04Z"
+    },
+    "canon-180mm-f3-5": {
+      "contamination_key": "canon-180mm-f3-5",
+      "vendor": "Canon",
+      "model": "180mm f3.5",
+      "gtin": "00082966213335",
+      "marketplace_ids": {
+        "ebay_epid": "99731360",
+        "ebay_legacy_item_id": "307327229482",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Canon",
+        "mpn": "2539A007",
+        "gtin_provenance": {
+          "chosen_source": "product.gtins",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "product.gtins",
+              "identifier_type": "GTIN",
+              "raw": "0082966213335",
+              "gtin14": "00082966213335",
+              "valid": true
+            },
+            {
+              "source": "product.additionalProductIdentities",
+              "identifier_type": "UPC",
+              "raw": "0082966213335",
+              "gtin14": "00082966213335",
+              "valid": true
+            },
+            {
+              "source": "product.additionalProductIdentities",
+              "identifier_type": "EAN",
+              "raw": "0082966213335",
+              "gtin14": "00082966213335",
+              "valid": true
+            },
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "0082966213335",
+              "gtin14": "00082966213335",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Canon EF180mm F3.5L Macro USM [Top Mint] US Stock",
+        "image": "https://i.ebayimg.com/images/g/TgIAAeSwjplrGfTC/s-l1600.jpg",
+        "image_catalog": "https://i.ebayimg.com/images/g/GnEAAMXQobdQ8wCV/s-l640.jpg",
+        "price_seen": {
+          "value": "552.00",
+          "currency": "USD",
+          "as_of": "2026-12-13T08:04:29Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/307327229482?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FX3PL3ugUoS3tiTFO2nMImqoHuIfcoecLFTBNHsBU9OtEsX--EF2ZQFO8dGwVq5uJZBLkvqSnP9mPQLTS8gE2Xg32uV%2FpEFYpoQj8J8HhQQ1Wcq1fcZotbD%2F7moZh%2FAvG7KGaWEpme8ySjhT%2FlqObLm6x60JDjyL%2Fcik17lKbV5ZIVdmIKlcz%2FIAarEwRuB%2BE%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-13T08:04:29Z"
+    },
+    "olympus-40-150mm-f3-5": {
+      "contamination_key": "olympus-40-150mm-f3-5",
+      "vendor": "Olympus",
+      "model": "40 150mm f3.5",
+      "gtin": "07487485684490",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "227546234790",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "OM SYSTEM",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": "aspect",
+          "conflict": true,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "EAN",
+              "raw": "7487485684490",
+              "gtin14": "07487485684490",
+              "valid": true
+            },
+            {
+              "source": "aspect",
+              "identifier_type": "ISBN",
+              "raw": "7487485684490",
+              "gtin14": "07487485684490",
+              "valid": true
+            },
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "840102142808",
+              "gtin14": "00840102142808",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Olympus M.Zuiko Digital 40-150mm F4.0-5.6 R Black for Micro Four Thirds",
+        "image": "https://i.ebayimg.com/images/g/ugEAAeSweVRqvTir/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "117.28",
+          "currency": "USD",
+          "as_of": "2026-12-13T10:02:18Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/227546234790?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8KtPchz7EbSlMAqfNYvP2Zxac6cP7S6ICCgsK7U4H5MyavsXHBZiF7YYNb%2Fni2xeSuFMNdNPech5mEJxZRw0plnoh6Rm9dtsGijGZPI5TCWUTEfqnAjevbM4oOVskrGlSMBBWP7BHxD7fR2pL1Sl9hzCjH6KU6KN1c73GGacK1YPj10eyzxT%2BO38EShf%2Fm4Jk%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-13T10:02:18Z"
+    },
+    "leica-sf-40-ttl-flash": {
+      "contamination_key": "leica-sf-40-ttl-flash",
+      "vendor": "Leica",
+      "model": "sf 40 ttl flash",
+      "gtin": "00799429146245",
+      "marketplace_ids": {
+        "ebay_epid": "10018478879",
+        "ebay_legacy_item_id": "327493508936",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "48515"
+      },
+      "identity": {
+        "brand": "Leica",
+        "mpn": "14624",
+        "gtin_provenance": {
+          "chosen_source": "product.gtins",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "product.gtins",
+              "identifier_type": "GTIN",
+              "raw": "0799429146245",
+              "gtin14": "00799429146245",
+              "valid": true
+            },
+            {
+              "source": "product.additionalProductIdentities",
+              "identifier_type": "UPC",
+              "raw": "0799429146245",
+              "gtin14": "00799429146245",
+              "valid": true
+            },
+            {
+              "source": "product.additionalProductIdentities",
+              "identifier_type": "EAN",
+              "raw": "0799429146245",
+              "gtin14": "00799429146245",
+              "valid": true
+            },
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "0799429146245",
+              "gtin14": "00799429146245",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Leica SF 40 TTL Flash, GN 131.23' / 40m, ISO100",
+        "image": "https://i.ebayimg.com/images/g/lXcAAeSws9drE9YZ/s-l1600.jpg",
+        "image_catalog": "https://i.ebayimg.com/images/g/xgcAAOSw7aBeTa2R/s-l640.jpg",
+        "price_seen": {
+          "value": "526.00",
+          "currency": "USD",
+          "as_of": "2026-12-13T10:02:42Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/327493508936?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-13T10:02:42Z"
+    },
+    "sony-40mm-f2-5": {
+      "contamination_key": "sony-40mm-f2-5",
+      "vendor": "Sony",
+      "model": "40mm f2.5",
+      "gtin": "00027242922600",
+      "marketplace_ids": {
+        "ebay_epid": "22045661383",
+        "ebay_legacy_item_id": "407417845841",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Sony",
+        "mpn": "SEL40F25G",
+        "gtin_provenance": {
+          "chosen_source": "product.gtins",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "product.gtins",
+              "identifier_type": "GTIN",
+              "raw": "0027242922600",
+              "gtin14": "00027242922600",
+              "valid": true
+            },
+            {
+              "source": "product.additionalProductIdentities",
+              "identifier_type": "UPC",
+              "raw": "0027242922600",
+              "gtin14": "00027242922600",
+              "valid": true
+            },
+            {
+              "source": "product.additionalProductIdentities",
+              "identifier_type": "EAN",
+              "raw": "0027242922600",
+              "gtin14": "00027242922600",
+              "valid": true
+            },
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "0027242922600",
+              "gtin14": "00027242922600",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Sony FE 40mm f/2.5 G E-Mount Standard Prime SEL40F25G Auto & Manual Lens",
+        "image": "https://i.ebayimg.com/images/g/9EgAAeSwYqZrFwYG/s-l1600.jpg",
+        "image_catalog": "https://i.ebayimg.com/images/g/jdEAAOSwzxNhG990/s-l640.jpg",
+        "price_seen": {
+          "value": "499.99",
+          "currency": "USD",
+          "as_of": "2026-12-13T10:03:33Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/407417845841?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-13T10:03:33Z"
     }
   },
   "substrate": [
