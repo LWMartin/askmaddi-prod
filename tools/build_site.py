@@ -2247,8 +2247,17 @@ SITEMAP_STATIC_PAGES = ["/", "/mission.html", "/privacy.html", "/terms.html",
                         "/review-badge.html"]
 
 
+def live_deal_count(out_dir):
+    """How many deals browser/deals/live.json holds (0 when absent/unreadable)."""
+    try:
+        deals = json.loads((Path(out_dir) / "deals" / "live.json").read_text(encoding="utf-8"))
+        return len(deals.get("deals") or [])
+    except (OSError, ValueError, AttributeError):
+        return 0
+
+
 def write_sitemap(out_dir, cards, guides=None, brands=None, vs_slugs=None,
-                  surface_urls=None):
+                  surface_urls=None, deals_live=False):
     """browser/sitemap.xml — static pages + every card page + every use-case
     guide + the brand index and each brand page, lastmod from card data.
     Derived artifact: regenerates from cards + guides + brands, so Stage 6
@@ -2278,6 +2287,10 @@ def write_sitemap(out_dir, cards, guides=None, brands=None, vs_slugs=None,
         entries += [url_el(f"{BASE_URL}/vs/", home_mod)]
         entries += [url_el(f"{BASE_URL}/vs/{slug}/", home_mod)
                     for slug in sorted(vs_slugs)]
+    if deals_live:
+        # /deals/ is listed only while it holds a live deal: an empty deals page
+        # is thin (it also carries noindex then — build_deals_page.py).
+        entries += [url_el(f"{BASE_URL}/deals/")]
     if surface_urls:
         # Long-tail derived surfaces (where-they-split / specs / fit) + their hubs.
         # /aspect/ pages are EXCLUDED from the sitemap on purpose: ~1,288 thin
@@ -3708,7 +3721,8 @@ def main():
 
     if args.sitemap:
         spath = write_sitemap(out, cards, guides=guides, brands=brands,
-                              vs_slugs=vs_slugs, surface_urls=surface_urls)
+                              vs_slugs=vs_slugs, surface_urls=surface_urls,
+                              deals_live=live_deal_count(out) > 0)
         print(f"  \u2713 sitemap \u2192 {spath} ({len(cards)} card urls + {len(guides)} guide urls "
               f"+ {len(brands)} brand urls + {len(vs_slugs)} vs urls "
               f"+ {len(surface_urls)} surface urls + {len(SITEMAP_STATIC_PAGES)} static)")

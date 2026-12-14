@@ -88,28 +88,32 @@ def render_deal(d):
 
 def render_page(live, base_url=B.BASE_URL):
     canonical = f"{base_url}/deals/"
+    # An empty deals page is thin: keep it out of the index until a deal is live
+    # (build_site also lists /deals/ in the sitemap only while one is).
+    robots = "" if live else '\n<meta name="robots" content="noindex">'
     body = ("\n".join(render_deal(d) for d in live) if live else
             '\n      <p class="deal-none">No live deals right now. When Adorama sends us a coupon, '
             'it appears here for up to two weeks.</p>')
-    desc = ("Camera gear deals from Adorama's coupon codes, each checked nightly against "
-            "Adorama's own listing and price.")
+    desc = ("Camera gear deals and coupon codes on cameras, lenses and optics from Adorama, "
+            "each checked nightly against Adorama's own listing and price.")
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Camera gear deals and coupon codes | AskMaddi</title>
-<link rel="canonical" href="{B.esc(canonical)}">
+<title>Camera Gear Deals &amp; Coupon Codes | AskMaddi</title>
+<link rel="canonical" href="{B.esc(canonical)}">{robots}
 <meta name="description" content="{B.esc(desc)}">
-<meta property="og:title" content="Camera gear deals and coupon codes — AskMaddi">
+<meta property="og:title" content="Camera Gear Deals &amp; Coupon Codes — AskMaddi">
 <meta property="og:url" content="{B.esc(canonical)}">
 {PS.head_assets()}<style>{PC.STRIP_CSS}{DEALS_CSS}</style>
 </head>
 <body data-page="deals">
-{PS.open_page()}      <h1>Deals</h1>
-      <p class="g-criteria-intro">Coupon codes Adorama sends us, shown while the listing and its
-        list price still match what they sent. We don't pick these for quality — follow a product
-        to its sourced review for that.</p>
+{PS.open_page()}      <h1>Camera Gear Deals &amp; Coupon Codes</h1>
+      <p class="g-criteria-intro">Current coupon codes on cameras, lenses and optics from Adorama,
+        shown only while Adorama's own listing and list price still match the deal they sent us.
+        We check every deal against Adorama's feed nightly and take it down when it no longer holds.
+        We don't pick these for quality — follow a product to its sourced review for that.</p>
 {body}
       <p class="mc-disc">{PC.DISCLOSURE}</p>
 {PS.close_page()}{PC.measure_tags()}</body>

@@ -290,3 +290,27 @@ def test_saving_is_rounded_to_cents(tmp_path):
     deal = _deal(orig_price=749.95, deal_price=349.95)
     html = (_build(tmp_path, [deal], [_row(price="749.95")]) / "index.html").read_text()
     assert "save $400 (53%)" in html
+
+
+# ── 2026-12-14: named for search; indexed only while a deal is live ────────
+def test_page_named_for_search_and_indexable_while_live(tmp_path):
+    html = (_build(tmp_path, [_deal()], [_row()]) / "index.html").read_text()
+    assert "<title>Camera Gear Deals &amp; Coupon Codes | AskMaddi</title>" in html
+    assert "<h1>Camera Gear Deals &amp; Coupon Codes</h1>" in html
+    assert 'name="robots"' not in html
+
+
+def test_empty_page_is_noindex(tmp_path):
+    html = (_build(tmp_path, [_deal(sent_on="2026-11-01")], [_row()]) / "index.html").read_text()
+    assert '<meta name="robots" content="noindex">' in html
+
+
+def test_sitemap_lists_deals_only_while_live(tmp_path):
+    (tmp_path / "deals").mkdir()
+    (tmp_path / "deals" / "live.json").write_text(json.dumps({"deals": [_deal()]}))
+    assert B.live_deal_count(tmp_path) == 1
+    B.write_sitemap(tmp_path, [], deals_live=True)
+    assert "https://askmaddi.com/deals/" in (tmp_path / "sitemap.xml").read_text()
+    B.write_sitemap(tmp_path, [], deals_live=False)
+    assert "/deals/" not in (tmp_path / "sitemap.xml").read_text()
+    assert B.live_deal_count(tmp_path / "nowhere") == 0
