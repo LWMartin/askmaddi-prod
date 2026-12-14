@@ -3,6 +3,7 @@
 
 Read-only. Python 3.9 compatible. Run as root (reads /var/log/httpd):
     python3 /opt/askmaddi-prod/tools/crawler_hits.py [DAYS]   (default 30)
+    python3 /opt/askmaddi-prod/tools/crawler_hits.py 30 --404 ChatGPT-User,OAI-SearchBot
 
 Why (2026-12-14): the December prompt panel found AskMaddi cited nowhere by
 ChatGPT or Google AI Mode. Before anything else: do the crawlers those
@@ -70,11 +71,13 @@ def tally(lines, cutoff):
         if when is None or when < cutoff:
             continue
         s = stats.setdefault(name, {"hits": 0, "pages": set(), "status": collections.Counter(),
-                                    "money": 0, "last": None})
+                                    "money": 0, "last": None, "missing": collections.Counter()})
         path = m.group(4).split("?")[0]
         s["hits"] += 1
         s["pages"].add(path)
         s["status"][m.group(5)] += 1
+        if m.group(5) == "404":
+            s["missing"][path] += 1
         if MONEY.match(path):
             s["money"] += 1
         if s["last"] is None or when > s["last"]:
@@ -95,25 +98,46 @@ def read_lines(files):
 
 def report(stats, days):
     out = [f"Crawler visits to the origin, last {days} days"]
-    out.append(f"{'crawler':<15}{'hits':>7}{'pages':>7}{'money':>7}  {'status':<24}last seen")
+    out.append(f"{'crawler':<15}{'hits':>7}{'pages':>7}{'money':>7}  {'status':<36}last seen")
     for name, _ in CRAWLERS:
         s = stats.get(name)
         if not s:
-            out.append(f"{name:<15}{0:>7}{0:>7}{0:>7}  {'-':<24}never")
+            out.append(f"{name:<15}{0:>7}{0:>7}{0:>7}  {'-':<36}never")
             continue
         st = " ".join(f"{k}:{v}" for k, v in sorted(s["status"].items()))
-        out.append(f"{name:<15}{s['hits']:>7}{len(s['pages']):>7}{s['money']:>7}  {st:<24}"
+        out.append(f"{name:<15}{s['hits']:>7}{len(s['pages']):>7}{s['money']:>7}  {st:<35} "
                    f"{s['last'].strftime('%Y-%m-%d')}")
     return "\n".join(out)
 
 
+def report_missing(stats, names, top=25):
+    """The pages these crawlers asked for and got 404 — across them, most-asked first."""
+    total = collections.Counter()
+    for n in names:
+        total.update((stats.get(n) or {}).get("missing") or {})
+    out = [f"404s for {', '.join(names)}: {sum(total.values())} hits on {len(total)} paths"]
+    out += [f"{c:>6}  {p}" for p, c in total.most_common(top)]
+    return "\n".join(out)
+
+
 def main():
-    days = int(sys.argv[1]) if len(sys.argv) > 1 else 30
+    # crawler_hits.py [DAYS] [--404 NAME[,NAME...]]
+    args = sys.argv[1:]
+    missing_for = None
+    if "--404" in args:
+        i = args.index("--404")
+        missing_for = (args[i + 1] if i + 1 < len(args) else "").split(",")
+        args = args[:i] + args[i + 2:]
+    days = int(args[0]) if args else 30
     files = sorted(glob.glob(LOG_GLOB))
     if not files:
         sys.exit("No log files match " + LOG_GLOB + " (run as root?)")
     cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=days)
-    print(report(tally(read_lines(files), cutoff), days))
+    stats = tally(read_lines(files), cutoff)
+    print(report(stats, days))
+    if missing_for:
+        print()
+        print(report_missing(stats, [n for n in missing_for if n]))
 
 
 if __name__ == "__main__":

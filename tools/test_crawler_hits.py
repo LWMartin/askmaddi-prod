@@ -61,3 +61,21 @@ def test_cli_reads_plain_and_gz_logs(tmp_path):
                          capture_output=True, text=True, check=True).stdout
     rows = {l.split()[0]: l.split()[1] for l in out.splitlines()[2:]}
     assert rows["Bingbot"] == "1" and rows["OAI-SearchBot"] == "1" and rows["Googlebot"] == "0"
+
+
+def test_missing_pages_listed_across_crawlers_and_cli(tmp_path):
+    CU = "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot"
+    lines = [line(CU, "/cards/old-slug/", "404"), line(CU, "/cards/old-slug/", "404"),
+             line(OAI, "/cards/old-slug/?x=1", "404"), line(OAI, "/vs/gone/", "404"),
+             line(BING, "/nope/", "404"), line(OAI, "/cards/ok/", "200")]
+    rep = C.report_missing(C.tally(lines, CUT), ["ChatGPT-User", "OAI-SearchBot"])
+    rows = rep.splitlines()
+    assert rows[0].startswith("404s for ChatGPT-User, OAI-SearchBot: 4 hits on 2 paths")
+    assert rows[1].split() == ["3", "/cards/old-slug/"] and "/nope/" not in rep
+    today = datetime.datetime.now(datetime.timezone.utc).strftime("%d/%b/%Y:%H:%M:%S +0000")
+    (tmp_path / "askmaddi.com-access.log").write_text(line(CU, "/cards/x/", "404", when=today) + "\n")
+    env = dict(os.environ, CH_LOG=str(tmp_path / "askmaddi.com-access.log*"))
+    out = subprocess.run([sys.executable, C.__file__, "30", "--404", "ChatGPT-User"], env=env,
+                         capture_output=True, text=True, check=True).stdout
+    assert "1 hits on 1 paths" in out and "/cards/x/" in out
+    assert all(len(l.split()) >= 2 for l in out.splitlines()[2:12])   # status no longer runs into date
