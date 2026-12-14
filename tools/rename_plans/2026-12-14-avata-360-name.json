@@ -1,0 +1,13 @@
+{
+ "_description": "The card is the DJI Avata 360 (announced 2026-03-26), but its name was taken from a bundle listing title ('Avata360 Motion Goggles N3 + 3Batteries'). The source side was already fixed 2026-12-07 (contamination registry v1.24.0 entry dji-avata-360, spine contamination_key -> dji-avata-360, card requeued): the live card still shows the pre-fix corpus (4 of 18 sources about the Avata 360) until its rebuild is approved at /admin/publish. Apply this rename only after checking the queue record's state (regather_card dry run), so the published rebuild carries the name.",
+ "rule_approved_by": "Lee, 2026-11-18",
+ "rows_derived_on": "2026-12-14",
+ "rows_applied_by": "Lee, on the box (dry run first)",
+ "renames": [
+  {
+   "slug": "dji-avata360-motion-goggles-n3-3batteries",
+   "old": "DJI Avata360 Motion Goggles N3 + 3Batteries",
+   "new": "DJI Avata 360"
+  }
+ ]
+}
