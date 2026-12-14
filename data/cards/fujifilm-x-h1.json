@@ -8,11 +8,11 @@
     "model": "x h1",
     "sku_alt_names": [],
     "category": "body",
-    "subcategory": "mirrorless",
+    "subcategory": "unknown",
     "year_introduced": null,
+    "body_type": "Mirrorless",
     "image_thumb": "https://i.ebayimg.com/images/g/ULEAAOSw4-Rf6c8O/s-l640.jpg",
-    "image_source": "ebay_catalog",
-    "body_type": "Mirrorless"
+    "image_source": "ebay_catalog"
   },
   "pricing": {
     "msrp_usd": null,
@@ -22,31 +22,26 @@
     "affiliate_url": null,
     "used_market": {
       "source": "ebay",
-      "bands": {
-        "refurbished": 653.0,
-        "pre_owned": 555.0
-      },
+      "bands": {},
       "sold_last_90d": 0,
       "search_url": null,
-      "affiliate_url": null,
-      "sample_size": 31,
-      "price_updated_at": "2026-12-14T10:10:55.858396+00:00"
+      "affiliate_url": null
     },
-    "price_updated_at": "2026-11-30T12:49:13.428766+00:00"
+    "price_updated_at": "2026-12-12T10:53:23.323626+00:00"
   },
   "freshness": {
     "created_at": "2026-11-30T12:49:13.383448+00:00",
-    "last_built": "2026-11-30T12:49:13.383448+00:00",
-    "last_checked": "2026-11-30T12:49:13.383448+00:00",
-    "source_count": 19,
+    "last_built": "2026-12-12T10:53:23.282914+00:00",
+    "last_checked": "2026-12-12T10:53:23.282914+00:00",
+    "source_count": 21,
     "source_types": {
-      "pro": 19
+      "pro": 21
     },
     "build_model": "classifier-v1",
     "build_version": "stage6-v0.2"
   },
   "confidence": {
-    "overall": "medium",
+    "overall": "high",
     "per_axis": {
       "burst_buffer": "high",
       "mount_compat": "high",
@@ -54,12 +49,12 @@
       "handling": "high",
       "image_quality": "high",
       "stabilization": "high",
-      "autofocus_body": "medium",
+      "autofocus_body": "high",
       "evf_lcd": "high",
-      "battery_life": "high",
       "sensor_performance": "high",
-      "generation_context": "high",
+      "battery_life": "high",
       "price": "high",
+      "generation_context": "high",
       "build": "medium",
       "weight": "medium",
       "connectivity": "medium",
@@ -949,9 +944,9 @@
       "measurement": null,
       "sentiment": {
         "pos": 32,
-        "neu": 40,
+        "neu": 41,
         "neg": 7,
-        "total": 79,
+        "total": 80,
         "sources": [
           {
             "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-h1",
@@ -1474,6 +1469,14 @@
             "witness": "firsthand"
           },
           {
+            "source_id": "youtube-pete-coco-photography-is-this-the-best-camera-fujifilm-ever-made",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=v5LJJHBgU_Q",
+            "weight": 0.75,
+            "quote_excerpt": "I have a Canon RF full-frame system that I use for a lot of my corporate work, a lot of my headshot and portrait work in the studio.",
+            "witness": "firsthand"
+          },
+          {
             "source_id": "youtube-samuel-streetlife-my-workhorse-fujifilm-camera-just-became-stupidly-cheap",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=rI5HRmQqVq8",
@@ -1589,17 +1592,17 @@
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 14,
-        "polarity_agreement": 0.643,
+        "source_count": 15,
+        "polarity_agreement": 0.6,
         "dominant_polarity": "pos",
-        "max_source_share": 0.291,
+        "max_source_share": 0.287,
         "contested": false
       },
       "notes": [],
       "face_quote": {
-        "quote_excerpt": "I have it for just about every mount.",
-        "source_id": "youtube-the-growing-pro-is-the-fujifilm-xh-1-a-camera-worth-buying-in-2026-for-photo-or-video",
-        "url": "https://www.youtube.com/watch?v=KXyNgj23EGA"
+        "quote_excerpt": "I have a Canon RF full-frame system that I use for a lot of my corporate work, a lot of my headshot and portrait work in the studio.",
+        "source_id": "youtube-pete-coco-photography-is-this-the-best-camera-fujifilm-ever-made",
+        "url": "https://www.youtube.com/watch?v=v5LJJHBgU_Q"
       }
     },
     {
@@ -1609,9 +1612,9 @@
       "measurement": null,
       "sentiment": {
         "pos": 15,
-        "neu": 53,
-        "neg": 9,
-        "total": 77,
+        "neu": 54,
+        "neg": 11,
+        "total": 80,
         "sources": [
           {
             "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-h1",
@@ -2190,6 +2193,30 @@
             "witness": "firsthand"
           },
           {
+            "source_id": "youtube-sergio-p-the-x-h1-is-the-perfect-camera-unless-youre-a-bad-photographer",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=sK4CNIOtsa8",
+            "weight": 0.75,
+            "quote_excerpt": "is absolute garbage okay yeah so the new camera can do some technical things that the old one can't like 4K 60 instead of 30.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-sergio-p-the-x-h1-is-the-perfect-camera-unless-youre-a-bad-photographer",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=sK4CNIOtsa8",
+            "weight": 0.75,
+            "quote_excerpt": "let's pretend your clients can even tell the difference from your phone shooting 4K 60, can you use a full HD clip for that one part of the slow-mo that you want?",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-sergio-p-the-x-h1-is-the-perfect-camera-unless-youre-a-bad-photographer",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=sK4CNIOtsa8",
+            "weight": 0.75,
+            "quote_excerpt": "we've got Ricky Bobby mentality about our gear what else can this camera do I guess there's this 3.5mm Jack that the other one doesn't but if you're serious about video you're probably gonna have an external recorder so that you can plug your 3.5mm in anyway and if you're strictly a photographer…",
+            "witness": "firsthand"
+          },
+          {
             "source_id": "youtube-the-growing-pro-is-the-fujifilm-xh-1-a-camera-worth-buying-in-2026-for-photo-or-video",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=KXyNgj23EGA",
@@ -2233,10 +2260,10 @@
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 15,
-        "polarity_agreement": 0.733,
+        "source_count": 16,
+        "polarity_agreement": 0.688,
         "dominant_polarity": "neu",
-        "max_source_share": 0.338,
+        "max_source_share": 0.325,
         "contested": false
       },
       "notes": [],
@@ -2252,10 +2279,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 32,
+        "pos": 34,
         "neu": 10,
         "neg": 12,
-        "total": 54,
+        "total": 56,
         "sources": [
           {
             "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-h1",
@@ -2554,6 +2581,14 @@
             "witness": "firsthand"
           },
           {
+            "source_id": "youtube-pete-coco-photography-is-this-the-best-camera-fujifilm-ever-made",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=v5LJJHBgU_Q",
+            "weight": 0.75,
+            "quote_excerpt": "Number one, this camera is with the grip just it's really ergonomically, especially for a guy like me.",
+            "witness": "unattested"
+          },
+          {
             "source_id": "youtube-samuel-streetlife-my-workhorse-fujifilm-camera-just-became-stupidly-cheap",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=rI5HRmQqVq8",
@@ -2600,6 +2635,14 @@
             "weight": 0.75,
             "quote_excerpt": "You know, you got your shutter speed dial, your ISO dial, you've got aperture rings on most of your lenses, or you can use the control dials on the front and the back of the grip and the LCD display like you would a more modern styled camera from another camera manufacturer.",
             "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-sergio-p-the-x-h1-is-the-perfect-camera-unless-youre-a-bad-photographer",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=sK4CNIOtsa8",
+            "weight": 0.75,
+            "quote_excerpt": "may not be perfect but I do love that you can go from one camera to the next without skipping a Beat and for video specifically look at this grip the grip on this xh1 is Beefy it feels like a real grip again I guess I've been shooting with the x-pro 3 for so long and though I absolutely",
+            "witness": "firsthand"
           },
           {
             "source_id": "youtube-snappiness-the-most-undervalued-fujifilm-today",
@@ -2693,10 +2736,10 @@
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 15,
-        "polarity_agreement": 0.733,
+        "source_count": 17,
+        "polarity_agreement": 0.765,
         "dominant_polarity": "pos",
-        "max_source_share": 0.185,
+        "max_source_share": 0.179,
         "contested": false
       },
       "notes": [],
@@ -2712,10 +2755,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 23,
+        "pos": 26,
         "neu": 24,
         "neg": 6,
-        "total": 53,
+        "total": 56,
         "sources": [
           {
             "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-h1",
@@ -3110,6 +3153,22 @@
             "witness": "firsthand"
           },
           {
+            "source_id": "youtube-pete-coco-photography-is-this-the-best-camera-fujifilm-ever-made",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=v5LJJHBgU_Q",
+            "weight": 0.75,
+            "quote_excerpt": "I love the black and whites because the sensor in this camera uh definitely produces really rich, deep blacks.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-pete-coco-photography-is-this-the-best-camera-fujifilm-ever-made",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=v5LJJHBgU_Q",
+            "weight": 0.75,
+            "quote_excerpt": "I feel like they give you all the sharpness and detail you need and all the latitude you need to make a beautiful final image.",
+            "witness": "firsthand"
+          },
+          {
             "source_id": "youtube-samuel-streetlife-my-workhorse-fujifilm-camera-just-became-stupidly-cheap",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=rI5HRmQqVq8",
@@ -3134,6 +3193,14 @@
             "witness": "unattested"
           },
           {
+            "source_id": "youtube-sergio-p-the-x-h1-is-the-perfect-camera-unless-youre-a-bad-photographer",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=sK4CNIOtsa8",
+            "weight": 0.75,
+            "quote_excerpt": "it's coloured paper and some sweets and that body of work alone brings in so much more to my career than an identical camera that had an extra two megapixels.",
+            "witness": "firsthand"
+          },
+          {
             "source_id": "youtube-vahagraphy-street-photography-with-fujifilm-fuji-x-h1-review-in-2022",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=qJ5QDfR1zZM",
@@ -3145,11 +3212,11 @@
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 12,
-        "polarity_agreement": 0.583,
+        "source_count": 14,
+        "polarity_agreement": 0.643,
         "dominant_polarity": "pos",
-        "max_source_share": 0.377,
-        "contested": true
+        "max_source_share": 0.357,
+        "contested": false
       },
       "notes": [],
       "face_quote": {
@@ -3164,10 +3231,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 17,
+        "pos": 18,
         "neu": 25,
         "neg": 9,
-        "total": 51,
+        "total": 52,
         "sources": [
           {
             "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-h1",
@@ -3554,6 +3621,14 @@
             "witness": "unattested"
           },
           {
+            "source_id": "youtube-sergio-p-the-x-h1-is-the-perfect-camera-unless-youre-a-bad-photographer",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=sK4CNIOtsa8",
+            "weight": 0.75,
+            "quote_excerpt": "love how she looks and feels if you're shooting handheld video like I am this grip really does make a huge difference and it goes a long way.",
+            "witness": "firsthand"
+          },
+          {
             "source_id": "youtube-tony-chelsea-northrup-fujifilm-x-h1-review-vs-x-t2-sony-a7-iii",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=j2MjQrBxUtY",
@@ -3581,10 +3656,10 @@
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 13,
-        "polarity_agreement": 0.538,
+        "source_count": 14,
+        "polarity_agreement": 0.5,
         "dominant_polarity": "neu",
-        "max_source_share": 0.196,
+        "max_source_share": 0.192,
         "contested": true
       },
       "notes": [],
@@ -3602,8 +3677,8 @@
       "sentiment": {
         "pos": 9,
         "neu": 22,
-        "neg": 9,
-        "total": 40,
+        "neg": 10,
+        "total": 41,
         "sources": [
           {
             "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-h1",
@@ -3902,6 +3977,14 @@
             "witness": "firsthand"
           },
           {
+            "source_id": "youtube-sergio-p-the-x-h1-is-the-perfect-camera-unless-youre-a-bad-photographer",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=sK4CNIOtsa8",
+            "weight": 0.75,
+            "quote_excerpt": "were they also missing every single shot because the AF was .001 seconds lower?",
+            "witness": "unattested"
+          },
+          {
             "source_id": "youtube-tony-chelsea-northrup-fujifilm-x-h1-review-vs-x-t2-sony-a7-iii",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=j2MjQrBxUtY",
@@ -3927,12 +4010,12 @@
           }
         ]
       },
-      "confidence": "medium",
+      "confidence": "high",
       "convergence": {
-        "source_count": 9,
-        "polarity_agreement": 0.444,
+        "source_count": 10,
+        "polarity_agreement": 0.4,
         "dominant_polarity": "neu",
-        "max_source_share": 0.3,
+        "max_source_share": 0.293,
         "contested": true
       },
       "notes": []
@@ -3946,9 +4029,9 @@
       "measurement": null,
       "sentiment": {
         "pos": 17,
-        "neu": 15,
+        "neu": 16,
         "neg": 7,
-        "total": 39,
+        "total": 40,
         "sources": [
           {
             "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-h1",
@@ -4231,6 +4314,14 @@
             "witness": "firsthand"
           },
           {
+            "source_id": "youtube-pete-coco-photography-is-this-the-best-camera-fujifilm-ever-made",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=v5LJJHBgU_Q",
+            "weight": 0.75,
+            "quote_excerpt": "You have this digital LCD screen.",
+            "witness": "unattested"
+          },
+          {
             "source_id": "youtube-samuel-streetlife-my-workhorse-fujifilm-camera-just-became-stupidly-cheap",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=rI5HRmQqVq8",
@@ -4266,10 +4357,10 @@
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 14,
-        "polarity_agreement": 0.571,
+        "source_count": 15,
+        "polarity_agreement": 0.533,
         "dominant_polarity": "pos",
-        "max_source_share": 0.179,
+        "max_source_share": 0.175,
         "contested": true
       },
       "notes": [],
@@ -4277,6 +4368,338 @@
         "quote_excerpt": "So the Viewfinder is great.",
         "source_id": "youtube-samuel-streetlife-my-workhorse-fujifilm-camera-just-became-stupidly-cheap",
         "url": "https://www.youtube.com/watch?v=rI5HRmQqVq8"
+      }
+    },
+    {
+      "axis_id": "sensor_performance",
+      "display_name": "Sensor Performance",
+      "axis_type": "detail",
+      "measurement": null,
+      "sentiment": {
+        "pos": 15,
+        "neu": 13,
+        "neg": 10,
+        "total": 38,
+        "sources": [
+          {
+            "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-h1",
+            "source_type": "reviewer_blog",
+            "url": "https://www.photoreview.com.au/reviews/advanced-compact-cameras/interchangeable-lens/fujifilm-x-h1/",
+            "weight": 0.75,
+            "quote_excerpt": "The native ISO range is the same as the other cameras and ranges from ISO 200 to ISO 12,800,with extensions to ISO.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-h1",
+            "source_type": "reviewer_blog",
+            "url": "https://www.photoreview.com.au/reviews/advanced-compact-cameras/interchangeable-lens/fujifilm-x-h1/",
+            "weight": 0.75,
+            "quote_excerpt": "100, 125 and 160 at the low end and ISO 25600 and ISO 51200 beyond the native range.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-h1",
+            "source_type": "reviewer_blog",
+            "url": "https://www.photoreview.com.au/reviews/advanced-compact-cameras/interchangeable-lens/fujifilm-x-h1/",
+            "weight": 0.75,
+            "quote_excerpt": "High ISO performance was outstanding.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-h1",
+            "source_type": "reviewer_blog",
+            "url": "https://www.photoreview.com.au/reviews/advanced-compact-cameras/interchangeable-lens/fujifilm-x-h1/",
+            "weight": 0.75,
+            "quote_excerpt": "settings up to ISO 12800 were clean and noise-free and there was little evidence of increasing noise thereafter.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-h1",
+            "source_type": "reviewer_blog",
+            "url": "https://www.photoreview.com.au/reviews/advanced-compact-cameras/interchangeable-lens/fujifilm-x-h1/",
+            "weight": 0.75,
+            "quote_excerpt": "ISO sensitivity and noise reduction settings can also influence processing times.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-h1",
+            "source_type": "reviewer_blog",
+            "url": "https://www.photoreview.com.au/reviews/advanced-compact-cameras/interchangeable-lens/fujifilm-x-h1/",
+            "weight": 0.75,
+            "quote_excerpt": "&#160; SPECS Image sensor : 23.5 x 15.6 mm (APS-C) X-Trans CMOS III sensor with primary.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-dpreview-tv-dpreview-tv-fujifilm-x-h1-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=0CFQQVkJLP4",
+            "weight": 0.75,
+            "quote_excerpt": "in the shade but I'm taking pictures where we still get the white ear tips and the grass in front that's sunlit and so what I'm gonna do here because this has the same sensor as the xt2 24 megapixel x-trans 3 sensor it's very good low light and it's basically what we call an ice one variant sensor…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-dpreview-tv-dpreview-tv-fujifilm-x-h1-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=0CFQQVkJLP4",
+            "weight": 0.75,
+            "quote_excerpt": "I can really bring up shadow detail we're gonna show you that there so I wonder exposed by a stop in two-thirds here protecting the highlights and I just could be able to bring those shadows up I'm at my base ISO of 200 and again this is one of the benefits of this new technology that we're dealing…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-dpreview-tv-dpreview-tv-fujifilm-x-h1-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=0CFQQVkJLP4",
+            "weight": 0.75,
+            "quote_excerpt": "I mean this is a known commodity it's an excellent aps-c 24 megapixel sensor if you check out DP review sample photos you can see a lot of good examples as well you'll notice you know maybe some slight differences it handles flare a little bit better than the older cameras but overall it's very…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-dunna-did-it-fujifilm-x-h1-review-who-is-this-camera-for",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=sJ8D6LwDv6A",
+            "weight": 0.75,
+            "quote_excerpt": "The low light performance on this camera is pretty good.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-dunna-did-it-fujifilm-x-h1-review-who-is-this-camera-for",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=sJ8D6LwDv6A",
+            "weight": 0.75,
+            "quote_excerpt": "I did some testing with it and because I was using the 10-24 F4 and it doesn't open up past the F4 aperture, I was having to push my ISO a little bit and it did start to get a little bit noisy beyond ISO 1600.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-dunna-did-it-fujifilm-x-h1-review-who-is-this-camera-for",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=sJ8D6LwDv6A",
+            "weight": 0.75,
+            "quote_excerpt": "There was something about the way that the noise looked that was a little bit more pleasing than I've seen in other cameras.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-jared-polin-fujifilm-x-h1-real-world-review-vs-sony-a7-iii",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=wqF-ZSMg4CY",
+            "weight": 0.75,
+            "quote_excerpt": "out the camera to see what we can capture so now let's go and do it This camera has a 24 3 megapixel APSC sized CMOS sensor now it does not have an OLPF which should make it much sharper but keep in mind that Fuji doesn't have a full frame camera they do offer a medium format camera which",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-jared-polin-fujifilm-x-h1-real-world-review-vs-sony-a7-iii",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=wqF-ZSMg4CY",
+            "weight": 0.75,
+            "quote_excerpt": "is much more expensive so this is considered the top of the line camera in their crop sensor lineup The base native ISO of this camera is 200 and it goes all the way up to 12 800 now keep in mind that this is a crop sensor camera so as your ISO goes up higher you are going to",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-jared-polin-fujifilm-x-h1-real-world-review-vs-sony-a7-iii",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=wqF-ZSMg4CY",
+            "weight": 0.75,
+            "quote_excerpt": "start to see more noise and grain now this is the same ISO range that you find in the Fuji XT 2 and in low light shooting it only focuses down to negative one EV whereas most other full frame cameras and crop sensor cameras do negative 3 EV so that really means that this isn't a camera that is",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-jared-polin-fujifilm-x-h1-real-world-review-vs-sony-a7-iii",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=wqF-ZSMg4CY",
+            "weight": 0.75,
+            "quote_excerpt": "Now keep in mind, this is a crop sensor camera and for $2,000, you can get a Sony A73 which is a full frame mirrorless camera.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-kai-w-fujifilm-x-h1-hands-on-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=CFsnJty9zSQ",
+            "weight": 0.75,
+            "quote_excerpt": "light sensitive 2-1 evey and you've got the eye face detection now face AF I quite like the look of that that's pretty good yeah one thing when you've got on ISO Auto is that it's not smoothie it kind of it's like stepped by that but your to focus is pretty good Panasonic are you listening doji…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-kai-w-fujifilm-x-h1-hands-on-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=CFsnJty9zSQ",
+            "weight": 0.75,
+            "quote_excerpt": "want to get the right exposure down really like other Fugees it's a belt over carrier to use and like the other X carriers it also has some slight annoyances I figured out why I couldn't see the screen earlier half C just and then you can see it as a tiny speck of water droplet just on the sensor",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-maarten-heilbron-fujifilm-x-h1-review-detailed-hands-on-not-sponsored",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=_SP01oY8Cks",
+            "weight": 0.75,
+            "quote_excerpt": "auto ISO settings each with a default a maximum and minimum shutter speed the dial selects from 200 to 12 thousand eight hundred as well as L&H which are configured in the menu somehow that's with the button dial settings there are three low settings and too high up to fifty 1200 the trick here is…",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-maarten-heilbron-fujifilm-x-h1-review-detailed-hands-on-not-sponsored",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=_SP01oY8Cks",
+            "weight": 0.75,
+            "quote_excerpt": "back on you'll see the exposure change in the image as well as the meter what's odd is that when the preview is off the histogram doesn't work with some cameras offering stratospheric ISO s the XH one's 51,200 seems limited and grain starts to appear at twelvepointeight however even at fifty 1.2 it…",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-maarten-heilbron-fujifilm-x-h1-review-detailed-hands-on-not-sponsored",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=_SP01oY8Cks",
+            "weight": 0.75,
+            "quote_excerpt": "video shutter is one-quarter second which creates a nice blur effect so with an ISO of twenty five thousand six hundred and a lens that opens def 2.8 the light of a single candle is enough to illuminate this scene which admittedly is a little noisy but I think that it works I did capture a custom…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-maarten-heilbron-fujifilm-x-h1-review-detailed-hands-on-not-sponsored",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=_SP01oY8Cks",
+            "weight": 0.75,
+            "quote_excerpt": "dynamic range setting of 400% and an ISO of 800 to provide the equivalent of 12 stops of range well that of course sent me to DSC labs to measure the dynamic range with ISO at 800 eventually that's the minimum for F log as well shutter at one sixtieth f11 triggers the high light alert on the…",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-mark-wiemels-this-used-fuji-camera-is-a-dead-set-bargain",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=nGFx2akZgL0",
+            "weight": 0.75,
+            "quote_excerpt": "high contrast situation and even pulling up those shadows and pushing and pulling the images the two images are very similar now I should say the xh2 does have a 40 megapix sensor which is going to give you more detail if you crop in because the xh1 has a 24 megapix sensor but 24 megapixels is…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-mark-wiemels-this-used-fuji-camera-is-a-dead-set-bargain",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=nGFx2akZgL0",
+            "weight": 0.75,
+            "quote_excerpt": "miss exposure badly or you're in a super high contrast situation where you need that maximum dynamic range you're probably going to struggle to tell the difference between the fog footage out of the xh1 and the F log 2 10B bit out of the xh2 and both of the cameras have Ibis and they both perform…",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-motechza-the-fujifilm-x-h1-underrated-goatfujifilmx_za",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=c-QcBSEIz-I",
+            "weight": 0.75,
+            "quote_excerpt": "What I've noticed is that compared to the XT4, though, um, compared to the 26 megapixel XT4, the resolution on the XH1, one would think that 24 and 26 is not very far apart, but the resolution on the XH1 is not as good as the XT4, but image quality is very similar.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-pete-coco-photography-is-this-the-best-camera-fujifilm-ever-made",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=v5LJJHBgU_Q",
+            "weight": 0.75,
+            "quote_excerpt": "And it's not as high a resolution as the new cameras, but so what?",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-samuel-streetlife-my-workhorse-fujifilm-camera-just-became-stupidly-cheap",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=rI5HRmQqVq8",
+            "weight": 0.75,
+            "quote_excerpt": "And then with Fujifilm, you can also boost the dynamic range, which I haven't seen on other cameras before.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-samuel-streetlife-my-workhorse-fujifilm-camera-just-became-stupidly-cheap",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=rI5HRmQqVq8",
+            "weight": 0.75,
+            "quote_excerpt": "And this camera is a little noisy at high ISO values, but noise on the computer screen looks way worse than on paper.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-samuel-streetlife-my-workhorse-fujifilm-camera-just-became-stupidly-cheap",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=rI5HRmQqVq8",
+            "weight": 0.75,
+            "quote_excerpt": "When you print photos taken with high ISO values, they look much better printed.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-scott-graham-buying-a-fujifilm-x-h1-in-2023",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=UDLAAzor4j4",
+            "weight": 0.75,
+            "quote_excerpt": "there's sort of this bell curve of tech specs that when mirrorless cameras came out and they were trying to catch up with DSLRs in terms of autofocus and whatever resolution",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-scott-graham-buying-a-fujifilm-x-h1-in-2023",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=UDLAAzor4j4",
+            "weight": 0.75,
+            "quote_excerpt": "So, it's a 24 megapixel APS-C sensor with Fujifilm's patented uh X-Trans color filter.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-sergio-p-the-x-h1-is-the-perfect-camera-unless-youre-a-bad-photographer",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=sK4CNIOtsa8",
+            "weight": 0.75,
+            "quote_excerpt": "let me explain [Music] as photographers our photos are based off their content not what sensor they were shot on like I'm not saying that there's no benefit to a better camera or a bigger sensor I'm just saying you probably don't need it.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-sergio-p-the-x-h1-is-the-perfect-camera-unless-youre-a-bad-photographer",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=sK4CNIOtsa8",
+            "weight": 0.75,
+            "quote_excerpt": "we get from it I think the most notable difference for photo and video would probably be the BSI sensor it's got better low light performance if you're into that sort of thing but to be honest I haven't really shot anything past base ISO in a very long time also it's got the stack CMOS sensor which…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-tony-chelsea-northrup-fujifilm-x-h1-review-vs-x-t2-sony-a7-iii",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=j2MjQrBxUtY",
+            "weight": 0.75,
+            "quote_excerpt": "on a regular basis that actually make your camera a better camera I wish all the other manufacturers would figure out how to do this thanks for doing that Fuji [Music] [Applause] straight up the Fuji xh1 is a better camera than Canon and Nikon aps-c DSLRs when I say aps-c I'm talking about the size…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-tony-chelsea-northrup-fujifilm-x-h1-review-vs-x-t2-sony-a7-iii",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=j2MjQrBxUtY",
+            "weight": 0.75,
+            "quote_excerpt": "noise doesn't seem way better it seems exactly the same except it does require very different processing and me I continue to use Lightroom with it I have tested the other apps and every and Fuji enthusiast tells you have to use iridium or some other type of app but a camera should fit into my…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-tony-chelsea-northrup-fujifilm-x-h1-review-vs-x-t2-sony-a7-iii",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=j2MjQrBxUtY",
+            "weight": 0.75,
+            "quote_excerpt": "camera maybe it's not better after all check out that raw dynamic range [Music] I just love having the aperture ring on the lens because it gives my left hand something to do that's at ISO 25600 crap oh I had my stupid ISO ring set too high instead of Auto it was just like one tick off so you",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-tony-chelsea-northrup-fujifilm-x-h1-review-vs-x-t2-sony-a7-iii",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=j2MjQrBxUtY",
+            "weight": 0.75,
+            "quote_excerpt": "it has a bunch of other benefits too but the full-frame sensor is the big one right it's 2.3 times bigger than this sensor and in our tests and other people's tests it means it has less than half the visible noise at the same ISO it also means that you get access to full-frame lenses so if you're a",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-vahagraphy-street-photography-with-fujifilm-fuji-x-h1-review-in-2022",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=qJ5QDfR1zZM",
+            "weight": 0.75,
+            "quote_excerpt": "iso 2000 on the camera let me crop in here so you could see the bokeh of this lens [Music] i love capturing reflections through the window here some kids hey look who it is i don't get to use the xh-1 much however when i use it i really enjoy it [Music] this next image is one of my",
+            "witness": "firsthand"
+          }
+        ]
+      },
+      "confidence": "high",
+      "convergence": {
+        "source_count": 14,
+        "polarity_agreement": 0.429,
+        "dominant_polarity": "pos",
+        "max_source_share": 0.158,
+        "contested": true
+      },
+      "notes": [],
+      "face_quote": {
+        "quote_excerpt": "I can really bring up shadow detail we're gonna show you that there so I wonder exposed by a stop in two-thirds here protecting the highlights and I just could be able to bring those shadows up I'm at my base ISO of 200 and again this is one of the benefits of this new technology that we're dealing…",
+        "source_id": "youtube-dpreview-tv-dpreview-tv-fujifilm-x-h1-review",
+        "url": "https://www.youtube.com/watch?v=0CFQQVkJLP4"
       }
     },
     {
@@ -4582,132 +5005,52 @@
       },
       "notes": [],
       "face_quote": {
-        "quote_excerpt": "Lions and it has the display on top to show battery life photos remaining that always remains on it's quite an interesting feature on top of that though it's a much larger grip and again for me personally I like smaller grip cameras but you know Fuji actually said that one of the biggest requests…",
-        "source_id": "youtube-dpreview-tv-dpreview-tv-fujifilm-x-h1-review",
-        "url": "https://www.youtube.com/watch?v=0CFQQVkJLP4"
+        "quote_excerpt": "Um, and obviously battery life perhaps could have be improved, but I mean, we're talking about, like I said, a 10 grand camera in um, in 2025 that has all those features.",
+        "source_id": "youtube-motechza-the-fujifilm-x-h1-underrated-goatfujifilmx_za",
+        "url": "https://www.youtube.com/watch?v=c-QcBSEIz-I"
       }
     },
     {
-      "axis_id": "sensor_performance",
-      "display_name": "Sensor Performance",
+      "axis_id": "price",
+      "display_name": "Price & Value",
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 15,
-        "neu": 12,
-        "neg": 8,
-        "total": 35,
+        "pos": 6,
+        "neu": 14,
+        "neg": 7,
+        "total": 27,
         "sources": [
           {
-            "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-h1",
-            "source_type": "reviewer_blog",
-            "url": "https://www.photoreview.com.au/reviews/advanced-compact-cameras/interchangeable-lens/fujifilm-x-h1/",
-            "weight": 0.75,
-            "quote_excerpt": "The native ISO range is the same as the other cameras and ranges from ISO 200 to ISO 12,800,with extensions to ISO.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-h1",
-            "source_type": "reviewer_blog",
-            "url": "https://www.photoreview.com.au/reviews/advanced-compact-cameras/interchangeable-lens/fujifilm-x-h1/",
-            "weight": 0.75,
-            "quote_excerpt": "100, 125 and 160 at the low end and ISO 25600 and ISO 51200 beyond the native range.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-h1",
-            "source_type": "reviewer_blog",
-            "url": "https://www.photoreview.com.au/reviews/advanced-compact-cameras/interchangeable-lens/fujifilm-x-h1/",
-            "weight": 0.75,
-            "quote_excerpt": "High ISO performance was outstanding.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-h1",
-            "source_type": "reviewer_blog",
-            "url": "https://www.photoreview.com.au/reviews/advanced-compact-cameras/interchangeable-lens/fujifilm-x-h1/",
-            "weight": 0.75,
-            "quote_excerpt": "settings up to ISO 12800 were clean and noise-free and there was little evidence of increasing noise thereafter.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-h1",
-            "source_type": "reviewer_blog",
-            "url": "https://www.photoreview.com.au/reviews/advanced-compact-cameras/interchangeable-lens/fujifilm-x-h1/",
-            "weight": 0.75,
-            "quote_excerpt": "ISO sensitivity and noise reduction settings can also influence processing times.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-h1",
-            "source_type": "reviewer_blog",
-            "url": "https://www.photoreview.com.au/reviews/advanced-compact-cameras/interchangeable-lens/fujifilm-x-h1/",
-            "weight": 0.75,
-            "quote_excerpt": "&#160; SPECS Image sensor : 23.5 x 15.6 mm (APS-C) X-Trans CMOS III sensor with primary.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-dpreview-tv-dpreview-tv-fujifilm-x-h1-review",
+            "source_id": "youtube-andy-lee-fujifilms-forgotten-masterpiece",
             "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=0CFQQVkJLP4",
+            "url": "https://www.youtube.com/watch?v=ntvI0N_cGO4",
             "weight": 0.75,
-            "quote_excerpt": "in the shade but I'm taking pictures where we still get the white ear tips and the grass in front that's sunlit and so what I'm gonna do here because this has the same sensor as the xt2 24 megapixel x-trans 3 sensor it's very good low light and it's basically what we call an ice one variant sensor…",
+            "quote_excerpt": "Uh so, over the years, this camera more or less nose dived in price.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-andy-lee-fujifilms-forgotten-masterpiece",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ntvI0N_cGO4",
+            "weight": 0.75,
+            "quote_excerpt": "But I still think it's a great little camera to pick up and because you can pick up so cheap.",
             "witness": "firsthand"
           },
           {
-            "source_id": "youtube-dpreview-tv-dpreview-tv-fujifilm-x-h1-review",
+            "source_id": "youtube-andy-lee-fujifilms-forgotten-masterpiece",
             "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=0CFQQVkJLP4",
+            "url": "https://www.youtube.com/watch?v=ntvI0N_cGO4",
             "weight": 0.75,
-            "quote_excerpt": "I can really bring up shadow detail we're gonna show you that there so I wonder exposed by a stop in two-thirds here protecting the highlights and I just could be able to bring those shadows up I'm at my base ISO of 200 and again this is one of the benefits of this new technology that we're dealing…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-dpreview-tv-dpreview-tv-fujifilm-x-h1-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=0CFQQVkJLP4",
-            "weight": 0.75,
-            "quote_excerpt": "I mean this is a known commodity it's an excellent aps-c 24 megapixel sensor if you check out DP review sample photos you can see a lot of good examples as well you'll notice you know maybe some slight differences it handles flare a little bit better than the older cameras but overall it's very…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-dunna-did-it-fujifilm-x-h1-review-who-is-this-camera-for",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=sJ8D6LwDv6A",
-            "weight": 0.75,
-            "quote_excerpt": "The low light performance on this camera is pretty good.",
+            "quote_excerpt": "You can pick up a set of lenses very cheaply for it as well.",
             "witness": "unattested"
           },
           {
-            "source_id": "youtube-dunna-did-it-fujifilm-x-h1-review-who-is-this-camera-for",
+            "source_id": "youtube-digital-trends-fujifilm-x-h1-hands-on-review",
             "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=sJ8D6LwDv6A",
+            "url": "https://www.youtube.com/watch?v=UGUAVKyESNE",
             "weight": 0.75,
-            "quote_excerpt": "I did some testing with it and because I was using the 10-24 F4 and it doesn't open up past the F4 aperture, I was having to push my ISO a little bit and it did start to get a little bit noisy beyond ISO 1600.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-dunna-did-it-fujifilm-x-h1-review-who-is-this-camera-for",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=sJ8D6LwDv6A",
-            "weight": 0.75,
-            "quote_excerpt": "There was something about the way that the noise looked that was a little bit more pleasing than I've seen in other cameras.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-jared-polin-fujifilm-x-h1-real-world-review-vs-sony-a7-iii",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=wqF-ZSMg4CY",
-            "weight": 0.75,
-            "quote_excerpt": "out the camera to see what we can capture so now let's go and do it This camera has a 24 3 megapixel APSC sized CMOS sensor now it does not have an OLPF which should make it much sharper but keep in mind that Fuji doesn't have a full frame camera they do offer a medium format camera which",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-jared-polin-fujifilm-x-h1-real-world-review-vs-sony-a7-iii",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=wqF-ZSMg4CY",
-            "weight": 0.75,
-            "quote_excerpt": "is much more expensive so this is considered the top of the line camera in their crop sensor lineup The base native ISO of this camera is 200 and it goes all the way up to 12 800 now keep in mind that this is a crop sensor camera so as your ISO goes up higher you are going to",
+            "quote_excerpt": "It represents a new flagship line for the camera maker and at $1,900, it is also the most expensive model yet.",
             "witness": "unattested"
           },
           {
@@ -4715,15 +5058,7 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=wqF-ZSMg4CY",
             "weight": 0.75,
-            "quote_excerpt": "start to see more noise and grain now this is the same ISO range that you find in the Fuji XT 2 and in low light shooting it only focuses down to negative one EV whereas most other full frame cameras and crop sensor cameras do negative 3 EV so that really means that this isn't a camera that is",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-jared-polin-fujifilm-x-h1-real-world-review-vs-sony-a7-iii",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=wqF-ZSMg4CY",
-            "weight": 0.75,
-            "quote_excerpt": "Now keep in mind, this is a crop sensor camera and for $2,000, you can get a Sony A73 which is a full frame mirrorless camera.",
+            "quote_excerpt": "This camera's priced at $18.99 and with the grip, you're around 2,200 bucks.",
             "witness": "unattested"
           },
           {
@@ -4731,7 +5066,7 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=CFsnJty9zSQ",
             "weight": 0.75,
-            "quote_excerpt": "light sensitive 2-1 evey and you've got the eye face detection now face AF I quite like the look of that that's pretty good yeah one thing when you've got on ISO Auto is that it's not smoothie it kind of it's like stepped by that but your to focus is pretty good Panasonic are you listening doji…",
+            "quote_excerpt": "shortcomings but it's not as simple as that for the price of the battery grip and the body that is sony a some free territory so that is a tough choice to make where you go for just aps-c we go full frame lock it's $1,900 for the xa21 body only $2000 for the sony a7ii body only if you",
             "witness": "firsthand"
           },
           {
@@ -4739,39 +5074,7 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=CFsnJty9zSQ",
             "weight": 0.75,
-            "quote_excerpt": "want to get the right exposure down really like other Fugees it's a belt over carrier to use and like the other X carriers it also has some slight annoyances I figured out why I couldn't see the screen earlier half C just and then you can see it as a tiny speck of water droplet just on the sensor",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-maarten-heilbron-fujifilm-x-h1-review-detailed-hands-on-not-sponsored",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=_SP01oY8Cks",
-            "weight": 0.75,
-            "quote_excerpt": "auto ISO settings each with a default a maximum and minimum shutter speed the dial selects from 200 to 12 thousand eight hundred as well as L&H which are configured in the menu somehow that's with the button dial settings there are three low settings and too high up to fifty 1200 the trick here is…",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-maarten-heilbron-fujifilm-x-h1-review-detailed-hands-on-not-sponsored",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=_SP01oY8Cks",
-            "weight": 0.75,
-            "quote_excerpt": "back on you'll see the exposure change in the image as well as the meter what's odd is that when the preview is off the histogram doesn't work with some cameras offering stratospheric ISO s the XH one's 51,200 seems limited and grain starts to appear at twelvepointeight however even at fifty 1.2 it…",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-maarten-heilbron-fujifilm-x-h1-review-detailed-hands-on-not-sponsored",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=_SP01oY8Cks",
-            "weight": 0.75,
-            "quote_excerpt": "video shutter is one-quarter second which creates a nice blur effect so with an ISO of twenty five thousand six hundred and a lens that opens def 2.8 the light of a single candle is enough to illuminate this scene which admittedly is a little noisy but I think that it works I did capture a custom…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-maarten-heilbron-fujifilm-x-h1-review-detailed-hands-on-not-sponsored",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=_SP01oY8Cks",
-            "weight": 0.75,
-            "quote_excerpt": "dynamic range setting of 400% and an ISO of 800 to provide the equivalent of 12 stops of range well that of course sent me to DSC labs to measure the dynamic range with ISO at 800 eventually that's the minimum for F log as well shutter at one sixtieth f11 triggers the high light alert on the…",
+            "quote_excerpt": "buy the $330 grip the Fuji it's a bit more expensive than the Sony by implementing a solid video feature an in-body is Fuji has played catch-up but would it be too hard to resist the temptation to chase the full frame dream [Music]",
             "witness": "unattested"
           },
           {
@@ -4779,7 +5082,15 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=nGFx2akZgL0",
             "weight": 0.75,
-            "quote_excerpt": "high contrast situation and even pulling up those shadows and pushing and pulling the images the two images are very similar now I should say the xh2 does have a 40 megapix sensor which is going to give you more detail if you crop in because the xh1 has a 24 megapix sensor but 24 megapixels is…",
+            "quote_excerpt": "log footage and 10 of fujifilm's most popular film simulations in addition to that you're going to pay about 24% of the price of fujifilm's X H2S or 30% of the price of fujifilm's x X H2 and this is about the same price as an entrylevel Sony or Canon camera right now and when you pair this camera…",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-mark-wiemels-this-used-fuji-camera-is-a-dead-set-bargain",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=nGFx2akZgL0",
+            "weight": 0.75,
+            "quote_excerpt": "a variety of really affordable lenses that I love to cover on this channel some of them starting at about $60 you are getting that complete Fujifilm shooting experience I'll put a link to all the budget X Mount lenses that I recommend and everything you're going to see in this video was shot on…",
             "witness": "firsthand"
           },
           {
@@ -4787,31 +5098,15 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=nGFx2akZgL0",
             "weight": 0.75,
-            "quote_excerpt": "miss exposure badly or you're in a super high contrast situation where you need that maximum dynamic range you're probably going to struggle to tell the difference between the fog footage out of the xh1 and the F log 2 10B bit out of the xh2 and both of the cameras have Ibis and they both perform…",
-            "witness": "unattested"
+            "quote_excerpt": "I've just shown a video on screen now these are Ultra budget apsc lenses perfect for any Fuji camera and the prices of those lenses start at $20 so if you're looking to shoot photo or video on a budget I suggest you check out that video",
+            "witness": "firsthand"
           },
           {
             "source_id": "youtube-motechza-the-fujifilm-x-h1-underrated-goatfujifilmx_za",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=c-QcBSEIz-I",
             "weight": 0.75,
-            "quote_excerpt": "What I've noticed is that compared to the XT4, though, um, compared to the 26 megapixel XT4, the resolution on the XH1, one would think that 24 and 26 is not very far apart, but the resolution on the XH1 is not as good as the XT4, but image quality is very similar.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-samuel-streetlife-my-workhorse-fujifilm-camera-just-became-stupidly-cheap",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=rI5HRmQqVq8",
-            "weight": 0.75,
-            "quote_excerpt": "And then with Fujifilm, you can also boost the dynamic range, which I haven't seen on other cameras before.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-samuel-streetlife-my-workhorse-fujifilm-camera-just-became-stupidly-cheap",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=rI5HRmQqVq8",
-            "weight": 0.75,
-            "quote_excerpt": "And this camera is a little noisy at high ISO values, but noise on the computer screen looks way worse than on paper.",
+            "quote_excerpt": "you're able to shoot decent [music] quality video and photo and you're looking in that price range and you're looking at Fujifilm obviously",
             "witness": "unattested"
           },
           {
@@ -4819,7 +5114,7 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=rI5HRmQqVq8",
             "weight": 0.75,
-            "quote_excerpt": "When you print photos taken with high ISO values, they look much better printed.",
+            "quote_excerpt": "Probably the best value camera for street photography.",
             "witness": "unattested"
           },
           {
@@ -4827,7 +5122,7 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=UDLAAzor4j4",
             "weight": 0.75,
-            "quote_excerpt": "there's sort of this bell curve of tech specs that when mirrorless cameras came out and they were trying to catch up with DSLRs in terms of autofocus and whatever resolution",
+            "quote_excerpt": "the prices of this camera right now for what it is and the specs that it has.",
             "witness": "unattested"
           },
           {
@@ -4835,15 +5130,103 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=UDLAAzor4j4",
             "weight": 0.75,
-            "quote_excerpt": "So, it's a 24 megapixel APS-C sensor with Fujifilm's patented uh X-Trans color filter.",
+            "quote_excerpt": "I'm not going to put the price because they change all the time and people always comment, \"How did you get this camera for this amount of money?",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-scott-graham-buying-a-fujifilm-x-h1-in-2023",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=UDLAAzor4j4",
+            "weight": 0.75,
+            "quote_excerpt": "You're lying.\" Like, [music] \"Yeah, somebody's paying me to lie about the price I paid for a camera.\" So, look into it, compare specs.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-scott-graham-buying-a-fujifilm-x-h1-in-2023",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=UDLAAzor4j4",
+            "weight": 0.75,
+            "quote_excerpt": "I don't know if they sold a ton of these, but uh they are out there and the prices are, like I said, pretty good for the specs.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-sergio-p-the-x-h1-is-the-perfect-camera-unless-youre-a-bad-photographer",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=sK4CNIOtsa8",
+            "weight": 0.75,
+            "quote_excerpt": "a phase isn't what's going to make the agency repping Frito-Lay come and book with us and even Event Photographers wedding guys well going full frame is heavier it's expensive and honestly nobody on Instagram really can even tell let's be real I really do think that most of us are spending way too…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-sergio-p-the-x-h1-is-the-perfect-camera-unless-youre-a-bad-photographer",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=sK4CNIOtsa8",
+            "weight": 0.75,
+            "quote_excerpt": "gear when really we should just be putting that extra money into what really makes our images better I just picked up this xh1 by Fuji and yeah I know there's an xh2 and even the widely popular xh2s right now which and for some reason the shops are even having a hard time keeping 'em in stock like…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-sergio-p-the-x-h1-is-the-perfect-camera-unless-youre-a-bad-photographer",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=sK4CNIOtsa8",
+            "weight": 0.75,
+            "quote_excerpt": "I don't believe in this mentality of oh the camera will pay for itself, I feel like when I hear those arguments I'm also hearing a business that's not really take into account how much it really costs to run a business.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-sergio-p-the-x-h1-is-the-perfect-camera-unless-youre-a-bad-photographer",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=sK4CNIOtsa8",
+            "weight": 0.75,
+            "quote_excerpt": "you don't profit a thousand dollars when you book a thousand dollar shoot I hope we all make and have enough money to walk into a camera shop and leave with 2 gfx's and pay for them in a month's worth work",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-sergio-p-the-x-h1-is-the-perfect-camera-unless-youre-a-bad-photographer",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=sK4CNIOtsa8",
+            "weight": 0.75,
+            "quote_excerpt": "that's usually not the case I think we just find the fact that cameras cost five grand now and we're like oh okay that's what I need to be a professional I think the best of my work so I need the best camera but again there's no reason that the full frame camera from 10 years ago can't tell",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-sergio-p-the-x-h1-is-the-perfect-camera-unless-youre-a-bad-photographer",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=sK4CNIOtsa8",
+            "weight": 0.75,
+            "quote_excerpt": "the same story as a brand new camera at a tenth of the price.",
             "witness": "unattested"
           },
           {
-            "source_id": "youtube-tony-chelsea-northrup-fujifilm-x-h1-review-vs-x-t2-sony-a7-iii",
+            "source_id": "youtube-snappiness-the-most-undervalued-fujifilm-today",
             "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=j2MjQrBxUtY",
+            "url": "https://www.youtube.com/watch?v=XAu6gb7mm5I",
             "weight": 0.75,
-            "quote_excerpt": "on a regular basis that actually make your camera a better camera I wish all the other manufacturers would figure out how to do this thanks for doing that Fuji [Music] [Applause] straight up the Fuji xh1 is a better camera than Canon and Nikon aps-c DSLRs when I say aps-c I'm talking about the size…",
+            "quote_excerpt": "[Music] I went out to buy the cheapest Fujifilm X camera that I could and I could not believe the prices nowadays I mean some of these cameras are over a decade old and still command $4 to $500 even the cheapest one I could find the Fujifilm XA one just a very entry level camera was $3 $400 and",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-snappiness-the-most-undervalued-fujifilm-today",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=XAu6gb7mm5I",
+            "weight": 0.75,
+            "quote_excerpt": "no offense to that camera I'm sure it's great but that is just not at all worth it in my opinion but then I noticed something interesting despite all the recent Fujifilm hype Hi H up the prices there seem to be one Fujifilm X camera sliding under the radar unaffected by these prices it's a recent…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-snappiness-the-most-undervalued-fujifilm-today",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=XAu6gb7mm5I",
+            "weight": 0.75,
+            "quote_excerpt": "other affordable Fuji films right now trying to figure out which one to pick I have a whole playlist here cuz I've reviewed the XE one the x-t1 and some other ones recently so you can check those out over here until next time happy snapping",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-tales-by-vlad-the-most-underrated-fujifilm-camera-that-deserves-your-attention-fujifilm",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=BrWSFN4GE-8",
+            "weight": 0.75,
+            "quote_excerpt": "the ability to change lenses so I sold it before the prices started going up after doing some research I purchased a used Fujifilm xh1 for two zoom lenses 1024 and 55 140 even in 2020 I was surprised that I was able to purchase this camera that offered so much value for under $1,000 for some reason…",
             "witness": "firsthand"
           },
           {
@@ -4851,31 +5234,7 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=j2MjQrBxUtY",
             "weight": 0.75,
-            "quote_excerpt": "noise doesn't seem way better it seems exactly the same except it does require very different processing and me I continue to use Lightroom with it I have tested the other apps and every and Fuji enthusiast tells you have to use iridium or some other type of app but a camera should fit into my…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-tony-chelsea-northrup-fujifilm-x-h1-review-vs-x-t2-sony-a7-iii",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=j2MjQrBxUtY",
-            "weight": 0.75,
-            "quote_excerpt": "camera maybe it's not better after all check out that raw dynamic range [Music] I just love having the aperture ring on the lens because it gives my left hand something to do that's at ISO 25600 crap oh I had my stupid ISO ring set too high instead of Auto it was just like one tick off so you",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-tony-chelsea-northrup-fujifilm-x-h1-review-vs-x-t2-sony-a7-iii",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=j2MjQrBxUtY",
-            "weight": 0.75,
-            "quote_excerpt": "it has a bunch of other benefits too but the full-frame sensor is the big one right it's 2.3 times bigger than this sensor and in our tests and other people's tests it means it has less than half the visible noise at the same ISO it also means that you get access to full-frame lenses so if you're a",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-vahagraphy-street-photography-with-fujifilm-fuji-x-h1-review-in-2022",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=qJ5QDfR1zZM",
-            "weight": 0.75,
-            "quote_excerpt": "iso 2000 on the camera let me crop in here so you could see the bokeh of this lens [Music] i love capturing reflections through the window here some kids hey look who it is i don't get to use the xh-1 much however when i use it i really enjoy it [Music] this next image is one of my",
+            "quote_excerpt": "is gonna end up causing you 460 dollars so now we've gone from a $1,900 camera to 2300 and $50 cameras which kind of puts it in a whole different price range right especially when competitors offer those same things built-in and you don't have to make your camera all big and bulky some more…",
             "witness": "firsthand"
           }
         ]
@@ -4883,16 +5242,16 @@
       "confidence": "high",
       "convergence": {
         "source_count": 12,
-        "polarity_agreement": 0.5,
-        "dominant_polarity": "pos",
-        "max_source_share": 0.171,
+        "polarity_agreement": 0.583,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.222,
         "contested": true
       },
       "notes": [],
       "face_quote": {
-        "quote_excerpt": "dynamic range setting of 400% and an ISO of 800 to provide the equivalent of 12 stops of range well that of course sent me to DSC labs to measure the dynamic range with ISO at 800 eventually that's the minimum for F log as well shutter at one sixtieth f11 triggers the high light alert on the…",
-        "source_id": "youtube-maarten-heilbron-fujifilm-x-h1-review-detailed-hands-on-not-sponsored",
-        "url": "https://www.youtube.com/watch?v=_SP01oY8Cks"
+        "quote_excerpt": "I've just shown a video on screen now these are Ultra budget apsc lenses perfect for any Fuji camera and the prices of those lenses start at $20 so if you're looking to shoot photo or video on a budget I suggest you check out that video",
+        "source_id": "youtube-mark-wiemels-this-used-fuji-camera-is-a-dead-set-bargain",
+        "url": "https://www.youtube.com/watch?v=nGFx2akZgL0"
       }
     },
     {
@@ -4902,9 +5261,9 @@
       "measurement": null,
       "sentiment": {
         "pos": 8,
-        "neu": 4,
-        "neg": 10,
-        "total": 22,
+        "neu": 5,
+        "neg": 11,
+        "total": 24,
         "sources": [
           {
             "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-h1",
@@ -5043,6 +5402,22 @@
             "witness": "unattested"
           },
           {
+            "source_id": "youtube-sergio-p-the-x-h1-is-the-perfect-camera-unless-youre-a-bad-photographer",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=sK4CNIOtsa8",
+            "weight": 0.75,
+            "quote_excerpt": "that hasn't been done decades ago hopefully it's from a different perspective but the technical side of Photography is kind unchanged let's take the xh1 and the xh2s and we'll compare what four years of innovation at Fuji really looks like between two separate iterations even with one in the middle…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-sergio-p-the-x-h1-is-the-perfect-camera-unless-youre-a-bad-photographer",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=sK4CNIOtsa8",
+            "weight": 0.75,
+            "quote_excerpt": "will my work benefit from this five-year-old camera or is it just another mistake?",
+            "witness": "firsthand"
+          },
+          {
             "source_id": "youtube-tales-by-vlad-the-most-underrated-fujifilm-camera-that-deserves-your-attention-fujifilm",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=BrWSFN4GE-8",
@@ -5086,209 +5461,13 @@
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 13,
-        "polarity_agreement": 0.462,
+        "source_count": 14,
+        "polarity_agreement": 0.429,
         "dominant_polarity": "neg",
-        "max_source_share": 0.136,
+        "max_source_share": 0.125,
         "contested": true
       },
       "notes": []
-    },
-    {
-      "axis_id": "price",
-      "display_name": "Price & Value",
-      "axis_type": "detail",
-      "measurement": null,
-      "sentiment": {
-        "pos": 5,
-        "neu": 11,
-        "neg": 5,
-        "total": 21,
-        "sources": [
-          {
-            "source_id": "youtube-andy-lee-fujifilms-forgotten-masterpiece",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=ntvI0N_cGO4",
-            "weight": 0.75,
-            "quote_excerpt": "Uh so, over the years, this camera more or less nose dived in price.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-andy-lee-fujifilms-forgotten-masterpiece",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=ntvI0N_cGO4",
-            "weight": 0.75,
-            "quote_excerpt": "But I still think it's a great little camera to pick up and because you can pick up so cheap.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-andy-lee-fujifilms-forgotten-masterpiece",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=ntvI0N_cGO4",
-            "weight": 0.75,
-            "quote_excerpt": "You can pick up a set of lenses very cheaply for it as well.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-digital-trends-fujifilm-x-h1-hands-on-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=UGUAVKyESNE",
-            "weight": 0.75,
-            "quote_excerpt": "It represents a new flagship line for the camera maker and at $1,900, it is also the most expensive model yet.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-jared-polin-fujifilm-x-h1-real-world-review-vs-sony-a7-iii",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=wqF-ZSMg4CY",
-            "weight": 0.75,
-            "quote_excerpt": "This camera's priced at $18.99 and with the grip, you're around 2,200 bucks.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-kai-w-fujifilm-x-h1-hands-on-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=CFsnJty9zSQ",
-            "weight": 0.75,
-            "quote_excerpt": "shortcomings but it's not as simple as that for the price of the battery grip and the body that is sony a some free territory so that is a tough choice to make where you go for just aps-c we go full frame lock it's $1,900 for the xa21 body only $2000 for the sony a7ii body only if you",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-kai-w-fujifilm-x-h1-hands-on-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=CFsnJty9zSQ",
-            "weight": 0.75,
-            "quote_excerpt": "buy the $330 grip the Fuji it's a bit more expensive than the Sony by implementing a solid video feature an in-body is Fuji has played catch-up but would it be too hard to resist the temptation to chase the full frame dream [Music]",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-this-used-fuji-camera-is-a-dead-set-bargain",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=nGFx2akZgL0",
-            "weight": 0.75,
-            "quote_excerpt": "log footage and 10 of fujifilm's most popular film simulations in addition to that you're going to pay about 24% of the price of fujifilm's X H2S or 30% of the price of fujifilm's x X H2 and this is about the same price as an entrylevel Sony or Canon camera right now and when you pair this camera…",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-this-used-fuji-camera-is-a-dead-set-bargain",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=nGFx2akZgL0",
-            "weight": 0.75,
-            "quote_excerpt": "a variety of really affordable lenses that I love to cover on this channel some of them starting at about $60 you are getting that complete Fujifilm shooting experience I'll put a link to all the budget X Mount lenses that I recommend and everything you're going to see in this video was shot on…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-this-used-fuji-camera-is-a-dead-set-bargain",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=nGFx2akZgL0",
-            "weight": 0.75,
-            "quote_excerpt": "I've just shown a video on screen now these are Ultra budget apsc lenses perfect for any Fuji camera and the prices of those lenses start at $20 so if you're looking to shoot photo or video on a budget I suggest you check out that video",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-motechza-the-fujifilm-x-h1-underrated-goatfujifilmx_za",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=c-QcBSEIz-I",
-            "weight": 0.75,
-            "quote_excerpt": "you're able to shoot decent [music] quality video and photo and you're looking in that price range and you're looking at Fujifilm obviously",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-samuel-streetlife-my-workhorse-fujifilm-camera-just-became-stupidly-cheap",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=rI5HRmQqVq8",
-            "weight": 0.75,
-            "quote_excerpt": "Probably the best value camera for street photography.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-scott-graham-buying-a-fujifilm-x-h1-in-2023",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=UDLAAzor4j4",
-            "weight": 0.75,
-            "quote_excerpt": "the prices of this camera right now for what it is and the specs that it has.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-scott-graham-buying-a-fujifilm-x-h1-in-2023",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=UDLAAzor4j4",
-            "weight": 0.75,
-            "quote_excerpt": "I'm not going to put the price because they change all the time and people always comment, \"How did you get this camera for this amount of money?",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-scott-graham-buying-a-fujifilm-x-h1-in-2023",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=UDLAAzor4j4",
-            "weight": 0.75,
-            "quote_excerpt": "You're lying.\" Like, [music] \"Yeah, somebody's paying me to lie about the price I paid for a camera.\" So, look into it, compare specs.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-scott-graham-buying-a-fujifilm-x-h1-in-2023",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=UDLAAzor4j4",
-            "weight": 0.75,
-            "quote_excerpt": "I don't know if they sold a ton of these, but uh they are out there and the prices are, like I said, pretty good for the specs.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-snappiness-the-most-undervalued-fujifilm-today",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=XAu6gb7mm5I",
-            "weight": 0.75,
-            "quote_excerpt": "[Music] I went out to buy the cheapest Fujifilm X camera that I could and I could not believe the prices nowadays I mean some of these cameras are over a decade old and still command $4 to $500 even the cheapest one I could find the Fujifilm XA one just a very entry level camera was $3 $400 and",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-snappiness-the-most-undervalued-fujifilm-today",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=XAu6gb7mm5I",
-            "weight": 0.75,
-            "quote_excerpt": "no offense to that camera I'm sure it's great but that is just not at all worth it in my opinion but then I noticed something interesting despite all the recent Fujifilm hype Hi H up the prices there seem to be one Fujifilm X camera sliding under the radar unaffected by these prices it's a recent…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-snappiness-the-most-undervalued-fujifilm-today",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=XAu6gb7mm5I",
-            "weight": 0.75,
-            "quote_excerpt": "other affordable Fuji films right now trying to figure out which one to pick I have a whole playlist here cuz I've reviewed the XE one the x-t1 and some other ones recently so you can check those out over here until next time happy snapping",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-tales-by-vlad-the-most-underrated-fujifilm-camera-that-deserves-your-attention-fujifilm",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=BrWSFN4GE-8",
-            "weight": 0.75,
-            "quote_excerpt": "the ability to change lenses so I sold it before the prices started going up after doing some research I purchased a used Fujifilm xh1 for two zoom lenses 1024 and 55 140 even in 2020 I was surprised that I was able to purchase this camera that offered so much value for under $1,000 for some reason…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-tony-chelsea-northrup-fujifilm-x-h1-review-vs-x-t2-sony-a7-iii",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=j2MjQrBxUtY",
-            "weight": 0.75,
-            "quote_excerpt": "is gonna end up causing you 460 dollars so now we've gone from a $1,900 camera to 2300 and $50 cameras which kind of puts it in a whole different price range right especially when competitors offer those same things built-in and you don't have to make your camera all big and bulky some more…",
-            "witness": "firsthand"
-          }
-        ]
-      },
-      "confidence": "high",
-      "convergence": {
-        "source_count": 11,
-        "polarity_agreement": 0.545,
-        "dominant_polarity": "neu",
-        "max_source_share": 0.19,
-        "contested": true
-      },
-      "notes": [],
-      "face_quote": {
-        "quote_excerpt": "I've just shown a video on screen now these are Ultra budget apsc lenses perfect for any Fuji camera and the prices of those lenses start at $20 so if you're looking to shoot photo or video on a budget I suggest you check out that video",
-        "source_id": "youtube-mark-wiemels-this-used-fuji-camera-is-a-dead-set-bargain",
-        "url": "https://www.youtube.com/watch?v=nGFx2akZgL0"
-      }
     },
     {
       "axis_id": "build",
@@ -5594,7 +5773,12 @@
         "max_source_share": 0.286,
         "contested": true
       },
-      "notes": []
+      "notes": [],
+      "face_quote": {
+        "quote_excerpt": "recording only to an external recorder removes the time limit there are settings to control the external recorder from the camera and to configure timecode to the HDMI out when the moon was shining over the lake several of you were wondering about seamless recording from one card to another the XH…",
+        "source_id": "youtube-maarten-heilbron-fujifilm-x-h1-review-detailed-hands-on-not-sponsored",
+        "url": "https://www.youtube.com/watch?v=_SP01oY8Cks"
+      }
     },
     {
       "axis_id": "dimensions",
@@ -5602,10 +5786,10 @@
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 1,
+        "pos": 2,
         "neu": 2,
         "neg": 0,
-        "total": 3,
+        "total": 4,
         "sources": [
           {
             "source_id": "photoreview-reviews-advanced-compact-cameras-interchangeable-lens-fujifilm-x-h1",
@@ -5630,16 +5814,24 @@
             "weight": 0.75,
             "quote_excerpt": "But when it comes down to camera size, a lot of people switched over to mirrorless because the cameras were much smaller.",
             "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-pete-coco-photography-is-this-the-best-camera-fujifilm-ever-made",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=v5LJJHBgU_Q",
+            "weight": 0.75,
+            "quote_excerpt": "Even this with the grip uh and a similar lens focal length is so much smaller than the Canon um same setup.",
+            "witness": "unattested"
           }
         ]
       },
       "confidence": "medium",
       "convergence": {
-        "source_count": 3,
-        "polarity_agreement": 0.667,
+        "source_count": 4,
+        "polarity_agreement": 0.5,
         "dominant_polarity": "neu",
-        "max_source_share": 0.333,
-        "contested": false
+        "max_source_share": 0.25,
+        "contested": true
       },
       "notes": []
     }
@@ -5779,7 +5971,7 @@
       "specs.weight_g": {
         "source": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Fujifilm_X-H1?action=raw",
-        "fetched_at": "2026-11-30T12:44:26.778212+00:00",
+        "fetched_at": "2026-12-12T10:49:03.938125+00:00",
         "license": "",
         "reason": "",
         "extraction": {
@@ -5791,7 +5983,7 @@
       "specs.dimensions_mm": {
         "source": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Fujifilm_X-H1?action=raw",
-        "fetched_at": "2026-11-30T12:44:26.778212+00:00",
+        "fetched_at": "2026-12-12T10:49:03.938125+00:00",
         "license": "",
         "reason": "",
         "extraction": {
@@ -5803,7 +5995,7 @@
       "specs.mount": {
         "source": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Fujifilm_X-H1?action=raw",
-        "fetched_at": "2026-11-30T12:44:26.778212+00:00",
+        "fetched_at": "2026-12-12T10:49:03.938125+00:00",
         "license": "",
         "reason": "",
         "extraction": {
@@ -5815,7 +6007,7 @@
       "specs.sensor_dimensions_mm": {
         "source": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Fujifilm_X-H1?action=raw",
-        "fetched_at": "2026-11-30T12:44:26.778212+00:00",
+        "fetched_at": "2026-12-12T10:49:03.938125+00:00",
         "license": "",
         "reason": "",
         "extraction": {
@@ -5827,7 +6019,7 @@
       "specs.iso_native": {
         "source": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Fujifilm_X-H1?action=raw",
-        "fetched_at": "2026-11-30T12:44:26.778212+00:00",
+        "fetched_at": "2026-12-12T10:49:03.938125+00:00",
         "license": "",
         "reason": "",
         "extraction": {
@@ -5839,7 +6031,7 @@
       "specs.evf_magnification": {
         "source": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Fujifilm_X-H1?action=raw",
-        "fetched_at": "2026-11-30T12:44:26.778212+00:00",
+        "fetched_at": "2026-12-12T10:49:03.938125+00:00",
         "license": "",
         "reason": "",
         "extraction": {
@@ -5851,7 +6043,7 @@
       "specs.shutter_speed_range": {
         "source": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Fujifilm_X-H1?action=raw",
-        "fetched_at": "2026-11-30T12:44:26.778212+00:00",
+        "fetched_at": "2026-12-12T10:49:03.938125+00:00",
         "license": "",
         "reason": "",
         "extraction": {
@@ -5863,7 +6055,7 @@
       "specs.battery_model": {
         "source": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Fujifilm_X-H1?action=raw",
-        "fetched_at": "2026-11-30T12:44:26.778212+00:00",
+        "fetched_at": "2026-12-12T10:49:03.938125+00:00",
         "license": "",
         "reason": "",
         "extraction": {
@@ -5875,7 +6067,7 @@
       "specs.card_formats": {
         "source": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Fujifilm_X-H1?action=raw",
-        "fetched_at": "2026-11-30T12:44:26.778212+00:00",
+        "fetched_at": "2026-12-12T10:49:03.938125+00:00",
         "license": "",
         "reason": "",
         "extraction": {
@@ -5887,7 +6079,7 @@
       "specs.processor": {
         "source": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Fujifilm_X-H1?action=raw",
-        "fetched_at": "2026-11-30T12:44:26.778212+00:00",
+        "fetched_at": "2026-12-12T10:49:03.938125+00:00",
         "license": "",
         "reason": "",
         "extraction": {
@@ -5899,7 +6091,7 @@
       "specs.af_coverage_pct": {
         "source": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Fujifilm_X-H1?action=raw",
-        "fetched_at": "2026-11-30T12:44:26.778212+00:00",
+        "fetched_at": "2026-12-12T10:49:03.938125+00:00",
         "license": "",
         "reason": "",
         "extraction": {
@@ -5911,7 +6103,7 @@
       "specs.fps_electronic": {
         "source": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Fujifilm_X-H1?action=raw",
-        "fetched_at": "2026-11-30T12:44:26.778212+00:00",
+        "fetched_at": "2026-12-12T10:49:03.938125+00:00",
         "license": "",
         "reason": "",
         "extraction": {
@@ -5923,7 +6115,7 @@
       "specs.max_image_resolution": {
         "source": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Fujifilm_X-H1?action=raw",
-        "fetched_at": "2026-11-30T12:44:26.778212+00:00",
+        "fetched_at": "2026-12-12T10:49:03.938125+00:00",
         "license": "",
         "reason": "",
         "extraction": {
@@ -5935,7 +6127,7 @@
       "specs.sensor_format": {
         "source": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Fujifilm_X-H1?action=raw",
-        "fetched_at": "2026-11-30T12:44:26.778212+00:00",
+        "fetched_at": "2026-12-12T10:49:03.938125+00:00",
         "license": "",
         "reason": "",
         "extraction": {
@@ -5947,7 +6139,7 @@
       "specs.weight_with_battery_g": {
         "source": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Fujifilm_X-H1?action=raw",
-        "fetched_at": "2026-11-30T12:44:26.778212+00:00",
+        "fetched_at": "2026-12-12T10:49:03.938125+00:00",
         "license": "",
         "reason": "",
         "extraction": {
@@ -5959,7 +6151,7 @@
       "specs.wireless": {
         "source": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Fujifilm_X-H1?action=raw",
-        "fetched_at": "2026-11-30T12:44:26.778212+00:00",
+        "fetched_at": "2026-12-12T10:49:03.938125+00:00",
         "license": "",
         "reason": "",
         "extraction": {
@@ -5981,7 +6173,7 @@
     ]
   },
   "synthesis": {
-    "consensus_paragraph": "Reviewers are most positive about handling (59% positive, 19% neutral, 22% negative across 54 claims). The most criticism lands on battery life: 17% positive, 40% neutral, 43% negative across 35 claims. Opinion is split on stabilization (17 positive, 25 neutral, 9 negative claims).",
+    "consensus_paragraph": "Reviewers are most positive about handling (61% positive, 18% neutral, 21% negative across 56 claims). The most criticism lands on battery life: 17% positive, 40% neutral, 43% negative across 35 claims. Opinion is split on stabilization (18 positive, 25 neutral, 9 negative claims).",
     "aspect_breakdown": [
       {
         "aspect": "burst_buffer",
@@ -5993,51 +6185,58 @@
       {
         "aspect": "mount_compat",
         "pos": 32,
-        "neu": 40,
+        "neu": 41,
         "neg": 7,
-        "total": 79
+        "total": 80
       },
       {
         "aspect": "video_capability",
         "pos": 15,
-        "neu": 53,
-        "neg": 9,
-        "total": 77
+        "neu": 54,
+        "neg": 11,
+        "total": 80
       },
       {
         "aspect": "handling",
-        "pos": 32,
+        "pos": 34,
         "neu": 10,
         "neg": 12,
-        "total": 54
+        "total": 56
       },
       {
         "aspect": "image_quality",
-        "pos": 23,
+        "pos": 26,
         "neu": 24,
         "neg": 6,
-        "total": 53
+        "total": 56
       },
       {
         "aspect": "stabilization",
-        "pos": 17,
+        "pos": 18,
         "neu": 25,
         "neg": 9,
-        "total": 51
+        "total": 52
       },
       {
         "aspect": "autofocus_body",
         "pos": 9,
         "neu": 22,
-        "neg": 9,
-        "total": 40
+        "neg": 10,
+        "total": 41
       },
       {
         "aspect": "evf_lcd",
         "pos": 17,
-        "neu": 15,
+        "neu": 16,
         "neg": 7,
-        "total": 39
+        "total": 40
+      },
+      {
+        "aspect": "sensor_performance",
+        "pos": 15,
+        "neu": 13,
+        "neg": 10,
+        "total": 38
       },
       {
         "aspect": "battery_life",
@@ -6047,25 +6246,18 @@
         "total": 35
       },
       {
-        "aspect": "sensor_performance",
-        "pos": 15,
-        "neu": 12,
-        "neg": 8,
-        "total": 35
+        "aspect": "price",
+        "pos": 6,
+        "neu": 14,
+        "neg": 7,
+        "total": 27
       },
       {
         "aspect": "generation_context",
         "pos": 8,
-        "neu": 4,
-        "neg": 10,
-        "total": 22
-      },
-      {
-        "aspect": "price",
-        "pos": 5,
-        "neu": 11,
-        "neg": 5,
-        "total": 21
+        "neu": 5,
+        "neg": 11,
+        "total": 24
       },
       {
         "aspect": "build",
@@ -6090,19 +6282,19 @@
       },
       {
         "aspect": "dimensions",
-        "pos": 1,
+        "pos": 2,
         "neu": 2,
         "neg": 0,
-        "total": 3
+        "total": 4
       }
     ],
     "issue_clusters": [],
     "attestation": {
-      "examined": 643,
-      "evaluated": 347,
-      "non_evaluative": 296,
+      "examined": 667,
+      "evaluated": 365,
+      "non_evaluative": 302,
       "non_evaluative_breakdown": {
-        "non_claim": 296
+        "non_claim": 302
       },
       "off_axis": 0,
       "ruleset": {
@@ -6110,7 +6302,7 @@
         "version": "",
         "ref": ""
       },
-      "receipt_line": "643 examined · 347 evaluated under askmaddi-polarity",
+      "receipt_line": "667 examined · 365 evaluated under askmaddi-polarity",
       "off_axis_line": ""
     }
   },
@@ -6135,7 +6327,7 @@
       "url": "https://www.photoreview.com.au/reviews/advanced-compact-cameras/interchangeable-lens/fujifilm-x-h1/",
       "title": "Fujifilm X-H1 - Photo Review",
       "publication_date": "",
-      "ingested_at": "2026-11-30T12:49:13.407833+00:00",
+      "ingested_at": "2026-12-12T10:53:23.303807+00:00",
       "weight": 0.75
     },
     {
@@ -6146,7 +6338,7 @@
       "url": "https://www.youtube.com/watch?v=ntvI0N_cGO4",
       "title": "Fujifilm’s Forgotten Masterpiece",
       "publication_date": "",
-      "ingested_at": "2026-11-30T12:49:13.407853+00:00",
+      "ingested_at": "2026-12-12T10:53:23.303825+00:00",
       "weight": 0.75
     },
     {
@@ -6157,7 +6349,7 @@
       "url": "https://www.youtube.com/watch?v=xW37on7Y3J0",
       "title": "FUJIFILM X-H1 - 9 PROs and 2 CONs",
       "publication_date": "",
-      "ingested_at": "2026-11-30T12:49:13.407857+00:00",
+      "ingested_at": "2026-12-12T10:53:23.303828+00:00",
       "weight": 0.75
     },
     {
@@ -6168,7 +6360,7 @@
       "url": "https://www.youtube.com/watch?v=UGUAVKyESNE",
       "title": "Fujifilm X-H1 - Hands On Review",
       "publication_date": "",
-      "ingested_at": "2026-11-30T12:49:13.407861+00:00",
+      "ingested_at": "2026-12-12T10:53:23.303831+00:00",
       "weight": 0.75
     },
     {
@@ -6179,7 +6371,7 @@
       "url": "https://www.youtube.com/watch?v=0CFQQVkJLP4",
       "title": "DPReview TV: Fujifilm X-H1 Review",
       "publication_date": "",
-      "ingested_at": "2026-11-30T12:49:13.407866+00:00",
+      "ingested_at": "2026-12-12T10:53:23.303833+00:00",
       "weight": 0.75
     },
     {
@@ -6190,7 +6382,7 @@
       "url": "https://www.youtube.com/watch?v=sJ8D6LwDv6A",
       "title": "FUJIFILM X-H1 Review // Who Is This Camera For??",
       "publication_date": "",
-      "ingested_at": "2026-11-30T12:49:13.407871+00:00",
+      "ingested_at": "2026-12-12T10:53:23.303836+00:00",
       "weight": 0.75
     },
     {
@@ -6201,7 +6393,7 @@
       "url": "https://www.youtube.com/watch?v=wqF-ZSMg4CY",
       "title": "Fujifilm X-H1 Real World Review (vs Sony a7 III)",
       "publication_date": "",
-      "ingested_at": "2026-11-30T12:49:13.407877+00:00",
+      "ingested_at": "2026-12-12T10:53:23.303838+00:00",
       "weight": 0.75
     },
     {
@@ -6212,7 +6404,7 @@
       "url": "https://www.youtube.com/watch?v=CFsnJty9zSQ",
       "title": "Fujifilm X-H1 Hands-on Review",
       "publication_date": "",
-      "ingested_at": "2026-11-30T12:49:13.407882+00:00",
+      "ingested_at": "2026-12-12T10:53:23.303840+00:00",
       "weight": 0.75
     },
     {
@@ -6223,7 +6415,7 @@
       "url": "https://www.youtube.com/watch?v=_SP01oY8Cks",
       "title": "Fujifilm X-H1 review. Detailed, hands-on, not sponsored.",
       "publication_date": "",
-      "ingested_at": "2026-11-30T12:49:13.407888+00:00",
+      "ingested_at": "2026-12-12T10:53:23.303843+00:00",
       "weight": 0.75
     },
     {
@@ -6234,7 +6426,7 @@
       "url": "https://www.youtube.com/watch?v=FOs1I4Ny_zY",
       "title": "Fujifilm X-H1 revisited",
       "publication_date": "",
-      "ingested_at": "2026-11-30T12:49:13.407894+00:00",
+      "ingested_at": "2026-12-12T10:53:23.303845+00:00",
       "weight": 0.75
     },
     {
@@ -6245,7 +6437,7 @@
       "url": "https://www.youtube.com/watch?v=nGFx2akZgL0",
       "title": "This Used Fuji Camera is a Dead Set Bargain!",
       "publication_date": "",
-      "ingested_at": "2026-11-30T12:49:13.407900+00:00",
+      "ingested_at": "2026-12-12T10:53:23.303848+00:00",
       "weight": 0.75
     },
     {
@@ -6256,7 +6448,18 @@
       "url": "https://www.youtube.com/watch?v=c-QcBSEIz-I",
       "title": "The Fujifilm X-H1 — Underrated GOAT!”@Fujifilmx_za ",
       "publication_date": "",
-      "ingested_at": "2026-11-30T12:49:13.407905+00:00",
+      "ingested_at": "2026-12-12T10:53:23.303850+00:00",
+      "weight": 0.75
+    },
+    {
+      "source_id": "youtube-pete-coco-photography-is-this-the-best-camera-fujifilm-ever-made",
+      "source_type": "pro",
+      "reviewer": "Pete Coco Photography",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=v5LJJHBgU_Q",
+      "title": "Is this the best camera Fujifilm ever made?",
+      "publication_date": "",
+      "ingested_at": "2026-12-12T10:53:23.303852+00:00",
       "weight": 0.75
     },
     {
@@ -6267,7 +6470,7 @@
       "url": "https://www.youtube.com/watch?v=rI5HRmQqVq8",
       "title": "My workhorse FUJIFILM Camera just became stupidly cheap.",
       "publication_date": "",
-      "ingested_at": "2026-11-30T12:49:13.407910+00:00",
+      "ingested_at": "2026-12-12T10:53:23.303855+00:00",
       "weight": 0.75
     },
     {
@@ -6278,7 +6481,18 @@
       "url": "https://www.youtube.com/watch?v=UDLAAzor4j4",
       "title": "Buying A Fujifilm X-H1 in 2023",
       "publication_date": "",
-      "ingested_at": "2026-11-30T12:49:13.407916+00:00",
+      "ingested_at": "2026-12-12T10:53:23.303857+00:00",
+      "weight": 0.75
+    },
+    {
+      "source_id": "youtube-sergio-p-the-x-h1-is-the-perfect-camera-unless-youre-a-bad-photographer",
+      "source_type": "pro",
+      "reviewer": "Sergio P.",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=sK4CNIOtsa8",
+      "title": "The x-h1 is the perfect camera (unless you're a bad photographer)",
+      "publication_date": "",
+      "ingested_at": "2026-12-12T10:53:23.303859+00:00",
       "weight": 0.75
     },
     {
@@ -6289,7 +6503,7 @@
       "url": "https://www.youtube.com/watch?v=XAu6gb7mm5I",
       "title": "The Most Undervalued Fujifilm Today",
       "publication_date": "",
-      "ingested_at": "2026-11-30T12:49:13.407922+00:00",
+      "ingested_at": "2026-12-12T10:53:23.303862+00:00",
       "weight": 0.75
     },
     {
@@ -6300,7 +6514,7 @@
       "url": "https://www.youtube.com/watch?v=BrWSFN4GE-8",
       "title": "The Most Underrated Fujifilm Camera That Deserves Your Attention Fujifilm XH-1",
       "publication_date": "",
-      "ingested_at": "2026-11-30T12:49:13.407927+00:00",
+      "ingested_at": "2026-12-12T10:53:23.303864+00:00",
       "weight": 0.75
     },
     {
@@ -6311,7 +6525,7 @@
       "url": "https://www.youtube.com/watch?v=KXyNgj23EGA",
       "title": "Is the Fujifilm XH-1 a camera worth buying in 2026, for photo or video?!?",
       "publication_date": "",
-      "ingested_at": "2026-11-30T12:49:13.407932+00:00",
+      "ingested_at": "2026-12-12T10:53:23.303866+00:00",
       "weight": 0.75
     },
     {
@@ -6322,7 +6536,7 @@
       "url": "https://www.youtube.com/watch?v=j2MjQrBxUtY",
       "title": "Fujifilm X-H1 Review (vs X-T2, Sony a7 III)",
       "publication_date": "",
-      "ingested_at": "2026-11-30T12:49:13.407938+00:00",
+      "ingested_at": "2026-12-12T10:53:23.303869+00:00",
       "weight": 0.75
     },
     {
@@ -6333,17 +6547,17 @@
       "url": "https://www.youtube.com/watch?v=qJ5QDfR1zZM",
       "title": "Street photography with Fujifilm Fuji X-H1 review in 2022",
       "publication_date": "",
-      "ingested_at": "2026-11-30T12:49:13.407943+00:00",
+      "ingested_at": "2026-12-12T10:53:23.303871+00:00",
       "weight": 0.75
     }
   ],
   "export": {
     "permalink": "https://askmaddi.com/cards/fujifilm-x-h1/",
-    "reddit": "Fujifilm X-H1\n\nReviewers are most positive about handling (59% positive, 19% neutral, 22% negative across 54 claims). The most criticism lands on battery life: 17% positive, 40% neutral, 43% negative across 35 claims. Opinion is split on stabilization (17 positive, 25 neutral, 9 negative claims).\n\nI pulled together all 19 reviews in one place: https://askmaddi.com/cards/fujifilm-x-h1/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
-    "discord": "**Fujifilm X-H1**\nReviewers are most positive about handling (59% positive, 19% neutral, 22% negative across 54 claims). The most criticism lands on battery life: 17% positive, 40% neutral, 43% negative across 35 claims. Opinion is split on stabilization (17 positive, 25 neutral, 9 negative claims).\nAll 19 reviews in one place: https://askmaddi.com/cards/fujifilm-x-h1/\n_(disclosure: I built this)_",
+    "reddit": "Fujifilm X-H1\n\nReviewers are most positive about handling (61% positive, 18% neutral, 21% negative across 56 claims). The most criticism lands on battery life: 17% positive, 40% neutral, 43% negative across 35 claims. Opinion is split on stabilization (18 positive, 25 neutral, 9 negative claims).\n\nI pulled together all 21 reviews in one place: https://askmaddi.com/cards/fujifilm-x-h1/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
+    "discord": "**Fujifilm X-H1**\nReviewers are most positive about handling (61% positive, 18% neutral, 21% negative across 56 claims). The most criticism lands on battery life: 17% positive, 40% neutral, 43% negative across 35 claims. Opinion is split on stabilization (18 positive, 25 neutral, 9 negative claims).\nAll 21 reviews in one place: https://askmaddi.com/cards/fujifilm-x-h1/\n_(disclosure: I built this)_",
     "og": {
       "title": "Fujifilm X-H1 — Reviewed",
-      "description": "Reviewers are most positive about handling (59% positive, 19% neutral, 22% negative across 54 claims). The most criticism lands on battery life: 17% positive, 40% neutral, 43% negative across 35 claims. Opinion is split on stabilization (17 positive, 25 neutral, 9 negative claims).",
+      "description": "Reviewers are most positive about handling (61% positive, 18% neutral, 21% negative across 56 claims). The most criticism lands on battery life: 17% positive, 40% neutral, 43% negative across 35 claims. Opinion is split on stabilization (18 positive, 25 neutral, 9 negative claims).",
       "image": null,
       "url": "https://askmaddi.com/cards/fujifilm-x-h1/"
     }
