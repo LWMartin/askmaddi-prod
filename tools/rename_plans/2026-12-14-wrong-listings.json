@@ -1,0 +1,23 @@
+{
+ "_description": "Two cards bound to another product's eBay listing, found 2026-12-14 by comparing every card name with its bound listing title. canon-eos-r8-ii: card, 10 sources, part number 7503C002 and Adorama price ($1,899, /p/car8m2) are the EOS R8 Mark II, but the bound listing (title 'Canon EOS R8 Mirrorless 24.2 MP...') and the GTIN it stamped (013803351354) are the original R8; the R8 Mark II body's UPC is 013803391312 (Adorama feed, abt.com). panasonic-lumix-shx1: card and its 5 sources are the LUMIX SHX1; bound listing is a 2008 LUMIX DMC-G1. Part numbers and the Adorama pin are left as they are (correct). Then tools/image_catalog_sweep.py --slug <slug> for the right photo.",
+ "rule": "unbind a listing proven to be another product; clear the GTIN it stamped (2026-12-08 doctrine)",
+ "rows_derived_on": "2026-12-14",
+ "rows_applied_by": "Lee, on the box (dry run first)",
+ "repoints": [
+  {
+   "slug": "canon-eos-r8-ii",
+   "expect_item": "334946192294",
+   "expect_mpn": null,
+   "mpn": null,
+   "expect_gtin": "00013803351354",
+   "reason": "bound listing and its GTIN 013803351354 are the original EOS R8; card is the EOS R8 Mark II (MFR 7503C002, UPC 013803391312)"
+  },
+  {
+   "slug": "panasonic-lumix-shx1",
+   "expect_item": "306682161613",
+   "expect_mpn": null,
+   "mpn": null,
+   "reason": "bound listing is a LUMIX DMC-G1 (2008); card and all 5 sources are the LUMIX SHX1"
+  }
+ ]
+}
