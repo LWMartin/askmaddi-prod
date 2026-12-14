@@ -10,6 +10,7 @@
     "category": "lens",
     "subcategory": "prime",
     "year_introduced": null,
+    "body_type": null,
     "image_thumb": "https://i.ebayimg.com/images/g/23sAAOSwVu9kH~pt/s-l1200.jpg",
     "image_source": "ebay_catalog"
   },
@@ -21,26 +22,20 @@
     "affiliate_url": null,
     "used_market": {
       "source": "ebay",
-      "bands": {
-        "pre_owned": 200.0,
-        "refurbished": 242.4,
-        "open_box": 330.0
-      },
+      "bands": {},
       "sold_last_90d": 0,
       "search_url": null,
-      "affiliate_url": null,
-      "sample_size": 14,
-      "price_updated_at": "2026-12-14T10:12:21.969727+00:00"
+      "affiliate_url": null
     },
-    "price_updated_at": "2026-11-29T07:13:06.398045+00:00"
+    "price_updated_at": "2026-12-12T08:15:33.696370+00:00"
   },
   "freshness": {
     "created_at": "2026-11-29T07:13:06.387588+00:00",
-    "last_built": "2026-11-29T07:13:06.387588+00:00",
-    "last_checked": "2026-11-29T07:13:06.387588+00:00",
-    "source_count": 13,
+    "last_built": "2026-12-12T08:15:33.677840+00:00",
+    "last_checked": "2026-12-12T08:15:33.677840+00:00",
+    "source_count": 11,
     "source_types": {
-      "pro": 13
+      "pro": 11
     },
     "build_model": "claude-sonnet-4-5-20250929",
     "build_version": "stage6-v0.1"
@@ -75,10 +70,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 10,
+        "pos": 8,
         "neu": 7,
         "neg": 5,
-        "total": 22,
+        "total": 20,
         "sources": [
           {
             "source_id": "youtube-adam-harig-sirui-35mm-f18-133x-anamorphic-lens-unboxing-first-impressions",
@@ -103,14 +98,6 @@
             "weight": 0.75,
             "quote_excerpt": "again it's an anamorphic lens perfectly sharp enough for what it does it's probably sharper than a lot of other anamorphic lenses even so sharpness is great build quality is great anamorphic characteristics um are okay you know the flaring can be too strong and the other characteristics you know…",
             "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-alberto-seghezzi-sirui-anamorphic-lens-35mm-f18-133x-review-blackmagic-pocket-cinema-cam",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=peyORRLr5YA",
-            "weight": 0.75,
-            "quote_excerpt": "millimeters but in this case siri is also providing two rubber rings that you can easily attach in case you may need the use of a remote focus system like the 50 millimeters these lens share an overall very good sharpness not being too overshared not being too smooth and here are some shots that we…",
-            "witness": "firsthand"
           },
           {
             "source_id": "youtube-duncan-dimanche-599-sirui-35mm-f18-anamorphic-lens-review-killer-lens",
@@ -174,14 +161,6 @@
             "url": "https://www.youtube.com/watch?v=vcCeXU3unnQ",
             "weight": 0.75,
             "quote_excerpt": "As you can see, the center sharpness is very decent.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-josh-sattin-best-budget-anamorphic-lens-sirui-s35-35mm-133x-f18",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=dxlKZNWIOnE",
-            "weight": 0.75,
-            "quote_excerpt": "is very smooth and not very stiff it has a decently long Focus throw and has quite a bit of accuracy in the closer Focus range as you can see from like 0.85 up to you know 1.5 meters here the aperture opens up to 1.8 which is fantastic for low light situations and also separating the background in…",
             "witness": "unattested"
           },
           {
@@ -260,11 +239,11 @@
       },
       "confidence": "low",
       "convergence": {
-        "source_count": 9,
-        "polarity_agreement": 0.667,
+        "source_count": 7,
+        "polarity_agreement": 0.571,
         "dominant_polarity": "pos",
-        "max_source_share": 0.273,
-        "contested": false
+        "max_source_share": 0.3,
+        "contested": true
       },
       "notes": [],
       "face_quote": {
@@ -278,10 +257,10 @@
       "display_name": "Build Quality",
       "axis_type": "lead",
       "sentiment": {
-        "pos": 9,
+        "pos": 8,
         "neu": 1,
         "neg": 0,
-        "total": 10,
+        "total": 9,
         "sources": [
           {
             "source_id": "youtube-adam-harig-sirui-35mm-f18-133x-anamorphic-lens-unboxing-first-impressions",
@@ -324,14 +303,6 @@
             "witness": "firsthand"
           },
           {
-            "source_id": "youtube-josh-sattin-best-budget-anamorphic-lens-sirui-s35-35mm-133x-f18",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=dxlKZNWIOnE",
-            "weight": 0.75,
-            "quote_excerpt": "it is all metal and is pretty heavy actually and I think it's just made really well so let me give you a quick tour around as I said it's all metal even the part where your fingers grab the focus and aperture's Metal um and I think this lens is very durable so in terms of the focus it",
-            "witness": "firsthand"
-          },
-          {
             "source_id": "youtube-lennard-smith-sirui-35mm-anamorphic-lens-on-the-lumix-gh6-review-test-footage",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=d7YXjuEhS8w",
@@ -367,10 +338,10 @@
       },
       "confidence": "low",
       "convergence": {
-        "source_count": 9,
-        "polarity_agreement": 0.889,
+        "source_count": 8,
+        "polarity_agreement": 0.875,
         "dominant_polarity": "pos",
-        "max_source_share": 0.2,
+        "max_source_share": 0.222,
         "contested": false
       },
       "notes": [],
@@ -393,9 +364,9 @@
       "current_body_compatibility": [],
       "sentiment": {
         "pos": 11,
-        "neu": 23,
+        "neu": 21,
         "neg": 4,
-        "total": 38,
+        "total": 36,
         "sources": [
           {
             "source_id": "youtube-adam-harig-sirui-35mm-f18-133x-anamorphic-lens-unboxing-first-impressions",
@@ -550,22 +521,6 @@
             "witness": "firsthand"
           },
           {
-            "source_id": "youtube-josh-sattin-best-budget-anamorphic-lens-sirui-s35-35mm-133x-f18",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=dxlKZNWIOnE",
-            "weight": 0.75,
-            "quote_excerpt": "cameras you can mount this on so this is the RF version and at the time of recording this it's selling for around 600 maybe a little bit less now suray does offer this lens and some of their other focal lengths for pretty much every mirrorless Mount either natively or with adapters that they offer…",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-josh-sattin-best-budget-anamorphic-lens-sirui-s35-35mm-133x-f18",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=dxlKZNWIOnE",
-            "weight": 0.75,
-            "quote_excerpt": "any mirrorless camera that has an aps-c or super 35 sensor or a full-frame camera that has a super 35 crop mode you can get some of these lenses to work on your camera now the only time they don't work are like DSLR mounts like EF Mount stuff like that but even if you're shooting on some more…",
-            "witness": "unattested"
-          },
-          {
             "source_id": "youtube-lennard-smith-sirui-35mm-anamorphic-lens-on-the-lumix-gh6-review-test-footage",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=d7YXjuEhS8w",
@@ -704,10 +659,10 @@
         ]
       },
       "convergence": {
-        "source_count": 11,
-        "polarity_agreement": 0.727,
+        "source_count": 10,
+        "polarity_agreement": 0.7,
         "dominant_polarity": "neu",
-        "max_source_share": 0.316,
+        "max_source_share": 0.333,
         "contested": false
       },
       "face_quote": {
@@ -925,19 +880,11 @@
       },
       "delta_from_baseline_pct": 0.0,
       "sentiment": {
-        "pos": 8,
+        "pos": 7,
         "neu": 0,
         "neg": 2,
-        "total": 10,
+        "total": 9,
         "sources": [
-          {
-            "source_id": "youtube-alberto-seghezzi-sirui-anamorphic-lens-35mm-f18-133x-review-blackmagic-pocket-cinema-cam",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=peyORRLr5YA",
-            "weight": 0.75,
-            "quote_excerpt": "get an official announcement and we have received the lens to test it out and see what it can do so the setup that we've used this time [Music] is so the lens itself is really well done it's here with the 50 millimeters the sim metal body and we have just few millimeters longer and 100 grams…",
-            "witness": "firsthand"
-          },
           {
             "source_id": "youtube-duncan-dimanche-599-sirui-35mm-f18-anamorphic-lens-review-killer-lens",
             "source_type": "youtube",
@@ -1013,16 +960,16 @@
         ]
       },
       "convergence": {
-        "source_count": 7,
-        "polarity_agreement": 0.857,
+        "source_count": 6,
+        "polarity_agreement": 0.833,
         "dominant_polarity": "pos",
-        "max_source_share": 0.3,
+        "max_source_share": 0.333,
         "contested": false
       },
       "face_quote": {
-        "quote_excerpt": "get an official announcement and we have received the lens to test it out and see what it can do so the setup that we've used this time is so the lens itself is really well done it's here with the 50 millimeters the sim metal body and we have just few millimeters longer and 100 grams…",
-        "source_id": "youtube-alberto-seghezzi-sirui-anamorphic-lens-35mm-f18-133x-review-blackmagic-pocket-cinema-cam",
-        "url": "https://www.youtube.com/watch?v=peyORRLr5YA"
+        "quote_excerpt": "absolute tank weighing in at 580 grams it's not light but the shooting experience and results made it worth it at around 500 the build quality is excellent the focus ring feels fluid under the fingers and the aperture ring is smooth and well controlled since this lens is 100 manual and not focused…",
+        "source_id": "youtube-geeky-nerdy-techy-sirui-35mm-anamorphic-best-affordable-anamorphic-lens-for-m43",
+        "url": "https://www.youtube.com/watch?v=LYR1-8R5hcg"
       }
     }
   ],
@@ -1035,17 +982,9 @@
       "sentiment": {
         "pos": 0,
         "neu": 1,
-        "neg": 1,
-        "total": 2,
+        "neg": 0,
+        "total": 1,
         "sources": [
-          {
-            "source_id": "youtube-josh-sattin-best-budget-anamorphic-lens-sirui-s35-35mm-133x-f18",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=dxlKZNWIOnE",
-            "weight": 0.75,
-            "quote_excerpt": "anamorphic lenses to think about are going to be Distortion and Focus fall off and this lens definitely has some just Distortion and you just have to keep that in mind I know that's kind of weird for a 35 millimeter lens but when you're talking about anamorphic lenses they almost all have…",
-            "witness": "firsthand"
-          },
           {
             "source_id": "youtube-lensprotogo-lens-review-sirui-35mm-f18-133x-anamorphic-sample-footage",
             "source_type": "youtube",
@@ -1057,18 +996,12 @@
         ]
       },
       "confidence": "low",
-      "convergence": {
-        "source_count": 2,
-        "polarity_agreement": 0.5,
-        "dominant_polarity": "neg",
-        "max_source_share": 0.5,
-        "contested": true
-      },
+      "convergence": null,
       "notes": [],
       "face_quote": {
-        "quote_excerpt": "anamorphic lenses to think about are going to be Distortion and Focus fall off and this lens definitely has some just Distortion and you just have to keep that in mind I know that's kind of weird for a 35 millimeter lens but when you're talking about anamorphic lenses they almost all have…",
-        "source_id": "youtube-josh-sattin-best-budget-anamorphic-lens-sirui-s35-35mm-133x-f18",
-        "url": "https://www.youtube.com/watch?v=dxlKZNWIOnE"
+        "quote_excerpt": "i mentioned starts to fall off a little bit as you get towards the edges but that's perfectly normal for an anamorphic lens this being the 35 millimeter focal length you might have noticed a little bit of wobbly distortion in some of that test footage but it's a little bit hard to say because it…",
+        "source_id": "youtube-lensprotogo-lens-review-sirui-35mm-f18-133x-anamorphic-sample-footage",
+        "url": "https://www.youtube.com/watch?v=uZ15QA0MOd0"
       }
     },
     {
@@ -1356,10 +1289,10 @@
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 10,
+        "pos": 9,
         "neu": 1,
         "neg": 5,
-        "total": 16,
+        "total": 15,
         "sources": [
           {
             "source_id": "youtube-duncan-dimanche-599-sirui-35mm-f18-anamorphic-lens-review-killer-lens",
@@ -1434,14 +1367,6 @@
             "witness": "unattested"
           },
           {
-            "source_id": "youtube-josh-sattin-best-budget-anamorphic-lens-sirui-s35-35mm-133x-f18",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=dxlKZNWIOnE",
-            "weight": 0.75,
-            "quote_excerpt": "at the bokeh you know with anamorphic lenses you generally are looking for oval-shaped bokeh but because this doesn't have a very high squeeze Factor the bokeh is just a little bit oval it's not round but it's definitely not super oval but I think it is nice and it gives you some of that anamorphic…",
-            "witness": "firsthand"
-          },
-          {
             "source_id": "youtube-lennard-smith-sirui-35mm-anamorphic-lens-on-the-lumix-gh6-review-test-footage",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=d7YXjuEhS8w",
@@ -1493,17 +1418,17 @@
       },
       "confidence": "low",
       "convergence": {
-        "source_count": 9,
-        "polarity_agreement": 0.556,
-        "dominant_polarity": "pos",
-        "max_source_share": 0.188,
+        "source_count": 8,
+        "polarity_agreement": 0.5,
+        "dominant_polarity": "neg",
+        "max_source_share": 0.2,
         "contested": true
       },
       "notes": [],
       "face_quote": {
-        "quote_excerpt": "talk a little bit about low light performance thanks to this fast f 1.8 aperture the low light performance was solid the gh6 gave me the cleanest results when shooting v-log or in the natural picture profile let's cover lens flaring and bokeh the lens flaring is beautiful when the light hits the…",
-        "source_id": "youtube-geeky-nerdy-techy-sirui-35mm-anamorphic-best-affordable-anamorphic-lens-for-m43",
-        "url": "https://www.youtube.com/watch?v=LYR1-8R5hcg"
+        "quote_excerpt": "when I use diopters and I have some of this product footage the ovular bokeh on the 35 mil is a lot more pronounced so it really just depends on how you're filming with this but just know that the bokeh isn't going to be crazy ovular like a 1.5x stretch lens or 1.6 1.8 2x stretch Sur even now",
+        "source_id": "youtube-geoff-fagien-cinematic-magic-sirui-35mm-18-anamorphic-lens-review-after-2-years-red-komo",
+        "url": "https://www.youtube.com/watch?v=yBOk66edk6Q"
       }
     },
     {
@@ -1512,10 +1437,10 @@
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 5,
+        "pos": 3,
         "neu": 4,
         "neg": 2,
-        "total": 11,
+        "total": 9,
         "sources": [
           {
             "source_id": "youtube-duncan-dimanche-599-sirui-35mm-f18-anamorphic-lens-review-killer-lens",
@@ -1540,22 +1465,6 @@
             "weight": 0.75,
             "quote_excerpt": "And the rendering is unique and the anamorphic quality is just something you can't get with any standard photographic lenses on the market right now.",
             "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-josh-sattin-best-budget-anamorphic-lens-sirui-s35-35mm-133x-f18",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=dxlKZNWIOnE",
-            "weight": 0.75,
-            "quote_excerpt": "Daytime outdoor scenes [Music] thank you [Music] so overall I am pretty impressed with the image quality coming out of this lens I think it produces good colors and a decent amount of contrast and I think overall a pretty pleasing image so remember this is a super 35 lens so you're not gonna be…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-josh-sattin-best-budget-anamorphic-lens-sirui-s35-35mm-133x-f18",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=dxlKZNWIOnE",
-            "weight": 0.75,
-            "quote_excerpt": "with it and try it out I think this is a really good place to start like I said earlier on the video it produces a really pleasing image with good colors and contrast you just have to keep in mind the flaring because it flares really easily if that's something you're looking for of course this lens…",
-            "witness": "firsthand"
           },
           {
             "source_id": "youtube-lensprotogo-lens-review-sirui-35mm-f18-133x-anamorphic-sample-footage",
@@ -1609,18 +1518,13 @@
       },
       "confidence": "low",
       "convergence": {
-        "source_count": 8,
-        "polarity_agreement": 0.5,
+        "source_count": 7,
+        "polarity_agreement": 0.429,
         "dominant_polarity": "pos",
-        "max_source_share": 0.273,
+        "max_source_share": 0.333,
         "contested": true
       },
-      "notes": [],
-      "face_quote": {
-        "quote_excerpt": "liked for it being relatively cheaply manufactured glass optically this lens holds up really well it's able to pick up on natural contrast it doesn't do anything weird with skin tones or colors in general for that matter and if you're looking generally towards the center of the image it's perfectly…",
-        "source_id": "youtube-lensprotogo-lens-review-sirui-35mm-f18-133x-anamorphic-sample-footage",
-        "url": "https://www.youtube.com/watch?v=uZ15QA0MOd0"
-      }
+      "notes": []
     },
     {
       "axis_id": "filter_thread",
@@ -1628,10 +1532,10 @@
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 2,
+        "pos": 1,
         "neu": 4,
         "neg": 0,
-        "total": 6,
+        "total": 5,
         "sources": [
           {
             "source_id": "youtube-duncan-dimanche-599-sirui-35mm-f18-anamorphic-lens-review-killer-lens",
@@ -1666,14 +1570,6 @@
             "witness": "unattested"
           },
           {
-            "source_id": "youtube-josh-sattin-best-budget-anamorphic-lens-sirui-s35-35mm-133x-f18",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=dxlKZNWIOnE",
-            "weight": 0.75,
-            "quote_excerpt": "really hard to find filters for that onto the back of the lens it has an all metal Mount and no weather sealing overall great build quality I really enjoy shooting with it is a little bit on the heavy side but it makes you feel like you have a quality lens next let's talk about the price and which",
-            "witness": "firsthand"
-          },
-          {
             "source_id": "youtube-se-park-sirui-35mm-anamorphic-lens-review-pros-and-cons-you-must-know-plus-solutions",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=NyNtg0VH0cI",
@@ -1685,10 +1581,10 @@
       },
       "confidence": "low",
       "convergence": {
-        "source_count": 6,
-        "polarity_agreement": 0.667,
+        "source_count": 5,
+        "polarity_agreement": 0.8,
         "dominant_polarity": "neu",
-        "max_source_share": 0.167,
+        "max_source_share": 0.2,
         "contested": false
       },
       "notes": []
@@ -1700,18 +1596,10 @@
       "measurement": null,
       "sentiment": {
         "pos": 2,
-        "neu": 4,
+        "neu": 3,
         "neg": 1,
-        "total": 7,
+        "total": 6,
         "sources": [
-          {
-            "source_id": "youtube-alberto-seghezzi-sirui-anamorphic-lens-35mm-f18-133x-review-blackmagic-pocket-cinema-cam",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=peyORRLr5YA",
-            "weight": 0.75,
-            "quote_excerpt": "at 35 millimeters means that our footage is way more consistent from the narrow shots to the wider one this lens will be very soon out on the market and you should definitely give it a chance and have it in your pocket so guys if you liked our video just leave a like or drop a comment down below",
-            "witness": "firsthand"
-          },
           {
             "source_id": "youtube-geoff-fagien-cinematic-magic-sirui-35mm-18-anamorphic-lens-review-after-2-years-red-komo",
             "source_type": "youtube",
@@ -1764,10 +1652,10 @@
       },
       "confidence": "low",
       "convergence": {
-        "source_count": 5,
-        "polarity_agreement": 0.4,
-        "dominant_polarity": "neu",
-        "max_source_share": 0.286,
+        "source_count": 4,
+        "polarity_agreement": 0.5,
+        "dominant_polarity": "pos",
+        "max_source_share": 0.333,
         "contested": true
       },
       "notes": []
@@ -1778,10 +1666,10 @@
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 9,
+        "pos": 6,
         "neu": 2,
         "neg": 1,
-        "total": 12,
+        "total": 9,
         "sources": [
           {
             "source_id": "youtube-duncan-dimanche-599-sirui-35mm-f18-anamorphic-lens-review-killer-lens",
@@ -1813,30 +1701,6 @@
             "url": "https://www.youtube.com/watch?v=vcCeXU3unnQ",
             "weight": 0.75,
             "quote_excerpt": "And all in all though, I am very impressed with the general handling with this 35 mm 1.8 anamorphic.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-josh-sattin-best-budget-anamorphic-lens-sirui-s35-35mm-133x-f18",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=dxlKZNWIOnE",
-            "weight": 0.75,
-            "quote_excerpt": "the characteristics of an anamorphic lens in terms of minimum Focus this lens is rated at 2.8 feet I wouldn't say it's great but I wouldn't say it's awful at the same time next let's take a look at the build quality and design of the lens overall this lens is amazing to use it feels great in the…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-josh-sattin-best-budget-anamorphic-lens-sirui-s35-35mm-133x-f18",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=dxlKZNWIOnE",
-            "weight": 0.75,
-            "quote_excerpt": "of the aperture control it is very stiff but I actually really like that and it goes from 1.8 up to 16.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-josh-sattin-best-budget-anamorphic-lens-sirui-s35-35mm-133x-f18",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=dxlKZNWIOnE",
-            "weight": 0.75,
-            "quote_excerpt": "the reason why I like that it's so stiff is that I'm not doing a lot of racking of my aperture while I'm shooting so for me if I wanted a 2.8 I set it to 2.8 and I know it's probably not going to move around this lens has a 67 millimeter filter thread which is pretty common and",
             "witness": "firsthand"
           },
           {
@@ -1883,10 +1747,10 @@
       },
       "confidence": "low",
       "convergence": {
-        "source_count": 6,
-        "polarity_agreement": 0.833,
+        "source_count": 5,
+        "polarity_agreement": 0.8,
         "dominant_polarity": "pos",
-        "max_source_share": 0.25,
+        "max_source_share": 0.333,
         "contested": false
       },
       "notes": []
@@ -1940,14 +1804,14 @@
     "conflicts": []
   },
   "synthesis": {
-    "consensus_paragraph": "Synthesized from 13 reviewer sources for Sirui 35mm f1.8. AF for video draws the most discussion: 7 positive, 8 neutral, and 7 negative across 22 sentiment markers. The most criticism lands on bokeh: 63% positive, 6% neutral, 31% negative across 16 claims. Opinion is split on optical performance (10 positive, 7 neutral, 5 negative claims).",
+    "consensus_paragraph": "Synthesized from 11 reviewer sources for Sirui 35mm f1.8. Optical performance draws the most discussion: 8 positive, 7 neutral, and 5 negative across 20 sentiment markers. The most criticism lands on bokeh: 60% positive, 7% neutral, 33% negative across 15 claims. Opinion is split on AF for video (6 positive, 7 neutral, 6 negative claims).",
     "aspect_breakdown": [
       {
         "aspect": "optical_performance",
-        "pos": 10,
+        "pos": 8,
         "neu": 7,
         "neg": 5,
-        "total": 22,
+        "total": 20,
         "top_quote_refs": [
           {
             "source_id": "youtube-adam-harig-sirui-35mm-f18-133x-anamorphic-lens-unboxing-first-impressions",
@@ -2010,10 +1874,10 @@
       },
       {
         "aspect": "af_performance.video",
-        "pos": 7,
-        "neu": 8,
-        "neg": 7,
-        "total": 22,
+        "pos": 6,
+        "neu": 7,
+        "neg": 6,
+        "total": 19,
         "top_quote_refs": [
           {
             "source_id": "youtube-adam-harig-sirui-35mm-f18-133x-anamorphic-lens-unboxing-first-impressions",
@@ -2043,10 +1907,10 @@
       },
       {
         "aspect": "build",
-        "pos": 9,
+        "pos": 8,
         "neu": 1,
         "neg": 0,
-        "total": 10,
+        "total": 9,
         "top_quote_refs": [
           {
             "source_id": "youtube-adam-harig-sirui-35mm-f18-133x-anamorphic-lens-unboxing-first-impressions",
@@ -2078,17 +1942,9 @@
         "aspect": "distortion",
         "pos": 0,
         "neu": 1,
-        "neg": 1,
-        "total": 2,
+        "neg": 0,
+        "total": 1,
         "top_quote_refs": [
-          {
-            "source_id": "youtube-josh-sattin-best-budget-anamorphic-lens-sirui-s35-35mm-133x-f18",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=dxlKZNWIOnE",
-            "weight": 0.75,
-            "quote_excerpt": "anamorphic lenses to think about are going to be Distortion and Focus fall off and this lens definitely has some just Distortion and you just have to keep that in mind I know that's kind of weird for a 35 millimeter lens but when you're talking about anamorphic lenses they almost all have…",
-            "witness": "firsthand"
-          },
           {
             "source_id": "youtube-lensprotogo-lens-review-sirui-35mm-f18-133x-anamorphic-sample-footage",
             "source_type": "youtube",
@@ -2200,10 +2056,10 @@
       },
       {
         "aspect": "bokeh",
-        "pos": 10,
+        "pos": 9,
         "neu": 1,
         "neg": 5,
-        "total": 16,
+        "total": 15,
         "top_quote_refs": [
           {
             "source_id": "youtube-duncan-dimanche-599-sirui-35mm-f18-anamorphic-lens-review-killer-lens",
@@ -2233,10 +2089,10 @@
       },
       {
         "aspect": "color_rendition",
-        "pos": 5,
+        "pos": 3,
         "neu": 4,
         "neg": 2,
-        "total": 11,
+        "total": 9,
         "top_quote_refs": [
           {
             "source_id": "youtube-duncan-dimanche-599-sirui-35mm-f18-anamorphic-lens-review-killer-lens",
@@ -2266,10 +2122,10 @@
       },
       {
         "aspect": "filter_thread",
-        "pos": 2,
+        "pos": 1,
         "neu": 4,
         "neg": 0,
-        "total": 6,
+        "total": 5,
         "top_quote_refs": [
           {
             "source_id": "youtube-duncan-dimanche-599-sirui-35mm-f18-anamorphic-lens-review-killer-lens",
@@ -2300,18 +2156,10 @@
       {
         "aspect": "dimensions",
         "pos": 2,
-        "neu": 4,
+        "neu": 3,
         "neg": 1,
-        "total": 7,
+        "total": 6,
         "top_quote_refs": [
-          {
-            "source_id": "youtube-alberto-seghezzi-sirui-anamorphic-lens-35mm-f18-133x-review-blackmagic-pocket-cinema-cam",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=peyORRLr5YA",
-            "weight": 0.75,
-            "quote_excerpt": "at 35 millimeters means that our footage is way more consistent from the narrow shots to the wider one this lens will be very soon out on the market and you should definitely give it a chance and have it in your pocket so guys if you liked our video just leave a like or drop a comment down below",
-            "witness": "firsthand"
-          },
           {
             "source_id": "youtube-geoff-fagien-cinematic-magic-sirui-35mm-18-anamorphic-lens-review-after-2-years-red-komo",
             "source_type": "youtube",
@@ -2327,15 +2175,23 @@
             "weight": 0.75,
             "quote_excerpt": "here the 35 millimeter is slightly taller than the 50 millimeters and it is a bit heavier at 752 grams or 1.65 pounds so d-squeezing in post is probably one of the most important parts when you're actually using these anamorphic lenses so i'm going to explain this through premiere pro right here so…",
             "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-jason-morris-the-new-sirui-35mm-f18-anamorphic-lens-feat-lawson-cross",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=zP81edF_3AI",
+            "weight": 0.75,
+            "quote_excerpt": "you want your lenses to like 70 mil or up yeah high focal length means the car kind of compresses more gives it a bit more you know force for the photo it looks a bit more larger than life right you also want to take care of where you position the car very important you usually want to either",
+            "witness": "unattested"
           }
         ]
       },
       {
         "aspect": "handling",
-        "pos": 9,
+        "pos": 6,
         "neu": 2,
         "neg": 1,
-        "total": 12,
+        "total": 9,
         "top_quote_refs": [
           {
             "source_id": "youtube-duncan-dimanche-599-sirui-35mm-f18-anamorphic-lens-review-killer-lens",
@@ -2366,11 +2222,11 @@
     ],
     "issue_clusters": [],
     "attestation": {
-      "examined": 203,
-      "evaluated": 142,
-      "non_evaluative": 61,
+      "examined": 185,
+      "evaluated": 128,
+      "non_evaluative": 57,
       "non_evaluative_breakdown": {
-        "non_claim": 61
+        "non_claim": 57
       },
       "off_axis": 0,
       "ruleset": {
@@ -2378,7 +2234,7 @@
         "version": "",
         "ref": ""
       },
-      "receipt_line": "203 examined · 142 evaluated under askmaddi-polarity",
+      "receipt_line": "185 examined · 128 evaluated under askmaddi-polarity",
       "off_axis_line": ""
     }
   },
@@ -2434,18 +2290,7 @@
       "url": "https://www.youtube.com/watch?v=DRmc5cfMcv0",
       "title": "Sirui 35mm f/1.8 1.33x Anamorphic Lens | Unboxing & First Impressions",
       "publication_date": "",
-      "ingested_at": "2026-11-29T07:13:06.392221+00:00",
-      "weight": 0.75
-    },
-    {
-      "source_id": "youtube-alberto-seghezzi-sirui-anamorphic-lens-35mm-f18-133x-review-blackmagic-pocket-cinema-cam",
-      "source_type": "pro",
-      "reviewer": "Alberto Seghezzi",
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=peyORRLr5YA",
-      "title": "Sirui Anamorphic Lens 35mm F1.8 1.33x Review - Blackmagic Pocket Cinema Camera 4k (BMPCC4K) [4k]",
-      "publication_date": "",
-      "ingested_at": "2026-11-29T07:13:06.392232+00:00",
+      "ingested_at": "2026-12-12T08:15:33.682269+00:00",
       "weight": 0.75
     },
     {
@@ -2456,7 +2301,7 @@
       "url": "https://www.youtube.com/watch?v=WinAOeFQNmY",
       "title": "599$ Sirui 35mm f1.8 anamorphic lens REVIEW ! KILLER LENS !",
       "publication_date": "",
-      "ingested_at": "2026-11-29T07:13:06.392236+00:00",
+      "ingested_at": "2026-12-12T08:15:33.682280+00:00",
       "weight": 0.75
     },
     {
@@ -2467,7 +2312,7 @@
       "url": "https://www.youtube.com/watch?v=LYR1-8R5hcg",
       "title": "Sirui 35mm Anamorphic | Best Affordable Anamorphic Lens for M43?",
       "publication_date": "",
-      "ingested_at": "2026-11-29T07:13:06.392240+00:00",
+      "ingested_at": "2026-12-12T08:15:33.682284+00:00",
       "weight": 0.75
     },
     {
@@ -2478,7 +2323,7 @@
       "url": "https://www.youtube.com/watch?v=yBOk66edk6Q",
       "title": "Cinematic Magic: Sirui 35mm 1.8 Anamorphic Lens Review After 2 Years Red Komodo & Sony FX30 Footage",
       "publication_date": "",
-      "ingested_at": "2026-11-29T07:13:06.392243+00:00",
+      "ingested_at": "2026-12-12T08:15:33.682287+00:00",
       "weight": 0.75
     },
     {
@@ -2489,7 +2334,7 @@
       "url": "https://www.youtube.com/watch?v=zP81edF_3AI",
       "title": "The New SIRUI 35mm f1.8 ANAMORPHIC LENS feat Lawson Cross",
       "publication_date": "",
-      "ingested_at": "2026-11-29T07:13:06.392246+00:00",
+      "ingested_at": "2026-12-12T08:15:33.682302+00:00",
       "weight": 0.75
     },
     {
@@ -2500,18 +2345,7 @@
       "url": "https://www.youtube.com/watch?v=vcCeXU3unnQ",
       "title": "Shooting Anamorphic on OM-1, Sirui 1.33x 35mm f1.8 M43 Review - RED35 Review",
       "publication_date": "",
-      "ingested_at": "2026-11-29T07:13:06.392249+00:00",
-      "weight": 0.75
-    },
-    {
-      "source_id": "youtube-josh-sattin-best-budget-anamorphic-lens-sirui-s35-35mm-133x-f18",
-      "source_type": "pro",
-      "reviewer": "Josh Sattin",
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=dxlKZNWIOnE",
-      "title": "Best Budget Anamorphic Lens - Sirui S35 35mm 1.33X F1.8",
-      "publication_date": "",
-      "ingested_at": "2026-11-29T07:13:06.392252+00:00",
+      "ingested_at": "2026-12-12T08:15:33.682305+00:00",
       "weight": 0.75
     },
     {
@@ -2522,7 +2356,7 @@
       "url": "https://www.youtube.com/watch?v=d7YXjuEhS8w",
       "title": "SIRUI 35mm Anamorphic Lens on the Lumix GH6 - Review & Test Footage!",
       "publication_date": "",
-      "ingested_at": "2026-11-29T07:13:06.392255+00:00",
+      "ingested_at": "2026-12-12T08:15:33.682308+00:00",
       "weight": 0.75
     },
     {
@@ -2533,7 +2367,7 @@
       "url": "https://www.youtube.com/watch?v=uZ15QA0MOd0",
       "title": "Lens Review: Sirui 35mm f/1.8 1.33x Anamorphic (Sample Footage)",
       "publication_date": "",
-      "ingested_at": "2026-11-29T07:13:06.392258+00:00",
+      "ingested_at": "2026-12-12T08:15:33.682310+00:00",
       "weight": 0.75
     },
     {
@@ -2544,7 +2378,7 @@
       "url": "https://www.youtube.com/watch?v=a_b2PyYwS9w",
       "title": "REAL LIFE REVIEW | SIRUI 35mm f1.8 Anamorphic + Lumix S5II",
       "publication_date": "",
-      "ingested_at": "2026-11-29T07:13:06.392261+00:00",
+      "ingested_at": "2026-12-12T08:15:33.692340+00:00",
       "weight": 0.75
     },
     {
@@ -2555,7 +2389,7 @@
       "url": "https://www.youtube.com/watch?v=NyNtg0VH0cI",
       "title": "Sirui 35mm Anamorphic Lens Review: Pros and Cons You Must Know (Plus Solutions)",
       "publication_date": "",
-      "ingested_at": "2026-11-29T07:13:06.392264+00:00",
+      "ingested_at": "2026-12-12T08:15:33.692357+00:00",
       "weight": 0.75
     },
     {
@@ -2566,17 +2400,17 @@
       "url": "https://www.youtube.com/watch?v=X0f2pqk9j64",
       "title": "SIRUI 35mm Anamorphic LENS | Pure CINEMATIC Goodness | REVIEW & Test FOOTAGE",
       "publication_date": "",
-      "ingested_at": "2026-11-29T07:13:06.392266+00:00",
+      "ingested_at": "2026-12-12T08:15:33.692360+00:00",
       "weight": 0.75
     }
   ],
   "export": {
     "permalink": "https://askmaddi.com/cards/sirui-35mm-f1-8/",
-    "reddit": "Sirui 35mm f1.8\n\nSynthesized from 13 reviewer sources for Sirui 35mm f1.8. AF for video draws the most discussion: 7 positive, 8 neutral, and 7 negative across 22 sentiment markers. The most criticism lands on bokeh: 63% positive, 6% neutral, 31% negative across 16 claims. Opinion is split on optical performance (10 positive, 7 neutral, 5 negative claims).\n\nI pulled together all 13 reviews in one place: https://askmaddi.com/cards/sirui-35mm-f1-8/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
-    "discord": "**Sirui 35mm f1.8**\nSynthesized from 13 reviewer sources for Sirui 35mm f1.8. AF for video draws the most discussion: 7 positive, 8 neutral, and 7 negative across 22 sentiment markers. The most criticism lands on bokeh: 63% positive, 6% neutral, 31% negative across 16 claims. Opinion is split on optical performance (10 positive, 7 neutral, 5 negative claims).\nAll 13 reviews in one place: https://askmaddi.com/cards/sirui-35mm-f1-8/\n_(disclosure: I built this)_",
+    "reddit": "Sirui 35mm f1.8\n\nSynthesized from 11 reviewer sources for Sirui 35mm f1.8. Optical performance draws the most discussion: 8 positive, 7 neutral, and 5 negative across 20 sentiment markers. The most criticism lands on bokeh: 60% positive, 7% neutral, 33% negative across 15 claims. Opinion is split on AF for video (6 positive, 7 neutral, 6 negative claims).\n\nI pulled together all 11 reviews in one place: https://askmaddi.com/cards/sirui-35mm-f1-8/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
+    "discord": "**Sirui 35mm f1.8**\nSynthesized from 11 reviewer sources for Sirui 35mm f1.8. Optical performance draws the most discussion: 8 positive, 7 neutral, and 5 negative across 20 sentiment markers. The most criticism lands on bokeh: 60% positive, 7% neutral, 33% negative across 15 claims. Opinion is split on AF for video (6 positive, 7 neutral, 6 negative claims).\nAll 11 reviews in one place: https://askmaddi.com/cards/sirui-35mm-f1-8/\n_(disclosure: I built this)_",
     "og": {
       "title": "Sirui 35mm f1.8 — Reviewed",
-      "description": "Synthesized from 13 reviewer sources for Sirui 35mm f1.8. AF for video draws the most discussion: 7 positive, 8 neutral, and 7 negative across 22 sentiment markers. The most criticism lands on bokeh: 63% positive, 6% neutral, 31% negative across 16 claims. Opinion is split on optical performance (10 positive, 7 neutral, 5 negative claims).",
+      "description": "Synthesized from 11 reviewer sources for Sirui 35mm f1.8. Optical performance draws the most discussion: 8 positive, 7 neutral, and 5 negative across 20 sentiment markers. The most criticism lands on bokeh: 60% positive, 7% neutral, 33% negative across 15 claims. Opinion is split on AF for video (6 positive, 7 neutral, 6 negative claims).",
       "image": null,
       "url": "https://askmaddi.com/cards/sirui-35mm-f1-8/"
     }
