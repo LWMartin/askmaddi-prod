@@ -8,11 +8,11 @@
     "model": "gh2",
     "sku_alt_names": [],
     "category": "body",
-    "subcategory": "mirrorless",
+    "subcategory": "unknown",
     "year_introduced": null,
+    "body_type": "Mirrorless",
     "image_thumb": "https://i.ebayimg.com/images/g/iU0AAMXQ5fVQ8nnw/s-l640.jpg",
-    "image_source": "ebay_catalog",
-    "body_type": "Mirrorless"
+    "image_source": "ebay_catalog"
   },
   "pricing": {
     "msrp_usd": null,
@@ -22,24 +22,20 @@
     "affiliate_url": null,
     "used_market": {
       "source": "ebay",
-      "bands": {
-        "pre_owned": 103.19
-      },
+      "bands": {},
       "sold_last_90d": 0,
       "search_url": null,
-      "affiliate_url": null,
-      "sample_size": 16,
-      "price_updated_at": "2026-12-13T10:11:58.570183+00:00"
+      "affiliate_url": null
     },
-    "price_updated_at": "2026-10-31T05:18:23.341392+00:00"
+    "price_updated_at": "2026-12-11T13:32:58.055018+00:00"
   },
   "freshness": {
     "created_at": "2026-10-31T05:18:23.324235+00:00",
-    "last_built": "2026-10-31T05:18:23.324235+00:00",
-    "last_checked": "2026-10-31T05:18:23.324235+00:00",
-    "source_count": 17,
+    "last_built": "2026-12-11T13:32:58.038807+00:00",
+    "last_checked": "2026-12-11T13:32:58.038807+00:00",
+    "source_count": 15,
     "source_types": {
-      "pro": 17
+      "pro": 15
     },
     "build_model": "classifier-v1",
     "build_version": "stage6-v0.2"
@@ -47,16 +43,16 @@
   "confidence": {
     "overall": "medium",
     "per_axis": {
-      "sensor_performance": "high",
       "video_capability": "high",
-      "generation_context": "high",
-      "mount_compat": "high",
+      "sensor_performance": "medium",
+      "mount_compat": "medium",
       "evf_lcd": "high",
       "handling": "high",
+      "generation_context": "medium",
       "price": "medium",
+      "burst_buffer": "medium",
       "stabilization": "medium",
       "autofocus_body": "medium",
-      "burst_buffer": "medium",
       "build": "medium",
       "image_quality": "medium",
       "dimensions": "medium",
@@ -74,315 +70,15 @@
   },
   "lead_axes": [
     {
-      "axis_id": "sensor_performance",
-      "display_name": "Sensor Performance",
-      "axis_type": "lead",
-      "measurement": null,
-      "sentiment": {
-        "pos": 17,
-        "neu": 8,
-        "neg": 9,
-        "total": 34,
-        "sources": [
-          {
-            "source_id": "youtube-bright-edge-gadgets-panasonic-lumix-gh2-still-the-best-micro-four-thirds-camera",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=0gvHLrcsZaE",
-            "weight": 0.75,
-            "quote_excerpt": "While 16 megapixels might not sound like much compared to today's highresolution sensors, the GH2's sensor delivers excellent image quality with plenty of detail and good dynamic range.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-bright-edge-gadgets-panasonic-lumix-gh2-still-the-best-micro-four-thirds-camera",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=0gvHLrcsZaE",
-            "weight": 0.75,
-            "quote_excerpt": "It also performs surprisingly well in low light, producing clean images with minimal noise.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-bright-edge-gadgets-panasonic-lumix-gh2-still-the-best-micro-four-thirds-camera",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=0gvHLrcsZaE",
-            "weight": 0.75,
-            "quote_excerpt": "Its excellent image quality, impressive video capabilities, and wide range of compatible lenses make it a true classic in the world of mirrorless cameras.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-david-thorpe-the-panasonic-lumix-gh2-compared-to-the-lumix-g3",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=ajhInoe7-iE",
-            "weight": 0.75,
-            "quote_excerpt": "image quality for practical purposes I find them pretty much the same and in both cases better than I ever thought I'd see for micro 4/3 I'd put it about 1 and 1 half stops behind the best apsc sensors with the 14 to 42 compact standard zoom on you've seen that the gh2 is small the G3 is well",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-george-holden-the-100-camera-you-probably-forgot-about",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=iLxi4f4OsNY",
-            "weight": 0.75,
-            "quote_excerpt": "photography with the g2 I forgot almost instant ly about the age and the minor limitations of this camera speaking of limitations we should talk about resolution here the sensor is only 12 megapixels and that is when you are shooting in the full 4x3 aspect ratio of the 4/3 sensor if you were to…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-george-holden-the-100-camera-you-probably-forgot-about",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=iLxi4f4OsNY",
-            "weight": 0.75,
-            "quote_excerpt": "for you or that you need much more from a camera compared to what you can get from this cheap G2 then I highly recommend you check out this video here on why you do not need a high resolution camera it'll change your life",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-james-morrissey-the-lumix-gh2-in-2026-can-it-still-shoot-wildlife",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=Tg4CNpWpxhs",
-            "weight": 0.75,
-            "quote_excerpt": "So, another thing which goes against this setup, in particular the camera of the Lumix GH2, it is pretty poor in high ISO.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-james-morrissey-the-lumix-gh2-in-2026-can-it-still-shoot-wildlife",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=Tg4CNpWpxhs",
-            "weight": 0.75,
-            "quote_excerpt": "There is the likes of Topaz, which can help clean up an image, um, but again, if you're dependent on the camera to give you the low-light, you know, capabilities, you're better off looking elsewhere.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-james-morrissey-the-lumix-gh2-in-2026-can-it-still-shoot-wildlife",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=Tg4CNpWpxhs",
-            "weight": 0.75,
-            "quote_excerpt": "This sensor is absolutely stunning.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-micro-four-nerds-panasonic-gh2-review-still-a-contender-in-2017",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=wdbwmMN5y6s",
-            "weight": 0.75,
-            "quote_excerpt": "gh 5 of its day you know it's a flagship camera from panasonic it's just a little bit older I was a little bit concerned because I really wanted to get some good photographs and I was concerned primarily about low light because the older micro 4/3 sensors a little bit sketchy and low light so in…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-mr-50mm-panasonic-gh2-m43s-ascent-to-16mp",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=b_wyuSyKU_Y",
-            "weight": 0.75,
-            "quote_excerpt": "But moving on, the GH2 has an ISO range of 160 to 12,800.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-mr-50mm-panasonic-gh2-m43s-ascent-to-16mp",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=b_wyuSyKU_Y",
-            "weight": 0.75,
-            "quote_excerpt": "Let's talk about this sensor.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-mr-50mm-panasonic-gh2-m43s-ascent-to-16mp",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=b_wyuSyKU_Y",
-            "weight": 0.75,
-            "quote_excerpt": "But if you decided that you want to change the aspect ratio of your shot, say to 3 by 2 or to 16 by 9 the sensor will be able to change the pixel it's use pixels it's using via the multi-aspect bit and you will still get a two times crop field of view.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-mr-50mm-panasonic-gh2-m43s-ascent-to-16mp",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=b_wyuSyKU_Y",
-            "weight": 0.75,
-            "quote_excerpt": "Before we get into this, I do want to talk about the sensor a little more.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-mr-50mm-panasonic-gh2-m43s-ascent-to-16mp",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=b_wyuSyKU_Y",
-            "weight": 0.75,
-            "quote_excerpt": "And this sensor would see several variations and many improvements as they developed this 16-megapixel.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-mr-50mm-panasonic-gh2-m43s-ascent-to-16mp",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=b_wyuSyKU_Y",
-            "weight": 0.75,
-            "quote_excerpt": "And yeah, it's kind of crazy cuz if you look at those cameras in terms of just technical specs, those get pretty close in terms of noise and dynamic range to some older generation full-frame cameras.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-mr-50mm-panasonic-gh2-m43s-ascent-to-16mp",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=b_wyuSyKU_Y",
-            "weight": 0.75,
-            "quote_excerpt": "But, again, nowadays, the GH2, it's considered a bit of a noisy camera.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-mr-50mm-panasonic-gh2-m43s-ascent-to-16mp",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=b_wyuSyKU_Y",
-            "weight": 0.75,
-            "quote_excerpt": "Even at 3200, I think that there's enough detail in the image that running it through normal non-AI noise reduction would get you a pretty solid usable file.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-mr-50mm-panasonic-gh2-m43s-ascent-to-16mp",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=b_wyuSyKU_Y",
-            "weight": 0.75,
-            "quote_excerpt": "When it comes to tracking performance on the GH2, that's where this camera does feel inadequate.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-myslrcamera-panasonic-lumix-dmc-gh2-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=ZLO1qFTCTDo",
-            "weight": 0.75,
-            "quote_excerpt": "going on but I don't see any of the artificial looking straight lines that the correction usually produces it's pretty quiet while focusing and zooming during video capture though there's also a kit that chips with a 14 to 42 mm lens the video looks really good even in moderately low light but you…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-myslrcamera-panasonic-lumix-dmc-gh2-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=ZLO1qFTCTDo",
-            "weight": 0.75,
-            "quote_excerpt": "Focus even in challenging conditions that can stymy some camcorders one of the more interesting features is its variable frame rate recording it can do 80 160 200 and 300% speeds based off 24p frame rates and the audio quality with the built-in stereo mics is also very nice it's clear and crisp if…",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-nigelbarros-why-i-still-love-this-10-year-old-200-camera-in-2022",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jYrHdWBN5PM",
-            "weight": 0.75,
-            "quote_excerpt": "have more experience with this camera but I do just like how easy everything is to set up I have my C1 C2 and C3 set up exactly how I used to have them before some things that I would miss if I was shooting with this camera again is just the resolution as you can see in this comparison",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-nigelbarros-why-i-still-love-this-10-year-old-200-camera-in-2022",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jYrHdWBN5PM",
-            "weight": 0.75,
-            "quote_excerpt": "rated at 11 stops maybe don't quote me on that but there's not really that much dynamic range on this camera anyways and what I found when you take all that contrast away sometimes it can actually introduce artifacting and noise for all the new footage that I've been shooting on this GH3 I've…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-the-budget-filmmaker-150-video-camera-panasonic-gh2-review-for-video-vs-gh5",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=hXebBwHeWIg",
-            "weight": 0.75,
-            "quote_excerpt": "under expose it I can't really recommend it because you introduce very nasty noise I would always try to expose the camera correctly and use what you get you don't get the greatest highlights and you also don't get the greatest chatters but you will get a great image in between just use what you…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-the-budget-filmmaker-150-video-camera-panasonic-gh2-review-for-video-vs-gh5",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=hXebBwHeWIg",
-            "weight": 0.75,
-            "quote_excerpt": "synthesized since this is a multi aspect ratio sensor you get a far wider field of view than with the th 5 if you put a meta bond speed-boost excel on it you get a crop factor of around 1.2 8 that is amazing that's far greater than aps-c sized sensor and only a little bit smaller than full-frame and",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-panasonic-gh2-hands-on-with-sample-footage",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=TaGy7YnS49E",
-            "weight": 0.75,
-            "quote_excerpt": "this up to 16 megapixels at 43 aspect ratio and remember these chips are big they're much larger than your standard point and shoot you get beautiful low light performance they give you image quality very similar to a high-end SLR and we also have all the manual controls we've got the bulb mode…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-panasonic-gh2-hands-on-with-sample-footage",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=TaGy7YnS49E",
-            "weight": 0.75,
-            "quote_excerpt": "updated to go from 160 ISO to 12,800 we're going to do a moderate test go through all the iso ranges 200 400 800600 3200 and see what we get here okay now the other thing I love too that we've talked about a bit is this touchcreen and this is also a feature that they've carried on from cameras",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-panasonic-gh2-hands-on-with-sample-footage",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=TaGy7YnS49E",
-            "weight": 0.75,
-            "quote_excerpt": "noise remember this sensor is quite a bit smaller than what you you'd find on a standard SLR and yet they really I don't know they just pulled out the processing really well hey kibashi hey you're in the shot kiddo you going to sit with your mommy there we go and we'll try 12,800 to see what we get",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-panasonic-gh2-hands-on-with-sample-footage",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=TaGy7YnS49E",
-            "weight": 0.75,
-            "quote_excerpt": "fantastic so you can see I mean we're getting a lot of noise at the high isos but it works it's something this camera has as an option if you need it and at anything moderate like 800600 3200 it's really very impressive for a camera with this sensor size all right now one of the things I love about",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-panasonic-gh2-hands-on-with-sample-footage",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=TaGy7YnS49E",
-            "weight": 0.75,
-            "quote_excerpt": "a 16 megapixel image that's what you get however it's actually an 18 megapixel sensor it's slightly oversized and what that does is it means that when we switch to aspect ratios like 2: 3 or 16 by9 we don't lose as much we don't cross as much as we normally would uh you get 16 megapixels at 43 if",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-panasonic-gh2-hands-on-with-sample-footage",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=TaGy7YnS49E",
-            "weight": 0.75,
-            "quote_excerpt": "that basically does is the gh2 is going to get you about a 2.6 times crop factor over your original focal length Okay and this is going to give you the exact same quality um color the same noise was very similar you know very sharp very clean so really no quality loss no light loss but this extra…",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-panasonic-gh2-hands-on-with-sample-footage",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=TaGy7YnS49E",
-            "weight": 0.75,
-            "quote_excerpt": "well but overall really good camera let's just take a bit of a segue from tobogganing in this house and this hot chocolate to uh some concert footage check this out because one of the things that gh2 does so well is low light I mean again we talked about it already in the video the low light…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-top-reviewer-best-panasonic-lumix-gh2-the-underrated-mirrorless-masterpiece",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=KzHaieXXyq0",
-            "weight": 0.75,
-            "quote_excerpt": "This camera, with its 16.05 megapixel Live MOS sensor, was a game-changer when it hit the scene, and it still holds up surprisingly well today.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-top-reviewer-best-panasonic-lumix-gh2-the-underrated-mirrorless-masterpiece",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=KzHaieXXyq0",
-            "weight": 0.75,
-            "quote_excerpt": "The 16.05 megapixel multi-aspect Live MOS sensor delivers excellent image quality with good detail and dynamic range.",
-            "witness": "unattested"
-          }
-        ]
-      },
-      "confidence": "high",
-      "convergence": {
-        "source_count": 11,
-        "polarity_agreement": 0.545,
-        "dominant_polarity": "pos",
-        "max_source_share": 0.265,
-        "contested": true
-      },
-      "notes": [],
-      "face_quote": {
-        "quote_excerpt": "While 16 megapixels might not sound like much compared to today's highresolution sensors, the GH2's sensor delivers excellent image quality with plenty of detail and good dynamic range.",
-        "source_id": "youtube-bright-edge-gadgets-panasonic-lumix-gh2-still-the-best-micro-four-thirds-camera",
-        "url": "https://www.youtube.com/watch?v=0gvHLrcsZaE"
-      }
-    },
-    {
       "axis_id": "video_capability",
       "display_name": "Video Capability",
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
         "pos": 12,
-        "neu": 11,
-        "neg": 11,
-        "total": 34,
+        "neu": 10,
+        "neg": 9,
+        "total": 31,
         "sources": [
           {
             "source_id": "youtube-bright-edge-gadgets-panasonic-lumix-gh2-still-the-best-micro-four-thirds-camera",
@@ -423,14 +119,6 @@
             "weight": 0.75,
             "quote_excerpt": "1080p 60 frames a second however it can do 720p up to 60 frames a second which of course is a lot lower resolution it's not going to be as sharp as 1080p video but you can still record at least something in 60 frames a second if you need to get that slow motion video another great note to",
             "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-george-holden-the-100-camera-you-probably-forgot-about",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=iLxi4f4OsNY",
-            "weight": 0.75,
-            "quote_excerpt": "I need to use it for shooting some thumbnails now 12 megapixels might sound quite low but really it's not the Sony A7 S3 I've talked about it so many times only has 12 megapixels the original 5D fullframe Pro Camera only 12 megapixels and the Nikon D200 crop sensor camera that I tested earlier this…",
-            "witness": "firsthand"
           },
           {
             "source_id": "youtube-indy-mogul-camera-test-panasonic-gh3-vs-gh2-the-hobbit-48fps-the-underwater-realm-interv",
@@ -577,22 +265,6 @@
             "witness": "firsthand"
           },
           {
-            "source_id": "youtube-nigelbarros-why-i-still-love-this-10-year-old-200-camera-in-2022",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jYrHdWBN5PM",
-            "weight": 0.75,
-            "quote_excerpt": "which is what I'm filming this on it has 1080p but it doesn't actually look that good in my opinion and when I started filming stuff in 1080P with this Olympus I was a little bit let down because I'm so used to the quality of this GH3 so I actually kind of wanted to put it the test these",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-nigelbarros-why-i-still-love-this-10-year-old-200-camera-in-2022",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jYrHdWBN5PM",
-            "weight": 0.75,
-            "quote_excerpt": "going to get 4k you're not going to get Ibis you're not going to get great autofocus but 4K doesn't really matter as long as you light your stuff well Ibis doesn't really matter as long as you have a Gimbal and if you're just doing videos like this where you're talking to the camera on YouTube you…",
-            "witness": "unattested"
-          },
-          {
             "source_id": "youtube-the-budget-filmmaker-150-video-camera-panasonic-gh2-review-for-video-vs-gh5",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=hXebBwHeWIg",
@@ -660,10 +332,10 @@
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 13,
-        "polarity_agreement": 0.462,
+        "source_count": 11,
+        "polarity_agreement": 0.545,
         "dominant_polarity": "pos",
-        "max_source_share": 0.206,
+        "max_source_share": 0.226,
         "contested": true
       },
       "notes": [],
@@ -674,46 +346,38 @@
       }
     },
     {
-      "axis_id": "generation_context",
-      "display_name": "Generation Context",
+      "axis_id": "sensor_performance",
+      "display_name": "Sensor Performance",
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 11,
+        "pos": 16,
         "neu": 8,
-        "neg": 8,
-        "total": 27,
+        "neg": 6,
+        "total": 30,
         "sources": [
           {
-            "source_id": "youtube-camera-house-panasonic-lumix-dmc-gh2-review",
+            "source_id": "youtube-bright-edge-gadgets-panasonic-lumix-gh2-still-the-best-micro-four-thirds-camera",
             "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=kyvSuqeUj7I",
+            "url": "https://www.youtube.com/watch?v=0gvHLrcsZaE",
             "weight": 0.75,
-            "quote_excerpt": "the latest addition to the Lumix G Series is the gh2 a touchscreen interchangeable lens camera for the Micro Four Thirds range that delivers lightning-fast focus a whopping 16 megapixel live MOS sensor if you thought that Panasonic couldn't improve on the gh1 you'll be pleasantly surprised by the…",
+            "quote_excerpt": "While 16 megapixels might not sound like much compared to today's highresolution sensors, the GH2's sensor delivers excellent image quality with plenty of detail and good dynamic range.",
             "witness": "unattested"
           },
           {
-            "source_id": "youtube-camera-house-panasonic-lumix-dmc-gh2-review",
+            "source_id": "youtube-bright-edge-gadgets-panasonic-lumix-gh2-still-the-best-micro-four-thirds-camera",
             "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=kyvSuqeUj7I",
+            "url": "https://www.youtube.com/watch?v=0gvHLrcsZaE",
             "weight": 0.75,
-            "quote_excerpt": "the gh2 delivers all the popular options from face recognition to intelligent image stabilization to intelligence scene selection to auto focus tracking so that movie subjects remain in focus in fact it's never been easier to make a great-looking shot lastly the gh2 is compatible with accessories…",
+            "quote_excerpt": "It also performs surprisingly well in low light, producing clean images with minimal noise.",
             "witness": "unattested"
           },
           {
-            "source_id": "youtube-david-thorpe-the-panasonic-lumix-gh2-compared-to-the-lumix-g3",
+            "source_id": "youtube-bright-edge-gadgets-panasonic-lumix-gh2-still-the-best-micro-four-thirds-camera",
             "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=ajhInoe7-iE",
+            "url": "https://www.youtube.com/watch?v=0gvHLrcsZaE",
             "weight": 0.75,
-            "quote_excerpt": "problem with the G3 though personal preference coming from an SLR background I prefer the gh2 it feels more serious but coming from an Olympus pen or pan Sonic GF I'd probably get on better with the G3 make no mistake though both cameras are small but not pocket I used to have a gf1 Panasonic and…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-david-thorpe-the-panasonic-lumix-gh2-compared-to-the-lumix-g3",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=ajhInoe7-iE",
-            "weight": 0.75,
-            "quote_excerpt": "requirements an Enthusiast in other words the G3 does most of what the gh2 does but with less ease after all enthusiasts are more likely to want to customize because they know their requirements more casual users want the same quality but for them the gh2 could simply be unnecessarily complicated a…",
+            "quote_excerpt": "Its excellent image quality, impressive video capabilities, and wide range of compatible lenses make it a true classic in the world of mirrorless cameras.",
             "witness": "unattested"
           },
           {
@@ -721,79 +385,31 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=ajhInoe7-iE",
             "weight": 0.75,
-            "quote_excerpt": "so any preferences in either direction would really be a matter of personal choice I've looked at these cameras from the point of view of a Stills man here but most of the handling and menu observations would apply to movie or Stills the gh2 has extra goodies for the movie maker the excellent 24p…",
+            "quote_excerpt": "image quality for practical purposes I find them pretty much the same and in both cases better than I ever thought I'd see for micro 4/3 I'd put it about 1 and 1 half stops behind the best apsc sensors with the 14 to 42 compact standard zoom on you've seen that the gh2 is small the G3 is well",
             "witness": "firsthand"
           },
           {
-            "source_id": "youtube-foxtailwhipz-this-200-camera-is-great-for-video-panasonic-gh2",
+            "source_id": "youtube-james-morrissey-the-lumix-gh2-in-2026-can-it-still-shoot-wildlife",
             "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=Pq02Dnha_NU",
+            "url": "https://www.youtube.com/watch?v=Tg4CNpWpxhs",
             "weight": 0.75,
-            "quote_excerpt": "[Music] this is the panasonic gh2 [Music] this camera's been out for over 10 years now and it's been pretty well known in the video community since its release i mean all of the panasonic gh cameras all the way from this one to the gh5 have all been super well known for recording really high…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-george-holden-the-100-camera-you-probably-forgot-about",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=iLxi4f4OsNY",
-            "weight": 0.75,
-            "quote_excerpt": "G1 was purely a photography camera even though it featured the flip LCD which we start to attribute more to video cameras big on features small in size the award-winning Lumix G1 move aside and make way for the second generation the Lumix G2 this camera made minor but significant improvements to…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-george-holden-the-100-camera-you-probably-forgot-about",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=iLxi4f4OsNY",
-            "weight": 0.75,
-            "quote_excerpt": "to record video but let's not get into the video here you might think that both of these cameras look fairly amateur and yes I would probably agree with you even looking back at the original commercial for the G1 it's quite clear it wasn't a super serious camera it was doing something new but it…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-george-holden-the-100-camera-you-probably-forgot-about",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=iLxi4f4OsNY",
-            "weight": 0.75,
-            "quote_excerpt": "well today when you consider how cheap you can buy it on the used Market versus other options when comparing both of these cameras in terms of like the physical ergonomics I think the G2 overall is a major Improvement it's slightly bigger in terms of the grip and also the material the texture of…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-george-holden-the-100-camera-you-probably-forgot-about",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=iLxi4f4OsNY",
-            "weight": 0.75,
-            "quote_excerpt": "make a difference here is the video image quality take this talking head you're looking at right now for example we take for granted that consumer cameras now look amazing out of the box now compare this to the video from the G2 from 14 years ago it's a completely different game but when we compare…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-george-holden-the-100-camera-you-probably-forgot-about",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=iLxi4f4OsNY",
-            "weight": 0.75,
-            "quote_excerpt": "camera with the same camera that I'm shooting this video on right now the images look pretty much the same yes there is a difference in resolution but most of the improvements to photography come from stabilization they come from dynamic range and they come from autofocus the lens that I have here…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-indy-mogul-camera-test-panasonic-gh3-vs-gh2-the-hobbit-48fps-the-underwater-realm-interv",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=AdQHGA1L-hk",
-            "weight": 0.75,
-            "quote_excerpt": "in the comments what you thought I've always liked the Panasonic GH series of dslrs it seems like they're really well suited to videographers and with the new GH3 it seems Panasonic really listened to filmmakers and added several helpful improvements so today I'll show you how my new panasonic GH3…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-indy-mogul-camera-test-panasonic-gh3-vs-gh2-the-hobbit-48fps-the-underwater-realm-interv",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=AdQHGA1L-hk",
-            "weight": 0.75,
-            "quote_excerpt": "on the right the g3's new magnesium alloy body is dust proof and splash proof plus bigger and heavier than the gh2 in part because the battery has 50% more capacity the new OLED display is 33% higher resolution with improved touchscreen sensitivity and Panasonic added two extra dials and three…",
+            "quote_excerpt": "So, another thing which goes against this setup, in particular the camera of the Lumix GH2, it is pretty poor in high ISO.",
             "witness": "unattested"
           },
           {
-            "source_id": "youtube-madsciencefilms-five-reasons-to-not-get-the-lumix-gh2-in-2022",
+            "source_id": "youtube-james-morrissey-the-lumix-gh2-in-2026-can-it-still-shoot-wildlife",
             "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=2UA1Z0P7JxA",
+            "url": "https://www.youtube.com/watch?v=Tg4CNpWpxhs",
             "weight": 0.75,
-            "quote_excerpt": "quite a bit you can go back as far as say 2016 to find a lot more advanced tools in those cameras compared to the lumix gh2 so the lumix g2 is not going to have things like wi-fi support or focus peak in or 4k crop modes you know there's a lot of really cool features that have come",
+            "quote_excerpt": "There is the likes of Topaz, which can help clean up an image, um, but again, if you're dependent on the camera to give you the low-light, you know, capabilities, you're better off looking elsewhere.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-james-morrissey-the-lumix-gh2-in-2026-can-it-still-shoot-wildlife",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=Tg4CNpWpxhs",
+            "weight": 0.75,
+            "quote_excerpt": "This sensor is absolutely stunning.",
             "witness": "unattested"
           },
           {
@@ -801,23 +417,7 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=wdbwmMN5y6s",
             "weight": 0.75,
-            "quote_excerpt": "so quite accidentally my GH two became my camera of the week and this is knocking on nine-years-old is it now I think so you know it's hardly got its finger on the pulse of modern technology but it's a Micro Four Thirds sensor I'll be an older one you saw a full manual control over everything it…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-micro-four-nerds-panasonic-gh2-review-still-a-contender-in-2017",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=wdbwmMN5y6s",
-            "weight": 0.75,
-            "quote_excerpt": "quick dial on the GH five that I'd love and on the g7 that I love and loads of other Panasonic cameras you still have this on the gh2 but it's sort of at the top so the layout you can really see how it's progressed over the years and how its improved but all the basic elements were here",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-micro-four-nerds-panasonic-gh2-review-still-a-contender-in-2017",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=wdbwmMN5y6s",
-            "weight": 0.75,
-            "quote_excerpt": "four-thirds camera at the moment so you would hope to be there would be a slight difference but it's not quite as much as you'd think so if you like the photographs from this trip please have a look at the video it has footage from the gh2 from mostly from my mother it probes I'm slightly obsessed…",
+            "quote_excerpt": "gh 5 of its day you know it's a flagship camera from panasonic it's just a little bit older I was a little bit concerned because I really wanted to get some good photographs and I was concerned primarily about low light because the older micro 4/3 sensors a little bit sketchy and low light so in…",
             "witness": "firsthand"
           },
           {
@@ -825,7 +425,7 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=b_wyuSyKU_Y",
             "weight": 0.75,
-            "quote_excerpt": "Olympus at this point were leveraging their smaller size EP and EPL series cameras and they were about a year away from releasing the gorgeousness that is the EM5.",
+            "quote_excerpt": "But moving on, the GH2 has an ISO range of 160 to 12,800.",
             "witness": "unattested"
           },
           {
@@ -833,7 +433,7 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=b_wyuSyKU_Y",
             "weight": 0.75,
-            "quote_excerpt": "When it came to Panasonic the design language that you get from them is more shrunken down DSLR and it kind of shows.",
+            "quote_excerpt": "Let's talk about this sensor.",
             "witness": "unattested"
           },
           {
@@ -841,7 +441,55 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=b_wyuSyKU_Y",
             "weight": 0.75,
-            "quote_excerpt": "What about these Sony NEX cameras, the original ones?",
+            "quote_excerpt": "But if you decided that you want to change the aspect ratio of your shot, say to 3 by 2 or to 16 by 9 the sensor will be able to change the pixel it's use pixels it's using via the multi-aspect bit and you will still get a two times crop field of view.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-mr-50mm-panasonic-gh2-m43s-ascent-to-16mp",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=b_wyuSyKU_Y",
+            "weight": 0.75,
+            "quote_excerpt": "Before we get into this, I do want to talk about the sensor a little more.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-mr-50mm-panasonic-gh2-m43s-ascent-to-16mp",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=b_wyuSyKU_Y",
+            "weight": 0.75,
+            "quote_excerpt": "And this sensor would see several variations and many improvements as they developed this 16-megapixel.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-mr-50mm-panasonic-gh2-m43s-ascent-to-16mp",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=b_wyuSyKU_Y",
+            "weight": 0.75,
+            "quote_excerpt": "And yeah, it's kind of crazy cuz if you look at those cameras in terms of just technical specs, those get pretty close in terms of noise and dynamic range to some older generation full-frame cameras.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-mr-50mm-panasonic-gh2-m43s-ascent-to-16mp",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=b_wyuSyKU_Y",
+            "weight": 0.75,
+            "quote_excerpt": "But, again, nowadays, the GH2, it's considered a bit of a noisy camera.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-mr-50mm-panasonic-gh2-m43s-ascent-to-16mp",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=b_wyuSyKU_Y",
+            "weight": 0.75,
+            "quote_excerpt": "Even at 3200, I think that there's enough detail in the image that running it through normal non-AI noise reduction would get you a pretty solid usable file.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-mr-50mm-panasonic-gh2-m43s-ascent-to-16mp",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=b_wyuSyKU_Y",
+            "weight": 0.75,
+            "quote_excerpt": "When it comes to tracking performance on the GH2, that's where this camera does feel inadequate.",
             "witness": "unattested"
           },
           {
@@ -849,39 +497,15 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=ZLO1qFTCTDo",
             "weight": 0.75,
-            "quote_excerpt": "class leaders and it's improved a lot over the g1s the camera is certainly fast enough for everyday burst shooting and the evf is pretty good but it's still an evf so keep in mind you'll have the accompanying framing issues you can't visually tell what's happening only what's already happened for…",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-nigelbarros-why-i-still-love-this-10-year-old-200-camera-in-2022",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jYrHdWBN5PM",
-            "weight": 0.75,
-            "quote_excerpt": "[Music] so since it's been over a year since I've used this camera I bet you all thought that I was probably done talking about the legendary panasonic GH3 well you thought wrong so yeah I picked up a panasonic GH3 again mostly because I needed a b-roll behind the scenes camera and I was looking at…",
+            "quote_excerpt": "going on but I don't see any of the artificial looking straight lines that the correction usually produces it's pretty quiet while focusing and zooming during video capture though there's also a kit that chips with a 14 to 42 mm lens the video looks really good even in moderately low light but you…",
             "witness": "firsthand"
           },
           {
-            "source_id": "youtube-nigelbarros-why-i-still-love-this-10-year-old-200-camera-in-2022",
+            "source_id": "youtube-myslrcamera-panasonic-lumix-dmc-gh2-review",
             "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jYrHdWBN5PM",
+            "url": "https://www.youtube.com/watch?v=ZLO1qFTCTDo",
             "weight": 0.75,
-            "quote_excerpt": "going to sound pretty good another thing is the menus and button layouts I like still better on my Panasonic cameras now it could just be that I've only had the Olympus for a little over a year and I used this panasonic GH3 for you know seven years or something like that so it could just be because…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-nigelbarros-why-i-still-love-this-10-year-old-200-camera-in-2022",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jYrHdWBN5PM",
-            "weight": 0.75,
-            "quote_excerpt": "this is the Olympus EM1 Mark II 16 millimeter Sigma lens and then this is the Panasonic GH3 now I am going to say the GH3 I still think looks pretty good for a camera that came out in you know 2012 so you can obviously tell if there's more detail on the Olympus camera something else that I would",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-nigelbarros-why-i-still-love-this-10-year-old-200-camera-in-2022",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jYrHdWBN5PM",
-            "weight": 0.75,
-            "quote_excerpt": "on a really tight budget but still wants a lot of professional features what you have to understand is that this is a flagship camera yes it's old and it's dated but when this came out this was the flagship camera from Panasonic whereas if you bought something like a Canon M50 that isn't…",
+            "quote_excerpt": "Focus even in challenging conditions that can stymy some camcorders one of the more interesting features is its variable frame rate recording it can do 80 160 200 and 300% speeds based off 24p frame rates and the audio quality with the built-in stereo mics is also very nice it's clear and crisp if…",
             "witness": "unattested"
           },
           {
@@ -889,7 +513,7 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=hXebBwHeWIg",
             "weight": 0.75,
-            "quote_excerpt": "the year is 2020 and this camera is 10 years old can it hold up against today's cameras let's find out hi I'm Joe for video and today we take a look at the change to the old predecessor of the mighty gh 5 the church 2 was first released in 2010 10 years ago a decade panasonic sold this",
+            "quote_excerpt": "under expose it I can't really recommend it because you introduce very nasty noise I would always try to expose the camera correctly and use what you get you don't get the greatest highlights and you also don't get the greatest chatters but you will get a great image in between just use what you…",
             "witness": "firsthand"
           },
           {
@@ -897,24 +521,96 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=hXebBwHeWIg",
             "weight": 0.75,
-            "quote_excerpt": "v the th v crops from the top and bottom to get the sixteen by nine picture the gh 2 doesn't do it uses a virus sensor so you get an effectively wider field of view if you want to shoot on a camera that is already 10 years old it's clear you have some drawbacks for example you don't",
+            "quote_excerpt": "synthesized since this is a multi aspect ratio sensor you get a far wider field of view than with the th 5 if you put a meta bond speed-boost excel on it you get a crop factor of around 1.2 8 that is amazing that's far greater than aps-c sized sensor and only a little bit smaller than full-frame and",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-panasonic-gh2-hands-on-with-sample-footage",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=TaGy7YnS49E",
+            "weight": 0.75,
+            "quote_excerpt": "this up to 16 megapixels at 43 aspect ratio and remember these chips are big they're much larger than your standard point and shoot you get beautiful low light performance they give you image quality very similar to a high-end SLR and we also have all the manual controls we've got the bulb mode…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-panasonic-gh2-hands-on-with-sample-footage",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=TaGy7YnS49E",
+            "weight": 0.75,
+            "quote_excerpt": "updated to go from 160 ISO to 12,800 we're going to do a moderate test go through all the iso ranges 200 400 800600 3200 and see what we get here okay now the other thing I love too that we've talked about a bit is this touchcreen and this is also a feature that they've carried on from cameras",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-panasonic-gh2-hands-on-with-sample-footage",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=TaGy7YnS49E",
+            "weight": 0.75,
+            "quote_excerpt": "noise remember this sensor is quite a bit smaller than what you you'd find on a standard SLR and yet they really I don't know they just pulled out the processing really well hey kibashi hey you're in the shot kiddo you going to sit with your mommy there we go and we'll try 12,800 to see what we get",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-panasonic-gh2-hands-on-with-sample-footage",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=TaGy7YnS49E",
+            "weight": 0.75,
+            "quote_excerpt": "fantastic so you can see I mean we're getting a lot of noise at the high isos but it works it's something this camera has as an option if you need it and at anything moderate like 800600 3200 it's really very impressive for a camera with this sensor size all right now one of the things I love about",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-panasonic-gh2-hands-on-with-sample-footage",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=TaGy7YnS49E",
+            "weight": 0.75,
+            "quote_excerpt": "a 16 megapixel image that's what you get however it's actually an 18 megapixel sensor it's slightly oversized and what that does is it means that when we switch to aspect ratios like 2: 3 or 16 by9 we don't lose as much we don't cross as much as we normally would uh you get 16 megapixels at 43 if",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-panasonic-gh2-hands-on-with-sample-footage",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=TaGy7YnS49E",
+            "weight": 0.75,
+            "quote_excerpt": "that basically does is the gh2 is going to get you about a 2.6 times crop factor over your original focal length Okay and this is going to give you the exact same quality um color the same noise was very similar you know very sharp very clean so really no quality loss no light loss but this extra…",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-panasonic-gh2-hands-on-with-sample-footage",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=TaGy7YnS49E",
+            "weight": 0.75,
+            "quote_excerpt": "well but overall really good camera let's just take a bit of a segue from tobogganing in this house and this hot chocolate to uh some concert footage check this out because one of the things that gh2 does so well is low light I mean again we talked about it already in the video the low light…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-top-reviewer-best-panasonic-lumix-gh2-the-underrated-mirrorless-masterpiece",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=KzHaieXXyq0",
+            "weight": 0.75,
+            "quote_excerpt": "This camera, with its 16.05 megapixel Live MOS sensor, was a game-changer when it hit the scene, and it still holds up surprisingly well today.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-top-reviewer-best-panasonic-lumix-gh2-the-underrated-mirrorless-masterpiece",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=KzHaieXXyq0",
+            "weight": 0.75,
+            "quote_excerpt": "The 16.05 megapixel multi-aspect Live MOS sensor delivers excellent image quality with good detail and dynamic range.",
             "witness": "unattested"
           }
         ]
       },
-      "confidence": "high",
+      "confidence": "medium",
       "convergence": {
-        "source_count": 11,
-        "polarity_agreement": 0.545,
+        "source_count": 9,
+        "polarity_agreement": 0.556,
         "dominant_polarity": "pos",
-        "max_source_share": 0.185,
+        "max_source_share": 0.3,
         "contested": true
       },
       "notes": [],
       "face_quote": {
-        "quote_excerpt": "G1 was purely a photography camera even though it featured the flip LCD which we start to attribute more to video cameras big on features small in size the award-winning Lumix G1 move aside and make way for the second generation the Lumix G2 this camera made minor but significant improvements to…",
-        "source_id": "youtube-george-holden-the-100-camera-you-probably-forgot-about",
-        "url": "https://www.youtube.com/watch?v=iLxi4f4OsNY"
+        "quote_excerpt": "While 16 megapixels might not sound like much compared to today's highresolution sensors, the GH2's sensor delivers excellent image quality with plenty of detail and good dynamic range.",
+        "source_id": "youtube-bright-edge-gadgets-panasonic-lumix-gh2-still-the-best-micro-four-thirds-camera",
+        "url": "https://www.youtube.com/watch?v=0gvHLrcsZaE"
       }
     },
     {
@@ -925,8 +621,8 @@
       "sentiment": {
         "pos": 7,
         "neu": 13,
-        "neg": 6,
-        "total": 26,
+        "neg": 5,
+        "total": 25,
         "sources": [
           {
             "source_id": "youtube-bright-edge-gadgets-panasonic-lumix-gh2-still-the-best-micro-four-thirds-camera",
@@ -966,14 +662,6 @@
             "url": "https://www.youtube.com/watch?v=Pq02Dnha_NU",
             "weight": 0.75,
             "quote_excerpt": "so you can plug in your good quality microphones into this camera however it's a really weird two and a half millimeter port which means any microphone that you have with a standard 3.5 millimeter jack isn't gonna plug into this you're gonna need to get an adapter something like this right here so…",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-george-holden-the-100-camera-you-probably-forgot-about",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=iLxi4f4OsNY",
-            "weight": 0.75,
-            "quote_excerpt": "in the early days of mirrorless cameras the first lens mount to enter the game wasn't the e- mount or the X mount it was this the micro 43s Mount and this was the first camera of its kind the first micro 43s Mount camera and the first interchangeable lens mirrorless camera ever released except this…",
             "witness": "unattested"
           },
           {
@@ -1138,12 +826,12 @@
           }
         ]
       },
-      "confidence": "high",
+      "confidence": "medium",
       "convergence": {
-        "source_count": 10,
-        "polarity_agreement": 0.5,
+        "source_count": 9,
+        "polarity_agreement": 0.556,
         "dominant_polarity": "neu",
-        "max_source_share": 0.192,
+        "max_source_share": 0.2,
         "contested": true
       },
       "notes": [],
@@ -1159,10 +847,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 11,
+        "pos": 10,
         "neu": 9,
         "neg": 3,
-        "total": 23,
+        "total": 22,
         "sources": [
           {
             "source_id": "youtube-bright-edge-gadgets-panasonic-lumix-gh2-still-the-best-micro-four-thirds-camera",
@@ -1234,14 +922,6 @@
             "url": "https://www.youtube.com/watch?v=Pq02Dnha_NU",
             "weight": 0.75,
             "quote_excerpt": "like the sony nex cameras which i talk about all the time they have these tilting displays that obviously don't flip around they don't flip really anywhere else just kind of up and down a little bit and that's about it and also the canon eos m which i talked about is kind of a main competitor of…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-george-holden-the-100-camera-you-probably-forgot-about",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=iLxi4f4OsNY",
-            "weight": 0.75,
-            "quote_excerpt": "one quar of the resolution of the evf from the Lumix gx80 so you can't really expect too much but it is there the LCD however on this camera is very impressive it is bright and it has a very responsive touchcreen that as you can see from all the POV footage in this video I have been using a",
             "witness": "firsthand"
           },
           {
@@ -1352,10 +1032,10 @@
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 12,
-        "polarity_agreement": 0.667,
+        "source_count": 11,
+        "polarity_agreement": 0.636,
         "dominant_polarity": "pos",
-        "max_source_share": 0.174,
+        "max_source_share": 0.182,
         "contested": false
       },
       "notes": [],
@@ -1371,10 +1051,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 12,
+        "pos": 11,
         "neu": 4,
         "neg": 6,
-        "total": 22,
+        "total": 21,
         "sources": [
           {
             "source_id": "youtube-bright-edge-gadgets-panasonic-lumix-gh2-still-the-best-micro-four-thirds-camera",
@@ -1489,14 +1169,6 @@
             "witness": "firsthand"
           },
           {
-            "source_id": "youtube-nigelbarros-why-i-still-love-this-10-year-old-200-camera-in-2022",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jYrHdWBN5PM",
-            "weight": 0.75,
-            "quote_excerpt": "I've always liked just how the GH3 GH4 and gh5 feel in my hands a really nice deep grip and I have like relatively large hands these ones just feel really good so the main thing that I kind of wanted to test with this GH3 was the 1080p quality now that's something that with my Olympus EM1 Mark II",
-            "witness": "firsthand"
-          },
-          {
             "source_id": "youtube-stefano-armestar-is-the-panasonic-lumix-gh2-worth-it",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=KdeK87YB390",
@@ -1556,18 +1228,180 @@
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 11,
-        "polarity_agreement": 0.727,
+        "source_count": 10,
+        "polarity_agreement": 0.7,
         "dominant_polarity": "pos",
-        "max_source_share": 0.318,
+        "max_source_share": 0.333,
         "contested": false
       },
-      "notes": [],
-      "face_quote": {
-        "quote_excerpt": "I've always liked just how the GH3 GH4 and gh5 feel in my hands a really nice deep grip and I have like relatively large hands these ones just feel really good so the main thing that I kind of wanted to test with this GH3 was the 1080p quality now that's something that with my Olympus EM1 Mark II",
-        "source_id": "youtube-nigelbarros-why-i-still-love-this-10-year-old-200-camera-in-2022",
-        "url": "https://www.youtube.com/watch?v=jYrHdWBN5PM"
-      }
+      "notes": []
+    },
+    {
+      "axis_id": "generation_context",
+      "display_name": "Generation Context",
+      "axis_type": "lead",
+      "measurement": null,
+      "sentiment": {
+        "pos": 7,
+        "neu": 6,
+        "neg": 5,
+        "total": 18,
+        "sources": [
+          {
+            "source_id": "youtube-camera-house-panasonic-lumix-dmc-gh2-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=kyvSuqeUj7I",
+            "weight": 0.75,
+            "quote_excerpt": "the latest addition to the Lumix G Series is the gh2 a touchscreen interchangeable lens camera for the Micro Four Thirds range that delivers lightning-fast focus a whopping 16 megapixel live MOS sensor if you thought that Panasonic couldn't improve on the gh1 you'll be pleasantly surprised by the…",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-camera-house-panasonic-lumix-dmc-gh2-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=kyvSuqeUj7I",
+            "weight": 0.75,
+            "quote_excerpt": "the gh2 delivers all the popular options from face recognition to intelligent image stabilization to intelligence scene selection to auto focus tracking so that movie subjects remain in focus in fact it's never been easier to make a great-looking shot lastly the gh2 is compatible with accessories…",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-david-thorpe-the-panasonic-lumix-gh2-compared-to-the-lumix-g3",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ajhInoe7-iE",
+            "weight": 0.75,
+            "quote_excerpt": "problem with the G3 though personal preference coming from an SLR background I prefer the gh2 it feels more serious but coming from an Olympus pen or pan Sonic GF I'd probably get on better with the G3 make no mistake though both cameras are small but not pocket I used to have a gf1 Panasonic and…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-david-thorpe-the-panasonic-lumix-gh2-compared-to-the-lumix-g3",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ajhInoe7-iE",
+            "weight": 0.75,
+            "quote_excerpt": "requirements an Enthusiast in other words the G3 does most of what the gh2 does but with less ease after all enthusiasts are more likely to want to customize because they know their requirements more casual users want the same quality but for them the gh2 could simply be unnecessarily complicated a…",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-david-thorpe-the-panasonic-lumix-gh2-compared-to-the-lumix-g3",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ajhInoe7-iE",
+            "weight": 0.75,
+            "quote_excerpt": "so any preferences in either direction would really be a matter of personal choice I've looked at these cameras from the point of view of a Stills man here but most of the handling and menu observations would apply to movie or Stills the gh2 has extra goodies for the movie maker the excellent 24p…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-foxtailwhipz-this-200-camera-is-great-for-video-panasonic-gh2",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=Pq02Dnha_NU",
+            "weight": 0.75,
+            "quote_excerpt": "[Music] this is the panasonic gh2 [Music] this camera's been out for over 10 years now and it's been pretty well known in the video community since its release i mean all of the panasonic gh cameras all the way from this one to the gh5 have all been super well known for recording really high…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-indy-mogul-camera-test-panasonic-gh3-vs-gh2-the-hobbit-48fps-the-underwater-realm-interv",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=AdQHGA1L-hk",
+            "weight": 0.75,
+            "quote_excerpt": "in the comments what you thought I've always liked the Panasonic GH series of dslrs it seems like they're really well suited to videographers and with the new GH3 it seems Panasonic really listened to filmmakers and added several helpful improvements so today I'll show you how my new panasonic GH3…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-indy-mogul-camera-test-panasonic-gh3-vs-gh2-the-hobbit-48fps-the-underwater-realm-interv",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=AdQHGA1L-hk",
+            "weight": 0.75,
+            "quote_excerpt": "on the right the g3's new magnesium alloy body is dust proof and splash proof plus bigger and heavier than the gh2 in part because the battery has 50% more capacity the new OLED display is 33% higher resolution with improved touchscreen sensitivity and Panasonic added two extra dials and three…",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-madsciencefilms-five-reasons-to-not-get-the-lumix-gh2-in-2022",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=2UA1Z0P7JxA",
+            "weight": 0.75,
+            "quote_excerpt": "quite a bit you can go back as far as say 2016 to find a lot more advanced tools in those cameras compared to the lumix gh2 so the lumix g2 is not going to have things like wi-fi support or focus peak in or 4k crop modes you know there's a lot of really cool features that have come",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-micro-four-nerds-panasonic-gh2-review-still-a-contender-in-2017",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=wdbwmMN5y6s",
+            "weight": 0.75,
+            "quote_excerpt": "so quite accidentally my GH two became my camera of the week and this is knocking on nine-years-old is it now I think so you know it's hardly got its finger on the pulse of modern technology but it's a Micro Four Thirds sensor I'll be an older one you saw a full manual control over everything it…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-micro-four-nerds-panasonic-gh2-review-still-a-contender-in-2017",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=wdbwmMN5y6s",
+            "weight": 0.75,
+            "quote_excerpt": "quick dial on the GH five that I'd love and on the g7 that I love and loads of other Panasonic cameras you still have this on the gh2 but it's sort of at the top so the layout you can really see how it's progressed over the years and how its improved but all the basic elements were here",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-micro-four-nerds-panasonic-gh2-review-still-a-contender-in-2017",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=wdbwmMN5y6s",
+            "weight": 0.75,
+            "quote_excerpt": "four-thirds camera at the moment so you would hope to be there would be a slight difference but it's not quite as much as you'd think so if you like the photographs from this trip please have a look at the video it has footage from the gh2 from mostly from my mother it probes I'm slightly obsessed…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-mr-50mm-panasonic-gh2-m43s-ascent-to-16mp",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=b_wyuSyKU_Y",
+            "weight": 0.75,
+            "quote_excerpt": "Olympus at this point were leveraging their smaller size EP and EPL series cameras and they were about a year away from releasing the gorgeousness that is the EM5.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-mr-50mm-panasonic-gh2-m43s-ascent-to-16mp",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=b_wyuSyKU_Y",
+            "weight": 0.75,
+            "quote_excerpt": "When it came to Panasonic the design language that you get from them is more shrunken down DSLR and it kind of shows.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-mr-50mm-panasonic-gh2-m43s-ascent-to-16mp",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=b_wyuSyKU_Y",
+            "weight": 0.75,
+            "quote_excerpt": "What about these Sony NEX cameras, the original ones?",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-myslrcamera-panasonic-lumix-dmc-gh2-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ZLO1qFTCTDo",
+            "weight": 0.75,
+            "quote_excerpt": "class leaders and it's improved a lot over the g1s the camera is certainly fast enough for everyday burst shooting and the evf is pretty good but it's still an evf so keep in mind you'll have the accompanying framing issues you can't visually tell what's happening only what's already happened for…",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-the-budget-filmmaker-150-video-camera-panasonic-gh2-review-for-video-vs-gh5",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=hXebBwHeWIg",
+            "weight": 0.75,
+            "quote_excerpt": "the year is 2020 and this camera is 10 years old can it hold up against today's cameras let's find out hi I'm Joe for video and today we take a look at the change to the old predecessor of the mighty gh 5 the church 2 was first released in 2010 10 years ago a decade panasonic sold this",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-the-budget-filmmaker-150-video-camera-panasonic-gh2-review-for-video-vs-gh5",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=hXebBwHeWIg",
+            "weight": 0.75,
+            "quote_excerpt": "v the th v crops from the top and bottom to get the sixteen by nine picture the gh 2 doesn't do it uses a virus sensor so you get an effectively wider field of view if you want to shoot on a camera that is already 10 years old it's clear you have some drawbacks for example you don't",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 9,
+        "polarity_agreement": 0.556,
+        "dominant_polarity": "pos",
+        "max_source_share": 0.167,
+        "contested": true
+      },
+      "notes": []
     },
     {
       "axis_id": "price",
@@ -1575,10 +1409,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 9,
-        "neu": 6,
+        "pos": 8,
+        "neu": 5,
         "neg": 2,
-        "total": 17,
+        "total": 15,
         "sources": [
           {
             "source_id": "youtube-bright-edge-gadgets-panasonic-lumix-gh2-still-the-best-micro-four-thirds-camera",
@@ -1602,14 +1436,6 @@
             "url": "https://www.youtube.com/watch?v=Pq02Dnha_NU",
             "weight": 0.75,
             "quote_excerpt": "being fairly budget friendly however now the panasonic gh2 like i said is over 10 years old now and you can pick it up for around 200 use and for that 200 price point this panasonic gh2 records pretty good quality 1080p video up to 30 frames a second it has a microphone input jack as a decent fully…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-george-holden-the-100-camera-you-probably-forgot-about",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=iLxi4f4OsNY",
-            "weight": 0.75,
-            "quote_excerpt": "street photography with I could have chosen a prime of some sort Michael 43 has countless affordable small primes but no I wanted to go for the original kit and just feel like if I bought this camera new in 2010 and I want to go out and shoot street photography how would that feel and for me…",
             "witness": "firsthand"
           },
           {
@@ -1685,14 +1511,6 @@
             "witness": "firsthand"
           },
           {
-            "source_id": "youtube-nigelbarros-why-i-still-love-this-10-year-old-200-camera-in-2022",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jYrHdWBN5PM",
-            "weight": 0.75,
-            "quote_excerpt": "I just wanted something cheap something that could just get a couple of b-roll shots didn't need anything crazy but what I wanted to talk about was since it's been almost like two years since I've used this camera I kind of wanted to share my thoughts on what I think of it in 2022 now that I use a",
-            "witness": "firsthand"
-          },
-          {
             "source_id": "youtube-the-budget-filmmaker-150-video-camera-panasonic-gh2-review-for-video-vs-gh5",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=hXebBwHeWIg",
@@ -1720,10 +1538,10 @@
       },
       "confidence": "medium",
       "convergence": {
-        "source_count": 9,
-        "polarity_agreement": 0.667,
+        "source_count": 7,
+        "polarity_agreement": 0.714,
         "dominant_polarity": "pos",
-        "max_source_share": 0.353,
+        "max_source_share": 0.4,
         "contested": false
       },
       "notes": [],
@@ -1741,10 +1559,10 @@
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 4,
-        "neu": 5,
-        "neg": 6,
-        "total": 15,
+        "pos": 3,
+        "neu": 4,
+        "neg": 5,
+        "total": 12,
         "sources": [
           {
             "source_id": "youtube-bright-edge-gadgets-panasonic-lumix-gh2-still-the-best-micro-four-thirds-camera",
@@ -1768,22 +1586,6 @@
             "url": "https://www.youtube.com/watch?v=Pq02Dnha_NU",
             "weight": 0.75,
             "quote_excerpt": "in this camera like i said is over 10 years old you can't really expect much from the autofocus system the focus does work it takes a little bit to grab focus and it's not the most reliable thing in the world but it does work if you're not in a rush at all if your object isn't really moving",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-george-holden-the-100-camera-you-probably-forgot-about",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=iLxi4f4OsNY",
-            "weight": 0.75,
-            "quote_excerpt": "affect our autofocus so we have one selector switch for our manual focus autofocus continuous or autofocus single and then we have our different Focus area dial which I think actually works really nicely as some physical dials to have on top of the camera you can still find all of these different…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-george-holden-the-100-camera-you-probably-forgot-about",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=iLxi4f4OsNY",
-            "weight": 0.75,
-            "quote_excerpt": "5.6 in terms of aperture is okay for daytime street photography I'm really looking for a shallow depth of field I was surprised to find this function as a dedicated button on the d-pad to change to film modes on the G2 within the film modes we can choose preset Styles and make our own adjustments…",
             "witness": "firsthand"
           },
           {
@@ -1843,14 +1645,6 @@
             "witness": "unattested"
           },
           {
-            "source_id": "youtube-nigelbarros-why-i-still-love-this-10-year-old-200-camera-in-2022",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jYrHdWBN5PM",
-            "weight": 0.75,
-            "quote_excerpt": "see how well the Olympus camera works with its phase detection autofocus whereas the Panasonic with its contrast bass detection autofocus it's hunting and even when it does find my face it still is going to pulse back and forth because it just isn't quite certain that it's found the right focusing…",
-            "witness": "firsthand"
-          },
-          {
             "source_id": "youtube-top-reviewer-best-panasonic-lumix-gh2-the-underrated-mirrorless-masterpiece",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=KzHaieXXyq0",
@@ -1870,10 +1664,10 @@
       },
       "confidence": "medium",
       "convergence": {
-        "source_count": 6,
-        "polarity_agreement": 0.333,
+        "source_count": 4,
+        "polarity_agreement": 0.5,
         "dominant_polarity": "neg",
-        "max_source_share": 0.467,
+        "max_source_share": 0.583,
         "contested": true
       },
       "notes": [],
@@ -1889,10 +1683,10 @@
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 5,
+        "pos": 4,
         "neu": 1,
-        "neg": 8,
-        "total": 14,
+        "neg": 7,
+        "total": 12,
         "sources": [
           {
             "source_id": "youtube-bright-edge-gadgets-panasonic-lumix-gh2-still-the-best-micro-four-thirds-camera",
@@ -1967,22 +1761,6 @@
             "witness": "unattested"
           },
           {
-            "source_id": "youtube-nigelbarros-why-i-still-love-this-10-year-old-200-camera-in-2022",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jYrHdWBN5PM",
-            "weight": 0.75,
-            "quote_excerpt": "you can still make really good looking stuff with something like this panasonic GH3 it's kind of funny using the this camera again is almost like riding a bike for me I used it so much that as soon as I picked it up I kind of knew where everything is I set it up exactly how I like it",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-nigelbarros-why-i-still-love-this-10-year-old-200-camera-in-2022",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jYrHdWBN5PM",
-            "weight": 0.75,
-            "quote_excerpt": "and so it doesn't have a lot of professional features that this GH3 would have like weather sealing a headphone jack professional codecs that's who I think it's for people who are on a budget but still want a lot of pro features and definitely people who are okay with overcoming some of the…",
-            "witness": "firsthand"
-          },
-          {
             "source_id": "youtube-stefano-armestar-is-the-panasonic-lumix-gh2-worth-it",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=KdeK87YB390",
@@ -2010,10 +1788,10 @@
       },
       "confidence": "medium",
       "convergence": {
-        "source_count": 9,
-        "polarity_agreement": 0.556,
+        "source_count": 8,
+        "polarity_agreement": 0.5,
         "dominant_polarity": "pos",
-        "max_source_share": 0.214,
+        "max_source_share": 0.25,
         "contested": true
       },
       "notes": []
@@ -2025,9 +1803,9 @@
       "measurement": null,
       "sentiment": {
         "pos": 6,
-        "neu": 4,
-        "neg": 3,
-        "total": 13,
+        "neu": 3,
+        "neg": 2,
+        "total": 11,
         "sources": [
           {
             "source_id": "youtube-foxtailwhipz-this-200-camera-is-great-for-video-panasonic-gh2",
@@ -2044,14 +1822,6 @@
             "weight": 0.75,
             "quote_excerpt": "it's really nice to see that and it's just honestly just a really clean hdmi output now speaking of clean hdmi outputs this camera also does have clean hdmi output if you want to use this for a webcam or for external recorder or something like that it's really finicky to get it as a clean display…",
             "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-george-holden-the-100-camera-you-probably-forgot-about",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=iLxi4f4OsNY",
-            "weight": 0.75,
-            "quote_excerpt": "also have two different my film slots to create your own saved looks as well as a multifilm where you can actually layer three different looks to create a final image of course these settings only apply to the JPEG files whereas if you want to achieve filmic looks on your raw files you should try…",
-            "witness": "firsthand"
           },
           {
             "source_id": "youtube-indy-mogul-camera-test-panasonic-gh3-vs-gh2-the-hobbit-48fps-the-underwater-realm-interv",
@@ -2102,14 +1872,6 @@
             "witness": "unattested"
           },
           {
-            "source_id": "youtube-nigelbarros-why-i-still-love-this-10-year-old-200-camera-in-2022",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jYrHdWBN5PM",
-            "weight": 0.75,
-            "quote_excerpt": "essentially like a Sony camera something else that I've discovered with his GH3 is in the past I had always shot in natural the natural color profile and I turned all of the contrast and saturation down and try to like squeeze as much dynamic range as I can out of this camera but this camera I…",
-            "witness": "firsthand"
-          },
-          {
             "source_id": "youtube-stefano-armestar-is-the-panasonic-lumix-gh2-worth-it",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=KdeK87YB390",
@@ -2137,10 +1899,10 @@
       },
       "confidence": "medium",
       "convergence": {
-        "source_count": 9,
-        "polarity_agreement": 0.333,
-        "dominant_polarity": "neg",
-        "max_source_share": 0.231,
+        "source_count": 7,
+        "polarity_agreement": 0.429,
+        "dominant_polarity": "pos",
+        "max_source_share": 0.273,
         "contested": true
       },
       "notes": [],
@@ -2156,10 +1918,10 @@
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 2,
+        "pos": 1,
         "neu": 3,
-        "neg": 3,
-        "total": 8,
+        "neg": 2,
+        "total": 6,
         "sources": [
           {
             "source_id": "youtube-david-thorpe-the-panasonic-lumix-gh2-compared-to-the-lumix-g3",
@@ -2168,22 +1930,6 @@
             "weight": 0.75,
             "quote_excerpt": "tiny hard to believe for a camera with an electronic view fighter and a swiveling LCD screen question is what are the penalties for the smaller size of the G3 or the gains for the larger bulk of the gh2 here's a look at the comparative sizes an immediate observation on handling both cameras is that…",
             "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-george-holden-the-100-camera-you-probably-forgot-about",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=iLxi4f4OsNY",
-            "weight": 0.75,
-            "quote_excerpt": "don't need to convince you about sensor size you know as well as I do that full frame is nice to have in some situations but really not necessary for the majority of people as especially when you're shooting during the day for me though when it comes to having a small camera that's fun to use yes…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-george-holden-the-100-camera-you-probably-forgot-about",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=iLxi4f4OsNY",
-            "weight": 0.75,
-            "quote_excerpt": "a few small fullframe cameras out there but they are few and far between but when you start to play with the smaller crop sensors they're smaller 43 size sensors something like this G2 these cameras are just so much fun to play with they're so much fun to shoot with I found myself smiling a lot…",
-            "witness": "firsthand"
           },
           {
             "source_id": "youtube-indy-mogul-camera-test-panasonic-gh3-vs-gh2-the-hobbit-48fps-the-underwater-realm-interv",
@@ -2229,10 +1975,10 @@
       },
       "confidence": "medium",
       "convergence": {
-        "source_count": 7,
-        "polarity_agreement": 0.429,
-        "dominant_polarity": "neg",
-        "max_source_share": 0.25,
+        "source_count": 6,
+        "polarity_agreement": 0.5,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.167,
         "contested": true
       },
       "notes": []
@@ -2427,84 +2173,84 @@
     "conflicts": []
   },
   "synthesis": {
-    "consensus_paragraph": "Reviewers are most positive about handling (55% positive, 18% neutral, 27% negative across 22 claims). The most criticism lands on autofocus: 27% positive, 33% neutral, 40% negative across 15 claims. Opinion is split on video capability (12 positive, 11 neutral, 11 negative claims).",
+    "consensus_paragraph": "Reviewers are most positive about sensor performance (53% positive, 27% neutral, 20% negative across 30 claims). The most criticism lands on handling: 52% positive, 19% neutral, 29% negative across 21 claims. Coverage of mount compatibility is mostly neutral: 28% positive, 52% neutral, 20% negative across 25 claims.",
     "aspect_breakdown": [
-      {
-        "aspect": "sensor_performance",
-        "pos": 17,
-        "neu": 8,
-        "neg": 9,
-        "total": 34
-      },
       {
         "aspect": "video_capability",
         "pos": 12,
-        "neu": 11,
-        "neg": 11,
-        "total": 34
+        "neu": 10,
+        "neg": 9,
+        "total": 31
       },
       {
-        "aspect": "generation_context",
-        "pos": 11,
+        "aspect": "sensor_performance",
+        "pos": 16,
         "neu": 8,
-        "neg": 8,
-        "total": 27
+        "neg": 6,
+        "total": 30
       },
       {
         "aspect": "mount_compat",
         "pos": 7,
         "neu": 13,
-        "neg": 6,
-        "total": 26
+        "neg": 5,
+        "total": 25
       },
       {
         "aspect": "evf_lcd",
-        "pos": 11,
+        "pos": 10,
         "neu": 9,
         "neg": 3,
-        "total": 23
-      },
-      {
-        "aspect": "handling",
-        "pos": 12,
-        "neu": 4,
-        "neg": 6,
         "total": 22
       },
       {
-        "aspect": "price",
-        "pos": 9,
-        "neu": 6,
-        "neg": 2,
-        "total": 17
+        "aspect": "handling",
+        "pos": 11,
+        "neu": 4,
+        "neg": 6,
+        "total": 21
       },
       {
-        "aspect": "autofocus_body",
-        "pos": 4,
+        "aspect": "generation_context",
+        "pos": 7,
+        "neu": 6,
+        "neg": 5,
+        "total": 18
+      },
+      {
+        "aspect": "price",
+        "pos": 8,
         "neu": 5,
-        "neg": 6,
+        "neg": 2,
         "total": 15
       },
       {
+        "aspect": "autofocus_body",
+        "pos": 3,
+        "neu": 4,
+        "neg": 5,
+        "total": 12
+      },
+      {
         "aspect": "build",
-        "pos": 5,
+        "pos": 4,
         "neu": 1,
-        "neg": 8,
-        "total": 14
+        "neg": 7,
+        "total": 12
       },
       {
         "aspect": "image_quality",
         "pos": 6,
-        "neu": 4,
-        "neg": 3,
-        "total": 13
+        "neu": 3,
+        "neg": 2,
+        "total": 11
       },
       {
         "aspect": "dimensions",
-        "pos": 2,
+        "pos": 1,
         "neu": 3,
-        "neg": 3,
-        "total": 8
+        "neg": 2,
+        "total": 6
       },
       {
         "aspect": "connectivity",
@@ -2530,11 +2276,11 @@
     ],
     "issue_clusters": [],
     "attestation": {
-      "examined": 278,
-      "evaluated": 201,
-      "non_evaluative": 77,
+      "examined": 243,
+      "evaluated": 171,
+      "non_evaluative": 72,
       "non_evaluative_breakdown": {
-        "non_claim": 77
+        "non_claim": 72
       },
       "off_axis": 0,
       "ruleset": {
@@ -2542,7 +2288,7 @@
         "version": "",
         "ref": ""
       },
-      "receipt_line": "278 examined · 201 evaluated under askmaddi-polarity",
+      "receipt_line": "243 examined · 171 evaluated under askmaddi-polarity",
       "off_axis_line": ""
     }
   },
@@ -2554,9 +2300,9 @@
   },
   "axis_roles": {
     "computed_by": "axis_roles@1",
-    "most_discussed": "sensor_performance",
-    "highest_rated": "handling",
-    "lowest_rated": "autofocus_body"
+    "most_discussed": "video_capability",
+    "highest_rated": "sensor_performance",
+    "lowest_rated": "mount_compat"
   },
   "sources": [
     {
@@ -2567,7 +2313,7 @@
       "url": "https://www.youtube.com/watch?v=0gvHLrcsZaE",
       "title": "Panasonic Lumix GH2: Still the Best Micro Four Thirds Camera?",
       "publication_date": "",
-      "ingested_at": "2026-10-31T05:18:23.329340+00:00",
+      "ingested_at": "2026-12-11T13:32:58.043026+00:00",
       "weight": 0.75
     },
     {
@@ -2578,7 +2324,7 @@
       "url": "https://www.youtube.com/watch?v=kyvSuqeUj7I",
       "title": "Panasonic Lumix DMC-GH2 Review",
       "publication_date": "",
-      "ingested_at": "2026-10-31T05:18:23.329352+00:00",
+      "ingested_at": "2026-12-11T13:32:58.043036+00:00",
       "weight": 0.75
     },
     {
@@ -2589,7 +2335,7 @@
       "url": "https://www.youtube.com/watch?v=ajhInoe7-iE",
       "title": "The Panasonic Lumix GH2 Compared to the Lumix G3",
       "publication_date": "",
-      "ingested_at": "2026-10-31T05:18:23.329356+00:00",
+      "ingested_at": "2026-12-11T13:32:58.043039+00:00",
       "weight": 0.75
     },
     {
@@ -2600,18 +2346,7 @@
       "url": "https://www.youtube.com/watch?v=Pq02Dnha_NU",
       "title": "This $200 Camera Is GREAT For Video! (Panasonic GH2)",
       "publication_date": "",
-      "ingested_at": "2026-10-31T05:18:23.329358+00:00",
-      "weight": 0.75
-    },
-    {
-      "source_id": "youtube-george-holden-the-100-camera-you-probably-forgot-about",
-      "source_type": "pro",
-      "reviewer": "George Holden",
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=iLxi4f4OsNY",
-      "title": "The $100 Camera You Probably Forgot About 💔",
-      "publication_date": "",
-      "ingested_at": "2026-10-31T05:18:23.329361+00:00",
+      "ingested_at": "2026-12-11T13:32:58.043042+00:00",
       "weight": 0.75
     },
     {
@@ -2622,7 +2357,7 @@
       "url": "https://www.youtube.com/watch?v=AdQHGA1L-hk",
       "title": "Camera Test: Panasonic GH3 vs GH2 / The Hobbit 48fps / \"The Underwater Realm\" interview : Indy News",
       "publication_date": "",
-      "ingested_at": "2026-10-31T05:18:23.329363+00:00",
+      "ingested_at": "2026-12-11T13:32:58.043045+00:00",
       "weight": 0.75
     },
     {
@@ -2633,7 +2368,7 @@
       "url": "https://www.youtube.com/watch?v=Tg4CNpWpxhs",
       "title": "The Lumix GH2 in 2026… Can It Still Shoot Wildlife?",
       "publication_date": "",
-      "ingested_at": "2026-10-31T05:18:23.329366+00:00",
+      "ingested_at": "2026-12-11T13:32:58.043047+00:00",
       "weight": 0.75
     },
     {
@@ -2644,7 +2379,7 @@
       "url": "https://www.youtube.com/watch?v=Jc3521yHq9A",
       "title": "The Panasonic Lumix GH2 for the Filmmaker",
       "publication_date": "",
-      "ingested_at": "2026-10-31T05:18:23.329368+00:00",
+      "ingested_at": "2026-12-11T13:32:58.043050+00:00",
       "weight": 0.75
     },
     {
@@ -2655,7 +2390,7 @@
       "url": "https://www.youtube.com/watch?v=2UA1Z0P7JxA",
       "title": "FIVE Reasons to NOT get the Lumix GH2 in 2022",
       "publication_date": "",
-      "ingested_at": "2026-10-31T05:18:23.329371+00:00",
+      "ingested_at": "2026-12-11T13:32:58.043052+00:00",
       "weight": 0.75
     },
     {
@@ -2666,7 +2401,7 @@
       "url": "https://www.youtube.com/watch?v=wdbwmMN5y6s",
       "title": "Panasonic GH2 Review - still a contender in 2017??",
       "publication_date": "",
-      "ingested_at": "2026-10-31T05:18:23.329373+00:00",
+      "ingested_at": "2026-12-11T13:32:58.043054+00:00",
       "weight": 0.75
     },
     {
@@ -2677,7 +2412,7 @@
       "url": "https://www.youtube.com/watch?v=b_wyuSyKU_Y",
       "title": "Panasonic GH2 - M43's Ascent to 16mp",
       "publication_date": "",
-      "ingested_at": "2026-10-31T05:18:23.329375+00:00",
+      "ingested_at": "2026-12-11T13:32:58.043057+00:00",
       "weight": 0.75
     },
     {
@@ -2688,18 +2423,7 @@
       "url": "https://www.youtube.com/watch?v=ZLO1qFTCTDo",
       "title": "Panasonic Lumix DMC-GH2 Review",
       "publication_date": "",
-      "ingested_at": "2026-10-31T05:18:23.329378+00:00",
-      "weight": 0.75
-    },
-    {
-      "source_id": "youtube-nigelbarros-why-i-still-love-this-10-year-old-200-camera-in-2022",
-      "source_type": "pro",
-      "reviewer": "NigelBarros",
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=jYrHdWBN5PM",
-      "title": "Why I still love this 10 year old, $200 camera in 2022!",
-      "publication_date": "",
-      "ingested_at": "2026-10-31T05:18:23.329380+00:00",
+      "ingested_at": "2026-12-11T13:32:58.043059+00:00",
       "weight": 0.75
     },
     {
@@ -2710,7 +2434,7 @@
       "url": "https://www.youtube.com/watch?v=KdeK87YB390",
       "title": "Is The Panasonic Lumix GH2 Worth It?",
       "publication_date": "",
-      "ingested_at": "2026-10-31T05:18:23.329382+00:00",
+      "ingested_at": "2026-12-11T13:32:58.043062+00:00",
       "weight": 0.75
     },
     {
@@ -2721,7 +2445,7 @@
       "url": "https://www.youtube.com/watch?v=hXebBwHeWIg",
       "title": "150$ Video Camera - Panasonic GH2 Review for Video (vs. GH5)",
       "publication_date": "",
-      "ingested_at": "2026-10-31T05:18:23.329385+00:00",
+      "ingested_at": "2026-12-11T13:32:58.043064+00:00",
       "weight": 0.75
     },
     {
@@ -2732,7 +2456,7 @@
       "url": "https://www.youtube.com/watch?v=TaGy7YnS49E",
       "title": "Panasonic GH2 Hands-On with Sample Footage",
       "publication_date": "",
-      "ingested_at": "2026-10-31T05:18:23.329387+00:00",
+      "ingested_at": "2026-12-11T13:32:58.043066+00:00",
       "weight": 0.75
     },
     {
@@ -2743,17 +2467,17 @@
       "url": "https://www.youtube.com/watch?v=KzHaieXXyq0",
       "title": "Panasonic Lumix GH2: The Underrated Mirrorless Masterpiece?",
       "publication_date": "",
-      "ingested_at": "2026-10-31T05:18:23.329389+00:00",
+      "ingested_at": "2026-12-11T13:32:58.043069+00:00",
       "weight": 0.75
     }
   ],
   "export": {
     "permalink": "https://askmaddi.com/cards/panasonic-gh2/",
-    "reddit": "Panasonic Lumix DMC-GH2\n\nReviewers are most positive about handling (55% positive, 18% neutral, 27% negative across 22 claims). The most criticism lands on autofocus: 27% positive, 33% neutral, 40% negative across 15 claims. Opinion is split on video capability (12 positive, 11 neutral, 11 negative claims).\n\nI pulled together all 17 reviews in one place: https://askmaddi.com/cards/panasonic-gh2/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
-    "discord": "**Panasonic Lumix DMC-GH2**\nReviewers are most positive about handling (55% positive, 18% neutral, 27% negative across 22 claims). The most criticism lands on autofocus: 27% positive, 33% neutral, 40% negative across 15 claims. Opinion is split on video capability (12 positive, 11 neutral, 11 negative claims).\nAll 17 reviews in one place: https://askmaddi.com/cards/panasonic-gh2/\n_(disclosure: I built this)_",
+    "reddit": "Panasonic Lumix DMC-GH2\n\nReviewers are most positive about sensor performance (53% positive, 27% neutral, 20% negative across 30 claims). The most criticism lands on handling: 52% positive, 19% neutral, 29% negative across 21 claims. Coverage of mount compatibility is mostly neutral: 28% positive, 52% neutral, 20% negative across 25 claims.\n\nI pulled together all 15 reviews in one place: https://askmaddi.com/cards/panasonic-gh2/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
+    "discord": "**Panasonic Lumix DMC-GH2**\nReviewers are most positive about sensor performance (53% positive, 27% neutral, 20% negative across 30 claims). The most criticism lands on handling: 52% positive, 19% neutral, 29% negative across 21 claims. Coverage of mount compatibility is mostly neutral: 28% positive, 52% neutral, 20% negative across 25 claims.\nAll 15 reviews in one place: https://askmaddi.com/cards/panasonic-gh2/\n_(disclosure: I built this)_",
     "og": {
       "title": "Panasonic Lumix DMC-GH2 — Reviewed",
-      "description": "Reviewers are most positive about handling (55% positive, 18% neutral, 27% negative across 22 claims). The most criticism lands on autofocus: 27% positive, 33% neutral, 40% negative across 15 claims. Opinion is split on video capability (12 positive, 11 neutral, 11 negative claims).",
+      "description": "Reviewers are most positive about sensor performance (53% positive, 27% neutral, 20% negative across 30 claims). The most criticism lands on handling: 52% positive, 19% neutral, 29% negative across 21 claims. Coverage of mount compatibility is mostly neutral: 28% positive, 52% neutral, 20% negative across 25 claims.",
       "image": null,
       "url": "https://askmaddi.com/cards/panasonic-gh2/"
     }
