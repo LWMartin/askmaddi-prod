@@ -5,18 +5,18 @@
     <meta name="impact-site-verification" value="f75a03e5-ad20-4b17-975d-f5b7c6e432e5">
     <meta name="impact-site-verification" value="7df1af86-9e21-40a6-9a75-6f3ac2b051a2">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AskMaddi — Find the exact photo &amp; video gear you're looking for</title>
-    <meta name="description" content="Find the exact photo &amp; video gear you're looking for — every listing narrowed to the real product, with a neutral breakdown from dozens of reviews. No clutter, no wrong version, no sales pitch.">
+    <title>AskMaddi — Camera Gear Reviews, Synthesized from Real Reviewers</title>
+    <meta name="description" content="Camera gear reviews, synthesized: cameras, lenses, drones, tripods, gimbals and flashes — each product's reviews from dozens of independent reviewers, counted into a neutral breakdown and linked to the originals. No star ratings, no sales pitch.">
     <link rel="canonical" href="https://askmaddi.com/">
-    <meta property="og:title" content="AskMaddi — Find the exact photo &amp; video gear you're looking for">
-    <meta property="og:description" content="Every listing narrowed to the real product, with a neutral breakdown where we've done the homework. No clutter, no wrong version, no sales pitch.">
+    <meta property="og:title" content="AskMaddi — Camera Gear Reviews, Synthesized from Real Reviewers">
+    <meta property="og:description" content="Camera gear reviews, synthesized: cameras, lenses, drones, tripods, gimbals and flashes, each from dozens of independent reviewers, counted into a neutral breakdown. No star ratings, no sales pitch.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://askmaddi.com/">
     <meta property="og:site_name" content="AskMaddi">
     <meta property="og:image" content="https://askmaddi.com/images/logo.png">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="AskMaddi — Find the exact photo &amp; video gear you're looking for">
-    <meta name="twitter:description" content="Every listing narrowed to the real product, with a neutral breakdown where we've done the homework. No clutter, no wrong version, no sales pitch.">
+    <meta name="twitter:title" content="AskMaddi — Camera Gear Reviews, Synthesized from Real Reviewers">
+    <meta name="twitter:description" content="Camera gear reviews, synthesized: cameras, lenses, drones, tripods, gimbals and flashes, each from dozens of independent reviewers, counted into a neutral breakdown. No star ratings, no sales pitch.">
     <meta name="twitter:image" content="https://askmaddi.com/images/logo.png">
     <script type="application/ld+json">
 {
@@ -25,6 +25,8 @@
     {
       "@type": "WebSite",
       "name": "AskMaddi",
+      "alternateName": "AskMaddi Camera Gear Reviews",
+      "description": "Camera gear review synthesis: cameras, lenses, drones, tripods, gimbals and flashes.",
       "url": "https://askmaddi.com/",
       "potentialAction": {
         "@type": "SearchAction",
@@ -41,6 +43,7 @@
       "url": "https://askmaddi.com/",
       "logo": "https://askmaddi.com/images/logo.png",
       "description": "AskMaddi synthesizes product reviews from dozens of independent sources into neutral, per-product cards — every claim attributed and linked to its original review. A human reviews every card before publish.",
+      "publishingPrinciples": "https://askmaddi.com/method/",
       "foundingDate": "2026",
       "areaServed": "US",
       "founder": {
@@ -126,7 +129,7 @@
         </div>
 
         <!-- LOADING STATE -->
-        <div id="state-loading" class="state">
+        <div id="state-loading" class="state" hidden data-nosnippet>
             <header class="header-compact">
                 <a href="/"><img src="images/logo.png" alt="AskMaddi" class="site-logo"></a>
                 <div class="search-box">
@@ -147,7 +150,7 @@
         </div>
 
         <!-- RESULTS STATE -->
-        <div id="state-results" class="state">
+        <div id="state-results" class="state" hidden data-nosnippet>
             <header class="header-compact">
                 <a href="/"><img src="images/logo.png" alt="AskMaddi" class="site-logo"></a>
                 <div class="search-box">
@@ -191,7 +194,7 @@
         </div>
 
         <!-- ERROR STATE -->
-        <div id="state-error" class="state">
+        <div id="state-error" class="state" hidden data-nosnippet>
             <header class="header-compact">
                 <a href="/"><img src="images/logo.png" alt="AskMaddi" class="site-logo"></a>
                 <div class="search-box">
@@ -208,7 +211,7 @@
         </div>
 
         <!-- SETUP STATE -->
-        <div id="state-setup" class="state">
+        <div id="state-setup" class="state" hidden data-nosnippet>
             <header class="hero">
                 <!-- Intentionally a div, not a heading: this state is JS-only
                      and off-screen at load. The landing hero holds the single,
@@ -270,9 +273,9 @@
     </footer>
 
     <script src="js/beacon.js" defer></script>
-    <script type="module" src="js/app.js?v=10"></script>
+    <script type="module" src="js/app.js?v=11"></script>
     <script type="module">
-        import { renderCardGrid } from './js/cards.js?v=10';
+        import { renderCardGrid } from './js/cards.js?v=11';
         renderCardGrid('#card-grid');
 
         // Wire persistent search bars on results/error states to the main search

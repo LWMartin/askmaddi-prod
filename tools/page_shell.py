@@ -49,7 +49,7 @@ def close_page():
             '    <footer class="card-footer">\n'
             '      <a href="/">← Back to AskMaddi</a>\n'
             '      <span>·</span>\n'
-            '      <a href="/mission.html">Our method</a>\n'
+            '      <a href="/method/">Our method</a>\n'
             '      <span>·</span>\n'
             '      <a href="/why.html">Why AskMaddi</a>\n'
             '      <span>·</span>\n'

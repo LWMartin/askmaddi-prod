@@ -1373,6 +1373,49 @@ def breadcrumb_jsonld(card, canonical_url):
     return json.dumps(obj, indent=2).replace("</", "<\\/")
 
 
+
+# ─── schema.org WebPage JSON-LD: the METHOD, said in markup ──────────────────
+# The rating ruling (Aug 17 / Sep 2: no ratingValue / AggregateRating — a star
+# is a verdict) leaves search engines without the usual "this is a review page"
+# signal. This item states what the page IS instead (Lee, 2026-12-14: "is there
+# a way to get across our method?"): a synthesis whose basis is the linked
+# source reviews (isBasedOn), published under stated principles
+# (publisher.publishingPrinciples -> /method/). It asserts nothing the page
+# does not show. Its own <script>, so the Product item and its tests are
+# untouched.
+METHOD_URL = "/method/"
+METHOD_SUMMARY = (
+    "A synthesis of independent reviews, not a review: each reviewer's claims "
+    "are classified positive, neutral or negative per aspect and counted, with "
+    "every claim linked to its source. No star rating or verdict."
+)
+
+
+def webpage_jsonld(card, canonical_url):
+    ident = card["identity"]
+    urls = []
+    for s in card.get("sources", []) or []:
+        u = (s or {}).get("url")
+        if isinstance(u, str) and u.startswith("http") and u not in urls:
+            urls.append(u)
+    obj = {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": f"{ident['display_name']} — review synthesis",
+        "url": canonical_url,
+        "about": {"@type": "Product", "name": ident["display_name"]},
+        "description": METHOD_SUMMARY,
+        "publisher": {
+            "@type": "Organization",
+            "name": "AskMaddi",
+            "url": abs_url("/"),
+            "publishingPrinciples": abs_url(METHOD_URL),
+        },
+    }
+    if urls:
+        obj["isBasedOn"] = urls[:40]
+    return json.dumps(obj, indent=2).replace("</", "<\\/")
+
 def render_page(card, image_url=None, surface_map=None):
     ident = card["identity"]
     name = ident["display_name"]
@@ -1530,6 +1573,7 @@ def render_page(card, image_url=None, surface_map=None):
     )
     jsonld = schema_org_jsonld(card, canonical, img_url, meta_desc)
     breadcrumb_ld = breadcrumb_jsonld(card, canonical)
+    webpage_ld = webpage_jsonld(card, canonical)
     twitter_card = "summary_large_image" if img_url else "summary"
 
     # Share block (maddi-distribution: humans post, machines only draft). The
@@ -1611,6 +1655,9 @@ def render_page(card, image_url=None, surface_map=None):
   </script>
   <script type="application/ld+json">
 {breadcrumb_ld}
+  </script>
+  <script type="application/ld+json">
+{webpage_ld}
   </script>
   <link rel="icon" type="image/png" href="/images/logo.png">
   <link rel="stylesheet" href="/css/maddi.css">
@@ -1695,7 +1742,7 @@ def render_page(card, image_url=None, surface_map=None):
       <a href="/">\u2190 Back to AskMaddi</a>
       {brand_footer_link}
       <span>·</span>
-      <a href="/mission.html">Our method</a>
+      <a href="/method/">Our method</a>
       <span>·</span>
       <a href="/why.html">Why AskMaddi</a>
       <span>·</span>
@@ -2243,7 +2290,7 @@ def card_lastmod(card):
     return best[:10]
 
 
-SITEMAP_STATIC_PAGES = ["/", "/mission.html", "/privacy.html", "/terms.html",
+SITEMAP_STATIC_PAGES = ["/", "/method/", "/mission.html", "/privacy.html", "/terms.html",
                         "/review-badge.html"]
 
 
@@ -2365,6 +2412,10 @@ def write_llms_txt(out_dir, cards, guides=None):
         "> used-price bands refreshed nightly. We aggregate others' assessments",
         "> and never write our own opinions; a human gate reviews every card",
         "> before publish. Affiliate-supported, disclosed on every page.",
+        "",
+        f"How the counting works: [Our method]({BASE_URL}/method/) — claims"
+        " classified positive / neutral / negative per aspect and counted; no"
+        " star ratings or verdicts.",
         "",
         "## Cards",
         "",
@@ -2795,7 +2846,7 @@ def render_guide(guide, cards_by_id, bands=None):
     <footer class="card-footer">
       <a href="/">← Back to AskMaddi</a>
       <span>·</span>
-      <a href="/mission.html">Our method</a>
+      <a href="/method/">Our method</a>
       <span>·</span>
       <a href="/why.html">Why AskMaddi</a>
     </footer>
@@ -3098,7 +3149,7 @@ def render_brand_page(brand):
       <span>·</span>
       <a href="/brands/">All brands</a>
       <span>·</span>
-      <a href="/mission.html">Our method</a>
+      <a href="/method/">Our method</a>
     </footer>
   </div>
   <script src="/js/beacon.js" defer></script>
@@ -3191,7 +3242,7 @@ def render_brands_index(brands):
     <footer class="card-footer">
       <a href="/">← Back to AskMaddi</a>
       <span>·</span>
-      <a href="/mission.html">Our method</a>
+      <a href="/method/">Our method</a>
       <span>·</span>
       <a href="/why.html">Why AskMaddi</a>
     </footer>
@@ -3318,7 +3369,7 @@ __BEACON__</head>
       <span>·</span>
       <a href="/brands/">Browse by brand</a>
       <span>·</span>
-      <a href="/mission.html">Our method</a>
+      <a href="/method/">Our method</a>
     </footer>
   </div>
 
@@ -3481,7 +3532,7 @@ def render_guides_index(guides):
     <footer class="card-footer">
       <a href="/">← Back to AskMaddi</a>
       <span>·</span>
-      <a href="/mission.html">Our method</a>
+      <a href="/method/">Our method</a>
       <span>·</span>
       <a href="/why.html">Why AskMaddi</a>
     </footer>

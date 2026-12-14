@@ -19,7 +19,13 @@ const CATEGORY_META = {
     action_cam: { id: 'cat-action-cams', label: 'Action cams', one: 'Action cam', noun: 'action cams' },
     gimbal: { id: 'cat-gimbals', label: 'Gimbals', one: 'Gimbal', noun: 'gimbals' },
     flash: { id: 'cat-flash', label: 'Flash', one: 'Flash', noun: 'flashes' },
+    accessories: { id: 'cat-accessories', label: 'Accessories', one: 'Accessory', noun: 'accessories' },
 };
+
+// Categories with only a handful of cards share one homepage section until
+// they grow: a "Flash (1)" tab made the catalog look thin (Lee, 2026-12-14).
+// Only the homepage grouping changes; each card keeps its own category.
+const HOME_GROUP = { support: 'accessories', gimbal: 'accessories', flash: 'accessories' };
 
 // Tiles shown per category before "Show all": the full grid made the homepage
 // a ~45,000px scroll (2026-12-08). The rest render on demand, in place.
@@ -209,7 +215,8 @@ export async function renderCardGrid(containerSelector) {
     const buckets = [];
     const byKey = {};
     for (const card of rest) {
-        const key = (card.category || 'other').toLowerCase();
+        const own = (card.category || 'other').toLowerCase();
+        const key = HOME_GROUP[own] || own;
         const meta = CATEGORY_META[key]
             || { id: 'cat-' + key.replace(/\s+/g, '-'), label: (card.category || 'Other') };
         if (!byKey[key]) {

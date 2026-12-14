@@ -2,9 +2,9 @@ import { Fetcher } from './fetcher.js';
 import { Extractor } from './extractor.js';
 import { Deduper } from './deduper.js';
 import { Ranker } from './ranker.js';
-import { UI } from './ui.js';
+import { UI } from './ui.js?v=11';
 import { loadManifest, matchCards, renderMatchedCards, matchGuides, renderMatchedGuides,
-    guideCards, queryHasModel } from './cards.js?v=10';
+    guideCards, queryHasModel } from './cards.js?v=11';
 import { arrangeResults, parsePriceConstraint, priceConstraintLabel } from './precise.js?v=7';
 
 // === Lane A precise-search switch (2026-08-27) ===

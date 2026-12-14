@@ -18,8 +18,15 @@ class UI {
     }
     
     showState(stateName) {
-        Object.values(this.states).forEach(el => el.classList.remove('active'));
-        if (this.states[stateName]) this.states[stateName].classList.add('active');
+        // Inactive states also carry the `hidden` attribute (index.html ships
+        // them hidden + data-nosnippet) so crawlers and text extractors don't
+        // read "Maddi found 0 products" or "Something went wrong" as page
+        // content (Google AI search noticed, 2026-12-14).
+        Object.values(this.states).forEach(el => { el.classList.remove('active'); el.hidden = true; });
+        if (this.states[stateName]) {
+            this.states[stateName].classList.add('active');
+            this.states[stateName].hidden = false;
+        }
     }
     
     updateSetupProgress(percent, statusText) {
