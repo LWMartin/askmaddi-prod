@@ -1,7 +1,7 @@
 {
   "_description": "eBay-resolved canonical identity layer. Bridges to the editorial contamination registry via contamination_key; does not subsume it.",
   "version": "0.1.0",
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "skus": {
     "peak-design-pro-tripod": {
       "contamination_key": "peak-design-pro-tripod",
@@ -76019,6 +76019,129 @@
       "source": "resolved",
       "minted_needs_review": false,
       "resolved_at": "2026-12-13T12:00:58Z"
+    },
+    "sony-a7r-v": {
+      "contamination_key": "sony-a7r-v",
+      "vendor": "Sony",
+      "model": "a7r v",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "147725882365",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "body",
+      "marketplace_categories": {
+        "ebay_category_id": "31388"
+      },
+      "identity": {
+        "brand": "Sony",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Sony a7R V 61MP Mirrorless Digital Camera - Black (Body Only) #123",
+        "image": "https://i.ebayimg.com/images/g/9lAAAeSwPWlrG9hh/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "2248.00",
+          "currency": "USD",
+          "as_of": "2026-12-14T08:00:51Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/147725882365?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BzJMo6%2FnecZ4XV6D7Pf%2BjBbqk5kdxpqNsXVYVvXKItOhV5%2BWaCGdaCiAqcWRZWf1VgAtjR34cJAjA%2BD87XuWOVHgGlzj2uBTZJQorK1ajWZAoBHzONmnb%2Fhx8swFCg3SPH9hexZIvHzkM%2BkuOBC%2BL14mmjxaW2azViLv4sFdUgr41mYxfBQ4usrFow%2B1lH9lI%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-14T08:00:51Z"
+    },
+    "nikon-z-6-ii": {
+      "contamination_key": "nikon-z-6-ii",
+      "vendor": "Nikon",
+      "model": "z 6 ii",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "366880216095",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "body",
+      "marketplace_categories": {
+        "ebay_category_id": "31388"
+      },
+      "identity": {
+        "brand": "Nikon",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Nikon Z 6II Z Series Mirrorless Camera Body 24.5MP Viewfinder Black",
+        "image": "https://i.ebayimg.com/images/g/gXYAAeSwmnxrH1vy/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "855.00",
+          "currency": "USD",
+          "as_of": "2026-12-14T08:01:07Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/366880216095?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FIdKv1Wp71k4YWGa1Az5ywAxbDK%2BUI7OhqQiQlylgErSIeLFsGNoL9NKOJWB80mNa2Vt2%2BqEHEfvsKOl0WJ5EpLV%2BKyTmQ5Iq91%2BRCKDFOQjIdk40CtBw7I0MFbd4vqr8mLUuKiz2yGBE6%2FvokXFF54Pt%2FBGLBEt3Gx3ItDFCXGjTQwY%2B7hfFZ6e94acQZJJ8%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-14T08:01:07Z"
+    },
+    "dji-osmo-series-action": {
+      "contamination_key": "dji-osmo-series-action",
+      "vendor": "DJI",
+      "model": "osmo series action",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "860215698255",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "action_cam",
+      "marketplace_categories": {
+        "ebay_category_id": "11724"
+      },
+      "identity": {
+        "brand": "DJI",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "DJI Osmo Action 4 4K 120fps Waterproof Digital Action Camera Touchscreen Tested",
+        "image": "https://i.ebayimg.com/images/g/miMAAeSw8BtrGCgC/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "179.99",
+          "currency": "USD",
+          "as_of": "2026-12-14T08:01:32Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/860215698255?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BBHjmkxGkaWDS7fojosRVRRkF14B43K3aDVwBqhNgxqnY2mHG27pJcVdFqkdEgOiNaGIMhugpW6ZkEbY7D3daaRZKwdigGUNvUIxEzp5LE1z0bYId4mDc%2FZBSJA15lxreorc8S3DWa29vR6JBpbywLkuFt7%2BkIDvLiW7WLBAZzeBkobzSORmyjryCz5POiQMc%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-14T08:01:32Z"
     }
   },
   "substrate": [

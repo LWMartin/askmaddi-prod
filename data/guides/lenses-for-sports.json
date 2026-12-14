@@ -1922,7 +1922,7 @@
       "card_id": "olympus-75mm-f1-8",
       "display_name": "Olympus M.Zuiko Digital ED 75mm f/1.8",
       "rankable": true,
-      "score": 1.9432,
+      "score": 1.733,
       "mention_boost": 0.0,
       "rationale": [
         {
@@ -1961,14 +1961,14 @@
         {
           "axis": "build",
           "weight": 2,
-          "s": 0.375,
-          "pos": 11,
+          "s": 0.2857,
+          "pos": 9,
           "neg": 5,
-          "total": 16,
+          "total": 14,
           "confidence": "low",
           "contested": false,
-          "thin": false,
-          "contribution": 0.75,
+          "thin": true,
+          "contribution": 0.5714,
           "top_sources": [
             {
               "source_id": "youtube-watch-the-time-grvotv-olympus-75mm-f18-lens-review-by-grvo-tv",
@@ -2027,14 +2027,14 @@
         {
           "axis": "handling",
           "weight": 1,
-          "s": 0.3043,
-          "pos": 14,
+          "s": 0.2727,
+          "pos": 13,
           "neg": 7,
-          "total": 23,
+          "total": 22,
           "confidence": "low",
           "contested": true,
           "thin": false,
-          "contribution": 0.3043,
+          "contribution": 0.2727,
           "top_sources": [
             {
               "source_id": "youtube-camera-geeks-olympus-75mm-f18-review-for-wedding-filmmakers",
@@ -2062,11 +2062,12 @@
         "af_performance"
       ],
       "thin_axes": [
+        "build",
         "chromatic_aberration"
       ],
       "flags": [
         "missing weighted axes: af_performance",
-        "thin (< 15 claims): chromatic_aberration"
+        "thin (< 15 claims): build, chromatic_aberration"
       ],
       "rank": 14
     },
@@ -3765,20 +3766,20 @@
       "card_id": "fujifilm-50-140mm-f2-8",
       "display_name": "Fujifilm XF 50-140mm f/2.8 R LM OIS WR",
       "rankable": true,
-      "score": 1.0242,
+      "score": 1.0841,
       "mention_boost": 0.0,
       "rationale": [
         {
           "axis": "optical_performance",
           "weight": 2,
-          "s": 0.3803,
-          "pos": 43,
-          "neg": 16,
-          "total": 71,
+          "s": 0.3968,
+          "pos": 39,
+          "neg": 14,
+          "total": 63,
           "confidence": "low",
           "contested": false,
           "thin": false,
-          "contribution": 0.7606,
+          "contribution": 0.7937,
           "top_sources": [
             {
               "source_id": "admiringlight-blog-review-fujifilm-fujinon-xf-50-140mm-f2-8-r-lm-ois-wr",
@@ -3804,14 +3805,14 @@
         {
           "axis": "build",
           "weight": 2,
-          "s": 0.0238,
+          "s": 0.0488,
           "pos": 15,
-          "neg": 14,
-          "total": 42,
+          "neg": 13,
+          "total": 41,
           "confidence": "low",
           "contested": true,
           "thin": false,
-          "contribution": 0.0476,
+          "contribution": 0.0976,
           "top_sources": [
             {
               "source_id": "youtube-andrea-livieri-fujifilm-xf-50-140mm-f28-my-best-lens-for-landscape-photography-4-years-r",
@@ -3864,14 +3865,14 @@
         {
           "axis": "handling",
           "weight": 1,
-          "s": 0.0732,
-          "pos": 18,
+          "s": 0.05,
+          "pos": 17,
           "neg": 15,
-          "total": 41,
+          "total": 40,
           "confidence": "low",
           "contested": true,
           "thin": false,
-          "contribution": 0.0732,
+          "contribution": 0.05,
           "top_sources": [
             {
               "source_id": "youtube-andrea-livieri-fujifilm-xf-50-140mm-f28-my-best-lens-for-landscape-photography-4-years-r",
@@ -3906,6 +3907,155 @@
         "thin (< 15 claims): chromatic_aberration"
       ],
       "rank": 27
+    },
+    {
+      "card_id": "canon-85mm-f1-4",
+      "display_name": "Canon EF 85mm f/1.4L IS USM",
+      "rankable": true,
+      "score": 0.9392,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "optical_performance",
+          "weight": 2,
+          "s": 0.2133,
+          "pos": 39,
+          "neg": 23,
+          "total": 75,
+          "confidence": "low",
+          "contested": false,
+          "thin": false,
+          "contribution": 0.4267,
+          "top_sources": [
+            {
+              "source_id": "youtube-christopher-frost-canon-ef-85mm-f14-is-usm-l-lens-review-with-samples-full-frame-aps-c",
+              "url": "https://www.youtube.com/watch?v=I9AGmygnoYQ",
+              "witness": "firsthand",
+              "quote": "corners are slightly less so but still very good F2 is very slightly sharper in the corners and f2.8 a little better again it tased as sharp down to f8 f11 and F16 show hints of softness from the effects of defraction so…"
+            },
+            {
+              "source_id": "youtube-dustin-abbott-canon-ef-85mm-f14l-is-final-review-4k",
+              "url": "https://www.youtube.com/watch?v=aN-d85EASNY",
+              "witness": "firsthand",
+              "quote": "looked at the tamron is close but i give a slight edge to this lens and beyond that it's a little bit more confident on focusing on outer points however even if you have a very good camera i'm shooting with a 5d mark iv …"
+            },
+            {
+              "source_id": "youtube-georges-cameras-tv-a-god-tier-portrait-lens-canon-85mm-f14-is-usm-review-by-georges-came",
+              "url": "https://www.youtube.com/watch?v=ZZ3YsCaLYFc",
+              "witness": "firsthand",
+              "quote": "is quite sharp it just looked good senator the frame looks good in comparison to a lot of 85 Mills out there actually performs quite well opened wide however what I've noticed is once you step it down to like 2.8 the pho…"
+            }
+          ],
+          "axis_display": "Optical Performance"
+        },
+        {
+          "axis": "build",
+          "weight": 2,
+          "s": 0.2759,
+          "pos": 16,
+          "neg": 8,
+          "total": 29,
+          "confidence": "low",
+          "contested": false,
+          "thin": false,
+          "contribution": 0.5517,
+          "top_sources": [
+            {
+              "source_id": "youtube-lee-zavitz-canon-85mm-f14-l-is-review-testing-in-4k",
+              "url": "https://www.youtube.com/watch?v=4YcWItKTbnc",
+              "witness": "firsthand",
+              "quote": "it's made out of plastic but it feels like there's a lot of metal in here so I have a feeling that there's some kind of metal frame in it and it's just coated in plastic which is not a big deal I think that it's pretty s…"
+            },
+            {
+              "source_id": "youtube-photo-feaver-the-canon-ef-85mm-f14l-is-usm-lens-in-depth-review",
+              "url": "https://www.youtube.com/watch?v=RWJDm5Ck5Bs",
+              "witness": "firsthand",
+              "quote": "So, the first thing I want to talk about, guys, is the build quality of this lens."
+            },
+            {
+              "source_id": "youtube-totally-exposed-canon-85mm-f14l-is-review",
+              "url": "https://www.youtube.com/watch?v=gwhpEeiUlKg",
+              "witness": "firsthand",
+              "quote": "I think and but it feels kind of solid in the hand it's kind of it's not metal it's though they're kind of weird plastic another thing I've really like white is lenses how quickly autofocus is it's proper snappy when you…"
+            }
+          ],
+          "axis_display": "Build Quality"
+        },
+        {
+          "axis": "chromatic_aberration",
+          "weight": 1,
+          "s": -0.3333,
+          "pos": 2,
+          "neg": 7,
+          "total": 15,
+          "confidence": "low",
+          "contested": false,
+          "thin": false,
+          "contribution": -0.3333,
+          "top_sources": [
+            {
+              "source_id": "youtube-lee-zavitz-canon-85mm-f14-l-is-review-testing-in-4k",
+              "url": "https://www.youtube.com/watch?v=4YcWItKTbnc",
+              "witness": "firsthand",
+              "quote": "strong in a lens in a long time if we zoom in here at F 1.4 you can see there's a lot of purple fringing and green fringing around the outside of focus here stopping it down to f/2 it starts to go away and about 3.2 it's…"
+            },
+            {
+              "source_id": "youtube-photo-feaver-canon-85mm-f14l-is-vs-sigma-85mm-f14-art-lens-shootout-whats-the-best-prime",
+              "url": "https://www.youtube.com/watch?v=F29OIw1gX4M",
+              "witness": "firsthand",
+              "quote": "at a very close up image blown up at 600% so boo there that in mind these two lenses are really good when it reducing the amount of chromatic aberration but do both of these lenses do suffer from it but in different degr…"
+            },
+            {
+              "source_id": "opticallimits-canon-canon-ef-canon-ef-85mm-f-1-4-usm-l-is-review",
+              "url": "https://opticallimits.com/canon/canon-ef/canon-ef-85mm-f-1-4-usm-l-is-review/",
+              "witness": "unattested",
+              "quote": "Chromatic Aberrations (CAs) Lateral CAs are low across the aperture range."
+            }
+          ],
+          "axis_display": "Chromatic Aberration"
+        },
+        {
+          "axis": "handling",
+          "weight": 1,
+          "s": 0.2941,
+          "pos": 8,
+          "neg": 3,
+          "total": 17,
+          "confidence": "low",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.2941,
+          "top_sources": [
+            {
+              "source_id": "youtube-dustin-abbott-canon-ef-85mm-f14l-is-usm-first-look-4k",
+              "url": "https://www.youtube.com/watch?v=KNOX-dehNj4",
+              "witness": "firsthand",
+              "quote": "give you a closer look at this lens as well as a few of the images that i've taken thus far so let's jump in let's take a look so today we're taking a look at the new 85 millimeter f 1.4 l is usm and this is the largest …"
+            },
+            {
+              "source_id": "youtube-justin-myers-canon-ef-85mm-f14l-is-usm-still-the-best-85mm-or-outdated-in-a-mirrorless-w",
+              "url": "https://www.youtube.com/watch?v=qD_Tc4-Nu08",
+              "witness": "firsthand",
+              "quote": "the disadvantage of that is that extra weight exercise extra gear that you have to add to your kit but potential advantages are that you can use things especially for video like the nd filter adapter and speed boosters a…"
+            },
+            {
+              "source_id": "youtube-photo-feaver-canon-85mm-f14l-is-vs-sigma-85mm-f14-art-lens-shootout-whats-the-best-prime",
+              "url": "https://www.youtube.com/watch?v=F29OIw1gX4M",
+              "witness": "firsthand",
+              "quote": "a really nice and smooth Focus ring and it also comes with weather ceiling but what's great about the Sigma lens is it comes with all of that with the big added bonus of a full metal construction as well I find Canon len…"
+            }
+          ],
+          "axis_display": "Handling"
+        }
+      ],
+      "missing_axes": [
+        "af_performance"
+      ],
+      "thin_axes": [],
+      "flags": [
+        "missing weighted axes: af_performance"
+      ],
+      "rank": 28
     },
     {
       "card_id": "sigma-16-300mm-f3-5",
@@ -4054,7 +4204,7 @@
       "flags": [
         "missing weighted axes: af_performance"
       ],
-      "rank": 28
+      "rank": 29
     },
     {
       "card_id": "panasonic-85mm-f1-8",
@@ -4201,155 +4351,6 @@
       "flags": [
         "missing weighted axes: af_performance",
         "thin (< 15 claims): build, chromatic_aberration, handling"
-      ],
-      "rank": 29
-    },
-    {
-      "card_id": "canon-85mm-f1-4",
-      "display_name": "Canon EF 85mm f/1.4L IS USM",
-      "rankable": true,
-      "score": 0.8163,
-      "mention_boost": 0.0,
-      "rationale": [
-        {
-          "axis": "optical_performance",
-          "weight": 2,
-          "s": 0.1519,
-          "pos": 39,
-          "neg": 27,
-          "total": 79,
-          "confidence": "low",
-          "contested": false,
-          "thin": false,
-          "contribution": 0.3038,
-          "top_sources": [
-            {
-              "source_id": "youtube-christopher-frost-canon-ef-85mm-f14-is-usm-l-lens-review-with-samples-full-frame-aps-c",
-              "url": "https://www.youtube.com/watch?v=I9AGmygnoYQ",
-              "witness": "firsthand",
-              "quote": "corners are slightly less so but still very good F2 is very slightly sharper in the corners and f2.8 a little better again it tased as sharp down to f8 f11 and F16 show hints of softness from the effects of defraction so…"
-            },
-            {
-              "source_id": "youtube-christopher-frost-meike-85mm-f14-autofocus-lens-review",
-              "url": "https://www.youtube.com/watch?v=8lizAZSSL2c",
-              "witness": "firsthand",
-              "quote": "contrasting edges which reduces contrast quite a bit Corner image quality is very soft as you can see at F2 we see more contrast in the corners and back in the middle sharpness and contrast are now excellent at f2.8 imag…"
-            },
-            {
-              "source_id": "youtube-dustin-abbott-canon-ef-85mm-f14l-is-final-review-4k",
-              "url": "https://www.youtube.com/watch?v=aN-d85EASNY",
-              "witness": "firsthand",
-              "quote": "looked at the tamron is close but i give a slight edge to this lens and beyond that it's a little bit more confident on focusing on outer points however even if you have a very good camera i'm shooting with a 5d mark iv …"
-            }
-          ],
-          "axis_display": "Optical Performance"
-        },
-        {
-          "axis": "build",
-          "weight": 2,
-          "s": 0.2759,
-          "pos": 16,
-          "neg": 8,
-          "total": 29,
-          "confidence": "low",
-          "contested": false,
-          "thin": false,
-          "contribution": 0.5517,
-          "top_sources": [
-            {
-              "source_id": "youtube-lee-zavitz-canon-85mm-f14-l-is-review-testing-in-4k",
-              "url": "https://www.youtube.com/watch?v=4YcWItKTbnc",
-              "witness": "firsthand",
-              "quote": "it's made out of plastic but it feels like there's a lot of metal in here so I have a feeling that there's some kind of metal frame in it and it's just coated in plastic which is not a big deal I think that it's pretty s…"
-            },
-            {
-              "source_id": "youtube-photo-feaver-the-canon-ef-85mm-f14l-is-usm-lens-in-depth-review",
-              "url": "https://www.youtube.com/watch?v=RWJDm5Ck5Bs",
-              "witness": "firsthand",
-              "quote": "So, the first thing I want to talk about, guys, is the build quality of this lens."
-            },
-            {
-              "source_id": "youtube-totally-exposed-canon-85mm-f14l-is-review",
-              "url": "https://www.youtube.com/watch?v=gwhpEeiUlKg",
-              "witness": "firsthand",
-              "quote": "I think and but it feels kind of solid in the hand it's kind of it's not metal it's though they're kind of weird plastic another thing I've really like white is lenses how quickly autofocus is it's proper snappy when you…"
-            }
-          ],
-          "axis_display": "Build Quality"
-        },
-        {
-          "axis": "chromatic_aberration",
-          "weight": 1,
-          "s": -0.3333,
-          "pos": 2,
-          "neg": 7,
-          "total": 15,
-          "confidence": "low",
-          "contested": false,
-          "thin": false,
-          "contribution": -0.3333,
-          "top_sources": [
-            {
-              "source_id": "youtube-lee-zavitz-canon-85mm-f14-l-is-review-testing-in-4k",
-              "url": "https://www.youtube.com/watch?v=4YcWItKTbnc",
-              "witness": "firsthand",
-              "quote": "strong in a lens in a long time if we zoom in here at F 1.4 you can see there's a lot of purple fringing and green fringing around the outside of focus here stopping it down to f/2 it starts to go away and about 3.2 it's…"
-            },
-            {
-              "source_id": "youtube-photo-feaver-canon-85mm-f14l-is-vs-sigma-85mm-f14-art-lens-shootout-whats-the-best-prime",
-              "url": "https://www.youtube.com/watch?v=F29OIw1gX4M",
-              "witness": "firsthand",
-              "quote": "at a very close up image blown up at 600% so boo there that in mind these two lenses are really good when it reducing the amount of chromatic aberration but do both of these lenses do suffer from it but in different degr…"
-            },
-            {
-              "source_id": "opticallimits-canon-canon-ef-canon-ef-85mm-f-1-4-usm-l-is-review",
-              "url": "https://opticallimits.com/canon/canon-ef/canon-ef-85mm-f-1-4-usm-l-is-review/",
-              "witness": "unattested",
-              "quote": "Chromatic Aberrations (CAs) Lateral CAs are low across the aperture range."
-            }
-          ],
-          "axis_display": "Chromatic Aberration"
-        },
-        {
-          "axis": "handling",
-          "weight": 1,
-          "s": 0.2941,
-          "pos": 8,
-          "neg": 3,
-          "total": 17,
-          "confidence": "low",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.2941,
-          "top_sources": [
-            {
-              "source_id": "youtube-dustin-abbott-canon-ef-85mm-f14l-is-usm-first-look-4k",
-              "url": "https://www.youtube.com/watch?v=KNOX-dehNj4",
-              "witness": "firsthand",
-              "quote": "give you a closer look at this lens as well as a few of the images that i've taken thus far so let's jump in let's take a look so today we're taking a look at the new 85 millimeter f 1.4 l is usm and this is the largest …"
-            },
-            {
-              "source_id": "youtube-justin-myers-canon-ef-85mm-f14l-is-usm-still-the-best-85mm-or-outdated-in-a-mirrorless-w",
-              "url": "https://www.youtube.com/watch?v=qD_Tc4-Nu08",
-              "witness": "firsthand",
-              "quote": "the disadvantage of that is that extra weight exercise extra gear that you have to add to your kit but potential advantages are that you can use things especially for video like the nd filter adapter and speed boosters a…"
-            },
-            {
-              "source_id": "youtube-photo-feaver-canon-85mm-f14l-is-vs-sigma-85mm-f14-art-lens-shootout-whats-the-best-prime",
-              "url": "https://www.youtube.com/watch?v=F29OIw1gX4M",
-              "witness": "firsthand",
-              "quote": "a really nice and smooth Focus ring and it also comes with weather ceiling but what's great about the Sigma lens is it comes with all of that with the big added bonus of a full metal construction as well I find Canon len…"
-            }
-          ],
-          "axis_display": "Handling"
-        }
-      ],
-      "missing_axes": [
-        "af_performance"
-      ],
-      "thin_axes": [],
-      "flags": [
-        "missing weighted axes: af_performance"
       ],
       "rank": 30
     },
@@ -6511,20 +6512,20 @@
       "card_id": "sony-16-70mm-f4",
       "display_name": "Sony Vario-Tessar T* E 16-70mm f/4 ZA OSS",
       "rankable": true,
-      "score": -0.8825,
+      "score": -0.8045,
       "mention_boost": 0.0,
       "rationale": [
         {
           "axis": "optical_performance",
           "weight": 2,
-          "s": 0.0778,
-          "pos": 41,
-          "neg": 34,
-          "total": 90,
+          "s": 0.0811,
+          "pos": 34,
+          "neg": 28,
+          "total": 74,
           "confidence": "low",
           "contested": true,
           "thin": false,
-          "contribution": 0.1556,
+          "contribution": 0.1622,
           "top_sources": [
             {
               "source_id": "dxomark-sony-zeiss-vario-tessar-t-e-16-70mm-f4-za-oss-lens-review-balanced-perfo",
@@ -6550,14 +6551,14 @@
         {
           "axis": "build",
           "weight": 2,
-          "s": -0.2857,
-          "pos": 2,
-          "neg": 4,
-          "total": 7,
+          "s": -0.4,
+          "pos": 1,
+          "neg": 3,
+          "total": 5,
           "confidence": "low",
           "contested": true,
           "thin": true,
-          "contribution": -0.5714,
+          "contribution": -0.8,
           "top_sources": [
             {
               "source_id": "youtube-arthur-r-sony-sel1670z-te-16-70mm-f4-zeiss-lens-overview",
@@ -6577,14 +6578,14 @@
         {
           "axis": "chromatic_aberration",
           "weight": 1,
-          "s": -0.6667,
+          "s": -0.5,
           "pos": 0,
-          "neg": 6,
-          "total": 9,
+          "neg": 3,
+          "total": 6,
           "confidence": "low",
-          "contested": false,
+          "contested": true,
           "thin": true,
-          "contribution": -0.6667,
+          "contribution": -0.5,
           "top_sources": [
             {
               "source_id": "youtube-jason-hermann-sony-e-mount-16-70mm-f4-oss-zeiss-lens-review-sel1670z",
@@ -6610,14 +6611,14 @@
         {
           "axis": "handling",
           "weight": 1,
-          "s": 0.2,
+          "s": 0.3333,
           "pos": 6,
-          "neg": 4,
-          "total": 10,
+          "neg": 3,
+          "total": 9,
           "confidence": "low",
           "contested": true,
           "thin": true,
-          "contribution": 0.2,
+          "contribution": 0.3333,
           "top_sources": [
             {
               "source_id": "youtube-avp-studios-sigma-18-50mm-f28-dc-dn-zeiss-16-70mm-f4-oss-lens-comparison",
