@@ -344,6 +344,9 @@
         "product_code": "a026_35_14",
         "observed": "https://www.sigma-global.com/en/lenses/a026_35_14/",
         "curated_at": "2026-07-29"
+      },
+      "overrides": {
+        "display_name": "Sigma 35mm f/1.4 DG II Art"
       }
     },
     "sony-a7iv": {
@@ -28720,10 +28723,10 @@
       "contamination_key": "canon-eos-r8-ii",
       "vendor": "Canon",
       "model": "eos r8 ii",
-      "gtin": "00013803351354",
+      "gtin": null,
       "marketplace_ids": {
-        "ebay_epid": "22059131249",
-        "ebay_legacy_item_id": "334946192294",
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "",
         "amazon_asin": null
       },
       "unspsc": null,
@@ -28734,48 +28737,6 @@
       "identity": {
         "brand": "Canon",
         "mpn": "7503C002",
-        "gtin_provenance": {
-          "chosen_source": "product.gtins",
-          "conflict": false,
-          "observations": [
-            {
-              "source": "product.gtins",
-              "identifier_type": "GTIN",
-              "raw": "0013803351354",
-              "gtin14": "00013803351354",
-              "valid": true
-            },
-            {
-              "source": "product.additionalProductIdentities",
-              "identifier_type": "UPC",
-              "raw": "0013803351354",
-              "gtin14": "00013803351354",
-              "valid": true
-            },
-            {
-              "source": "product.additionalProductIdentities",
-              "identifier_type": "EAN",
-              "raw": "0013803351354",
-              "gtin14": "00013803351354",
-              "valid": true
-            },
-            {
-              "source": "aspect",
-              "identifier_type": "UPC",
-              "raw": "0013803351354",
-              "gtin14": "00013803351354",
-              "valid": true
-            }
-          ]
-        },
-        "market_title": "Canon EOS R8 Mirrorless 24.2 MP Digital Camera Body Full-Frame",
-        "image": "https://i.ebayimg.com/images/g/XVYAAOSwyvJkrcUN/s-l1600.jpg",
-        "image_catalog": "https://i.ebayimg.com/images/g/fF4AAOSwnZxkPkc8/s-l1600.jpg",
-        "price_seen": {
-          "value": "1199.95",
-          "currency": "USD",
-          "as_of": "2026-09-09T04:03:12Z"
-        },
         "mpn_provenance": {
           "chosen_source": "adorama_feed",
           "conflict": false,
@@ -28790,10 +28751,17 @@
             }
           ],
           "corrected_from": "5803C002"
+        },
+        "image_catalog": "https://askmaddi.com/images/heroes/canon-eos-r8-ii.jpg",
+        "image_provenance": {
+          "method": "supplied-photo",
+          "reason": "EOS R8 Mark II body photo supplied by Lee; no eBay catalog photo yet (body shipped late Oct 2026)",
+          "tool": "set_card_photo",
+          "at": "2026-12-14T19:50:16Z"
         }
       },
       "affiliate": {
-        "ebay_epn_url": "https://www.ebay.com/itm/334946192294?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde90uPTxh7rzYB17ISjZL6i3zZ6KIuaemA%2FODIIX7%2BfdmbWXUt8EK%2BHX0iyzVjDKIvghdw3Mn9zmdIINEpXC0ilLwXmBEmWSgZgtYLW9cZvt8tExfXo%2FNz4sbhon5MvnyJjledKuKkvBxGyc7%2FQRqBRXhQGNiSHufttTmaWcbvH%2Fs8HBDqlHNpQgS4rBjaRrXro%3D",
+        "ebay_epn_url": "",
         "amazon_asin": null
       },
       "needs_review": true,
@@ -28803,7 +28771,69 @@
       "overrides": {
         "display_name": "Canon EOS R8 Mark II",
         "body_type": "Mirrorless"
-      }
+      },
+      "unbound_listings": [
+        {
+          "item_id": "334946192294",
+          "epid": "22059131249",
+          "affiliate_url": "https://www.ebay.com/itm/334946192294?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde90uPTxh7rzYB17ISjZL6i3zZ6KIuaemA%2FODIIX7%2BfdmbWXUt8EK%2BHX0iyzVjDKIvghdw3Mn9zmdIINEpXC0ilLwXmBEmWSgZgtYLW9cZvt8tExfXo%2FNz4sbhon5MvnyJjledKuKkvBxGyc7%2FQRqBRXhQGNiSHufttTmaWcbvH%2Fs8HBDqlHNpQgS4rBjaRrXro%3D",
+          "unbound_at": "2026-12-14T19:13:36Z",
+          "market_title": "Canon EOS R8 Mirrorless 24.2 MP Digital Camera Body Full-Frame",
+          "image": "https://i.ebayimg.com/images/g/XVYAAOSwyvJkrcUN/s-l1600.jpg",
+          "image_catalog": "https://i.ebayimg.com/images/g/fF4AAOSwnZxkPkc8/s-l1600.jpg",
+          "price_seen": {
+            "value": "1199.95",
+            "currency": "USD",
+            "as_of": "2026-09-09T04:03:12Z"
+          },
+          "method": "unbind-wrong-product",
+          "reason": "bound listing and its GTIN 013803351354 are the original EOS R8; card is the EOS R8 Mark II (MFR 7503C002, UPC 013803391312)",
+          "tool": "fix_wrong_listing"
+        }
+      ],
+      "cleared_gtins": [
+        {
+          "gtin": "00013803351354",
+          "gtin_provenance": {
+            "chosen_source": "product.gtins",
+            "conflict": false,
+            "observations": [
+              {
+                "source": "product.gtins",
+                "identifier_type": "GTIN",
+                "raw": "0013803351354",
+                "gtin14": "00013803351354",
+                "valid": true
+              },
+              {
+                "source": "product.additionalProductIdentities",
+                "identifier_type": "UPC",
+                "raw": "0013803351354",
+                "gtin14": "00013803351354",
+                "valid": true
+              },
+              {
+                "source": "product.additionalProductIdentities",
+                "identifier_type": "EAN",
+                "raw": "0013803351354",
+                "gtin14": "00013803351354",
+                "valid": true
+              },
+              {
+                "source": "aspect",
+                "identifier_type": "UPC",
+                "raw": "0013803351354",
+                "gtin14": "00013803351354",
+                "valid": true
+              }
+            ]
+          },
+          "cleared_at": "2026-12-14T19:13:36Z",
+          "method": "clear-wrong-product-gtin",
+          "reason": "bound listing and its GTIN 013803351354 are the original EOS R8; card is the EOS R8 Mark II (MFR 7503C002, UPC 013803391312)",
+          "tool": "fix_wrong_listing"
+        }
+      ]
     },
     "hoverair-x1-pro-never": {
       "contamination_key": "hoverair-x1-pro-never",
@@ -38638,7 +38668,10 @@
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-12-05T04:04:00Z"
+      "resolved_at": "2026-12-05T04:04:00Z",
+      "overrides": {
+        "display_name": "Tamron 17-70mm f/2.8 Di III-A VC RXD"
+      }
     },
     "canon-speedlite-270exii-flash": {
       "contamination_key": "canon-speedlite-270exii-flash",
@@ -44813,7 +44846,10 @@
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-09-23T08:00:29Z"
+      "resolved_at": "2026-09-23T08:00:29Z",
+      "overrides": {
+        "display_name": "Nikon AF-S NIKKOR 20mm f/1.8G ED"
+      }
     },
     "hohem-hg5-pro-axis-stabilizer": {
       "contamination_key": "hohem-hg5-pro-axis-stabilizer",
@@ -54543,7 +54579,10 @@
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-11-15T04:03:18Z"
+      "resolved_at": "2026-11-15T04:03:18Z",
+      "overrides": {
+        "display_name": "Nikon AF-S Nikkor 58mm f/1.4G"
+      }
     },
     "tamron-150-500mm-f5": {
       "contamination_key": "tamron-150-500mm-f5",
@@ -55739,6 +55778,13 @@
           "reason": "card and all 43 sources are the Nikon Z70 (announced 2026-12-02, ships mid-December, so no Z70 listing existed); the bound listing, part number Z7IIBKUS, ePID and GTIN 018208016532 (Nikon item ref 01653 = Z 7II body) are the Z 7II. Z70 body part number 2029 per Nikon USA (/p/z70/2029) and B&H (MFR #2029)",
           "tool": "fix_wrong_listing",
           "corrected_from": "Z7IIBKUS"
+        },
+        "image_catalog": "https://askmaddi.com/images/heroes/nikon-z70.jpg",
+        "image_provenance": {
+          "method": "supplied-photo",
+          "reason": "Nikon Z70 body photo supplied by Lee; spine held no photo after the 12-08 Z 7II listing was unbound",
+          "tool": "set_card_photo",
+          "at": "2026-12-14T20:44:27Z"
         }
       },
       "affiliate": {
@@ -57104,7 +57150,10 @@
       "needs_review": true,
       "source": "generated",
       "minted_needs_review": true,
-      "resolved_at": "2026-10-23T08:01:14Z"
+      "resolved_at": "2026-10-23T08:01:14Z",
+      "overrides": {
+        "display_name": "Canon 24mm f/1.4 (RF L VCM / EF L USM)"
+      }
     },
     "sony-50mm-f2-5": {
       "contamination_key": "sony-50mm-f2-5",
@@ -62119,6 +62168,13 @@
           "reason": "reviews 20/20 are the Z 120-300mm f/2.8 TC VR S; listing was the F-mount AF-S 120-300mm f/2.8E",
           "tool": "fix_wrong_listing",
           "corrected_from": "201287"
+        },
+        "image_catalog": "https://askmaddi.com/images/heroes/nikon-120-300mm-f2-8.jpg",
+        "image_provenance": {
+          "method": "supplied-photo",
+          "reason": "NIKKOR Z 120-300mm f/2.8 TC VR S photo supplied by Lee; spine held no photo",
+          "tool": "set_card_photo",
+          "at": "2026-12-14T20:44:26Z"
         }
       },
       "affiliate": {
@@ -64462,7 +64518,10 @@
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-11-04T06:00:24Z"
+      "resolved_at": "2026-11-04T06:00:24Z",
+      "overrides": {
+        "display_name": "Canon EF-S 60mm f/2.8 Macro USM"
+      }
     },
     "canon-400mm-f5-6": {
       "contamination_key": "canon-400mm-f5-6",
@@ -64539,7 +64598,10 @@
       "needs_review": true,
       "source": "generated",
       "minted_needs_review": true,
-      "resolved_at": "2026-11-04T04:02:35Z"
+      "resolved_at": "2026-11-04T04:02:35Z",
+      "overrides": {
+        "display_name": "Canon EF 400mm f/5.6L USM"
+      }
     },
     "nikon-85mm-f1-4": {
       "contamination_key": "nikon-85mm-f1-4",
@@ -64609,7 +64671,10 @@
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-11-04T06:01:16Z"
+      "resolved_at": "2026-11-04T06:01:16Z",
+      "overrides": {
+        "display_name": "Nikon 85mm f/1.4 (AF-S G / AF D / AI-S)"
+      }
     },
     "sirui-15mm-f1-6": {
       "contamination_key": "sirui-15mm-f1-6",
@@ -64639,6 +64704,13 @@
           "reason": "part number for the Aurora 15mm f/1.6 (Sony E), verified at Sirui's store and B&H; the Vision Prime listing was unbound 2026-12-08",
           "tool": "fix_wrong_listing",
           "corrected_from": ""
+        },
+        "image_catalog": "https://askmaddi.com/images/heroes/sirui-15mm-f1-6.jpg",
+        "image_provenance": {
+          "method": "supplied-photo",
+          "reason": "Sirui Aurora 15mm f/1.6 photo supplied by Lee; spine held no photo after the 12-08 Vision Prime listing was unbound",
+          "tool": "set_card_photo",
+          "at": "2026-12-14T20:44:27Z"
         }
       },
       "affiliate": {
@@ -66475,7 +66547,10 @@
       "needs_review": true,
       "source": "generated",
       "minted_needs_review": true,
-      "resolved_at": "2026-11-11T04:00:30Z"
+      "resolved_at": "2026-11-11T04:00:30Z",
+      "overrides": {
+        "display_name": "Viltrox AF 40mm f/2.5 Air"
+      }
     },
     "dji-osmo-action-camera": {
       "contamination_key": "dji-osmo-action-camera",
@@ -66627,7 +66702,10 @@
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-11-11T06:01:09Z"
+      "resolved_at": "2026-11-11T06:01:09Z",
+      "overrides": {
+        "display_name": "Panasonic Lumix S 85mm f/1.8"
+      }
     },
     "fujifilm-x100-ii": {
       "contamination_key": "fujifilm-x100-ii",
@@ -67767,7 +67845,10 @@
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-11-19T06:04:25Z"
+      "resolved_at": "2026-11-19T06:04:25Z",
+      "overrides": {
+        "display_name": "Sigma 10-18mm f/2.8 DC DN Contemporary"
+      }
     },
     "nikon-20mm-f2.8": {
       "contamination_key": "nikon-20mm-f2.8",
@@ -68214,7 +68295,10 @@
       "needs_review": true,
       "source": "generated",
       "minted_needs_review": true,
-      "resolved_at": "2026-11-13T04:02:03Z"
+      "resolved_at": "2026-11-13T04:02:03Z",
+      "overrides": {
+        "display_name": "Panasonic Lumix S 24-105mm f/4 Macro OIS"
+      }
     },
     "godox-lux-elf-retro-flash": {
       "contamination_key": "godox-lux-elf-retro-flash",
@@ -69035,7 +69119,10 @@
       "needs_review": true,
       "source": "generated",
       "minted_needs_review": true,
-      "resolved_at": "2026-11-14T06:00:48Z"
+      "resolved_at": "2026-11-14T06:00:48Z",
+      "overrides": {
+        "display_name": "Nikon NIKKOR Z 35mm f/1.2 S"
+      }
     },
     "sony-11mm-f1-8": {
       "contamination_key": "sony-11mm-f1-8",
@@ -69125,7 +69212,10 @@
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-11-15T06:00:25Z"
+      "resolved_at": "2026-11-15T06:00:25Z",
+      "overrides": {
+        "display_name": "Sony E 11mm f/1.8"
+      }
     },
     "teris-ts-1675t-tripod": {
       "contamination_key": "teris-ts-1675t-tripod",
@@ -69624,7 +69714,10 @@
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-11-17T06:00:22Z"
+      "resolved_at": "2026-11-17T06:00:22Z",
+      "overrides": {
+        "display_name": "Viltrox 35mm f/1.4"
+      }
     },
     "panasonic-s1h-ii": {
       "contamination_key": "panasonic-s1h-ii",
@@ -70609,7 +70702,10 @@
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-12-06T04:01:35Z"
+      "resolved_at": "2026-12-06T04:01:35Z",
+      "overrides": {
+        "display_name": "Canon RF-S 18-150mm f/3.5-6.3 IS STM"
+      }
     },
     "dji-osmo-4k": {
       "contamination_key": "dji-osmo-4k",
@@ -71239,7 +71335,10 @@
       "needs_review": true,
       "source": "generated",
       "minted_needs_review": true,
-      "resolved_at": "2026-11-25T04:03:47Z"
+      "resolved_at": "2026-11-25T04:03:47Z",
+      "overrides": {
+        "display_name": "Panasonic Leica DG Summilux 15mm f/1.7 ASPH"
+      }
     },
     "nikon-35mm": {
       "contamination_key": "nikon-35mm",
@@ -71546,7 +71645,10 @@
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-12-13T08:01:22Z"
+      "resolved_at": "2026-12-13T08:01:22Z",
+      "overrides": {
+        "display_name": "Nikon 70-300mm f/4.5 (AF-S VR / AF-P)"
+      }
     },
     "sky-watcher-skywatchr-eq8-tripod-sold": {
       "contamination_key": "sky-watcher-skywatchr-eq8-tripod-sold",
@@ -71650,6 +71752,9 @@
         "actor": "lee",
         "reason": "registry v1.24.0 card entry (2026-12-07)",
         "corrected_from": "dji-avata360-motion-goggles-n3-3batteries"
+      },
+      "overrides": {
+        "display_name": "DJI Avata 360"
       }
     },
     "godox-ving-v860iif-ttl-li": {
@@ -71850,7 +71955,10 @@
       "needs_review": true,
       "source": "generated",
       "minted_needs_review": true,
-      "resolved_at": "2026-11-28T04:04:13Z"
+      "resolved_at": "2026-11-28T04:04:13Z",
+      "overrides": {
+        "display_name": "Leica Summilux-M 35mm f/1.4"
+      }
     },
     "hoverair-aqua-orange-fly-fun-waterproof-ai-from-jp": {
       "contamination_key": "hoverair-aqua-orange-fly-fun-waterproof-ai-from-jp",
@@ -71954,7 +72062,10 @@
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-11-29T06:00:46Z"
+      "resolved_at": "2026-11-29T06:00:46Z",
+      "overrides": {
+        "display_name": "Sirui 35mm f/1.8 1.33x Anamorphic"
+      }
     },
     "canon-70-200mm": {
       "contamination_key": "canon-ef-70-200mm-f2-8l-is-usm",
@@ -72275,7 +72386,10 @@
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-12-02T06:00:30Z"
+      "resolved_at": "2026-12-02T06:00:30Z",
+      "overrides": {
+        "display_name": "Pentax 645 45mm f/2.8"
+      }
     },
     "nikon-200mm-f2": {
       "contamination_key": "nikon-200mm-f2",
@@ -72316,7 +72430,10 @@
       "needs_review": true,
       "source": "generated",
       "minted_needs_review": true,
-      "resolved_at": "2026-12-02T04:05:11Z"
+      "resolved_at": "2026-12-02T04:05:11Z",
+      "overrides": {
+        "display_name": "Nikon AF-S Nikkor 200mm f/2G ED VR II"
+      }
     },
     "skydio-2-plus-never": {
       "contamination_key": "skydio-2-plus-never",
@@ -72398,7 +72515,10 @@
       "needs_review": true,
       "source": "generated",
       "minted_needs_review": true,
-      "resolved_at": "2026-12-02T06:01:19Z"
+      "resolved_at": "2026-12-02T06:01:19Z",
+      "overrides": {
+        "display_name": "Canon EF 28-300mm f/3.5-5.6L IS USM"
+      }
     },
     "canon-18-135mm-f3.5": {
       "contamination_key": "canon-18-135mm-f3.5",
@@ -73076,7 +73196,10 @@
       "needs_review": true,
       "source": "generated",
       "minted_needs_review": true,
-      "resolved_at": "2026-12-03T04:01:57Z"
+      "resolved_at": "2026-12-03T04:01:57Z",
+      "overrides": {
+        "display_name": "Voigtlander Nokton 21mm f/1.4 Aspherical"
+      }
     },
     "steadicam-merlin-stabilizing-system": {
       "contamination_key": "steadicam-merlin-stabilizing-system",
@@ -73297,7 +73420,10 @@
       "needs_review": true,
       "source": "generated",
       "minted_needs_review": true,
-      "resolved_at": "2026-12-03T04:04:19Z"
+      "resolved_at": "2026-12-03T04:04:19Z",
+      "overrides": {
+        "display_name": "Sigma 20-200mm f/3.5-6.3 DG Contemporary"
+      }
     },
     "fujifilm-100-200mm-f5-6": {
       "contamination_key": "fujifilm-100-200mm-f5-6",
@@ -73346,7 +73472,10 @@
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-12-03T08:01:49Z"
+      "resolved_at": "2026-12-03T08:01:49Z",
+      "overrides": {
+        "display_name": "Fujifilm GF 100-200mm f/5.6 R LM OIS WR"
+      }
     },
     "nikon-sb-24-auto-focus": {
       "contamination_key": "nikon-sb-24-auto-focus",
@@ -73978,7 +74107,10 @@
       "needs_review": true,
       "source": "generated",
       "minted_needs_review": true,
-      "resolved_at": "2026-12-04T04:00:29Z"
+      "resolved_at": "2026-12-04T04:00:29Z",
+      "overrides": {
+        "display_name": "Sigma 50-120mm f/2.8 DC OS Contemporary"
+      }
     },
     "minolta-maxxum-5": {
       "contamination_key": "minolta-maxxum-5",
@@ -74068,7 +74200,10 @@
       "needs_review": true,
       "source": "generated",
       "minted_needs_review": true,
-      "resolved_at": "2026-12-04T04:01:37Z"
+      "resolved_at": "2026-12-04T04:01:37Z",
+      "overrides": {
+        "display_name": "Sigma 28-105mm f/2.8 DG DN Art"
+      }
     },
     "nikon-70-200mm-f4": {
       "contamination_key": "nikon-70-200mm-f4",
@@ -74109,7 +74244,10 @@
       "needs_review": true,
       "source": "generated",
       "minted_needs_review": true,
-      "resolved_at": "2026-12-04T06:01:46Z"
+      "resolved_at": "2026-12-04T06:01:46Z",
+      "overrides": {
+        "display_name": "Nikon AF-S Nikkor 70-200mm f/4G ED VR"
+      }
     },
     "sony-a7s-ii": {
       "contamination_key": "sony-a7s-ii",
@@ -75500,7 +75638,7 @@
       "gtin": null,
       "marketplace_ids": {
         "ebay_epid": "",
-        "ebay_legacy_item_id": "306682161613",
+        "ebay_legacy_item_id": "",
         "amazon_asin": null
       },
       "unspsc": null,
@@ -75510,29 +75648,56 @@
       },
       "identity": {
         "brand": "Panasonic",
-        "mpn": "",
+        "mpn": "AU-SHX1",
         "gtin_provenance": {
           "chosen_source": null,
           "conflict": false,
           "observations": []
         },
-        "market_title": "Panasonic LUMIX DMC-G1 Camera BODY ONLY + accessories, original box",
-        "image": "https://i.ebayimg.com/images/g/IPIAAeSw7kZpUfyE/s-l1600.jpg",
-        "image_catalog": "",
-        "price_seen": {
-          "value": "85.00",
-          "currency": "USD",
-          "as_of": "2026-12-13T08:00:29Z"
+        "mpn_provenance": {
+          "method": "wrong-listing-correction",
+          "reason": "LUMIX SHX1 body part number AU-SHX1 per Panasonic (press release 2026-11-17, panasonic.com product pages)",
+          "tool": "fix_wrong_listing",
+          "corrected_from": ""
+        },
+        "image_catalog": "https://askmaddi.com/images/heroes/panasonic-lumix-shx1.jpg",
+        "image_provenance": {
+          "method": "supplied-photo",
+          "reason": "LUMIX SHX1 (AU-SHX1) body photo supplied by Lee; no eBay catalog photo yet (announced 2026-11-17)",
+          "tool": "set_card_photo",
+          "at": "2026-12-14T19:50:16Z"
         }
       },
       "affiliate": {
-        "ebay_epn_url": "https://www.ebay.com/itm/306682161613?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8tL1qV1DaVve2dLaeYLcIz3uHO3rKWXibSATEwzNg0cx%2BQWf%2B2pyTFr1GcrF4RqfsNkz4nqo7sKKusUvcGn03GGX3e8A1fnhKVMWKo6bROzr5Z7qj9h9HLp1l1dyTufmkX6TXoAdrGeT8Oz4w871RGB%2B1Y5YY6DPlcSOwGvFK221w0gP9biDEHxH4tAJngh8E%3D",
+        "ebay_epn_url": "",
         "amazon_asin": null
       },
       "needs_review": true,
       "source": "generated",
       "minted_needs_review": true,
-      "resolved_at": "2026-12-13T08:00:29Z"
+      "resolved_at": "2026-12-13T08:00:29Z",
+      "overrides": {
+        "display_name": "Panasonic Lumix SHX1"
+      },
+      "unbound_listings": [
+        {
+          "item_id": "306682161613",
+          "epid": "",
+          "affiliate_url": "https://www.ebay.com/itm/306682161613?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8tL1qV1DaVve2dLaeYLcIz3uHO3rKWXibSATEwzNg0cx%2BQWf%2B2pyTFr1GcrF4RqfsNkz4nqo7sKKusUvcGn03GGX3e8A1fnhKVMWKo6bROzr5Z7qj9h9HLp1l1dyTufmkX6TXoAdrGeT8Oz4w871RGB%2B1Y5YY6DPlcSOwGvFK221w0gP9biDEHxH4tAJngh8E%3D",
+          "unbound_at": "2026-12-14T19:13:36Z",
+          "market_title": "Panasonic LUMIX DMC-G1 Camera BODY ONLY + accessories, original box",
+          "image": "https://i.ebayimg.com/images/g/IPIAAeSw7kZpUfyE/s-l1600.jpg",
+          "image_catalog": "",
+          "price_seen": {
+            "value": "85.00",
+            "currency": "USD",
+            "as_of": "2026-12-13T08:00:29Z"
+          },
+          "method": "unbind-wrong-product",
+          "reason": "bound listing is a LUMIX DMC-G1 (2008); card and all 5 sources are the LUMIX SHX1",
+          "tool": "fix_wrong_listing"
+        }
+      ]
     },
     "olympus-150-400mm-f4-5": {
       "contamination_key": "olympus-150-400mm-f4-5",
