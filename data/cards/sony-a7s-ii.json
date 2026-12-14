@@ -8,11 +8,11 @@
     "model": "a7s ii",
     "sku_alt_names": [],
     "category": "body",
-    "subcategory": "mirrorless",
+    "subcategory": "unknown",
     "year_introduced": null,
+    "body_type": "Mirrorless",
     "image_thumb": "https://i.ebayimg.com/images/g/pVoAAOSwQAlhh4yX/s-l640.jpg",
-    "image_source": "ebay_listing",
-    "body_type": "Mirrorless"
+    "image_source": "ebay_catalog"
   },
   "pricing": {
     "msrp_usd": null,
@@ -22,25 +22,20 @@
     "affiliate_url": null,
     "used_market": {
       "source": "ebay",
-      "bands": {
-        "refurbished": 419.99,
-        "pre_owned": 271.0
-      },
+      "bands": {},
       "sold_last_90d": 0,
       "search_url": null,
-      "affiliate_url": null,
-      "sample_size": 31,
-      "price_updated_at": "2026-12-14T10:12:42.089668+00:00"
+      "affiliate_url": null
     },
-    "price_updated_at": "2026-12-04T12:19:17.264533+00:00"
+    "price_updated_at": "2026-12-13T16:36:10.697649+00:00"
   },
   "freshness": {
     "created_at": "2026-12-04T12:19:17.236911+00:00",
-    "last_built": "2026-12-04T12:19:17.236911+00:00",
-    "last_checked": "2026-12-04T12:19:17.236911+00:00",
-    "source_count": 19,
+    "last_built": "2026-12-13T16:36:10.652640+00:00",
+    "last_checked": "2026-12-13T16:36:10.652640+00:00",
+    "source_count": 21,
     "source_types": {
-      "pro": 19
+      "pro": 21
     },
     "build_model": "classifier-v1",
     "build_version": "stage6-v0.2"
@@ -53,17 +48,17 @@
       "burst_buffer": "high",
       "generation_context": "high",
       "mount_compat": "high",
+      "image_quality": "high",
       "stabilization": "high",
       "evf_lcd": "high",
-      "image_quality": "high",
-      "autofocus_body": "medium",
+      "autofocus_body": "high",
       "battery_life": "high",
       "handling": "high",
       "price": "high",
       "weight": "medium",
       "build": "medium",
-      "connectivity": "medium",
-      "dimensions": "medium"
+      "dimensions": "medium",
+      "connectivity": "medium"
     }
   },
   "tier": {
@@ -80,10 +75,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 37,
+        "pos": 39,
         "neu": 105,
-        "neg": 31,
-        "total": 173,
+        "neg": 30,
+        "total": 174,
         "sources": [
           {
             "source_id": "cameralabs-sony-alpha-a7s-mark-ii-review",
@@ -726,6 +721,14 @@
             "witness": "firsthand"
           },
           {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "Now, these cameras both do such an exceptional job with video.",
+            "witness": "unattested"
+          },
+          {
             "source_id": "youtube-caleb-wojcik-sony-a7s-ii-review",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=37JfT3k8p_o",
@@ -739,14 +742,6 @@
             "url": "https://www.youtube.com/watch?v=37JfT3k8p_o",
             "weight": 0.75,
             "quote_excerpt": "I didn't have any issues with it overheating while recording continuous 4K for almost an hour, but I've seen other tests where it shuts off after 50 minutes, which is still better at than the a7r ii.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-caleb-wojcik-sony-a7s-ii-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=37JfT3k8p_o",
-            "weight": 0.75,
-            "quote_excerpt": "If I really needed to record a multi-camera interview that would last over an hour, I'd just shoot in 1080p, not 4K.",
             "witness": "firsthand"
           },
           {
@@ -788,14 +783,6 @@
             "weight": 0.75,
             "quote_excerpt": "To shoot in 4K you need at least UHS-1 SD cards, but I’d recommend going to UHS-3 if possible.",
             "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-caleb-wojcik-sony-a7s-ii-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=37JfT3k8p_o",
-            "weight": 0.75,
-            "quote_excerpt": "This is all a matter of taste and you can do stuff in post to off-set it, like adding grain or removing sharpness, but as you move up to 4K, the footage looks almost too crisp and too clean.",
-            "witness": "unattested"
           },
           {
             "source_id": "youtube-caleb-wojcik-sony-a7s-ii-review",
@@ -852,6 +839,46 @@
             "weight": 0.75,
             "quote_excerpt": "a 4K video camera this is the one this is the low light King this the a7s2 neatly rounds up the second series of A7 cameras by adding a brilliant video camera to accompany the already brilliant Stills camera that is the A7 R 2 and the well the other one that is the [Music] a72",
             "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-dustin-roams-should-you-buy-the-a7sii-2024",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=5RafhiEtGhI",
+            "weight": 0.75,
+            "quote_excerpt": "monster that is the A7 S3 now the S cameras are tailored towards video production rather than photography that's why we have the A7 R4 which sits at somewhere around 48 megapixels a lot of detail now there are some benefits to having a lower megapixel count and can you use them professionally for…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-dustin-roams-should-you-buy-the-a7sii-2024",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=5RafhiEtGhI",
+            "weight": 0.75,
+            "quote_excerpt": "you're not cutting in half of the frame and getting still a quality photo when it comes to video though this thing is a performer I am very impressed very pleased with the output of this camera now at 4K you're only going to be able to get 24 which is the film style the The Cinematic frame rate now",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-dustin-roams-should-you-buy-the-a7sii-2024",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=5RafhiEtGhI",
+            "weight": 0.75,
+            "quote_excerpt": "at 30 map pixs you're going to be running social media a lot of content creators on there use 30 megapixel it's just a little bit more frames I can't really care about the difference I just throw on whatever I feel like throwing on depending on the light if I need that extra 10 one10 of a shutter…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-dustin-roams-should-you-buy-the-a7sii-2024",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=5RafhiEtGhI",
+            "weight": 0.75,
+            "quote_excerpt": "to get a little bit more light I'm switching over to 24 I don't care but what's been very nice as a much newer 5 years newer camera the r six it records at 12 frames per second in full HD which for a camera 7 years ago is very impressive and with the right light and the right settings",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-dustin-roams-should-you-buy-the-a7sii-2024",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=5RafhiEtGhI",
+            "weight": 0.75,
+            "quote_excerpt": "look good it's not going to be good it's not going to do it even though it does only record one channel I just go into Premiere Pro and match the channels and they work out just fine so in 2024 what I recommend this camera to you yeah if this is within your budget you can pair it with",
+            "witness": "firsthand"
           },
           {
             "source_id": "youtube-gearfocus-is-the-sony-a7s-ii-still-good-in-2023",
@@ -916,14 +943,6 @@
             "weight": 0.75,
             "quote_excerpt": "a7s1 to the a7s2 because you were able to do 4K internal recording you can do 4K internally full frame um up to 30p within the camera and if you're wanting slow motion modes you can do that but you got to switch to 1080 mode now when you switch over to 1080 you can do 60p which is still",
             "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-gearfocus-is-the-sony-a7s-ii-still-good-in-2023",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=Jb9j2FUxwQM",
-            "weight": 0.75,
-            "quote_excerpt": "is this camera for and I think for somebody who's really wanting to take video more seriously this is a really good beginner camera I use this camera professionally for years and I'm Blown Away with what it can do and to have this as your first camera would be huge between the 4K internal recording…",
-            "witness": "firsthand"
           },
           {
             "source_id": "youtube-gearfocus-is-the-sony-a7s-ii-still-good-in-2023",
@@ -1099,14 +1118,6 @@
             "url": "https://www.youtube.com/watch?v=uD3c--CKJ_I",
             "weight": 0.75,
             "quote_excerpt": "The output is 8 bit 42:2 and the Shogun can record at ProRes HQ, a data rate of 750 megabits.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-maarten-heilbron-sony-a7s-ii-ilce-a7sm2-hands-on-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=uD3c--CKJ_I",
-            "weight": 0.75,
-            "quote_excerpt": "In 4K, the HDMI output is 24 or 30 frames depending on the setting of the recording as long as the HDMI resolution is auto or 2160.",
             "witness": "unattested"
           },
           {
@@ -1386,14 +1397,6 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=zph4Ni4TYyQ",
             "weight": 0.75,
-            "quote_excerpt": "So, the A7S II isn't the first Sony A7 camera that's recording 4K internally, but the A7R II when you shot in the full-frame mode, it was pretty awful quality.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-sony-a7s-ii-hands-on-field-test-in-new-york",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=zph4Ni4TYyQ",
-            "weight": 0.75,
             "quote_excerpt": "So, with this, we can record that beautiful new SLOG 3 information, but we can also look at a lot.",
             "witness": "firsthand"
           },
@@ -1473,10 +1476,10 @@
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 19,
-        "polarity_agreement": 0.526,
+        "source_count": 21,
+        "polarity_agreement": 0.476,
         "dominant_polarity": "neu",
-        "max_source_share": 0.306,
+        "max_source_share": 0.305,
         "contested": true
       },
       "notes": [],
@@ -1492,10 +1495,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 52,
-        "neu": 44,
-        "neg": 30,
-        "total": 126,
+        "pos": 57,
+        "neu": 54,
+        "neg": 31,
+        "total": 142,
         "sources": [
           {
             "source_id": "cameralabs-sony-alpha-a7s-mark-ii-review",
@@ -2038,16 +2041,136 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=Dk7TIqsTi8s",
             "weight": 0.75,
-            "quote_excerpt": "the highlights this should give you a really solid image also be careful when using S loog 3 at night here are two shots exposed with the same settings but notice how the sloc footage is way noisier even with the blacks crushed and grent imp post it still shows visible signs of noise the best…",
+            "quote_excerpt": "shooting at night is using a custom profile I find that shooting with gamut set to at C4 and detail at -7 gave me the cleanest image while still retaining the shadow information if you do shoot SL loog in Darker areas make sure to expose two stops over without clipping to avoid the massive amount…",
             "witness": "firsthand"
           },
           {
-            "source_id": "youtube-alphagvrd-sony-a7s-ii-review-s-log-3-internal-4k",
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
             "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=Dk7TIqsTi8s",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
             "weight": 0.75,
-            "quote_excerpt": "shooting at night is using a custom profile I find that shooting with gamut set to at C4 and detail at -7 gave me the cleanest image while still retaining the shadow information if you do shoot SL loog in Darker areas make sure to expose two stops over without clipping to avoid the massive amount…",
+            "quote_excerpt": "When it comes to still shooting, there are a few major differences, beginning with the full-frame sensors 12.2 megapixel image capture instead of that 42 megapixel size.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "One last consideration that's a difference between these two cameras is the high ISO of 409,600 on the A7S2.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "That's an amazing low light capability, and it could be exactly what you need if you shoot in low light.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "The A7R II has a high ISO of 25,600 or 102,400 extended.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "As far as image noise goes, looking at these images at 100%, which is what most of us only do during editing, I noticed that the noise seemed pretty similar through 6400 ISO.",
             "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "Everybody has different tolerances for image noise, and of course, your subject can influence how much noise you're willing to tolerate, but in general, for the sake of comparison, I'd call the images from the A7R2 tolerable up to 12,800.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "Opening images captured at the same ISO in Photoshop, I scaled down the larger ones to the 12.2 megapixel size and then I compared them and I found that in terms of noise, they were comparable up to 51,200.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "But resizing gets you similar low light performance up to ISO 51,200.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "That's three more stops of low light performance.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "The A7R2 did a little better than the stated spec, and I got 24 full-size frames before shooting slowed down.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "The shadow detail was impressive, and the dynamic range was great, too.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "And in fact, the A7R2 has so much resolution that when cropped to APS-C mode, it still has more megapixels than the A7S2 in full-frame mode.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "Having 42 megapixels will get you thinking upside down, too.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "Like we were talking about earlier when I said that scaling low light images can improve your low light noise by around three stops.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "And there's a bit more performance overlap than you might think when you pit a 42 megapixel sensor against a 12.2 megapixel sensor.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "And if you don't expect to need especially large detailed prints, you might choose the A7S2 for the low light and burst capture capacity.",
+            "witness": "unattested"
           },
           {
             "source_id": "youtube-caleb-wojcik-sony-a7s-ii-review",
@@ -2103,6 +2226,22 @@
             "url": "https://www.youtube.com/watch?v=3Wl06iWOUAw",
             "weight": 0.75,
             "quote_excerpt": "really need to use isos that high but having said that when you use crazy high isos like that it really does reveal a lot of details that you don't really see when you're actually there like oh my I can't believe my eyes can you see those slightly magenta Corners shocking but nonetheless if your…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-dustin-roams-should-you-buy-the-a7sii-2024",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=5RafhiEtGhI",
+            "weight": 0.75,
+            "quote_excerpt": "camera partnered with a similar low aperture lens now you can push the iso pretty high with this thing I'm surprisingly satisfied with 3200 to 5,000 often times now there is some grain in there but it isn't the end of the world what you are going to sacrifice with a 12.2 megapixel sensor is that…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-dustin-roams-should-you-buy-the-a7sii-2024",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=5RafhiEtGhI",
+            "weight": 0.75,
+            "quote_excerpt": "be able to crop in very far without really losing some quality on these photos thankfully as a photographer of seven years now i' I've learned how to compose frame to frame within a camera now that has taken some time some effort because I used to rely on the 5D Mark 4 with the 30.2 megapixel…",
             "witness": "firsthand"
           },
           {
@@ -2223,14 +2362,6 @@
             "url": "https://www.youtube.com/watch?v=tdi--HTZtJA",
             "weight": 0.75,
             "quote_excerpt": "This short film featured stunning low light performance and shallow depth of field, that up until this point was really only available from much higher end, more expensive cameras.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-matt-whoismatt-johnson-sony-a7sii-5-year-review-long-live-the-lowlight-king",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=tdi--HTZtJA",
-            "weight": 0.75,
-            "quote_excerpt": "The GH4 had pioneered the way, with 4K in mirrorless cameras but the a7S II added a full frame sensor size to the equation and this made for a very impressive image from this camera.",
             "witness": "unattested"
           },
           {
@@ -2509,10 +2640,10 @@
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 16,
-        "polarity_agreement": 0.438,
+        "source_count": 18,
+        "polarity_agreement": 0.5,
         "dominant_polarity": "pos",
-        "max_source_share": 0.183,
+        "max_source_share": 0.162,
         "contested": true
       },
       "notes": [],
@@ -2529,9 +2660,9 @@
       "measurement": null,
       "sentiment": {
         "pos": 11,
-        "neu": 58,
+        "neu": 61,
         "neg": 10,
-        "total": 79,
+        "total": 82,
         "sources": [
           {
             "source_id": "cameralabs-sony-alpha-a7s-mark-ii-review",
@@ -2910,6 +3041,38 @@
             "witness": "firsthand"
           },
           {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "The image processor is the same and they both have the same five frames a second burst rate.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "Low light sensitivity, the focus systems, a little difference in burst capture capability, and of course, resolution.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "When it comes to burst capture, both rigs can fire the shutter at five frames a second.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "In my testing, the burst speed I got with both cameras was consistent with the quoted spec of five frames a second.",
+            "witness": "firsthand"
+          },
+          {
             "source_id": "youtube-caleb-wojcik-sony-a7s-ii-review",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=37JfT3k8p_o",
@@ -3058,14 +3221,6 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=uD3c--CKJ_I",
             "weight": 0.75,
-            "quote_excerpt": "Slower, ISO 800, shutter 120th.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-maarten-heilbron-sony-a7s-ii-ilce-a7sm2-hands-on-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=uD3c--CKJ_I",
-            "weight": 0.75,
             "quote_excerpt": "For burst, sports scene mode shoots about three shots per second, slows after 30 shots.",
             "witness": "unattested"
           },
@@ -3169,10 +3324,10 @@
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 11,
-        "polarity_agreement": 0.545,
+        "source_count": 12,
+        "polarity_agreement": 0.583,
         "dominant_polarity": "neu",
-        "max_source_share": 0.278,
+        "max_source_share": 0.268,
         "contested": true
       },
       "notes": [],
@@ -3188,10 +3343,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 25,
+        "pos": 23,
         "neu": 30,
-        "neg": 8,
-        "total": 63,
+        "neg": 9,
+        "total": 62,
         "sources": [
           {
             "source_id": "cameralabs-sony-alpha-a7s-mark-ii-review",
@@ -3370,14 +3525,6 @@
             "witness": "unattested"
           },
           {
-            "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
-            "weight": 0.75,
-            "quote_excerpt": "The original A7s was already successful among filmmakers, and the A7s mark II has followed.",
-            "witness": "unattested"
-          },
-          {
             "source_id": "youtube-adventurearchives-panasonic-gh5-vs-sony-a7s-ii-review",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=Gk19TuyKiXc",
@@ -3448,6 +3595,22 @@
             "weight": 0.75,
             "quote_excerpt": "We'll have other videos coming out soon on the differences between the a7s II and the a7r II, as well as the a7s Mark II vs.",
             "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-dustin-roams-should-you-buy-the-a7sii-2024",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=5RafhiEtGhI",
+            "weight": 0.75,
+            "quote_excerpt": "it's 2024 folks and we have an answer to the biggest question you've got nobody's asking is the a7s2 worth it in 2024 beautiful now I've been using this camera for just about 4 months now due to the result of me losing a lot of camera equipment I went down switched from Canon jumped over to Sony…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-dustin-roams-should-you-buy-the-a7sii-2024",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=5RafhiEtGhI",
+            "weight": 0.75,
+            "quote_excerpt": "A7 S2 as a hybrid camera in 2024 is a get you by camera it works can you use it professionally absolutely let's go over some of the specs though within photography now this camera has a whopping 12.2 megapixel sensor that does it now it's interesting because throughout the Sony lineup That sensor…",
+            "witness": "unattested"
           },
           {
             "source_id": "youtube-george-baisley-is-the-sony-a7sii-worth-it-eleven-years-later",
@@ -3638,14 +3801,6 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=zph4Ni4TYyQ",
             "weight": 0.75,
-            "quote_excerpt": "It was perfect last night, you know, downtown New York at nighttime, but I still think the A7R Mark II is a better all-around choice.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-sony-a7s-ii-hands-on-field-test-in-new-york",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=zph4Ni4TYyQ",
-            "weight": 0.75,
             "quote_excerpt": "It's a special event because we got to see Sony's new launches, the RX1R Mark II.",
             "witness": "firsthand"
           },
@@ -3688,23 +3843,15 @@
             "weight": 0.75,
             "quote_excerpt": "to myself I might just start recommending the a7s II as like the ultimate beginner hobbyist intermediate camera instead of cameras like the M50 and the R50 from Canon one of my biggest concerns making this video was is the a7s2's footage going to hold up in terms of color grading because I wanted…",
             "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-zach-mayfield-forget-the-new-sony-cameras-get-this-one-instead",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=J5EGQ6wc9NY",
-            "weight": 0.75,
-            "quote_excerpt": "really slow but on the a7s III they massively improved the quality of life however that doesn't mean this is not a good camera it's a fantastic camera especially when you consider how stink and affordable it is now but the main point I wanted to get across in this video is a ton of people are…",
-            "witness": "firsthand"
           }
         ]
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 14,
-        "polarity_agreement": 0.429,
-        "dominant_polarity": "pos",
-        "max_source_share": 0.19,
+        "source_count": 15,
+        "polarity_agreement": 0.4,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.194,
         "contested": true
       },
       "notes": [],
@@ -3720,10 +3867,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 18,
-        "neu": 34,
-        "neg": 5,
-        "total": 57,
+        "pos": 21,
+        "neu": 35,
+        "neg": 4,
+        "total": 60,
         "sources": [
           {
             "source_id": "cameralabs-sony-alpha-a7s-mark-ii-review",
@@ -3990,6 +4137,38 @@
             "witness": "unattested"
           },
           {
+            "source_id": "youtube-dustin-roams-should-you-buy-the-a7sii-2024",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=5RafhiEtGhI",
+            "weight": 0.75,
+            "quote_excerpt": "grab that too cuz if we're talking about Sony cameras right now I'm going to bust out both of mine but I will not be showing you the one we're filming on maybe I will maybe I won't probably won't all right let's go grab that tiny little camera it's [Music] incredible now this is a funny little…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-dustin-roams-should-you-buy-the-a7sii-2024",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=5RafhiEtGhI",
+            "weight": 0.75,
+            "quote_excerpt": "of the upsides this camera has to this camera is photography one of the downsides this camera has is the hot shoe on top of the camera if this had a hot shoe and not a direct Flash oh my God I would use this constantly for photography but with natural light this thing's a killer it is very portable",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-dustin-roams-should-you-buy-the-a7sii-2024",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=5RafhiEtGhI",
+            "weight": 0.75,
+            "quote_excerpt": "20 mm lens that we're shooting on right now is very Compact and great camera to use for photography I would opt for it in natural light and good artificial IAL light over the a7s2 because of that 20 20.1 megapixel frame 20.1 apsc crop sensor those are the words I was trying to say sensor but we're…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-dustin-roams-should-you-buy-the-a7sii-2024",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=5RafhiEtGhI",
+            "weight": 0.75,
+            "quote_excerpt": "them Canon did I say Sony already I think I said Sony already any of them are going to be fine another benefit of shooting on the Sony is that you do get log footed I'm not sure exactly what it's called on here it might be SL log 2 s log 3 you got a back dial that is",
+            "witness": "firsthand"
+          },
+          {
             "source_id": "youtube-gearfocus-is-the-sony-a7s-ii-still-good-in-2023",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=Jb9j2FUxwQM",
@@ -4020,14 +4199,6 @@
             "weight": 0.75,
             "quote_excerpt": "You can get shots with the A7S II that you can't do with any other camera.",
             "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-maarten-heilbron-sony-a7s-ii-ilce-a7sm2-hands-on-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=uD3c--CKJ_I",
-            "weight": 0.75,
-            "quote_excerpt": "So I don't understand why Sony which has built-in ND on many models has overlooked that feature here.",
-            "witness": "firsthand"
           },
           {
             "source_id": "youtube-maarten-heilbron-sony-a7s-ii-ilce-a7sm2-hands-on-review",
@@ -4185,10 +4356,10 @@
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 14,
-        "polarity_agreement": 0.5,
+        "source_count": 15,
+        "polarity_agreement": 0.467,
         "dominant_polarity": "neu",
-        "max_source_share": 0.298,
+        "max_source_share": 0.283,
         "contested": true
       },
       "notes": [],
@@ -4199,24 +4370,500 @@
       }
     },
     {
-      "axis_id": "stabilization",
-      "display_name": "Stabilization",
+      "axis_id": "image_quality",
+      "display_name": "Image Quality",
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 19,
-        "neu": 25,
-        "neg": 10,
-        "total": 54,
+        "pos": 16,
+        "neu": 26,
+        "neg": 15,
+        "total": 57,
         "sources": [
           {
             "source_id": "cameralabs-sony-alpha-a7s-mark-ii-review",
             "source_type": "reviewer_blog",
             "url": "https://www.cameralabs.com/sony-alpha-a7s-mark-ii-review/",
             "weight": 0.75,
-            "quote_excerpt": "full manual control over exposure and the built-in stabilisation can help reduce the effect of wobbles.",
+            "quote_excerpt": "superior processing and it also debuts an uncompressed 14 bit RAW option for stills, which is now also available to the A7r Mark II in.",
             "witness": "unattested"
           },
+          {
+            "source_id": "cameralabs-sony-alpha-a7s-mark-ii-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/sony-alpha-a7s-mark-ii-review/",
+            "weight": 0.75,
+            "quote_excerpt": "allowing you to compare the quality and try grading some footage yourself.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dxomark-sony-a7s-ii-sensor-review-low-light-performance-redefined",
+            "source_type": "reviewer_blog",
+            "url": "https://www.dxomark.com/sony-a7s-ii-sensor-review-low-light-performance-redefined/",
+            "weight": 0.75,
+            "quote_excerpt": "color sensitivity and dynamic range.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dxomark-sony-a7s-ii-sensor-review-low-light-performance-redefined",
+            "source_type": "reviewer_blog",
+            "url": "https://www.dxomark.com/sony-a7s-ii-sensor-review-low-light-performance-redefined/",
+            "weight": 0.75,
+            "quote_excerpt": "The A7S II is slightly behind in color sensitivity, equating to just 0.3 bits.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dxomark-sony-a7s-ii-sensor-review-low-light-performance-redefined",
+            "source_type": "reviewer_blog",
+            "url": "https://www.dxomark.com/sony-a7s-ii-sensor-review-low-light-performance-redefined/",
+            "weight": 0.75,
+            "quote_excerpt": "color depth , which isn&rsquo;t really perceivable in use.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dxomark-sony-a7s-ii-sensor-review-low-light-performance-redefined",
+            "source_type": "reviewer_blog",
+            "url": "https://www.dxomark.com/sony-a7s-ii-sensor-review-low-light-performance-redefined/",
+            "weight": 0.75,
+            "quote_excerpt": "Compared to the A7R II , though, color sensitivity is over 2 bits lower at base, which is noticeable, and impressively, that model maintains.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dxomark-sony-a7s-ii-sensor-review-low-light-performance-redefined",
+            "source_type": "reviewer_blog",
+            "url": "https://www.dxomark.com/sony-a7s-ii-sensor-review-low-light-performance-redefined/",
+            "weight": 0.75,
+            "quote_excerpt": "Both models have superior color sensitivity, with the Df offering a one-bit.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "dxomark-sony-a7s-ii-sensor-review-low-light-performance-redefined",
+            "source_type": "reviewer_blog",
+            "url": "https://www.dxomark.com/sony-a7s-ii-sensor-review-low-light-performance-redefined/",
+            "weight": 0.75,
+            "quote_excerpt": "Sony trails the two Nikon models in color sensitivity.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
+            "weight": 0.75,
+            "quote_excerpt": "used a customised picture profile (PP1) where I set the Cine1 gamma and Cinema Color mode.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
+            "weight": 0.75,
+            "quote_excerpt": "My personal Picture Profile settings: Gamma: Cine1 Color mode: Cinema Black level: -4 Knee: Auto Black gamma: middle, -7 Saturation: +17 The camera also.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Raw files anyway (more details and more flexibility).",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
+            "weight": 0.75,
+            "quote_excerpt": "All the images you see are post-processed Raw files.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
+            "weight": 0.75,
+            "quote_excerpt": "The scene below was really dark yet the camera managed to.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
+            "weight": 0.75,
+            "quote_excerpt": "(5 shots) The camera has the uncompressed Raw option like the A7r II and soon the A7 II.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
+            "weight": 0.75,
+            "quote_excerpt": "images require a lot of post processing.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Colour grading is a very interesting thing for filmmakers but I believe you need to record at higher quality than what the.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
+            "weight": 0.75,
+            "quote_excerpt": "For stills, the performance is very similar concerning image quality.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-adventurearchives-panasonic-gh5-vs-sony-a7s-ii-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=Gk19TuyKiXc",
+            "weight": 0.75,
+            "quote_excerpt": "cameras produce absolutely fantastic looking images and with picture profiles color grading and lenses your experience can vary so much that I'm not going to say that one is better than the other in addition I'm not good at color grading setting up picture profiles or maximizing dynamic range so I…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-adventurearchives-panasonic-gh5-vs-sony-a7s-ii-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=Gk19TuyKiXc",
+            "weight": 0.75,
+            "quote_excerpt": "color dynamic range or anything like that I'll leave that to other much more qualified YouTubers to help you make those judgments to my eye though they're both fantastic so you really can't go wrong either way oh and one note about the 10bit 422 on the gh5 like I said I don't color grade besides…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "The A7R II seem to have slightly richer and more accurate color across the frame in normal light and up to ISO 12,800.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "Then above 25,600, the A7R II seem to have some areas of color that were slightly inaccurate.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "Of course, even a grainy image is better than no image at all.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "So now it's time for image quality.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "So I was shooting images of everyday things like a plant or something sitting in my office and those images were just gorgeous.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "The color accuracy and sharpness across the frame was great with both bodies.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "The color depth in both images is identical.\" But for pure resolution, for large prints and fine detail, even when you crop in your image, the A7R2 is the clear winner.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-caleb-wojcik-sony-a7s-ii-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=37JfT3k8p_o",
+            "weight": 0.75,
+            "quote_excerpt": "Filming in S-Log 3 + S-Gamut3.Cine is super flat, and will give you the most of dynamic range, but the most work to color grade in post.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-caleb-wojcik-sony-a7s-ii-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=37JfT3k8p_o",
+            "weight": 0.75,
+            "quote_excerpt": "Because this camera captures an 8-bit, not 10-bit, recording, you'll get \"banding\" in slight color transitions, like in the sky or single color walls.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-caleb-wojcik-sony-a7s-ii-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=37JfT3k8p_o",
+            "weight": 0.75,
+            "quote_excerpt": "The a7s ii only records in a 4:2:0 color space in camera, so if you know what that means and need more color information, you'll want to get an external recorder to capture 4:2:2.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-caleb-wojcik-sony-a7s-ii-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=37JfT3k8p_o",
+            "weight": 0.75,
+            "quote_excerpt": "Both in image quality and in how you'll shoot with it.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-gearfocus-is-the-sony-a7s-ii-still-good-in-2023",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=Jb9j2FUxwQM",
+            "weight": 0.75,
+            "quote_excerpt": "to a camera is the image quality and I'm still really impressed on how well this camera performs today the image that comes out of this camera is beautiful yes you need to tweak the colors a little bit yes there's some changes that you need to make but if you can get your exposure and your white…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-george-baisley-is-the-sony-a7sii-worth-it-eleven-years-later",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=LEoT1NG6-r0",
+            "weight": 0.75,
+            "quote_excerpt": "You do really notice that in um in the photos, but obviously this is a video based camera and I am a photographer.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-jake-hayden-why-the-sony-a7sii-used-to-be-king",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=I2nLyzqoDQM",
+            "weight": 0.75,
+            "quote_excerpt": "my color correction node go to HDR and bring the exposure down and then just a little bit of contrast work this is biting a little hard and there you go I don't know what I was expecting really but this is not nearly as bad as I thought it was going to be this skin tone looks fine there",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-jake-hayden-why-the-sony-a7sii-used-to-be-king",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=I2nLyzqoDQM",
+            "weight": 0.75,
+            "quote_excerpt": "is some blotchiness that is not perfect and if we zoom in over here and kind of zoom in this is just a white wall there's like this pink splotchiness more than likely that's from the 8bit footage and unfortunately there's no way to get around that even if we externally record the colors that are…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-jake-hayden-why-the-sony-a7sii-used-to-be-king",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=I2nLyzqoDQM",
+            "weight": 0.75,
+            "quote_excerpt": "just a little wee bit all right I'm going to go ahead and do option one go to the next shot command one to paste that grade on there I'm going to zero out our contrast and color correction then I'm going to go and redo it bring the exposure way down and then again we do have to do",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-jake-hayden-why-the-sony-a7sii-used-to-be-king",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=I2nLyzqoDQM",
+            "weight": 0.75,
+            "quote_excerpt": "shot so noise pattern isn't the worst the internal color science isn't the worst unfortunately the lack of data is a little bit limiting I think with some really careful shooting you can still get some really amazing images and color science only ever really looks bad in the context of a better…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-jake-hayden-why-the-sony-a7sii-used-to-be-king",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=I2nLyzqoDQM",
+            "weight": 0.75,
+            "quote_excerpt": "so if you're able to work with this footage and learn these colors and get them to look really nice no one's going to know the difference between this or anything else it's more about learning your color grading software to get the look that you want and even more important than that it's composing…",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-jake-hayden-why-the-sony-a7sii-used-to-be-king",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=I2nLyzqoDQM",
+            "weight": 0.75,
+            "quote_excerpt": "the end of the world to have to learn how to make a bit images look good it'll probably make you a better camera operator at the end of the day anyway my sappy thesis is that cameras allow us to develop and share a craft but I don't think they should dictate who we are as filmmakers there's so",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-linus-tech-tips-sony-a7s-ii-camera-review-dat-low-light-performance",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=OJwMI2rczVs",
+            "weight": 0.75,
+            "quote_excerpt": "white balance while in manual exposure really Sony you'll be looking at one of the best small form factor cameras on the market and going forward this will be the main camera I use to do Boll for all of our videos as I have been since the camera arrived Squarespace is a simple platform for building…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-maarten-heilbron-sony-a7s-ii-ilce-a7sm2-hands-on-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=uD3c--CKJ_I",
+            "weight": 0.75,
+            "quote_excerpt": "And of course that records a very flat and uninteresting image.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-maarten-heilbron-sony-a7s-ii-ilce-a7sm2-hands-on-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=uD3c--CKJ_I",
+            "weight": 0.75,
+            "quote_excerpt": "So I use the color correction in Final Cut to adjust exposure and saturation.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-maarten-heilbron-sony-a7s-ii-ilce-a7sm2-hands-on-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=uD3c--CKJ_I",
+            "weight": 0.75,
+            "quote_excerpt": "If a scene, like a dark interior, doesn't have a wide dynamic range, SLOG won't help and would likely reduce the quality by further compressing an already limited contrast ratio.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-maarten-heilbron-sony-a7s-ii-ilce-a7sm2-hands-on-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=uD3c--CKJ_I",
+            "weight": 0.75,
+            "quote_excerpt": "Ungraded S- Log images look flat and dull, making them difficult to evaluate on a monitor.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-maarten-heilbron-sony-a7s-ii-ilce-a7sm2-hands-on-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=uD3c--CKJ_I",
+            "weight": 0.75,
+            "quote_excerpt": "I custom set the white balance for movie mode, as making that kind of color adjustment in post isn't always possible.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-maarten-heilbron-sony-a7s-ii-ilce-a7sm2-hands-on-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=uD3c--CKJ_I",
+            "weight": 0.75,
+            "quote_excerpt": "Video exposure is often best judged with zebra camera settings page one.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-maarten-heilbron-sony-a7s-ii-ilce-a7sm2-hands-on-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=uD3c--CKJ_I",
+            "weight": 0.75,
+            "quote_excerpt": "Everyone loves these picture effects, and I'd be a bigger fan if the camera saved an unadulterated RAW file along with the affected JPEG.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-matt-whoismatt-johnson-sony-a7sii-5-year-review-long-live-the-lowlight-king",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=tdi--HTZtJA",
+            "weight": 0.75,
+            "quote_excerpt": "Content-wise, a bit random, but from a pure, visual imagery standpoint, showcasing the dynamic range of this camera and its capabilities, this film was completely mind blowing to me.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-matt-whoismatt-johnson-sony-a7sii-5-year-review-long-live-the-lowlight-king",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=tdi--HTZtJA",
+            "weight": 0.75,
+            "quote_excerpt": "As I already said though, there are some things this camera did not get right.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-the-film-alliance-why-sonys-500-full-frame-camera-is-so-valuable-in-2026",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=Mhs76TJvctE",
+            "weight": 0.75,
+            "quote_excerpt": "that I noticed between the Sony a7s2 and the Sony A7 S3 is there is a different look to them just like with older sensors like the Sony a6400 when I compare it to newer camera sensors like the Sony a6700 there's a subtle difference in the way that the images produce the colors but it's enough for…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-sony-a7s-ii-hands-on-field-test-in-new-york",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=zph4Ni4TYyQ",
+            "weight": 0.75,
+            "quote_excerpt": "Still, if you're going to really push a shot in terms of, especially white balance, it might be worth recording it externally.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-sony-a7s-ii-hands-on-field-test-in-new-york",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=zph4Ni4TYyQ",
+            "weight": 0.75,
+            "quote_excerpt": "We get a lot more flexibility in post, but it does mean that we're looking at an ugly, unsharpened image with no contrast, no saturation.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-sony-a7s-ii-hands-on-field-test-in-new-york",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=zph4Ni4TYyQ",
+            "weight": 0.75,
+            "quote_excerpt": "It's very difficult to gauge exposure, white balance, and check focus.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-sony-a7s-ii-hands-on-field-test-in-new-york",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=zph4Ni4TYyQ",
+            "weight": 0.75,
+            "quote_excerpt": "So, we get a nice contrasty image while we're shooting.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-sony-a7s-ii-hands-on-field-test-in-new-york",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=zph4Ni4TYyQ",
+            "weight": 0.75,
+            "quote_excerpt": "But then going to the memory card is that beautiful, flexible, gradable image.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-sony-a7s-ii-hands-on-field-test-in-new-york",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=zph4Ni4TYyQ",
+            "weight": 0.75,
+            "quote_excerpt": "And more importantly, I'm going to get a chance to look at the images.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-zach-mayfield-forget-the-new-sony-cameras-get-this-one-instead",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=J5EGQ6wc9NY",
+            "weight": 0.75,
+            "quote_excerpt": "because that's my favorite profile on the a7s III and to my surprise even though this camera's footage is only 100 megabits per second and I believe it's 8-bit internal which I shot everything internal in DaVinci Resolve this Cameron's color is held up super well the one thing you have to make sure…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-zach-mayfield-forget-the-new-sony-cameras-get-this-one-instead",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=J5EGQ6wc9NY",
+            "weight": 0.75,
+            "quote_excerpt": "you underexpose the colors definitely fall apart a lot faster than a camera like the a7s3 but if you're exposing correctly you're good to go and there's already a ton of YouTube content out there for people that have tested out the various cine profiles and found out how to get really nice looking…",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "high",
+      "convergence": {
+        "source_count": 15,
+        "polarity_agreement": 0.467,
+        "dominant_polarity": "pos",
+        "max_source_share": 0.158,
+        "contested": true
+      },
+      "notes": [],
+      "face_quote": {
+        "quote_excerpt": "So now it's time for image quality.",
+        "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+        "url": "https://www.youtube.com/watch?v=n8pksExD_64"
+      }
+    },
+    {
+      "axis_id": "stabilization",
+      "display_name": "Stabilization",
+      "axis_type": "lead",
+      "measurement": null,
+      "sentiment": {
+        "pos": 19,
+        "neu": 24,
+        "neg": 10,
+        "total": 53,
+        "sources": [
           {
             "source_id": "cameralabs-sony-alpha-a7s-mark-ii-review",
             "source_type": "reviewer_blog",
@@ -4648,7 +5295,7 @@
         "source_count": 16,
         "polarity_agreement": 0.5,
         "dominant_polarity": "neu",
-        "max_source_share": 0.167,
+        "max_source_share": 0.17,
         "contested": true
       },
       "notes": [],
@@ -4657,17 +5304,19 @@
         "source_id": "youtube-behind-the-rabbit-reviews-camera-review-sony-a7s-ii",
         "url": "https://www.youtube.com/watch?v=nHdKP6EiMnI"
       }
-    },
+    }
+  ],
+  "detail_axes": [
     {
       "axis_id": "evf_lcd",
       "display_name": "EVF & LCD",
-      "axis_type": "lead",
+      "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 13,
-        "neu": 22,
-        "neg": 16,
-        "total": 51,
+        "pos": 12,
+        "neu": 23,
+        "neg": 17,
+        "total": 52,
         "sources": [
           {
             "source_id": "cameralabs-sony-alpha-a7s-mark-ii-review",
@@ -4722,14 +5371,6 @@
             "source_type": "reviewer_blog",
             "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
             "weight": 0.75,
-            "quote_excerpt": "disappointment is that like the A7r II, the resolution of the EVF decreases a little when activated.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
-            "weight": 0.75,
             "quote_excerpt": "The electronic viewfinder is the same as the A7r II.",
             "witness": "unattested"
           },
@@ -4740,14 +5381,6 @@
             "weight": 0.75,
             "quote_excerpt": "Sometimes a clearer view without too many elements displayed on the EVF makes it.",
             "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-adventurearchives-panasonic-gh5-vs-sony-a7s-ii-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=Gk19TuyKiXc",
-            "weight": 0.75,
-            "quote_excerpt": "additionally the gh5 has a touch screen which we'll get into in a little bit as someone who doesn't shoot in controlled environments where you can have an external monitor a screen that is bright and visible even in daylight and can flip to all sorts of different angles is crucial the gh5 screen is…",
-            "witness": "firsthand"
           },
           {
             "source_id": "youtube-adventurearchives-panasonic-gh5-vs-sony-a7s-ii-review",
@@ -4798,6 +5431,14 @@
             "witness": "firsthand"
           },
           {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "The five-axis image stabilization and electronic viewfinders are the same, but the focus system has 169 contrast detection points.",
+            "witness": "unattested"
+          },
+          {
             "source_id": "youtube-caleb-wojcik-sony-a7s-ii-review",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=37JfT3k8p_o",
@@ -4828,6 +5469,22 @@
             "weight": 0.75,
             "quote_excerpt": "If you're going to edit down to a wider aspect ratio, you can turn those on to show up directly on the LCD while filming too.",
             "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-dustin-roams-should-you-buy-the-a7sii-2024",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=5RafhiEtGhI",
+            "weight": 0.75,
+            "quote_excerpt": "and hello what's going on it's got a flip up screen I don't know why Sony doesn't have like universally the side flip it's they've dropped the ball on that on a lot of cameras but this one has worked great for me I don't film with it very often but I'm going to because partnered with the 24 the",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-dustin-roams-should-you-buy-the-a7sii-2024",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=5RafhiEtGhI",
+            "weight": 0.75,
+            "quote_excerpt": "about this camera we're talking about you right now we're talking about you how are you doing okay that's good to hear Happy 2024 I'm glad you're here as flip screens go articulating screens whatever you want to call it a7s2 does fall short now because I do all kinds of lower angles top down angles…",
+            "witness": "firsthand"
           },
           {
             "source_id": "youtube-gearfocus-is-the-sony-a7s-ii-still-good-in-2023",
@@ -5081,10 +5738,10 @@
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 15,
-        "polarity_agreement": 0.4,
+        "source_count": 17,
+        "polarity_agreement": 0.412,
         "dominant_polarity": "neu",
-        "max_source_share": 0.255,
+        "max_source_share": 0.25,
         "contested": true
       },
       "notes": [],
@@ -5092,444 +5749,6 @@
         "quote_excerpt": "The viewfinder is placed directly over the lens.",
         "source_id": "youtube-maarten-heilbron-sony-a7s-ii-ilce-a7sm2-hands-on-review",
         "url": "https://www.youtube.com/watch?v=uD3c--CKJ_I"
-      }
-    }
-  ],
-  "detail_axes": [
-    {
-      "axis_id": "image_quality",
-      "display_name": "Image Quality",
-      "axis_type": "detail",
-      "measurement": null,
-      "sentiment": {
-        "pos": 12,
-        "neu": 25,
-        "neg": 14,
-        "total": 51,
-        "sources": [
-          {
-            "source_id": "cameralabs-sony-alpha-a7s-mark-ii-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/sony-alpha-a7s-mark-ii-review/",
-            "weight": 0.75,
-            "quote_excerpt": "superior processing and it also debuts an uncompressed 14 bit RAW option for stills, which is now also available to the A7r Mark II in.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "cameralabs-sony-alpha-a7s-mark-ii-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/sony-alpha-a7s-mark-ii-review/",
-            "weight": 0.75,
-            "quote_excerpt": "allowing you to compare the quality and try grading some footage yourself.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dxomark-sony-a7s-ii-sensor-review-low-light-performance-redefined",
-            "source_type": "reviewer_blog",
-            "url": "https://www.dxomark.com/sony-a7s-ii-sensor-review-low-light-performance-redefined/",
-            "weight": 0.75,
-            "quote_excerpt": "color sensitivity and dynamic range.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dxomark-sony-a7s-ii-sensor-review-low-light-performance-redefined",
-            "source_type": "reviewer_blog",
-            "url": "https://www.dxomark.com/sony-a7s-ii-sensor-review-low-light-performance-redefined/",
-            "weight": 0.75,
-            "quote_excerpt": "The A7S II is slightly behind in color sensitivity, equating to just 0.3 bits.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dxomark-sony-a7s-ii-sensor-review-low-light-performance-redefined",
-            "source_type": "reviewer_blog",
-            "url": "https://www.dxomark.com/sony-a7s-ii-sensor-review-low-light-performance-redefined/",
-            "weight": 0.75,
-            "quote_excerpt": "color depth , which isn&rsquo;t really perceivable in use.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dxomark-sony-a7s-ii-sensor-review-low-light-performance-redefined",
-            "source_type": "reviewer_blog",
-            "url": "https://www.dxomark.com/sony-a7s-ii-sensor-review-low-light-performance-redefined/",
-            "weight": 0.75,
-            "quote_excerpt": "Compared to the A7R II , though, color sensitivity is over 2 bits lower at base, which is noticeable, and impressively, that model maintains.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dxomark-sony-a7s-ii-sensor-review-low-light-performance-redefined",
-            "source_type": "reviewer_blog",
-            "url": "https://www.dxomark.com/sony-a7s-ii-sensor-review-low-light-performance-redefined/",
-            "weight": 0.75,
-            "quote_excerpt": "Color sensitivity, although excellent, is somewhat behind the Sony A7R II up to ISO6400.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dxomark-sony-a7s-ii-sensor-review-low-light-performance-redefined",
-            "source_type": "reviewer_blog",
-            "url": "https://www.dxomark.com/sony-a7s-ii-sensor-review-low-light-performance-redefined/",
-            "weight": 0.75,
-            "quote_excerpt": "Both models have superior color sensitivity, with the Df offering a one-bit.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "dxomark-sony-a7s-ii-sensor-review-low-light-performance-redefined",
-            "source_type": "reviewer_blog",
-            "url": "https://www.dxomark.com/sony-a7s-ii-sensor-review-low-light-performance-redefined/",
-            "weight": 0.75,
-            "quote_excerpt": "Sony trails the two Nikon models in color sensitivity.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
-            "weight": 0.75,
-            "quote_excerpt": "used a customised picture profile (PP1) where I set the Cine1 gamma and Cinema Color mode.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
-            "weight": 0.75,
-            "quote_excerpt": "My personal Picture Profile settings: Gamma: Cine1 Color mode: Cinema Black level: -4 Knee: Auto Black gamma: middle, -7 Saturation: +17 The camera also.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
-            "weight": 0.75,
-            "quote_excerpt": "Raw files anyway (more details and more flexibility).",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
-            "weight": 0.75,
-            "quote_excerpt": "All the images you see are post-processed Raw files.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
-            "weight": 0.75,
-            "quote_excerpt": "The scene below was really dark yet the camera managed to.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
-            "weight": 0.75,
-            "quote_excerpt": "(5 shots) The camera has the uncompressed Raw option like the A7r II and soon the A7 II.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
-            "weight": 0.75,
-            "quote_excerpt": "images require a lot of post processing.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
-            "weight": 0.75,
-            "quote_excerpt": "Colour grading is a very interesting thing for filmmakers but I believe you need to record at higher quality than what the.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
-            "weight": 0.75,
-            "quote_excerpt": "For stills, the performance is very similar concerning image quality.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-adventurearchives-panasonic-gh5-vs-sony-a7s-ii-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=Gk19TuyKiXc",
-            "weight": 0.75,
-            "quote_excerpt": "cameras produce absolutely fantastic looking images and with picture profiles color grading and lenses your experience can vary so much that I'm not going to say that one is better than the other in addition I'm not good at color grading setting up picture profiles or maximizing dynamic range so I…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-adventurearchives-panasonic-gh5-vs-sony-a7s-ii-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=Gk19TuyKiXc",
-            "weight": 0.75,
-            "quote_excerpt": "color dynamic range or anything like that I'll leave that to other much more qualified YouTubers to help you make those judgments to my eye though they're both fantastic so you really can't go wrong either way oh and one note about the 10bit 422 on the gh5 like I said I don't color grade besides…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-caleb-wojcik-sony-a7s-ii-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=37JfT3k8p_o",
-            "weight": 0.75,
-            "quote_excerpt": "Filming in S-Log 3 + S-Gamut3.Cine is super flat, and will give you the most of dynamic range, but the most work to color grade in post.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-caleb-wojcik-sony-a7s-ii-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=37JfT3k8p_o",
-            "weight": 0.75,
-            "quote_excerpt": "Because this camera captures an 8-bit, not 10-bit, recording, you'll get \"banding\" in slight color transitions, like in the sky or single color walls.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-caleb-wojcik-sony-a7s-ii-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=37JfT3k8p_o",
-            "weight": 0.75,
-            "quote_excerpt": "The a7s ii only records in a 4:2:0 color space in camera, so if you know what that means and need more color information, you'll want to get an external recorder to capture 4:2:2.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-caleb-wojcik-sony-a7s-ii-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=37JfT3k8p_o",
-            "weight": 0.75,
-            "quote_excerpt": "Both in image quality and in how you'll shoot with it.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-gearfocus-is-the-sony-a7s-ii-still-good-in-2023",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=Jb9j2FUxwQM",
-            "weight": 0.75,
-            "quote_excerpt": "to a camera is the image quality and I'm still really impressed on how well this camera performs today the image that comes out of this camera is beautiful yes you need to tweak the colors a little bit yes there's some changes that you need to make but if you can get your exposure and your white…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-george-baisley-is-the-sony-a7sii-worth-it-eleven-years-later",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=LEoT1NG6-r0",
-            "weight": 0.75,
-            "quote_excerpt": "You do really notice that in um in the photos, but obviously this is a video based camera and I am a photographer.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-jake-hayden-why-the-sony-a7sii-used-to-be-king",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=I2nLyzqoDQM",
-            "weight": 0.75,
-            "quote_excerpt": "my color correction node go to HDR and bring the exposure down and then just a little bit of contrast work this is biting a little hard and there you go I don't know what I was expecting really but this is not nearly as bad as I thought it was going to be this skin tone looks fine there",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-jake-hayden-why-the-sony-a7sii-used-to-be-king",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=I2nLyzqoDQM",
-            "weight": 0.75,
-            "quote_excerpt": "is some blotchiness that is not perfect and if we zoom in over here and kind of zoom in this is just a white wall there's like this pink splotchiness more than likely that's from the 8bit footage and unfortunately there's no way to get around that even if we externally record the colors that are…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-jake-hayden-why-the-sony-a7sii-used-to-be-king",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=I2nLyzqoDQM",
-            "weight": 0.75,
-            "quote_excerpt": "just a little wee bit all right I'm going to go ahead and do option one go to the next shot command one to paste that grade on there I'm going to zero out our contrast and color correction then I'm going to go and redo it bring the exposure way down and then again we do have to do",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-jake-hayden-why-the-sony-a7sii-used-to-be-king",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=I2nLyzqoDQM",
-            "weight": 0.75,
-            "quote_excerpt": "shot so noise pattern isn't the worst the internal color science isn't the worst unfortunately the lack of data is a little bit limiting I think with some really careful shooting you can still get some really amazing images and color science only ever really looks bad in the context of a better…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-jake-hayden-why-the-sony-a7sii-used-to-be-king",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=I2nLyzqoDQM",
-            "weight": 0.75,
-            "quote_excerpt": "so if you're able to work with this footage and learn these colors and get them to look really nice no one's going to know the difference between this or anything else it's more about learning your color grading software to get the look that you want and even more important than that it's composing…",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-jake-hayden-why-the-sony-a7sii-used-to-be-king",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=I2nLyzqoDQM",
-            "weight": 0.75,
-            "quote_excerpt": "the end of the world to have to learn how to make a bit images look good it'll probably make you a better camera operator at the end of the day anyway my sappy thesis is that cameras allow us to develop and share a craft but I don't think they should dictate who we are as filmmakers there's so",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-linus-tech-tips-sony-a7s-ii-camera-review-dat-low-light-performance",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=OJwMI2rczVs",
-            "weight": 0.75,
-            "quote_excerpt": "white balance while in manual exposure really Sony you'll be looking at one of the best small form factor cameras on the market and going forward this will be the main camera I use to do Boll for all of our videos as I have been since the camera arrived Squarespace is a simple platform for building…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-maarten-heilbron-sony-a7s-ii-ilce-a7sm2-hands-on-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=uD3c--CKJ_I",
-            "weight": 0.75,
-            "quote_excerpt": "And of course that records a very flat and uninteresting image.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-maarten-heilbron-sony-a7s-ii-ilce-a7sm2-hands-on-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=uD3c--CKJ_I",
-            "weight": 0.75,
-            "quote_excerpt": "So I use the color correction in Final Cut to adjust exposure and saturation.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-maarten-heilbron-sony-a7s-ii-ilce-a7sm2-hands-on-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=uD3c--CKJ_I",
-            "weight": 0.75,
-            "quote_excerpt": "If a scene, like a dark interior, doesn't have a wide dynamic range, SLOG won't help and would likely reduce the quality by further compressing an already limited contrast ratio.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-maarten-heilbron-sony-a7s-ii-ilce-a7sm2-hands-on-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=uD3c--CKJ_I",
-            "weight": 0.75,
-            "quote_excerpt": "Ungraded S- Log images look flat and dull, making them difficult to evaluate on a monitor.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-maarten-heilbron-sony-a7s-ii-ilce-a7sm2-hands-on-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=uD3c--CKJ_I",
-            "weight": 0.75,
-            "quote_excerpt": "I custom set the white balance for movie mode, as making that kind of color adjustment in post isn't always possible.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-maarten-heilbron-sony-a7s-ii-ilce-a7sm2-hands-on-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=uD3c--CKJ_I",
-            "weight": 0.75,
-            "quote_excerpt": "Video exposure is often best judged with zebra camera settings page one.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-maarten-heilbron-sony-a7s-ii-ilce-a7sm2-hands-on-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=uD3c--CKJ_I",
-            "weight": 0.75,
-            "quote_excerpt": "Everyone loves these picture effects, and I'd be a bigger fan if the camera saved an unadulterated RAW file along with the affected JPEG.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-matt-whoismatt-johnson-sony-a7sii-5-year-review-long-live-the-lowlight-king",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=tdi--HTZtJA",
-            "weight": 0.75,
-            "quote_excerpt": "Content-wise, a bit random, but from a pure, visual imagery standpoint, showcasing the dynamic range of this camera and its capabilities, this film was completely mind blowing to me.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-matt-whoismatt-johnson-sony-a7sii-5-year-review-long-live-the-lowlight-king",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=tdi--HTZtJA",
-            "weight": 0.75,
-            "quote_excerpt": "As I already said though, there are some things this camera did not get right.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-the-film-alliance-why-sonys-500-full-frame-camera-is-so-valuable-in-2026",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=Mhs76TJvctE",
-            "weight": 0.75,
-            "quote_excerpt": "that I noticed between the Sony a7s2 and the Sony A7 S3 is there is a different look to them just like with older sensors like the Sony a6400 when I compare it to newer camera sensors like the Sony a6700 there's a subtle difference in the way that the images produce the colors but it's enough for…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-sony-a7s-ii-hands-on-field-test-in-new-york",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=zph4Ni4TYyQ",
-            "weight": 0.75,
-            "quote_excerpt": "Still, if you're going to really push a shot in terms of, especially white balance, it might be worth recording it externally.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-sony-a7s-ii-hands-on-field-test-in-new-york",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=zph4Ni4TYyQ",
-            "weight": 0.75,
-            "quote_excerpt": "We get a lot more flexibility in post, but it does mean that we're looking at an ugly, unsharpened image with no contrast, no saturation.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-sony-a7s-ii-hands-on-field-test-in-new-york",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=zph4Ni4TYyQ",
-            "weight": 0.75,
-            "quote_excerpt": "It's very difficult to gauge exposure, white balance, and check focus.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-sony-a7s-ii-hands-on-field-test-in-new-york",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=zph4Ni4TYyQ",
-            "weight": 0.75,
-            "quote_excerpt": "So, we get a nice contrasty image while we're shooting.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-sony-a7s-ii-hands-on-field-test-in-new-york",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=zph4Ni4TYyQ",
-            "weight": 0.75,
-            "quote_excerpt": "But then going to the memory card is that beautiful, flexible, gradable image.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-sony-a7s-ii-hands-on-field-test-in-new-york",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=zph4Ni4TYyQ",
-            "weight": 0.75,
-            "quote_excerpt": "And more importantly, I'm going to get a chance to look at the images.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-zach-mayfield-forget-the-new-sony-cameras-get-this-one-instead",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=J5EGQ6wc9NY",
-            "weight": 0.75,
-            "quote_excerpt": "because that's my favorite profile on the a7s III and to my surprise even though this camera's footage is only 100 megabits per second and I believe it's 8-bit internal which I shot everything internal in DaVinci Resolve this Cameron's color is held up super well the one thing you have to make sure…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-zach-mayfield-forget-the-new-sony-cameras-get-this-one-instead",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=J5EGQ6wc9NY",
-            "weight": 0.75,
-            "quote_excerpt": "you underexpose the colors definitely fall apart a lot faster than a camera like the a7s3 but if you're exposing correctly you're good to go and there's already a ton of YouTube content out there for people that have tested out the various cine profiles and found out how to get really nice looking…",
-            "witness": "unattested"
-          }
-        ]
-      },
-      "confidence": "high",
-      "convergence": {
-        "source_count": 14,
-        "polarity_agreement": 0.429,
-        "dominant_polarity": "pos",
-        "max_source_share": 0.176,
-        "contested": true
-      },
-      "notes": [],
-      "face_quote": {
-        "quote_excerpt": "Still, if you're going to really push a shot in terms of, especially white balance, it might be worth recording it externally.",
-        "source_id": "youtube-thecamerastoretv-sony-a7s-ii-hands-on-field-test-in-new-york",
-        "url": "https://www.youtube.com/watch?v=zph4Ni4TYyQ"
       }
     },
     {
@@ -5539,8 +5758,8 @@
       "measurement": null,
       "sentiment": {
         "pos": 16,
-        "neu": 27,
-        "neg": 7,
+        "neu": 26,
+        "neg": 8,
         "total": 50,
         "sources": [
           {
@@ -5644,14 +5863,6 @@
             "source_type": "reviewer_blog",
             "url": "https://www.cameralabs.com/sony-alpha-a7s-mark-ii-review/",
             "weight": 0.75,
-            "quote_excerpt": "&nbsp; &nbsp; Continuous AF is an area where the A7r Mark II is much more at home, and in my side-by-side tests it had no.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "cameralabs-sony-alpha-a7s-mark-ii-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/sony-alpha-a7s-mark-ii-review/",
-            "weight": 0.75,
             "quote_excerpt": "problem tracking approaching cyclists with its embedded phase-detect AF system at the top speed of 5fps.",
             "witness": "unattested"
           },
@@ -5740,14 +5951,6 @@
             "source_type": "reviewer_blog",
             "url": "https://www.cameralabs.com/sony-alpha-a7s-mark-ii-review/",
             "weight": 0.75,
-            "quote_excerpt": "its contrast-based AF system, the A7s Mark II also lacks the AF Drive Speed and AF Tracking Sensitivity of the A7r Mark II and other.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "cameralabs-sony-alpha-a7s-mark-ii-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/sony-alpha-a7s-mark-ii-review/",
-            "weight": 0.75,
             "quote_excerpt": "Now I&#8217;m pleased to report the A7s II lets you select any of the AF area modes.",
             "witness": "firsthand"
           },
@@ -5788,14 +5991,6 @@
             "source_type": "reviewer_blog",
             "url": "https://www.cameralabs.com/sony-alpha-a7s-mark-ii-review/",
             "weight": 0.75,
-            "quote_excerpt": "its APSC mode, the A7r II is applying a 1.5x field reduction that means for wide coverage you&#8217;ll need even wider lenses.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "cameralabs-sony-alpha-a7s-mark-ii-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/sony-alpha-a7s-mark-ii-review/",
-            "weight": 0.75,
             "quote_excerpt": "That&#8217;s as far as the A7r II&#8217;s sensitivity can go, but the A7s II.",
             "witness": "unattested"
           },
@@ -5829,14 +6024,6 @@
             "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
             "weight": 0.75,
             "quote_excerpt": "Movie mode: an example showing how the AF often focuses on the background even when the flexible spot area is.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
-            "weight": 0.75,
-            "quote_excerpt": "Sony updated the autofocus system of the A7s II by dividing the 9 central points (out.",
             "witness": "unattested"
           },
           {
@@ -5904,12 +6091,44 @@
             "witness": "unattested"
           },
           {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "These two cameras have different focusing systems with the A7S2 sporting respectable 169 contrast detect autofocus points as compared to the A7R2's 399 phase detect and 25 contrast detect autofocus points.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "On the other hand, in bright studio lights or outside in sunshine, the speed and accuracy of the A7 R2 autofocus was borderline magical.",
+            "witness": "unattested"
+          },
+          {
             "source_id": "youtube-caleb-wojcik-sony-a7s-ii-review",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=37JfT3k8p_o",
             "weight": 0.75,
             "quote_excerpt": "While using Sony lenses, the continuous autofocus worked really well for tracking a subject, even at a low aperture like f1.8, which would be impossible to manually pull focus with.",
             "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-dustin-roams-should-you-buy-the-a7sii-2024",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=5RafhiEtGhI",
+            "weight": 0.75,
+            "quote_excerpt": "this camera is great here's a pitfall of it though the autofocus on this camera is and if it's already not doing it spotty at best I've really missed the mid to high range cameras autofocus system granted this is a 7-year-old camera it is still performing like a beast for the air but you are going…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-dustin-roams-should-you-buy-the-a7sii-2024",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=5RafhiEtGhI",
+            "weight": 0.75,
+            "quote_excerpt": "lot of focus breathing I don't care which lens you're using if you're going wide or if you're going sharp narrow like 50 mm 8500 you are going to have some issues with Focus so it's better to rely on manual focus if it's something that you can control now slowing down the 60 frames per second also…",
+            "witness": "firsthand"
           },
           {
             "source_id": "youtube-gearfocus-is-the-sony-a7s-ii-still-good-in-2023",
@@ -5945,12 +6164,12 @@
           }
         ]
       },
-      "confidence": "medium",
+      "confidence": "high",
       "convergence": {
-        "source_count": 9,
-        "polarity_agreement": 0.444,
+        "source_count": 11,
+        "polarity_agreement": 0.364,
         "dominant_polarity": "pos",
-        "max_source_share": 0.64,
+        "max_source_share": 0.58,
         "contested": true
       },
       "notes": []
@@ -5963,8 +6182,8 @@
       "sentiment": {
         "pos": 7,
         "neu": 11,
-        "neg": 14,
-        "total": 32,
+        "neg": 13,
+        "total": 31,
         "sources": [
           {
             "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
@@ -6171,14 +6390,6 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=_lXK3JdMAL0",
             "weight": 0.75,
-            "quote_excerpt": "But when we take a look at the battery life of the a7S2, you can definitely notice how terrible it is.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-shotfusion-sony-a7s-ii-in-2026-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=_lXK3JdMAL0",
-            "weight": 0.75,
             "quote_excerpt": "The camera has a tiny built-in battery.",
             "witness": "unattested"
           },
@@ -6227,16 +6438,16 @@
       "confidence": "high",
       "convergence": {
         "source_count": 13,
-        "polarity_agreement": 0.615,
+        "polarity_agreement": 0.538,
         "dominant_polarity": "neg",
-        "max_source_share": 0.281,
-        "contested": false
+        "max_source_share": 0.29,
+        "contested": true
       },
       "notes": [],
       "face_quote": {
-        "quote_excerpt": "But when we take a look at the battery life of the a7S2, you can definitely notice how terrible it is.",
-        "source_id": "youtube-shotfusion-sony-a7s-ii-in-2026-review",
-        "url": "https://www.youtube.com/watch?v=_lXK3JdMAL0"
+        "quote_excerpt": "Of course, everybody talks about the battery life on all the A7 series and it's still not great.",
+        "source_id": "youtube-thecamerastoretv-sony-a7s-ii-hands-on-field-test-in-new-york",
+        "url": "https://www.youtube.com/watch?v=zph4Ni4TYyQ"
       }
     },
     {
@@ -6245,10 +6456,10 @@
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 13,
-        "neu": 6,
+        "pos": 12,
+        "neu": 5,
         "neg": 12,
-        "total": 31,
+        "total": 29,
         "sources": [
           {
             "source_id": "cameralabs-sony-alpha-a7s-mark-ii-review",
@@ -6395,14 +6606,6 @@
             "witness": "firsthand"
           },
           {
-            "source_id": "youtube-jake-hayden-why-the-sony-a7sii-used-to-be-king",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=I2nLyzqoDQM",
-            "weight": 0.75,
-            "quote_excerpt": "much more to this than button placement and pixels hey thanks for watching I'll see you next time",
-            "witness": "firsthand"
-          },
-          {
             "source_id": "youtube-linus-tech-tips-sony-a7s-ii-camera-review-dat-low-light-performance",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=OJwMI2rczVs",
@@ -6455,14 +6658,6 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=Mhs76TJvctE",
             "weight": 0.75,
-            "quote_excerpt": "press it I'm also used to that record button being on top with all my other Sony cameras so that's a little bit difficult but I was shocked at the image quality that I was getting out of this camera and the fact that it's only $500 on eBay I wish this was available when I first started out also",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-the-film-alliance-why-sonys-500-full-frame-camera-is-so-valuable-in-2026",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=Mhs76TJvctE",
-            "weight": 0.75,
             "quote_excerpt": "needs this course covers it all after finishing I'm confident that you'll finally have Clarity over every angle and aspect that you might consider when buying a camera I'll guide you through my entire camera buying process taking you 90% of the way there that way you'll be well prepared to make…",
             "witness": "firsthand"
           },
@@ -6505,7 +6700,7 @@
         "source_count": 13,
         "polarity_agreement": 0.462,
         "dominant_polarity": "neg",
-        "max_source_share": 0.161,
+        "max_source_share": 0.172,
         "contested": true
       },
       "notes": [],
@@ -6521,19 +6716,11 @@
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 6,
-        "neu": 9,
+        "pos": 8,
+        "neu": 8,
         "neg": 5,
-        "total": 20,
+        "total": 21,
         "sources": [
-          {
-            "source_id": "cameralabs-sony-alpha-a7s-mark-ii-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/sony-alpha-a7s-mark-ii-review/",
-            "weight": 0.75,
-            "quote_excerpt": "4 Published in: Cameras , Sony cameras permalink Sony a7S Mark II Check prices at B&amp;H Recent Posts Fujifilm X-T6 review INSTAX mini Evo 2.",
-            "witness": "unattested"
-          },
           {
             "source_id": "cameralabs-sony-alpha-a7s-mark-ii-review",
             "source_type": "reviewer_blog",
@@ -6573,6 +6760,30 @@
             "weight": 0.75,
             "quote_excerpt": "Possibly the best on the market at this price range.",
             "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-dustin-roams-should-you-buy-the-a7sii-2024",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=5RafhiEtGhI",
+            "weight": 0.75,
+            "quote_excerpt": "cheaper lens but as a vlogging and filming lens for talking head stuff it is great at the price point let's talk about that too I got the a7s2 off of K camera for probably around $450 maybe 500 it is beat up visibly beat up but it functions and I'm happy with the out put of it I'm happy",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-dustin-roams-should-you-buy-the-a7sii-2024",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=5RafhiEtGhI",
+            "weight": 0.75,
+            "quote_excerpt": "for the price it is a great camera if you want something mid professional if you're really kind of breaking out of the Canon Rebel series or the Sona Alpha Series the A600 a6000 or the a6500 which are great photography cameras I'll tell you those are I still like using my a6500 for photography it's…",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-dustin-roams-should-you-buy-the-a7sii-2024",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=5RafhiEtGhI",
+            "weight": 0.75,
+            "quote_excerpt": "would say any beginner that can afford this camera rule of thumb with buying a camera in general is if you have the money buy the most expensive one you can get I don't care what brand you go with Nikon Sony you can get an old Olympus Fuji film fantastic got really cool film filters for it any of",
+            "witness": "firsthand"
           },
           {
             "source_id": "youtube-gearfocus-is-the-sony-a7s-ii-still-good-in-2023",
@@ -6621,14 +6832,6 @@
             "weight": 0.75,
             "quote_excerpt": "If you want a photo style body with very good low light performance for a good price then yes this can still be a very good option if you can find one on the used market for a good deal but keep in mind that there are limitations.",
             "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-the-film-alliance-why-sonys-500-full-frame-camera-is-so-valuable-in-2026",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=Mhs76TJvctE",
-            "weight": 0.75,
-            "quote_excerpt": "cameras have always been expensive for people who want to get into this craft and they just can't justify spending thousands of dollars on all of the extra things that come with purchasing a camera like lenses and all the hidden costs so for the past 6 months as a side hobby I've been looking into…",
-            "witness": "firsthand"
           },
           {
             "source_id": "youtube-the-film-alliance-why-sonys-500-full-frame-camera-is-so-valuable-in-2026",
@@ -6690,10 +6893,10 @@
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 10,
-        "polarity_agreement": 0.4,
-        "dominant_polarity": "neu",
-        "max_source_share": 0.25,
+        "source_count": 11,
+        "polarity_agreement": 0.455,
+        "dominant_polarity": "pos",
+        "max_source_share": 0.19,
         "contested": true
       },
       "notes": [],
@@ -6821,9 +7024,9 @@
       "measurement": null,
       "sentiment": {
         "pos": 3,
-        "neu": 2,
+        "neu": 3,
         "neg": 4,
-        "total": 9,
+        "total": 10,
         "sources": [
           {
             "source_id": "cameralabs-sony-alpha-a7s-mark-ii-review",
@@ -6848,6 +7051,14 @@
             "weight": 0.75,
             "quote_excerpt": "later probably from additional ring so it's not perfect but I will say from my experience I would trust the gh5 to survive in the Rain Over the [Music] a7s2 so the gh5 wins and ergonomics and ease of use it feels like they really listen to what people actually need in a camera and it's very welld…",
             "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "Then again, that's strictly a judgment call for still photographers.",
+            "witness": "unattested"
           },
           {
             "source_id": "youtube-digitalrev-tv-sony-a7s-ii-hands-on-review",
@@ -6901,9 +7112,104 @@
       },
       "confidence": "medium",
       "convergence": {
-        "source_count": 8,
-        "polarity_agreement": 0.375,
+        "source_count": 9,
+        "polarity_agreement": 0.333,
         "dominant_polarity": "neg",
+        "max_source_share": 0.2,
+        "contested": true
+      },
+      "notes": []
+    },
+    {
+      "axis_id": "dimensions",
+      "display_name": "Dimensions",
+      "axis_type": "detail",
+      "measurement": null,
+      "sentiment": {
+        "pos": 4,
+        "neu": 4,
+        "neg": 1,
+        "total": 9,
+        "sources": [
+          {
+            "source_id": "cameralabs-sony-alpha-a7s-mark-ii-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/sony-alpha-a7s-mark-ii-review/",
+            "weight": 0.75,
+            "quote_excerpt": "So this time, the smaller file size of the JPEGs on the A7s Mark II.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "cameralabs-sony-alpha-a7s-mark-ii-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.cameralabs.com/sony-alpha-a7s-mark-ii-review/",
+            "weight": 0.75,
+            "quote_excerpt": "reduced by 1.5 times, so you&#8217;ll need shorter focal lengths for wide coverage, but conversely the field-reduction is beneficial if you want to shoot longer.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
+            "source_type": "reviewer_blog",
+            "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
+            "weight": 0.75,
+            "quote_excerpt": "I shot and made large prints with my Nikon D700 six years ago and.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "What if you scale that 42 megapixel A7R2 image down to a 12.2 megapixel file size?",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+            "weight": 0.75,
+            "quote_excerpt": "For large prints, it's the A7R II, hands down.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-maarten-heilbron-sony-a7s-ii-ilce-a7sm2-hands-on-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=uD3c--CKJ_I",
+            "weight": 0.75,
+            "quote_excerpt": "And with the exception of the slightly small focus lever and button, they're a good size.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-matt-whoismatt-johnson-sony-a7sii-5-year-review-long-live-the-lowlight-king",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=tdi--HTZtJA",
+            "weight": 0.75,
+            "quote_excerpt": "At this point, I'd already shot several weddings with the Sony a7S II and I couldn't bear to part with this camera's size and features for a camera that was larger and made some compromises.",
+            "witness": "firsthand"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-sony-a7s-ii-hands-on-field-test-in-new-york",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=zph4Ni4TYyQ",
+            "weight": 0.75,
+            "quote_excerpt": "So, if you love that full-frame aesthetic, very shallow depth of field, especially when you're using your wide angle lenses, then this is the body for you.",
+            "witness": "unattested"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-sony-a7s-ii-hands-on-field-test-in-new-york",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=zph4Ni4TYyQ",
+            "weight": 0.75,
+            "quote_excerpt": "It's huge, but it has a real focus ring.",
+            "witness": "unattested"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 6,
+        "polarity_agreement": 0.5,
+        "dominant_polarity": "neu",
         "max_source_share": 0.222,
         "contested": true
       },
@@ -6992,85 +7298,6 @@
         "source_id": "youtube-the-film-alliance-why-sonys-500-full-frame-camera-is-so-valuable-in-2026",
         "url": "https://www.youtube.com/watch?v=Mhs76TJvctE"
       }
-    },
-    {
-      "axis_id": "dimensions",
-      "display_name": "Dimensions",
-      "axis_type": "detail",
-      "measurement": null,
-      "sentiment": {
-        "pos": 3,
-        "neu": 3,
-        "neg": 1,
-        "total": 7,
-        "sources": [
-          {
-            "source_id": "cameralabs-sony-alpha-a7s-mark-ii-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/sony-alpha-a7s-mark-ii-review/",
-            "weight": 0.75,
-            "quote_excerpt": "So this time, the smaller file size of the JPEGs on the A7s Mark II.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "cameralabs-sony-alpha-a7s-mark-ii-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.cameralabs.com/sony-alpha-a7s-mark-ii-review/",
-            "weight": 0.75,
-            "quote_excerpt": "reduced by 1.5 times, so you&#8217;ll need shorter focal lengths for wide coverage, but conversely the field-reduction is beneficial if you want to shoot longer.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "mirrorlessons-2015-11-11-sony-a7s-ii-review",
-            "source_type": "reviewer_blog",
-            "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
-            "weight": 0.75,
-            "quote_excerpt": "I shot and made large prints with my Nikon D700 six years ago and.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-maarten-heilbron-sony-a7s-ii-ilce-a7sm2-hands-on-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=uD3c--CKJ_I",
-            "weight": 0.75,
-            "quote_excerpt": "And with the exception of the slightly small focus lever and button, they're a good size.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-matt-whoismatt-johnson-sony-a7sii-5-year-review-long-live-the-lowlight-king",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=tdi--HTZtJA",
-            "weight": 0.75,
-            "quote_excerpt": "At this point, I'd already shot several weddings with the Sony a7S II and I couldn't bear to part with this camera's size and features for a camera that was larger and made some compromises.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-sony-a7s-ii-hands-on-field-test-in-new-york",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=zph4Ni4TYyQ",
-            "weight": 0.75,
-            "quote_excerpt": "So, if you love that full-frame aesthetic, very shallow depth of field, especially when you're using your wide angle lenses, then this is the body for you.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-sony-a7s-ii-hands-on-field-test-in-new-york",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=zph4Ni4TYyQ",
-            "weight": 0.75,
-            "quote_excerpt": "It's huge, but it has a real focus ring.",
-            "witness": "unattested"
-          }
-        ]
-      },
-      "confidence": "medium",
-      "convergence": {
-        "source_count": 5,
-        "polarity_agreement": 0.4,
-        "dominant_polarity": "neu",
-        "max_source_share": 0.286,
-        "contested": true
-      },
-      "notes": []
     }
   ],
   "facts": {
@@ -7104,7 +7331,7 @@
       "specs.weight": {
         "source": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q21233294",
-        "fetched_at": "2026-12-04T12:19:16.251959+00:00",
+        "fetched_at": "2026-12-13T16:36:09.585523+00:00",
         "license": "",
         "reason": "",
         "extraction": null
@@ -7112,7 +7339,7 @@
       "specs.mount": {
         "source": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q21233294",
-        "fetched_at": "2026-12-04T12:19:16.251959+00:00",
+        "fetched_at": "2026-12-13T16:36:09.585523+00:00",
         "license": "",
         "reason": "",
         "extraction": null
@@ -7120,7 +7347,7 @@
       "specs.material": {
         "source": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q21233294",
-        "fetched_at": "2026-12-04T12:19:16.251959+00:00",
+        "fetched_at": "2026-12-13T16:36:09.585523+00:00",
         "license": "",
         "reason": "",
         "extraction": null
@@ -7129,91 +7356,91 @@
     "conflicts": []
   },
   "synthesis": {
-    "consensus_paragraph": "Reviewers are most positive about handling (42% positive, 19% neutral, 39% negative across 31 claims). The most criticism lands on battery life: 22% positive, 34% neutral, 44% negative across 32 claims. Opinion is split on sensor performance (52 positive, 44 neutral, 30 negative claims).",
+    "consensus_paragraph": "Reviewers are most positive about handling (42% positive, 17% neutral, 41% negative across 29 claims). The most criticism lands on battery life: 23% positive, 35% neutral, 42% negative across 31 claims. Opinion is split on sensor performance (57 positive, 54 neutral, 31 negative claims).",
     "aspect_breakdown": [
       {
         "aspect": "video_capability",
-        "pos": 37,
+        "pos": 39,
         "neu": 105,
-        "neg": 31,
-        "total": 173
+        "neg": 30,
+        "total": 174
       },
       {
         "aspect": "sensor_performance",
-        "pos": 52,
-        "neu": 44,
-        "neg": 30,
-        "total": 126
+        "pos": 57,
+        "neu": 54,
+        "neg": 31,
+        "total": 142
       },
       {
         "aspect": "burst_buffer",
         "pos": 11,
-        "neu": 58,
+        "neu": 61,
         "neg": 10,
-        "total": 79
+        "total": 82
       },
       {
         "aspect": "generation_context",
-        "pos": 25,
+        "pos": 23,
         "neu": 30,
-        "neg": 8,
-        "total": 63
+        "neg": 9,
+        "total": 62
       },
       {
         "aspect": "mount_compat",
-        "pos": 18,
-        "neu": 34,
-        "neg": 5,
+        "pos": 21,
+        "neu": 35,
+        "neg": 4,
+        "total": 60
+      },
+      {
+        "aspect": "image_quality",
+        "pos": 16,
+        "neu": 26,
+        "neg": 15,
         "total": 57
       },
       {
         "aspect": "stabilization",
         "pos": 19,
-        "neu": 25,
+        "neu": 24,
         "neg": 10,
-        "total": 54
+        "total": 53
       },
       {
         "aspect": "evf_lcd",
-        "pos": 13,
-        "neu": 22,
-        "neg": 16,
-        "total": 51
-      },
-      {
-        "aspect": "image_quality",
         "pos": 12,
-        "neu": 25,
-        "neg": 14,
-        "total": 51
+        "neu": 23,
+        "neg": 17,
+        "total": 52
       },
       {
         "aspect": "autofocus_body",
         "pos": 16,
-        "neu": 27,
-        "neg": 7,
+        "neu": 26,
+        "neg": 8,
         "total": 50
       },
       {
         "aspect": "battery_life",
         "pos": 7,
         "neu": 11,
-        "neg": 14,
-        "total": 32
-      },
-      {
-        "aspect": "handling",
-        "pos": 13,
-        "neu": 6,
-        "neg": 12,
+        "neg": 13,
         "total": 31
       },
       {
+        "aspect": "handling",
+        "pos": 12,
+        "neu": 5,
+        "neg": 12,
+        "total": 29
+      },
+      {
         "aspect": "price",
-        "pos": 6,
-        "neu": 9,
+        "pos": 8,
+        "neu": 8,
         "neg": 5,
-        "total": 20
+        "total": 21
       },
       {
         "aspect": "weight",
@@ -7225,8 +7452,15 @@
       {
         "aspect": "build",
         "pos": 3,
-        "neu": 2,
+        "neu": 3,
         "neg": 4,
+        "total": 10
+      },
+      {
+        "aspect": "dimensions",
+        "pos": 4,
+        "neu": 4,
+        "neg": 1,
         "total": 9
       },
       {
@@ -7235,22 +7469,15 @@
         "neu": 4,
         "neg": 2,
         "total": 7
-      },
-      {
-        "aspect": "dimensions",
-        "pos": 3,
-        "neu": 3,
-        "neg": 1,
-        "total": 7
       }
     ],
     "issue_clusters": [],
     "attestation": {
-      "examined": 821,
-      "evaluated": 459,
-      "non_evaluative": 362,
+      "examined": 850,
+      "evaluated": 477,
+      "non_evaluative": 373,
       "non_evaluative_breakdown": {
-        "non_claim": 362
+        "non_claim": 373
       },
       "off_axis": 0,
       "ruleset": {
@@ -7258,7 +7485,7 @@
         "version": "",
         "ref": ""
       },
-      "receipt_line": "821 examined · 459 evaluated under askmaddi-polarity",
+      "receipt_line": "850 examined · 477 evaluated under askmaddi-polarity",
       "off_axis_line": ""
     }
   },
@@ -7283,7 +7510,7 @@
       "url": "https://www.cameralabs.com/sony-alpha-a7s-mark-ii-review/",
       "title": "Sony Alpha A7s Mark II review | Cameralabs",
       "publication_date": "",
-      "ingested_at": "2026-12-04T12:19:17.262077+00:00",
+      "ingested_at": "2026-12-13T16:36:10.684725+00:00",
       "weight": 0.75
     },
     {
@@ -7294,7 +7521,7 @@
       "url": "https://www.dxomark.com/sony-a7s-ii-sensor-review-low-light-performance-redefined/",
       "title": "Sony A7s II sensor review: Low-light performance redefined - DXOMARK",
       "publication_date": "",
-      "ingested_at": "2026-12-04T12:19:17.262096+00:00",
+      "ingested_at": "2026-12-13T16:36:10.684746+00:00",
       "weight": 0.75
     },
     {
@@ -7305,7 +7532,7 @@
       "url": "https://www.mirrorlessons.com/2015/11/11/sony-a7s-ii-review/",
       "title": "Celebrating Halloween with a true low-light &#8220;beast&#8221; &#8211; The Sony A7s II review",
       "publication_date": "",
-      "ingested_at": "2026-12-04T12:19:17.262100+00:00",
+      "ingested_at": "2026-12-13T16:36:10.684750+00:00",
       "weight": 0.75
     },
     {
@@ -7316,7 +7543,7 @@
       "url": "https://www.youtube.com/watch?v=Gk19TuyKiXc",
       "title": "Panasonic GH5 vs. Sony A7s ii Review",
       "publication_date": "",
-      "ingested_at": "2026-12-04T12:19:17.262103+00:00",
+      "ingested_at": "2026-12-13T16:36:10.684753+00:00",
       "weight": 0.75
     },
     {
@@ -7327,7 +7554,7 @@
       "url": "https://www.youtube.com/watch?v=Dk7TIqsTi8s",
       "title": "Sony A7S II Review, S-Log 3 Internal 4K",
       "publication_date": "",
-      "ingested_at": "2026-12-04T12:19:17.262106+00:00",
+      "ingested_at": "2026-12-13T16:36:10.684756+00:00",
       "weight": 0.75
     },
     {
@@ -7338,7 +7565,18 @@
       "url": "https://www.youtube.com/watch?v=nHdKP6EiMnI",
       "title": "Camera Review: Sony A7S II",
       "publication_date": "",
-      "ingested_at": "2026-12-04T12:19:17.262109+00:00",
+      "ingested_at": "2026-12-13T16:36:10.684759+00:00",
+      "weight": 0.75
+    },
+    {
+      "source_id": "youtube-bh-photo-video-pro-audio-sony-a7r-ii-vs-a7s-ii-part-1-photography-comparison",
+      "source_type": "pro",
+      "reviewer": "B&H Photo Video Pro Audio",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=n8pksExD_64",
+      "title": "Sony a7R II vs. a7S II Part 1: Photography Comparison",
+      "publication_date": "",
+      "ingested_at": "2026-12-13T16:36:10.684762+00:00",
       "weight": 0.75
     },
     {
@@ -7349,7 +7587,7 @@
       "url": "https://www.youtube.com/watch?v=37JfT3k8p_o",
       "title": "Sony a7S ii REVIEW!",
       "publication_date": "",
-      "ingested_at": "2026-12-04T12:19:17.262111+00:00",
+      "ingested_at": "2026-12-13T16:36:10.684765+00:00",
       "weight": 0.75
     },
     {
@@ -7360,7 +7598,18 @@
       "url": "https://www.youtube.com/watch?v=3Wl06iWOUAw",
       "title": "Sony a7S II Hands-on Review",
       "publication_date": "",
-      "ingested_at": "2026-12-04T12:19:17.262114+00:00",
+      "ingested_at": "2026-12-13T16:36:10.684768+00:00",
+      "weight": 0.75
+    },
+    {
+      "source_id": "youtube-dustin-roams-should-you-buy-the-a7sii-2024",
+      "source_type": "pro",
+      "reviewer": "Dustin Roams",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=5RafhiEtGhI",
+      "title": "Should you buy the A7sII | 2024",
+      "publication_date": "",
+      "ingested_at": "2026-12-13T16:36:10.684771+00:00",
       "weight": 0.75
     },
     {
@@ -7371,7 +7620,7 @@
       "url": "https://www.youtube.com/watch?v=Jb9j2FUxwQM",
       "title": "Is the Sony a7S II Still Good in 2023?",
       "publication_date": "",
-      "ingested_at": "2026-12-04T12:19:17.262117+00:00",
+      "ingested_at": "2026-12-13T16:36:10.684774+00:00",
       "weight": 0.75
     },
     {
@@ -7382,7 +7631,7 @@
       "url": "https://www.youtube.com/watch?v=LEoT1NG6-r0",
       "title": "Is The Sony A7sii Worth It Eleven Years Later",
       "publication_date": "",
-      "ingested_at": "2026-12-04T12:19:17.262119+00:00",
+      "ingested_at": "2026-12-13T16:36:10.684777+00:00",
       "weight": 0.75
     },
     {
@@ -7393,7 +7642,7 @@
       "url": "https://www.youtube.com/watch?v=I2nLyzqoDQM",
       "title": "Why the Sony A7sii used to be king",
       "publication_date": "",
-      "ingested_at": "2026-12-04T12:19:17.262122+00:00",
+      "ingested_at": "2026-12-13T16:36:10.684780+00:00",
       "weight": 0.75
     },
     {
@@ -7404,7 +7653,7 @@
       "url": "https://www.youtube.com/watch?v=OJwMI2rczVs",
       "title": "Sony a7S II Camera Review - Dat low light performance...",
       "publication_date": "",
-      "ingested_at": "2026-12-04T12:19:17.262124+00:00",
+      "ingested_at": "2026-12-13T16:36:10.684783+00:00",
       "weight": 0.75
     },
     {
@@ -7415,7 +7664,7 @@
       "url": "https://www.youtube.com/watch?v=uD3c--CKJ_I",
       "title": "Sony A7S II (ILCE -A7Sm2) hands-on review",
       "publication_date": "",
-      "ingested_at": "2026-12-04T12:19:17.262127+00:00",
+      "ingested_at": "2026-12-13T16:36:10.684785+00:00",
       "weight": 0.75
     },
     {
@@ -7426,7 +7675,7 @@
       "url": "https://www.youtube.com/watch?v=tdi--HTZtJA",
       "title": "Sony A7sii 5 Year Review: Long Live The Lowlight King",
       "publication_date": "",
-      "ingested_at": "2026-12-04T12:19:17.262129+00:00",
+      "ingested_at": "2026-12-13T16:36:10.684788+00:00",
       "weight": 0.75
     },
     {
@@ -7437,7 +7686,7 @@
       "url": "https://www.youtube.com/watch?v=_lXK3JdMAL0",
       "title": "Sony a7s II in 2026 Review",
       "publication_date": "",
-      "ingested_at": "2026-12-04T12:19:17.262131+00:00",
+      "ingested_at": "2026-12-13T16:36:10.684791+00:00",
       "weight": 0.75
     },
     {
@@ -7448,7 +7697,7 @@
       "url": "https://www.youtube.com/watch?v=Mhs76TJvctE",
       "title": "Why Sony's $500 Full Frame Camera is SO Valuable in 2026",
       "publication_date": "",
-      "ingested_at": "2026-12-04T12:19:17.262134+00:00",
+      "ingested_at": "2026-12-13T16:36:10.684798+00:00",
       "weight": 0.75
     },
     {
@@ -7459,7 +7708,7 @@
       "url": "https://www.youtube.com/watch?v=zph4Ni4TYyQ",
       "title": "Sony A7S II Hands-On Field Test (In New York!)",
       "publication_date": "",
-      "ingested_at": "2026-12-04T12:19:17.262137+00:00",
+      "ingested_at": "2026-12-13T16:36:10.684801+00:00",
       "weight": 0.75
     },
     {
@@ -7470,7 +7719,7 @@
       "url": "https://www.youtube.com/watch?v=_V4xPWcsceQ",
       "title": "Sony a7S II Review (vs a7S, a7R II, D810)",
       "publication_date": "",
-      "ingested_at": "2026-12-04T12:19:17.262140+00:00",
+      "ingested_at": "2026-12-13T16:36:10.684804+00:00",
       "weight": 0.75
     },
     {
@@ -7481,17 +7730,17 @@
       "url": "https://www.youtube.com/watch?v=J5EGQ6wc9NY",
       "title": "Forget the new Sony cameras, get this one instead.",
       "publication_date": "",
-      "ingested_at": "2026-12-04T12:19:17.262142+00:00",
+      "ingested_at": "2026-12-13T16:36:10.684806+00:00",
       "weight": 0.75
     }
   ],
   "export": {
     "permalink": "https://askmaddi.com/cards/sony-a7s-ii/",
-    "reddit": "Sony A7S II\n\nReviewers are most positive about handling (42% positive, 19% neutral, 39% negative across 31 claims). The most criticism lands on battery life: 22% positive, 34% neutral, 44% negative across 32 claims. Opinion is split on sensor performance (52 positive, 44 neutral, 30 negative claims).\n\nI pulled together all 19 reviews in one place: https://askmaddi.com/cards/sony-a7s-ii/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
-    "discord": "**Sony A7S II**\nReviewers are most positive about handling (42% positive, 19% neutral, 39% negative across 31 claims). The most criticism lands on battery life: 22% positive, 34% neutral, 44% negative across 32 claims. Opinion is split on sensor performance (52 positive, 44 neutral, 30 negative claims).\nAll 19 reviews in one place: https://askmaddi.com/cards/sony-a7s-ii/\n_(disclosure: I built this)_",
+    "reddit": "Sony A7S II\n\nReviewers are most positive about handling (42% positive, 17% neutral, 41% negative across 29 claims). The most criticism lands on battery life: 23% positive, 35% neutral, 42% negative across 31 claims. Opinion is split on sensor performance (57 positive, 54 neutral, 31 negative claims).\n\nI pulled together all 21 reviews in one place: https://askmaddi.com/cards/sony-a7s-ii/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
+    "discord": "**Sony A7S II**\nReviewers are most positive about handling (42% positive, 17% neutral, 41% negative across 29 claims). The most criticism lands on battery life: 23% positive, 35% neutral, 42% negative across 31 claims. Opinion is split on sensor performance (57 positive, 54 neutral, 31 negative claims).\nAll 21 reviews in one place: https://askmaddi.com/cards/sony-a7s-ii/\n_(disclosure: I built this)_",
     "og": {
       "title": "Sony A7S II — Reviewed",
-      "description": "Reviewers are most positive about handling (42% positive, 19% neutral, 39% negative across 31 claims). The most criticism lands on battery life: 22% positive, 34% neutral, 44% negative across 32 claims. Opinion is split on sensor performance (52 positive, 44 neutral, 30 negative claims).",
+      "description": "Reviewers are most positive about handling (42% positive, 17% neutral, 41% negative across 29 claims). The most criticism lands on battery life: 23% positive, 35% neutral, 42% negative across 31 claims. Opinion is split on sensor performance (57 positive, 54 neutral, 31 negative claims).",
       "image": null,
       "url": "https://askmaddi.com/cards/sony-a7s-ii/"
     }
