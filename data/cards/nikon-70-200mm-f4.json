@@ -22,10 +22,16 @@
     "affiliate_url": null,
     "used_market": {
       "source": "ebay",
-      "bands": {},
+      "bands": {
+        "refurbished": 322.34,
+        "pre_owned": 399.99,
+        "open_box": 800.0
+      },
       "sold_last_90d": 0,
       "search_url": null,
-      "affiliate_url": null
+      "affiliate_url": null,
+      "sample_size": 34,
+      "price_updated_at": "2026-12-15T10:11:35.313987+00:00"
     },
     "price_updated_at": "2026-12-13T13:28:51.177920+00:00"
   },
@@ -82,7 +88,8 @@
             "url": "https://www.youtube.com/watch?v=NFI4WFFg1K8",
             "weight": 0.75,
             "quote_excerpt": "Of interest though is when we look at sharpness, which is you know usually one of the main features, main categories that we want to look at when we're scoring 22 for the f 4 and 16 for the 2.8.",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-artoftheimage-nikon-70-200mm-f4-beats-the-nikon-70-200mm-f28",
@@ -90,7 +97,8 @@
             "url": "https://www.youtube.com/watch?v=NFI4WFFg1K8",
             "weight": 0.75,
             "quote_excerpt": "We're talking one wins for sharpness by a long shot.",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-artoftheimage-nikon-70-200mm-f4-beats-the-nikon-70-200mm-f28",
@@ -98,7 +106,8 @@
             "url": "https://www.youtube.com/watch?v=NFI4WFFg1K8",
             "weight": 0.75,
             "quote_excerpt": "And this just goes to what I was saying that I think the f fours are a better value and not only that, they're lighter, they cost less, and performance wise on the Nikons here, sharper.",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-dpreview-tv-dpreview-tv-tamron-70-210mm-f4-di-vc-vs-canon-70-200-f4-is-ii-nikkor-70-200",
@@ -106,7 +115,8 @@
             "url": "https://www.youtube.com/watch?v=L7LP5m15iDM",
             "weight": 0.75,
             "quote_excerpt": "want to be sharp all the time they don't care about F2.8 but like this is important you want something lightweight well you know we're also talking about a you know not just a size difference but also a cost difference as well all right I mean that this is a great professional lens it's affordable…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-dpreview-tv-dpreview-tv-tamron-70-210mm-f4-di-vc-vs-canon-70-200-f4-is-ii-nikkor-70-200",
@@ -114,7 +124,8 @@
             "url": "https://www.youtube.com/watch?v=L7LP5m15iDM",
             "weight": 0.75,
             "quote_excerpt": "finding at DPReview when they did test this lens is soft at 210mm and it's also soft at its minimum focusing distance so this is a problem you can get better macro but resolution's not going to be the best benefit yet it's gonna be a little bit hazy yeah but that being said it's actually pretty fun…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-james-brew-nikon-70-200mm-f4-vr-first-impressions-landscape-photography",
@@ -122,7 +133,8 @@
             "url": "https://www.youtube.com/watch?v=3hVejC4eGfg",
             "weight": 0.75,
             "quote_excerpt": "do is take a few test shots with the new lens and give my first impressions overall I've now taken my first few test shots with the lens I've got a set up on a tripod here and I'm pointing down at the rocks on the coast there and I've zoomed fully in at 200 millimetres and taking a few",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-james-brew-nikon-70-200mm-f4-vr-first-impressions-landscape-photography",
@@ -130,7 +142,8 @@
             "url": "https://www.youtube.com/watch?v=3hVejC4eGfg",
             "weight": 0.75,
             "quote_excerpt": "test shots at about f/8 haven't deep dived in the LCD screen and look from corner to corner I have to say the sharpness looks stunning it really does considering there's quite a bit of wind today as well but it's gusting in from time to time I think the performance looks stellar I've now switched…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-james-brew-nikon-70-200mm-f4-vr-first-impressions-landscape-photography",
@@ -138,7 +151,8 @@
             "url": "https://www.youtube.com/watch?v=3hVejC4eGfg",
             "weight": 0.75,
             "quote_excerpt": "a close look on the LCD screen again and the sharpness is really good it really is and I'm not seeing too many things that I'm unhappy with .",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-jared-polin-nikon-70-200-f4-vr-review",
@@ -146,7 +160,8 @@
             "url": "https://www.youtube.com/watch?v=_44fO2WvdB8",
             "weight": 0.75,
             "quote_excerpt": "If you shoot this at F4, it's most likely going to be sharper than the 70-200 at you know, 70-200 F4 at F4 because now you're not using you're shooting through more of the center portion of the lens, more of the sweet spot.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -154,7 +169,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "You can find this review as a written blog post on our blog site where you'll find detailed test charts on sharpness and other characteristics.",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -162,7 +178,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Sharpness near the infinity mark, the portrait distance, and in close-up shots.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -170,7 +187,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "For the infinity sharpness test, we look at three areas of the image, center, mid-frame, and corner.",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -178,7 +196,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "At 70 mm, at f4, center sharpness is already excellent with very good results in the mid-frame and good sharpness in the corners.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -186,7 +205,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "six brings the corners up to very good and by f8 the mid-frame also reaches excellent sharpness at f11 and f16 sharpness stays very good across the frame defraction starts to have small effect at f16 gets more noticeable at f-22 and becomes most apparent at f-32 the sharpest center is at f5.6 6.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -194,7 +214,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "While the best overall sharpness across the frame is at f8.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -202,7 +223,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "At 130 mm at f4 and f5.6 center sharpness is excellent and corners are very good.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -210,7 +232,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "By f8 sharpness across the entire frame becomes excellent from f11 to f16.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -218,7 +241,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Sharpness dips slightly to very good and refraction starts to kick in at f-22 and beyond.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -226,7 +250,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Peak center sharpness is at f4 while the best across the frame sharpness is again at f8.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -234,7 +259,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "At 200 mm from f4 to f8 the center remains excellent and both the midframe and corners stay consistently very good throughout.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -242,7 +268,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Peak sharpness both in the center and across the frame is reached at f8.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -250,7 +277,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Overall, the sharpness is strongest around 135 mm and weakest at 200 mm, but even then performance stays very good to excellent at all focal lengths and apertures.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -258,7 +286,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "No major weak spots, just solid optical performance across the board.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -266,7 +295,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Sharpness is excellent at all focal lengths and across all tested points.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -274,7 +304,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Starting from f4 at 200 mm, images appear less sharp compared to other focal lengths, particularly in the outer circle area.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -282,7 +313,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Stopping down by one stop results in the most noticeable improvement in sharpness there.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -290,7 +322,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "At close-up distances, sharpness is excellent at both 70 mm and 135 mm, even wide open at F4.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -298,7 +331,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "However, at 200 mm, images appear a bit softer with a slight haze over the frame.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -306,7 +340,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Stopping down to f5.6 significantly improves sharpness at 200 mm.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -314,7 +349,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "From f5.6 6 to F11, sharpness stays consistent across the frame.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -322,7 +358,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Defraction starts to impact sharpness at f-22 and f-32, but even then it remains good.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -330,7 +367,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "This affects sharpness making it less sharp at 200 mm compared to other focal lengths particularly at f4.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -338,7 +376,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Additionally, the sharpness at F4 looks a bit hazy, but improves significantly when you stop down just one click.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -346,7 +385,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "There is a very small, negligible amount of comma at wider focal lengths, which does not affect image quality.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -354,7 +394,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "An interesting thing to note is that except for 200 mm, the aperture is slightly closed even at f4 wide open.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -362,7 +403,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "The sharpness, distortion, control, vignetting, chromatic aberrations, comma, bouquet, build quality, handling, things that are not bad but are not good either.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -370,7 +412,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "This lens delivers excellent sharpness from center to corner, beautiful color rendition, fast autofocus, and highly effective vibration reduction.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -378,7 +421,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "[Music] As mentioned earlier, this review is also available in written format on our blog where you will find detailed test charts on sharpness and other characteristics.",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           }
         ]
       },
@@ -618,7 +662,8 @@
             "url": "https://www.youtube.com/watch?v=L7LP5m15iDM",
             "weight": 0.75,
             "quote_excerpt": "I could tell it's plastic right but as far as yeah but as far as plastic goes it doesn't feel horrible like I'm squeezing it and playing with it doesn't feel like there's a lot of give ok we're talking about the Tamron versus the original manufacturer so the Tamron versus the Nikon unless you…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -626,7 +671,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "The body is made of hard plastic with rubberized focus and zoom rings and a metal mount.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -634,7 +680,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "While it's not as heavy sealed as some of the larger prograde f/2.8 lenses, Nikon designed this lens with environmental sealing at critical points, including the mount in the box along with the usual plastic front and rear caps.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           }
         ]
       },
@@ -671,7 +718,8 @@
             "url": "https://www.youtube.com/watch?v=L7LP5m15iDM",
             "weight": 0.75,
             "quote_excerpt": "regions yeah usually not as hot as this hey I'm not always in the Arctic or the Antarctic but thanks for joining us pretty heinous weather crazy day we're riding sidesaddle on this horse because it burns our thighs now today we're looking at the Tamron 70-200 F4 brand new lens this is in Canon…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-dpreview-tv-dpreview-tv-tamron-70-210mm-f4-di-vc-vs-canon-70-200-f4-is-ii-nikkor-70-200",
@@ -679,7 +727,8 @@
             "url": "https://www.youtube.com/watch?v=L7LP5m15iDM",
             "weight": 0.75,
             "quote_excerpt": "along because of course we got three lenses to test here so I need help so thank you for coming so what are you using here today well I'm pretty familiar with this lens I actually still have the original version of this everyone else I know that has one of these gets it because they need a 70-200…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-dpreview-tv-dpreview-tv-tamron-70-210mm-f4-di-vc-vs-canon-70-200-f4-is-ii-nikkor-70-200",
@@ -687,7 +736,8 @@
             "url": "https://www.youtube.com/watch?v=L7LP5m15iDM",
             "weight": 0.75,
             "quote_excerpt": "so at F16 F22 at F32 I prefer to do F16 okay because past that you get a little bit of diffraction softness and this guy has a nice sun star yeah the Canon and Nikon look pretty similar right we'd get a little bit on the edge it's tough to make it work yeah I do feel the Tamron",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-james-brew-nikon-70-200mm-f4-vr-first-impressions-landscape-photography",
@@ -695,7 +745,8 @@
             "url": "https://www.youtube.com/watch?v=3hVejC4eGfg",
             "weight": 0.75,
             "quote_excerpt": "that they've put the Infinity to free meter limiter on as well when you switch that on it just makes it an absolute pleasure to use my only slight grumble of this lens is a really minor one but I feel like it lacks a tripod mount because when I was putting this on the tripod the center of gravity",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-jared-polin-nikon-70-200-f4-vr-review",
@@ -703,7 +754,8 @@
             "url": "https://www.youtube.com/watch?v=_44fO2WvdB8",
             "weight": 0.75,
             "quote_excerpt": "Jared Polin froknowsphoto.com here at Allen's Camera because the 70-200 f4 VR lens has come in from Nikon.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-jared-polin-nikon-70-200-f4-vr-review",
@@ -711,7 +763,8 @@
             "url": "https://www.youtube.com/watch?v=_44fO2WvdB8",
             "weight": 0.75,
             "quote_excerpt": "I've actually never read the manual for a lens.",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-jared-polin-nikon-70-200-f4-vr-review",
@@ -719,7 +772,8 @@
             "url": "https://www.youtube.com/watch?v=_44fO2WvdB8",
             "weight": 0.75,
             "quote_excerpt": "Um all right, so what is this lens for?",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-jared-polin-nikon-70-200-f4-vr-review",
@@ -727,7 +781,8 @@
             "url": "https://www.youtube.com/watch?v=_44fO2WvdB8",
             "weight": 0.75,
             "quote_excerpt": "Alan's Camera has all of your Nikon lenses in stock.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -735,7 +790,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "I tested this lens on a 46 MP Nikon Z7 Mark II.",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -743,7 +799,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Sample images were taken with Nikon ZF, Nikon Z6, Nikon D600, and Nikon D7200.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -751,7 +808,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Nikon doesn't offer a Zmount version.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -759,7 +817,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "If you are thinking about buying this lens, you can support our work by using the links in the description.",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           }
         ]
       },
@@ -813,7 +872,8 @@
             "url": "https://www.youtube.com/watch?v=L7LP5m15iDM",
             "weight": 0.75,
             "quote_excerpt": "to be even more affordable now you're rockin the 5DSR today this is a high-res body I've got the Nikon D850 because we are also testing the Nikon 70-200 F4 I do also want to mention guys at home that we're not doing a Canon versus Nikon that's not really the idea here what we're doing today is the…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-dpreview-tv-dpreview-tv-tamron-70-210mm-f4-di-vc-vs-canon-70-200-f4-is-ii-nikkor-70-200",
@@ -821,7 +881,8 @@
             "url": "https://www.youtube.com/watch?v=L7LP5m15iDM",
             "weight": 0.75,
             "quote_excerpt": "thank you for doing double duty and managing both lenses I appreciate no problem now you know as a final aside I mean on the Tamron the real big benefit here is the lower cost right yeah you're saving quite a bit of money especially considered when you stack up against the Nikon what do you think…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-dpreview-tv-dpreview-tv-tamron-70-210mm-f4-di-vc-vs-canon-70-200-f4-is-ii-nikkor-70-200",
@@ -829,7 +890,8 @@
             "url": "https://www.youtube.com/watch?v=L7LP5m15iDM",
             "weight": 0.75,
             "quote_excerpt": "the dollar if this is back in the day when I was buying my 70-200 I would take a close look at this one right now it is a very simple body design I mean the hood is pretty chintzy but did you find it was you know cheap feeling or like in a build quality was poor I mean",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-jared-polin-nikon-70-200-f4-vr-review",
@@ -837,7 +899,8 @@
             "url": "https://www.youtube.com/watch?v=_44fO2WvdB8",
             "weight": 0.75,
             "quote_excerpt": "That's the same price as a Sigma 70-200 2.8 OS.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-jared-polin-nikon-70-200-f4-vr-review",
@@ -845,7 +908,8 @@
             "url": "https://www.youtube.com/watch?v=_44fO2WvdB8",
             "weight": 0.75,
             "quote_excerpt": "If you're willing to spend the $1,399 bucks and you don't need a 2.8 and the key to this lens is if you're going to be doing video, if you're going to be shooting any kind of video, that VR is going to come in such handy that it's not even funny.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -853,7 +917,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "While the lens doesn't feel cheap at all, it doesn't quite have the same refined build as some of the newer Z series lenses.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -861,7 +926,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "So, if you want a Nikon lens with these specs at this price, the used market is your best bet.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           }
         ]
       },
@@ -897,7 +963,8 @@
             "url": "https://www.youtube.com/watch?v=NFI4WFFg1K8",
             "weight": 0.75,
             "quote_excerpt": "And we've got Nikon's 24 to 120 F4 VR, Canon's 24 to 105 F4 L version two.",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-dpreview-tv-dpreview-tv-tamron-70-210mm-f4-di-vc-vs-canon-70-200-f4-is-ii-nikkor-70-200",
@@ -905,7 +972,8 @@
             "url": "https://www.youtube.com/watch?v=L7LP5m15iDM",
             "weight": 0.75,
             "quote_excerpt": "We've got ourselves the brand new Tamron 70-200 F4 and we're gonna see how it stacks up against the competition but don't forget that Canon have just come out with a brand new 70-200 f4 and it promises to be way better than the original and Nikon also have a current 70-200 f4 on the market let's…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-dpreview-tv-dpreview-tv-tamron-70-210mm-f4-di-vc-vs-canon-70-200-f4-is-ii-nikkor-70-200",
@@ -913,7 +981,8 @@
             "url": "https://www.youtube.com/watch?v=L7LP5m15iDM",
             "weight": 0.75,
             "quote_excerpt": "and yeah if you're shooting wildlife and sports again more reason why if that's a serious pursuit for you might be better off with the original manufacturers yes okay so looking at bouquet we shot the merry-go-round I mean again this is subjective stuff right everybody's have a different look but I…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           }
         ]
       },
@@ -948,7 +1017,8 @@
             "url": "https://www.youtube.com/watch?v=3hVejC4eGfg",
             "weight": 0.75,
             "quote_excerpt": "gone for is just over 800 grams that is a fair difference for an already quite heavy camera bag and in the end I couldn't justify the weight differential I came to the conclusion that F 2.8 glass is just not necessary for me I'm not going to be sure and astrophotography at those focal ranges and…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-james-brew-nikon-70-200mm-f4-vr-first-impressions-landscape-photography",
@@ -956,7 +1026,8 @@
             "url": "https://www.youtube.com/watch?v=3hVejC4eGfg",
             "weight": 0.75,
             "quote_excerpt": "is other than that it's hard to fault this really it packs monstrous capability and power into a really lightweight unit I don't regret getting this at all and I couldn't imagine having an F 2.8 lens which is pretty much double the weight of this it just really would have been a waste of time for…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-jared-polin-nikon-70-200-f4-vr-review",
@@ -964,7 +1035,8 @@
             "url": "https://www.youtube.com/watch?v=_44fO2WvdB8",
             "weight": 0.75,
             "quote_excerpt": "It's a lighter lens than the 70-200 2.8 VR, but that's to be expected.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-jared-polin-nikon-70-200-f4-vr-review",
@@ -972,7 +1044,8 @@
             "url": "https://www.youtube.com/watch?v=_44fO2WvdB8",
             "weight": 0.75,
             "quote_excerpt": "It's not as heavy as a 70-200 2.8.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -980,7 +1053,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "This lens is a lightweight telephoto zoom with solid performance and there is a lot to love about it.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           }
         ]
       },
@@ -1016,7 +1090,8 @@
             "url": "https://www.youtube.com/watch?v=3hVejC4eGfg",
             "weight": 0.75,
             "quote_excerpt": "there's not much distortion that I can tell vignette looks quite light the reviews were right on this that it's hard to fault it really it's a great bit of kit now I may be wrong but I believe the VR system used in this lens is nickens most up-to-date vr system now I've just taken some test VR…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1024,7 +1099,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Lens distortion camera distortion control was off during the tests.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1032,7 +1108,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "The Nikon AFS 70 to 200 mm F4G shows visible barrel distortion at the wide end 70 mm which requires a plus 7 correction in Lightroom and Photoshop.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1040,7 +1117,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Distortion between 85 mm to 105 mm are very small and can be ignored.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1048,7 +1126,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "The distortion become more visible from 135 mm.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           }
         ]
       },
@@ -1079,7 +1158,8 @@
             "url": "https://www.youtube.com/watch?v=L7LP5m15iDM",
             "weight": 0.75,
             "quote_excerpt": "sweltering Sun light but also because the low-light gives us a good test for image stabilization now the Tamron 70-210 advertises four stops of VC the Nikkor with their VR system four stops as well and the Canon claims five we're gonna do a bunch of tests comparing notes and see how they all come…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-jared-polin-nikon-70-200-f4-vr-review",
@@ -1087,7 +1167,8 @@
             "url": "https://www.youtube.com/watch?v=_44fO2WvdB8",
             "weight": 0.75,
             "quote_excerpt": "You can see that it vignettes a little bit at F4.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-jared-polin-nikon-70-200-f4-vr-review",
@@ -1095,7 +1176,8 @@
             "url": "https://www.youtube.com/watch?v=_44fO2WvdB8",
             "weight": 0.75,
             "quote_excerpt": "You can see the darkness and the vignetting around the corners.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1103,7 +1185,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Vignetting at 70 mm, vignetting is well controlled even at f4.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1111,7 +1194,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "The light fall off is only noticeable in situations with uniform lighting like snowy or overcast scenes with lots of sky.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1119,7 +1203,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "From f5.6 onward, vignetting becomes barely noticeable.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1127,7 +1212,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "At 135 mm, vignetting is more pronounced.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1135,7 +1221,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "At 200 mm, vignetting falls somewhere between the 70 mm and 135 mm performance.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1143,7 +1230,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "At f4, there is noticeable light fall off, though not as much as at 135 mm f4.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1151,7 +1239,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "For these tests, the Nikon Z camera's vignette control was set to normal.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1159,7 +1248,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "However, you might notice a bit of halo around the edges, especially away from the center along with some noticeable optical vignetting.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           }
         ]
       },
@@ -1190,7 +1280,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "There is a modest amount of longitudinal chromatic aberration.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1198,7 +1289,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Lateral chromatic aberration is very well corrected as you can see in these 100% cropped images from image corners.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           }
         ]
       },
@@ -1223,7 +1315,8 @@
             "url": "https://www.youtube.com/watch?v=L7LP5m15iDM",
             "weight": 0.75,
             "quote_excerpt": "maybe it's a little more prone to flare but that can be interesting in your photo or can wreck it would depend funny thing is it's a 70-200 I don't typically shoot those at the Sun get a Sun star with usually a wide angle so always ultra-wide alright so we've come inside not just to get out of the",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-james-brew-nikon-70-200mm-f4-vr-first-impressions-landscape-photography",
@@ -1231,7 +1324,8 @@
             "url": "https://www.youtube.com/watch?v=3hVejC4eGfg",
             "weight": 0.75,
             "quote_excerpt": "but utterly lousy perhaps Cape photography unless you're prepared to get up really early in the morning to catch a sunrise or go for the dusk shots around sunset the light during the majority of the day is rubbish so I'm not going to get any good shots today I'm not even going to try what I am…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1239,7 +1333,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Let's look at the points of interest for portraits at portrait distance.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1247,7 +1342,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "In these shots you will notice slight focus shift at 200 mm which is a common sign of spherical aberrations.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1255,7 +1351,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Another clear sign of spherical aberration.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1263,7 +1360,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Zoom lenses are generally more prone to flare and glare, especially those with complex optical designs that have a lot of glass to air surfaces like this one.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1271,7 +1369,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "In more challenging lighting situations, like shooting directly into a bright light source at certain angles or with the sun just outside the frame, you may still see noticeable flares and wailing glare.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1279,7 +1378,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Sun stars aren't a standout feature of this lens.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1287,7 +1387,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Telephoto lenses in general don't create strong sun stars, and this one with its nine rounded aperture blades is no exception.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1295,7 +1396,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Like many other telephoto zooms, its performance when it comes to sun stars is relatively weak.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1303,7 +1405,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Flare resistance, focus breathing, autofocus performance, things with room for improvement, sun stars, spherical aberration at 200 mm focal length.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           }
         ]
       },
@@ -1334,7 +1437,8 @@
             "url": "https://www.youtube.com/watch?v=L7LP5m15iDM",
             "weight": 0.75,
             "quote_excerpt": "the frame my internal bias was prepared for the Canon to have the best bokeh right and once this other Tamron run it's just a no-brainer that it's nice and smooth I prefer that hey everyone it's Jordan to talk about some things that are important if you're using these three lenses for video and…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-dpreview-tv-dpreview-tv-tamron-70-210mm-f4-di-vc-vs-canon-70-200-f4-is-ii-nikkor-70-200",
@@ -1342,7 +1446,8 @@
             "url": "https://www.youtube.com/watch?v=L7LP5m15iDM",
             "weight": 0.75,
             "quote_excerpt": "Tamron but the Canon is a better lens not only overall but also wide open however overall as you saw the bokeh was pleasing you know vignetting minimal chromatic aberrations well handled they did a great job now unfortunately there aren't any comparisons versus the Nikon 70-200 F4 but we did a lot…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-jared-polin-nikon-70-200-f4-vr-review",
@@ -1350,7 +1455,8 @@
             "url": "https://www.youtube.com/watch?v=_44fO2WvdB8",
             "weight": 0.75,
             "quote_excerpt": "And you can take a look at this bokeh and see whatever it is that you want to see.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-jared-polin-nikon-70-200-f4-vr-review",
@@ -1358,7 +1464,8 @@
             "url": "https://www.youtube.com/watch?v=_44fO2WvdB8",
             "weight": 0.75,
             "quote_excerpt": "If you're shooting handheld at a tenth of a second and you're shooting a basketball game, well, the bleachers are going to be nice and sharp in the background, but the subject is going to still blur.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1366,7 +1473,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Let's first take a look at the bokeh highlights.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1374,7 +1482,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Now, let's take a closer look at the background blur at different distances.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1382,7 +1491,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "[Music] A lot of people assume that a lens with a four maximum aperture can't produce smooth creamy bouquet.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           }
         ]
       },
@@ -1418,7 +1528,8 @@
             "url": "https://www.youtube.com/watch?v=_44fO2WvdB8",
             "weight": 0.75,
             "quote_excerpt": "Uh the color isn't anything spectacular, and the reason the color's not spectacular, it was an extremely overcast day, as you can tell from an image like this.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           }
         ]
       },
@@ -1443,7 +1554,8 @@
             "url": "https://www.youtube.com/watch?v=_44fO2WvdB8",
             "weight": 0.75,
             "quote_excerpt": "So, 67 mm filter thread.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-jared-polin-nikon-70-200-f4-vr-review",
@@ -1451,7 +1563,8 @@
             "url": "https://www.youtube.com/watch?v=_44fO2WvdB8",
             "weight": 0.75,
             "quote_excerpt": "I don't use filters on lenses.",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-jared-polin-nikon-70-200-f4-vr-review",
@@ -1459,7 +1572,8 @@
             "url": "https://www.youtube.com/watch?v=_44fO2WvdB8",
             "weight": 0.75,
             "quote_excerpt": "Don't let Alan know that I said that, but I don't use filters.",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-jared-polin-nikon-70-200-f4-vr-review",
@@ -1467,7 +1581,8 @@
             "url": "https://www.youtube.com/watch?v=_44fO2WvdB8",
             "weight": 0.75,
             "quote_excerpt": "The only filter I would use is a circular polarizer, which I'm actually going to buy while I'm here.",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           }
         ]
       },
@@ -1492,7 +1607,8 @@
             "url": "https://www.youtube.com/watch?v=L7LP5m15iDM",
             "weight": 0.75,
             "quote_excerpt": "a pretty good job now the Tamron we actually have talked about because this kind of a mixed bag it does give you the extra focal length and it does have a better minimum focusing distance so this is what I was shooting with the Canon but with the Tamron I had to move in about a foot however we're",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-jared-polin-nikon-70-200-f4-vr-review",
@@ -1500,7 +1616,8 @@
             "url": "https://www.youtube.com/watch?v=_44fO2WvdB8",
             "weight": 0.75,
             "quote_excerpt": "Here's a size comparison next to the 70-200 2.8.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1508,7 +1625,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "One thing that stood out to me was the overall length of the lens compared to its diameter.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1516,7 +1634,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "Add the large lens hood and it gets even longer.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1524,7 +1643,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "The zoom ring located closest to the camera is also quite wide and marked with focal lengths at 70, 85, 105, 135, and 200 mm with the numbers painted directly onto the ring.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1532,7 +1652,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "The 1 m minimum focusing distance gives you a maximum magnification of 0.274 times at 200 mm focal length.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1540,7 +1661,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "You get a substantial lens hood and a soft velvetike close pouch.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-pr-reviews-reviewtest-nikon-af-s-nikkor-70-200mm-f4g-ed-vr",
@@ -1548,7 +1670,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "The Nikon AFS Nicor 70 to 200 mm F4G experiences some spherical aberrations at its longest focal length 200 mm.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           }
         ]
       },
@@ -1579,7 +1702,8 @@
             "url": "https://www.youtube.com/watch?v=L7LP5m15iDM",
             "weight": 0.75,
             "quote_excerpt": "it does taste like pineapple so good so I just want to mention how the Tamron 70-210 puts the zoom collar at the front of the lens and the manual focus closer to the rear and that's gonna be opposite from both the cannon and the Nikon now when it comes to the Nikon 70-200 F4 it operates the way",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           }
         ]
       },
@@ -1604,7 +1728,8 @@
             "url": "https://www.youtube.com/watch?v=A8eTOzhFx5c",
             "weight": 0.75,
             "quote_excerpt": "The autofocus uses Nikon's silent wave motor technology and the minimum focusing distance is 1 m.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           }
         ]
       },

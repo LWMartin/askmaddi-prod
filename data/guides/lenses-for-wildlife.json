@@ -1279,22 +1279,22 @@
     },
     {
       "card_id": "canon-400mm-f5-6",
-      "display_name": "Canon 400mm f5.6",
+      "display_name": "Canon EF 400mm f/5.6L USM",
       "rankable": true,
-      "score": 1.1809,
+      "score": 1.4576,
       "mention_boost": 0.0,
       "rationale": [
         {
           "axis": "optical_performance",
           "weight": 3,
-          "s": 0.0741,
-          "pos": 38,
-          "neg": 32,
-          "total": 81,
+          "s": 0.1525,
+          "pos": 30,
+          "neg": 21,
+          "total": 59,
           "confidence": "low",
           "contested": false,
           "thin": false,
-          "contribution": 0.2222,
+          "contribution": 0.4576,
           "top_sources": [
             {
               "source_id": "youtube-andrew-balcombe-canon-400mm-f56-l-lens-field-review-after-1-year",
@@ -1320,14 +1320,14 @@
         {
           "axis": "handling",
           "weight": 2,
-          "s": 0.1579,
-          "pos": 7,
-          "neg": 4,
-          "total": 19,
+          "s": 0.0833,
+          "pos": 4,
+          "neg": 3,
+          "total": 12,
           "confidence": "low",
           "contested": true,
-          "thin": false,
-          "contribution": 0.3158,
+          "thin": true,
+          "contribution": 0.1667,
           "top_sources": [
             {
               "source_id": "youtube-andrew-balcombe-canon-400mm-f56-l-lens-field-review-after-1-year",
@@ -1353,14 +1353,14 @@
         {
           "axis": "build",
           "weight": 2,
-          "s": -0.4286,
+          "s": -0.3333,
           "pos": 1,
-          "neg": 4,
-          "total": 7,
+          "neg": 3,
+          "total": 6,
           "confidence": "low",
           "contested": true,
           "thin": true,
-          "contribution": -0.8571,
+          "contribution": -0.6667,
           "top_sources": [
             {
               "source_id": "youtube-andrew-balcombe-canon-400mm-f56-l-lens-field-review-after-1-year",
@@ -1421,8 +1421,8 @@
           "weight": 1,
           "s": -0.5,
           "pos": 1,
-          "neg": 6,
-          "total": 10,
+          "neg": 5,
+          "total": 8,
           "confidence": "low",
           "contested": false,
           "thin": true,
@@ -1453,20 +1453,14 @@
           "axis": "color_rendition",
           "weight": 1,
           "s": 1.0,
-          "pos": 5,
+          "pos": 2,
           "neg": 0,
-          "total": 5,
+          "total": 2,
           "confidence": "low",
           "contested": false,
           "thin": true,
           "contribution": 1.0,
           "top_sources": [
-            {
-              "source_id": "youtube-david-santiago-canon-400mm-f28-is-usm-review-overview",
-              "url": "https://www.youtube.com/watch?v=nR5MJ61dlMQ",
-              "witness": "firsthand",
-              "quote": "sort of alluded to this but uh earlier why would you get something like this I think the obvious answer is image quality which means a lot of different things to a lot of different people but the basics are image sharpne…"
-            },
             {
               "source_id": "web-web-20051124062545id_-http-wwwthe-digital-picturecom80-reviews-canon-ef-400m",
               "url": "https://web.archive.org/web/20051124062545id_/http://www.the-digital-picture.com:80/Reviews/Canon-EF-400mm-f-5.6-L-USM-Lens-Review.aspx",
@@ -1487,6 +1481,7 @@
         "af_performance"
       ],
       "thin_axes": [
+        "handling",
         "build",
         "chromatic_aberration",
         "bokeh",
@@ -1494,9 +1489,196 @@
       ],
       "flags": [
         "missing weighted axes: af_performance",
-        "thin (< 15 claims): build, chromatic_aberration, bokeh, color_rendition"
+        "thin (< 15 claims): handling, build, chromatic_aberration, bokeh, color_rendition"
       ],
       "rank": 7
+    },
+    {
+      "card_id": "canon-600mm-f11",
+      "display_name": "Canon RF 600mm f/11 IS STM",
+      "rankable": true,
+      "score": 1.419,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "optical_performance",
+          "weight": 3,
+          "s": 0.2,
+          "pos": 5,
+          "neg": 3,
+          "total": 10,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.6,
+          "top_sources": [
+            {
+              "source_id": "youtube-bernard-brunet-canon-600mm-f11-is-for-landscape-photographer",
+              "url": "https://www.youtube.com/watch?v=LiIdNvXZ3zI",
+              "witness": "firsthand",
+              "quote": "you got to be careful there but overall very happy very sharp it was amazing very sharp um very light pair with the mirrorless canon system is just amazing it's just amazing so if you're thinking about getting this lens …"
+            },
+            {
+              "source_id": "youtube-david-motion-works-canon-rf-600mm-f11-what-this-lens-can-actually-do",
+              "url": "https://www.youtube.com/watch?v=ccQqHt2QU9g",
+              "witness": "firsthand",
+              "quote": "In my experience, contrast and subject separation can feel more limited, and overall image quality doesn't match what you get on a full-frame."
+            },
+            {
+              "source_id": "youtube-dpreview-tv-the-best-first-lens-for-wildlife-canon-rf-600mm-f11-review",
+              "url": "https://www.youtube.com/watch?v=JPIkPiPzCzE",
+              "witness": "firsthand",
+              "quote": "aware of this limitation when you're focusing with this lens to get the best results so when we talk about image quality and sharpness first off the 600 millimeter has a good stabilizer in conjunction with the body i fel…"
+            }
+          ],
+          "axis_display": "Optical Performance"
+        },
+        {
+          "axis": "handling",
+          "weight": 2,
+          "s": 0.1429,
+          "pos": 2,
+          "neg": 1,
+          "total": 7,
+          "confidence": "low",
+          "contested": true,
+          "thin": true,
+          "contribution": 0.2857,
+          "top_sources": [
+            {
+              "source_id": "youtube-dpreview-tv-the-best-first-lens-for-wildlife-canon-rf-600mm-f11-review",
+              "url": "https://www.youtube.com/watch?v=JPIkPiPzCzE",
+              "witness": "firsthand",
+              "quote": "an affordable lens it does feel quite well built i love that we've got a command ring on there that's excellent manual focus is really well dampened and the usual controls here on the side for focus stabilizer and focus …"
+            },
+            {
+              "source_id": "youtube-lets-click-photography-canon-rf-600mm-f11-is",
+              "url": "https://www.youtube.com/watch?v=hWyI1ZaX3h8",
+              "witness": "firsthand",
+              "quote": "stabilizer on an off switch in terms of features that's pretty much everything covered so let's go and take some shots [Music] now another feature actually exists on the lens barrel is the built-in tripod mount now when …"
+            }
+          ],
+          "axis_display": "Handling"
+        },
+        {
+          "axis": "build",
+          "weight": 2,
+          "s": 0.1,
+          "pos": 3,
+          "neg": 2,
+          "total": 10,
+          "confidence": "low",
+          "contested": true,
+          "thin": true,
+          "contribution": 0.2,
+          "top_sources": [
+            {
+              "source_id": "youtube-bernard-brunet-canon-600mm-f11-is-for-landscape-photographer",
+              "url": "https://www.youtube.com/watch?v=LiIdNvXZ3zI",
+              "witness": "firsthand",
+              "quote": "and again maybe you're comfortable with a high iso and go for it but you know what f11 inside an arena for example uh hockey game something like that inside sport i don't know but i'm not a sport shooter so you tell me b…"
+            },
+            {
+              "source_id": "youtube-retired-geek-canon-rf-600mm-f11",
+              "url": "https://www.youtube.com/watch?v=08s9UShbQ-E",
+              "witness": "firsthand",
+              "quote": "when you see the phrase f11 you're thinking well it's not going to be a very good lens you know f11 is pretty narrow filled of view and uh low light is you know questionable and it just may not fit the bill but I'm here …"
+            },
+            {
+              "source_id": "youtube-david-motion-works-canon-rf-600mm-f11-what-this-lens-can-actually-do",
+              "url": "https://www.youtube.com/watch?v=ccQqHt2QU9g",
+              "witness": "unattested",
+              "quote": "In ideal conditions, though, this lens is fun to use and performs well for the cost."
+            }
+          ],
+          "axis_display": "Build Quality"
+        },
+        {
+          "axis": "chromatic_aberration",
+          "weight": 1,
+          "s": 0.0,
+          "pos": 0,
+          "neg": 0,
+          "total": 2,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.0,
+          "top_sources": [
+            {
+              "source_id": "photoreview-reviews-mirrorless-lenses-mirrorless-lenses-full-frame-canon-rf-600m",
+              "url": "https://www.photoreview.com.au/reviews/mirrorless-lenses/mirrorless-lenses-full-frame/canon-rf-600mm-f-11-is-stm-lens/",
+              "witness": "unattested",
+              "quote": "The review lens also appeared to be free from chromatic aberration, as shown in."
+            }
+          ],
+          "axis_display": "Chromatic Aberration"
+        },
+        {
+          "axis": "bokeh",
+          "weight": 1,
+          "s": 0.3333,
+          "pos": 3,
+          "neg": 1,
+          "total": 6,
+          "confidence": "low",
+          "contested": true,
+          "thin": true,
+          "contribution": 0.3333,
+          "top_sources": [
+            {
+              "source_id": "youtube-dpreview-tv-the-best-first-lens-for-wildlife-canon-rf-600mm-f11-review",
+              "url": "https://www.youtube.com/watch?v=JPIkPiPzCzE",
+              "witness": "firsthand",
+              "quote": "soft backgrounds i was very pleased with the look of the bouquet as things transition from out of focus back into focus and the overall bouquet because there's no aperture blades to worry about is nice and round so i fou…"
+            },
+            {
+              "source_id": "youtube-lets-click-photography-canon-rf-600mm-f11-is",
+              "url": "https://www.youtube.com/watch?v=hWyI1ZaX3h8",
+              "witness": "unattested",
+              "quote": "center square of the viewfinder and although it's still fantastic auto focusing that is quite limiting [Music] [Applause] now because this is a fixed f11 aperture it actually comes with a bladeless design which means tha…"
+            }
+          ],
+          "axis_display": "Bokeh"
+        },
+        {
+          "axis": "color_rendition",
+          "weight": 1,
+          "s": 0.0,
+          "pos": 0,
+          "neg": 0,
+          "total": 3,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.0,
+          "top_sources": [
+            {
+              "source_id": "photoreview-reviews-mirrorless-lenses-mirrorless-lenses-full-frame-canon-rf-600m",
+              "url": "https://www.photoreview.com.au/reviews/mirrorless-lenses/mirrorless-lenses-full-frame/canon-rf-600mm-f-11-is-stm-lens/",
+              "witness": "unattested",
+              "quote": "and the subject, the more haze will intrude between them and reduce contrast and colour saturation in the scene."
+            }
+          ],
+          "axis_display": "Color Rendition"
+        }
+      ],
+      "missing_axes": [
+        "af_performance"
+      ],
+      "thin_axes": [
+        "optical_performance",
+        "handling",
+        "build",
+        "chromatic_aberration",
+        "bokeh",
+        "color_rendition"
+      ],
+      "flags": [
+        "missing weighted axes: af_performance",
+        "thin (< 15 claims): optical_performance, handling, build, chromatic_aberration, bokeh, color_rendition"
+      ],
+      "rank": 8
     },
     {
       "card_id": "sigma-16-300mm-f3-5",
@@ -1702,7 +1884,186 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): color_rendition"
       ],
-      "rank": 8
+      "rank": 9
+    },
+    {
+      "card_id": "canon-28-300mm-f3-5",
+      "display_name": "Canon EF 28-300mm f/3.5-5.6L IS USM",
+      "rankable": true,
+      "score": 0.6848,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "optical_performance",
+          "weight": 3,
+          "s": 0.0227,
+          "pos": 20,
+          "neg": 19,
+          "total": 44,
+          "confidence": "low",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.0682,
+          "top_sources": [
+            {
+              "source_id": "youtube-top-5-tech-giant-canon-ef-28-300mm-f35-56l-is-usm-ultimate-travel-lens",
+              "url": "https://www.youtube.com/watch?v=fJkA4pANzJc",
+              "witness": "unattested",
+              "quote": "need let's dive into the lens itself that 28 to 300 mm range is seriously impressive imagine capturing sweeping Landscapes and then zooming in to isolate distant Wildlife all without swapping lenses That's The Power of t…"
+            }
+          ],
+          "axis_display": "Optical Performance"
+        },
+        {
+          "axis": "handling",
+          "weight": 2,
+          "s": 0.1333,
+          "pos": 7,
+          "neg": 5,
+          "total": 15,
+          "confidence": "low",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.2667,
+          "top_sources": [
+            {
+              "source_id": "youtube-top-5-tech-giant-canon-ef-28-300mm-f35-56l-is-usm-ultimate-travel-lens",
+              "url": "https://www.youtube.com/watch?v=fJkA4pANzJc",
+              "witness": "unattested",
+              "quote": "you're looking for a Do-it all travel lens this is definitely worth considering just remember to manage your expectations regarding image quality compar to prime lenses this lens is about convenience and versatility and …"
+            },
+            {
+              "source_id": "youtube-voltvibe-sk-canon-ef-28-300mm-f35-56l-is-usm-the-ultimate-all-in-one-travel-beast",
+              "url": "https://www.youtube.com/watch?v=WziLQHqoFhA",
+              "witness": "unattested",
+              "quote": "It feels dense, reassuringly solid in the hand, and demands a sturdy camera body to balance things out."
+            }
+          ],
+          "axis_display": "Handling"
+        },
+        {
+          "axis": "build",
+          "weight": 2,
+          "s": 0.125,
+          "pos": 4,
+          "neg": 3,
+          "total": 8,
+          "confidence": "low",
+          "contested": true,
+          "thin": true,
+          "contribution": 0.25,
+          "top_sources": [
+            {
+              "source_id": "youtube-top-5-tech-giant-canon-ef-28-300mm-f35-56l-is-usm-ultimate-travel-lens",
+              "url": "https://www.youtube.com/watch?v=fJkA4pANzJc",
+              "witness": "unattested",
+              "quote": "quite flimsy and won't provide much stability overall this bundle offers a lot of value the Canon 28 to 300 mm lens is a fantastic option for travelers who want a single lens solution it's not perfect but the versatility…"
+            },
+            {
+              "source_id": "youtube-voltvibe-sk-canon-ef-28-300mm-f35-56l-is-usm-the-ultimate-all-in-one-travel-beast",
+              "url": "https://www.youtube.com/watch?v=WziLQHqoFhA",
+              "witness": "unattested",
+              "quote": "But once it's mounted, that massive zoom range from a clean wide angle all the way to a punchy 300 mm means swapping glass in dusty or rainy environments becomes a thing of the past."
+            }
+          ],
+          "axis_display": "Build Quality"
+        },
+        {
+          "axis": "chromatic_aberration",
+          "weight": 1,
+          "s": -0.5,
+          "pos": 0,
+          "neg": 3,
+          "total": 6,
+          "confidence": "low",
+          "contested": true,
+          "thin": true,
+          "contribution": -0.5,
+          "top_sources": [
+            {
+              "source_id": "youtube-apertureonepointfour-canon-ef-28-300mm-l-is-usm-35-56-real-world-review-sample-images-fr",
+              "url": "https://www.youtube.com/watch?v=TItgFp9TjW0",
+              "witness": "unattested",
+              "quote": "[Music] That said, chromatic aberrations are still clearly visible at 35 m, especially along high contrast edges near bright areas."
+            },
+            {
+              "source_id": "youtube-apertureonepointfour-the-ultimate-one-lens-solution-canon-28-300mm-l-re-tested-on-the-eo",
+              "url": "https://www.youtube.com/watch?v=8ZvsHsdKlBw",
+              "witness": "unattested",
+              "quote": "If you look closely, you'll see that the color fringing isn't just a simple purple line."
+            }
+          ],
+          "axis_display": "Chromatic Aberration"
+        },
+        {
+          "axis": "bokeh",
+          "weight": 1,
+          "s": -0.4,
+          "pos": 1,
+          "neg": 3,
+          "total": 5,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": -0.4,
+          "top_sources": [
+            {
+              "source_id": "youtube-aleksandr-usovich-the-best-canon-ef-travel-lens-that-money-can-buy-with-photo-samples-ca",
+              "url": "https://www.youtube.com/watch?v=cEdrsCpsnII",
+              "witness": "firsthand",
+              "quote": "your application i love this lens it's on my 1d mark ii almost all the time besides just the prime 50 sigma but check out the sample videos and pictures to see if this is what you're looking for if you're looking for bok…"
+            },
+            {
+              "source_id": "youtube-apertureonepointfour-the-ultimate-one-lens-solution-canon-28-300mm-l-re-tested-on-the-eo",
+              "url": "https://www.youtube.com/watch?v=8ZvsHsdKlBw",
+              "witness": "firsthand",
+              "quote": "First, I want to show you a shot with some very obvious blur."
+            },
+            {
+              "source_id": "youtube-apertureonepointfour-canon-ef-28-300mm-l-is-usm-35-56-real-world-review-sample-images-fr",
+              "url": "https://www.youtube.com/watch?v=TItgFp9TjW0",
+              "witness": "reported",
+              "quote": "Other features include a circular aperture for smoother, more pleasing background blur, or that creamy bokeh everyone loves and a tough water and dust resistant build that according to Canon's website ensures reliable pe…"
+            }
+          ],
+          "axis_display": "Bokeh"
+        },
+        {
+          "axis": "color_rendition",
+          "weight": 1,
+          "s": 1.0,
+          "pos": 2,
+          "neg": 0,
+          "total": 2,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 1.0,
+          "top_sources": [
+            {
+              "source_id": "youtube-voltvibe-sk-canon-ef-28-300mm-f35-56l-is-usm-the-ultimate-all-in-one-travel-beast",
+              "url": "https://www.youtube.com/watch?v=WziLQHqoFhA",
+              "witness": "unattested",
+              "quote": "Keeping contrast punchy and details sharp."
+            }
+          ],
+          "axis_display": "Color Rendition"
+        }
+      ],
+      "missing_axes": [
+        "af_performance"
+      ],
+      "thin_axes": [
+        "build",
+        "chromatic_aberration",
+        "bokeh",
+        "color_rendition"
+      ],
+      "flags": [
+        "missing weighted axes: af_performance",
+        "thin (< 15 claims): build, chromatic_aberration, bokeh, color_rendition"
+      ],
+      "rank": 10
     },
     {
       "card_id": "nikon-600mm-f4",
@@ -1856,203 +2217,7 @@
         "missing weighted axes: af_performance, chromatic_aberration",
         "thin (< 15 claims): optical_performance, handling, build, bokeh, color_rendition"
       ],
-      "rank": 9
-    },
-    {
-      "card_id": "canon-600mm-f11",
-      "display_name": "Canon RF 600mm f/11 IS STM",
-      "rankable": true,
-      "score": 0.6172,
-      "mention_boost": 0.0,
-      "rationale": [
-        {
-          "axis": "optical_performance",
-          "weight": 3,
-          "s": 0.1034,
-          "pos": 14,
-          "neg": 11,
-          "total": 29,
-          "confidence": "low",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.3103,
-          "top_sources": [
-            {
-              "source_id": "youtube-bernard-brunet-canon-600mm-f11-is-for-landscape-photographer",
-              "url": "https://www.youtube.com/watch?v=LiIdNvXZ3zI",
-              "witness": "firsthand",
-              "quote": "you got to be careful there but overall very happy very sharp it was amazing very sharp um very light pair with the mirrorless canon system is just amazing it's just amazing so if you're thinking about getting this lens …"
-            },
-            {
-              "source_id": "youtube-david-motion-works-canon-rf-600mm-f11-what-this-lens-can-actually-do",
-              "url": "https://www.youtube.com/watch?v=ccQqHt2QU9g",
-              "witness": "firsthand",
-              "quote": "In my experience, contrast and subject separation can feel more limited, and overall image quality doesn't match what you get on a full-frame."
-            },
-            {
-              "source_id": "youtube-dpreview-tv-the-best-first-lens-for-wildlife-canon-rf-600mm-f11-review",
-              "url": "https://www.youtube.com/watch?v=JPIkPiPzCzE",
-              "witness": "firsthand",
-              "quote": "aware of this limitation when you're focusing with this lens to get the best results so when we talk about image quality and sharpness first off the 600 millimeter has a good stabilizer in conjunction with the body i fel…"
-            }
-          ],
-          "axis_display": "Optical Performance"
-        },
-        {
-          "axis": "handling",
-          "weight": 2,
-          "s": 0.0,
-          "pos": 5,
-          "neg": 5,
-          "total": 16,
-          "confidence": "low",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.0,
-          "top_sources": [
-            {
-              "source_id": "youtube-dpreview-tv-the-best-first-lens-for-wildlife-canon-rf-600mm-f11-review",
-              "url": "https://www.youtube.com/watch?v=JPIkPiPzCzE",
-              "witness": "firsthand",
-              "quote": "an affordable lens it does feel quite well built i love that we've got a command ring on there that's excellent manual focus is really well dampened and the usual controls here on the side for focus stabilizer and focus …"
-            },
-            {
-              "source_id": "youtube-jared-polin-canons-2-worst-lens-ideas-ever-rf-800mm-600mm-f11-review",
-              "url": "https://www.youtube.com/watch?v=jZMou9ei2yY",
-              "witness": "firsthand",
-              "quote": "there's a couple still left in the store as we speak same thing applies here unlock and big in lock again and you're good to go same exact functions on the outside of the lens the one thing i didn't mention that the abou…"
-            },
-            {
-              "source_id": "youtube-lets-click-photography-canon-rf-600mm-f11-is",
-              "url": "https://www.youtube.com/watch?v=hWyI1ZaX3h8",
-              "witness": "firsthand",
-              "quote": "stabilizer on an off switch in terms of features that's pretty much everything covered so let's go and take some shots [Music] now another feature actually exists on the lens barrel is the built-in tripod mount now when …"
-            }
-          ],
-          "axis_display": "Handling"
-        },
-        {
-          "axis": "build",
-          "weight": 2,
-          "s": 0.0909,
-          "pos": 3,
-          "neg": 2,
-          "total": 11,
-          "confidence": "low",
-          "contested": false,
-          "thin": true,
-          "contribution": 0.1818,
-          "top_sources": [
-            {
-              "source_id": "youtube-bernard-brunet-canon-600mm-f11-is-for-landscape-photographer",
-              "url": "https://www.youtube.com/watch?v=LiIdNvXZ3zI",
-              "witness": "firsthand",
-              "quote": "and again maybe you're comfortable with a high iso and go for it but you know what f11 inside an arena for example uh hockey game something like that inside sport i don't know but i'm not a sport shooter so you tell me b…"
-            },
-            {
-              "source_id": "youtube-retired-geek-canon-rf-600mm-f11",
-              "url": "https://www.youtube.com/watch?v=08s9UShbQ-E",
-              "witness": "firsthand",
-              "quote": "when you see the phrase f11 you're thinking well it's not going to be a very good lens you know f11 is pretty narrow filled of view and uh low light is you know questionable and it just may not fit the bill but I'm here …"
-            },
-            {
-              "source_id": "youtube-david-motion-works-canon-rf-600mm-f11-what-this-lens-can-actually-do",
-              "url": "https://www.youtube.com/watch?v=ccQqHt2QU9g",
-              "witness": "unattested",
-              "quote": "In ideal conditions, though, this lens is fun to use and performs well for the cost."
-            }
-          ],
-          "axis_display": "Build Quality"
-        },
-        {
-          "axis": "chromatic_aberration",
-          "weight": 1,
-          "s": 0.0,
-          "pos": 0,
-          "neg": 0,
-          "total": 3,
-          "confidence": "low",
-          "contested": false,
-          "thin": true,
-          "contribution": 0.0,
-          "top_sources": [
-            {
-              "source_id": "youtube-jared-polin-canons-2-worst-lens-ideas-ever-rf-800mm-600mm-f11-review",
-              "url": "https://www.youtube.com/watch?v=jZMou9ei2yY",
-              "witness": "firsthand",
-              "quote": "show up in your images especially with an f11 lens when you get your exposure wrong if you get it wrong and you try to correct it and then you try to crop you're gonna have more issues with your final images so while i w…"
-            }
-          ],
-          "axis_display": "Chromatic Aberration"
-        },
-        {
-          "axis": "bokeh",
-          "weight": 1,
-          "s": 0.375,
-          "pos": 9,
-          "neg": 3,
-          "total": 16,
-          "confidence": "low",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.375,
-          "top_sources": [
-            {
-              "source_id": "youtube-dpreview-tv-the-best-first-lens-for-wildlife-canon-rf-600mm-f11-review",
-              "url": "https://www.youtube.com/watch?v=JPIkPiPzCzE",
-              "witness": "firsthand",
-              "quote": "soft backgrounds i was very pleased with the look of the bouquet as things transition from out of focus back into focus and the overall bouquet because there's no aperture blades to worry about is nice and round so i fou…"
-            },
-            {
-              "source_id": "youtube-jared-polin-canons-2-worst-lens-ideas-ever-rf-800mm-600mm-f11-review",
-              "url": "https://www.youtube.com/watch?v=jZMou9ei2yY",
-              "witness": "unattested",
-              "quote": "may start to go and blur if they're moving and your shutter speed's too slow there's a lot of things that you need to take into consideration when using these lenses if you just throw it on your camera in full auto the i…"
-            },
-            {
-              "source_id": "youtube-lets-click-photography-canon-rf-600mm-f11-is",
-              "url": "https://www.youtube.com/watch?v=hWyI1ZaX3h8",
-              "witness": "unattested",
-              "quote": "center square of the viewfinder and although it's still fantastic auto focusing that is quite limiting [Music] [Applause] now because this is a fixed f11 aperture it actually comes with a bladeless design which means tha…"
-            }
-          ],
-          "axis_display": "Bokeh"
-        },
-        {
-          "axis": "color_rendition",
-          "weight": 1,
-          "s": -0.25,
-          "pos": 0,
-          "neg": 1,
-          "total": 4,
-          "confidence": "low",
-          "contested": true,
-          "thin": true,
-          "contribution": -0.25,
-          "top_sources": [
-            {
-              "source_id": "youtube-jared-polin-canons-2-worst-lens-ideas-ever-rf-800mm-600mm-f11-review",
-              "url": "https://www.youtube.com/watch?v=jZMou9ei2yY",
-              "witness": "unattested",
-              "quote": "may come back looking grainy and noisy and with not a lot of good color in that and the reason being is the iso is so high so you can't get angry at the lens and you can't get angry at the camera you have to get angry at…"
-            }
-          ],
-          "axis_display": "Color Rendition"
-        }
-      ],
-      "missing_axes": [
-        "af_performance"
-      ],
-      "thin_axes": [
-        "build",
-        "chromatic_aberration",
-        "color_rendition"
-      ],
-      "flags": [
-        "missing weighted axes: af_performance",
-        "thin (< 15 claims): build, chromatic_aberration, color_rendition"
-      ],
-      "rank": 10
+      "rank": 11
     },
     {
       "card_id": "canon-100-400mm-f5-6",
@@ -2266,211 +2431,26 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): build, chromatic_aberration, color_rendition"
       ],
-      "rank": 11
-    },
-    {
-      "card_id": "canon-28-300mm-f3-5",
-      "display_name": "Canon 28 300mm f3.5",
-      "rankable": true,
-      "score": -0.4121,
-      "mention_boost": 0.0,
-      "rationale": [
-        {
-          "axis": "optical_performance",
-          "weight": 3,
-          "s": -0.1864,
-          "pos": 21,
-          "neg": 32,
-          "total": 59,
-          "confidence": "low",
-          "contested": true,
-          "thin": false,
-          "contribution": -0.5593,
-          "top_sources": [
-            {
-              "source_id": "youtube-top-5-tech-giant-canon-ef-28-300mm-f35-56l-is-usm-ultimate-travel-lens",
-              "url": "https://www.youtube.com/watch?v=fJkA4pANzJc",
-              "witness": "unattested",
-              "quote": "need let's dive into the lens itself that 28 to 300 mm range is seriously impressive imagine capturing sweeping Landscapes and then zooming in to isolate distant Wildlife all without swapping lenses That's The Power of t…"
-            }
-          ],
-          "axis_display": "Optical Performance"
-        },
-        {
-          "axis": "handling",
-          "weight": 2,
-          "s": 0.125,
-          "pos": 7,
-          "neg": 5,
-          "total": 16,
-          "confidence": "low",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.25,
-          "top_sources": [
-            {
-              "source_id": "youtube-top-5-tech-giant-canon-ef-28-300mm-f35-56l-is-usm-ultimate-travel-lens",
-              "url": "https://www.youtube.com/watch?v=fJkA4pANzJc",
-              "witness": "unattested",
-              "quote": "you're looking for a Do-it all travel lens this is definitely worth considering just remember to manage your expectations regarding image quality compar to prime lenses this lens is about convenience and versatility and …"
-            },
-            {
-              "source_id": "youtube-voltvibe-sk-canon-ef-28-300mm-f35-56l-is-usm-the-ultimate-all-in-one-travel-beast",
-              "url": "https://www.youtube.com/watch?v=WziLQHqoFhA",
-              "witness": "unattested",
-              "quote": "It feels dense, reassuringly solid in the hand, and demands a sturdy camera body to balance things out."
-            }
-          ],
-          "axis_display": "Handling"
-        },
-        {
-          "axis": "build",
-          "weight": 2,
-          "s": 0.1111,
-          "pos": 4,
-          "neg": 3,
-          "total": 9,
-          "confidence": "low",
-          "contested": true,
-          "thin": true,
-          "contribution": 0.2222,
-          "top_sources": [
-            {
-              "source_id": "youtube-top-5-tech-giant-canon-ef-28-300mm-f35-56l-is-usm-ultimate-travel-lens",
-              "url": "https://www.youtube.com/watch?v=fJkA4pANzJc",
-              "witness": "unattested",
-              "quote": "quite flimsy and won't provide much stability overall this bundle offers a lot of value the Canon 28 to 300 mm lens is a fantastic option for travelers who want a single lens solution it's not perfect but the versatility…"
-            },
-            {
-              "source_id": "youtube-voltvibe-sk-canon-ef-28-300mm-f35-56l-is-usm-the-ultimate-all-in-one-travel-beast",
-              "url": "https://www.youtube.com/watch?v=WziLQHqoFhA",
-              "witness": "unattested",
-              "quote": "But once it's mounted, that massive zoom range from a clean wide angle all the way to a punchy 300 mm means swapping glass in dusty or rainy environments becomes a thing of the past."
-            }
-          ],
-          "axis_display": "Build Quality"
-        },
-        {
-          "axis": "chromatic_aberration",
-          "weight": 1,
-          "s": -0.625,
-          "pos": 0,
-          "neg": 5,
-          "total": 8,
-          "confidence": "low",
-          "contested": false,
-          "thin": true,
-          "contribution": -0.625,
-          "top_sources": [
-            {
-              "source_id": "youtube-apertureonepointfour-canon-ef-28-300mm-l-is-usm-35-56-real-world-review-sample-images-fr",
-              "url": "https://www.youtube.com/watch?v=TItgFp9TjW0",
-              "witness": "unattested",
-              "quote": "[Music] That said, chromatic aberrations are still clearly visible at 35 m, especially along high contrast edges near bright areas."
-            },
-            {
-              "source_id": "youtube-apertureonepointfour-the-ultimate-one-lens-solution-canon-28-300mm-l-re-tested-on-the-eo",
-              "url": "https://www.youtube.com/watch?v=8ZvsHsdKlBw",
-              "witness": "unattested",
-              "quote": "If you look closely, you'll see that the color fringing isn't just a simple purple line."
-            },
-            {
-              "source_id": "youtube-christopher-frost-canon-28-135mm-f35-56-is-usm-lens-review-with-samples-full-frame-and-a",
-              "url": "https://www.youtube.com/watch?v=DiNwvca7nMM",
-              "witness": "unattested",
-              "quote": "aberration also known as color fringing on contrasting edges it's pretty ugly stop the aperture down to f5.6 and there's a touch more sharpness improving again at f8 and the lens is sharpest at f11 that color fringing is…"
-            }
-          ],
-          "axis_display": "Chromatic Aberration"
-        },
-        {
-          "axis": "bokeh",
-          "weight": 1,
-          "s": -0.7,
-          "pos": 1,
-          "neg": 8,
-          "total": 10,
-          "confidence": "low",
-          "contested": false,
-          "thin": true,
-          "contribution": -0.7,
-          "top_sources": [
-            {
-              "source_id": "youtube-aleksandr-usovich-the-best-canon-ef-travel-lens-that-money-can-buy-with-photo-samples-ca",
-              "url": "https://www.youtube.com/watch?v=cEdrsCpsnII",
-              "witness": "firsthand",
-              "quote": "your application i love this lens it's on my 1d mark ii almost all the time besides just the prime 50 sigma but check out the sample videos and pictures to see if this is what you're looking for if you're looking for bok…"
-            },
-            {
-              "source_id": "youtube-apertureonepointfour-the-ultimate-one-lens-solution-canon-28-300mm-l-re-tested-on-the-eo",
-              "url": "https://www.youtube.com/watch?v=8ZvsHsdKlBw",
-              "witness": "firsthand",
-              "quote": "First, I want to show you a shot with some very obvious blur."
-            },
-            {
-              "source_id": "youtube-slr-lounge-photography-tutorials-best-canon-300mm-lens-shootout-for-the-canon-lens-wars",
-              "url": "https://www.youtube.com/watch?v=3D5WL8ogwEE",
-              "witness": "firsthand",
-              "quote": "when I had this monster among the set but as I flip through the image sequence more and more I was finally able to tell apart certain lenses for example the 28 to 300 and the 100 to 400 I noticed that they had slightly s…"
-            }
-          ],
-          "axis_display": "Bokeh"
-        },
-        {
-          "axis": "color_rendition",
-          "weight": 1,
-          "s": 1.0,
-          "pos": 2,
-          "neg": 0,
-          "total": 2,
-          "confidence": "low",
-          "contested": false,
-          "thin": true,
-          "contribution": 1.0,
-          "top_sources": [
-            {
-              "source_id": "youtube-voltvibe-sk-canon-ef-28-300mm-f35-56l-is-usm-the-ultimate-all-in-one-travel-beast",
-              "url": "https://www.youtube.com/watch?v=WziLQHqoFhA",
-              "witness": "unattested",
-              "quote": "Keeping contrast punchy and details sharp."
-            }
-          ],
-          "axis_display": "Color Rendition"
-        }
-      ],
-      "missing_axes": [
-        "af_performance"
-      ],
-      "thin_axes": [
-        "build",
-        "chromatic_aberration",
-        "bokeh",
-        "color_rendition"
-      ],
-      "flags": [
-        "missing weighted axes: af_performance",
-        "thin (< 15 claims): build, chromatic_aberration, bokeh, color_rendition"
-      ],
       "rank": 12
     },
     {
       "card_id": "nikon-70-300mm-f4-5",
-      "display_name": "Nikon 70 300mm f4.5",
+      "display_name": "Nikon 70-300mm f/4.5 (AF-S VR / AF-P)",
       "rankable": true,
-      "score": -2.4257,
+      "score": -3.1187,
       "mention_boost": 0.0,
       "rationale": [
         {
           "axis": "optical_performance",
           "weight": 3,
-          "s": -0.1739,
-          "pos": 14,
-          "neg": 22,
-          "total": 46,
+          "s": -0.1951,
+          "pos": 12,
+          "neg": 20,
+          "total": 41,
           "confidence": "low",
           "contested": true,
           "thin": false,
-          "contribution": -0.5217,
+          "contribution": -0.5854,
           "top_sources": [
             {
               "source_id": "youtube-jason-polak-photography-nikon-af-p-dx-70-300mm-f45-63g-ed-vr-full-review-for-bird-photog",
@@ -2479,16 +2459,16 @@
               "quote": "And even though it only gives me about 12 megapixels, it's really quite still handy when I don't want to carry around my bigger lens image quality."
             },
             {
-              "source_id": "youtube-julia-trotti-tamron-70-300mm-f45-63-di-iii-rxd-on-nikon-z8-photo-review",
-              "url": "https://www.youtube.com/watch?v=P7pErKMeDLg",
-              "witness": "firsthand",
-              "quote": "skin looks nice and smooth it's sharp enough to be able to see all the details without being overly sharp and there's a really nice character to this lens the colors straight out of camera look quite neutral to me too ma…"
+              "source_id": "youtube-dipankar-bakshi-photography-nikon-af-p-70-300-mm-f45-63-vr-vs-nikon-af-70-300-mm-f4-56-n",
+              "url": "https://www.youtube.com/watch?v=0sIT-xT0RmM",
+              "witness": "unattested",
+              "quote": "300mm lens Cassatt appear multi-tow easily up way happy or be better or be smooth video quality experience milta for you pay full zoom Calais and get 300mm a slow shutter speed Metro Lhasa be hot Hill Napa image blog me …"
             },
             {
-              "source_id": "youtube-retro-games-archive-nikon-nikkor-af-70-300mm-f4-56-lens-review",
-              "url": "https://www.youtube.com/watch?v=454tA5J0050",
-              "witness": "firsthand",
-              "quote": "slight greeny blue tinge to them uh but overall they are pretty sharp um when zoomed in between 200 and 300 mil uh the pitches are slightly softer in Focus uh this is more noticeable uh when you're using a larger apertur…"
+              "source_id": "youtube-jules-vuottos-photo-focus-review-of-the-af-s-vr-zoom-nikkor-70-300mm-f45-56g-ed-if-lens",
+              "url": "https://www.youtube.com/watch?v=ehREgKCVsIw",
+              "witness": "unattested",
+              "quote": "So even that, you know, almost wide open, this lens is still pretty sharp."
             }
           ],
           "axis_display": "Optical Performance"
@@ -2496,21 +2476,15 @@
         {
           "axis": "handling",
           "weight": 2,
-          "s": -0.2353,
-          "pos": 5,
-          "neg": 9,
-          "total": 17,
+          "s": -0.3,
+          "pos": 3,
+          "neg": 6,
+          "total": 10,
           "confidence": "low",
-          "contested": true,
-          "thin": false,
-          "contribution": -0.4706,
+          "contested": false,
+          "thin": true,
+          "contribution": -0.6,
           "top_sources": [
-            {
-              "source_id": "youtube-julia-trotti-tamron-70-300mm-f45-63-di-iii-rxd-on-nikon-z8-photo-review",
-              "url": "https://www.youtube.com/watch?v=P7pErKMeDLg",
-              "witness": "firsthand",
-              "quote": "around here that's really nice this lens was extremely easy to use on the day of our photo shoot I was able to rely on human autofocus for the entirety of the portrait session and it really kept up with everything we wer…"
-            },
             {
               "source_id": "youtube-lens-data-lens-data-nikon-af-s-70-300mm-f45-56g-ed-vr-review",
               "url": "https://www.youtube.com/watch?v=ouxLGycFQhw",
@@ -2518,10 +2492,16 @@
               "quote": "So on our hands you’ll get a load of plastics, that feels cheap and not-so-smooth to use, with a large, hard to the touch zoom ring; a plastic-on-plastic rear manual focusing ring; and a good, albeit small, focusing dist…"
             },
             {
-              "source_id": "youtube-retro-games-archive-nikon-nikkor-af-70-300mm-f4-56-lens-review",
-              "url": "https://www.youtube.com/watch?v=454tA5J0050",
-              "witness": "firsthand",
-              "quote": "two but the other two have a macro function which the nickon doesn't uh the closest you can focus in on with the nickon is 1.5 m in terms of image quality they're all pretty much the same um you can actually check out th…"
+              "source_id": "youtube-jason-polak-photography-nikon-af-p-dx-70-300mm-f45-63g-ed-vr-full-review-for-bird-photog",
+              "url": "https://www.youtube.com/watch?v=wR7eanBiryY",
+              "witness": "unattested",
+              "quote": "Or if you're using a DSLR like the Nikon D500, this would also be a great lens to have."
+            },
+            {
+              "source_id": "youtube-jules-vuottos-photo-focus-review-of-the-af-s-vr-zoom-nikkor-70-300mm-f45-56g-ed-if-lens",
+              "url": "https://www.youtube.com/watch?v=ehREgKCVsIw",
+              "witness": "unattested",
+              "quote": "Okay, it's a two- ring lens, a zoom ring, and a little focus ring back here."
             }
           ],
           "axis_display": "Handling"
@@ -2550,21 +2530,15 @@
         {
           "axis": "chromatic_aberration",
           "weight": 1,
-          "s": -0.6667,
+          "s": -0.6,
           "pos": 1,
-          "neg": 5,
-          "total": 6,
+          "neg": 4,
+          "total": 5,
           "confidence": "low",
           "contested": false,
           "thin": true,
-          "contribution": -0.6667,
+          "contribution": -0.6,
           "top_sources": [
-            {
-              "source_id": "youtube-julia-trotti-tamron-70-300mm-f45-63-di-iii-rxd-on-nikon-z8-photo-review",
-              "url": "https://www.youtube.com/watch?v=P7pErKMeDLg",
-              "witness": "firsthand",
-              "quote": "is very difficult to find any CA I could only find the smallest amount of purple fringing in some pretty harsh conditions such as this Overexposed spot in this image a small amount of CA like this is extremely easy to ge…"
-            },
             {
               "source_id": "youtube-jason-polak-photography-nikon-af-p-dx-70-300mm-f45-63g-ed-vr-full-review-for-bird-photog",
               "url": "https://www.youtube.com/watch?v=wR7eanBiryY",
@@ -2577,14 +2551,14 @@
         {
           "axis": "bokeh",
           "weight": 1,
-          "s": 0.3,
-          "pos": 5,
+          "s": 0.0,
+          "pos": 2,
           "neg": 2,
-          "total": 10,
+          "total": 6,
           "confidence": "low",
           "contested": true,
           "thin": true,
-          "contribution": 0.3,
+          "contribution": 0.0,
           "top_sources": [
             {
               "source_id": "youtube-dipankar-bakshi-photography-nikon-af-p-70-300-mm-f45-63-vr-vs-nikon-af-70-300-mm-f4-56-n",
@@ -2599,10 +2573,10 @@
               "quote": "Actually, I like the bokeh of the lens a lot."
             },
             {
-              "source_id": "youtube-julia-trotti-tamron-70-300mm-f45-63-di-iii-rxd-on-nikon-z8-photo-review",
-              "url": "https://www.youtube.com/watch?v=P7pErKMeDLg",
-              "witness": "firsthand",
-              "quote": "shot of you I'm starting off with some simple portraits against this plain wall and amazing monstero plant I also have photos at almost all the focal lengths throughout this lens to share with you today I'm really please…"
+              "source_id": "youtube-lens-data-lens-data-nikon-af-s-70-300mm-f45-56g-ed-vr-review",
+              "url": "https://www.youtube.com/watch?v=ouxLGycFQhw",
+              "witness": "unattested",
+              "quote": "The typical aberrations are the geometry and axial chromatic aberrations, that also impact the bokeh quality on shallow depth of field images; that signature “poor man’s optics” look, with plenty of colored blobs around …"
             }
           ],
           "axis_display": "Bokeh"
@@ -2610,14 +2584,14 @@
         {
           "axis": "color_rendition",
           "weight": 1,
-          "s": 0.6,
-          "pos": 4,
+          "s": 0.3333,
+          "pos": 2,
           "neg": 1,
-          "total": 5,
+          "total": 3,
           "confidence": "low",
-          "contested": false,
+          "contested": true,
           "thin": true,
-          "contribution": 0.6,
+          "contribution": 0.3333,
           "top_sources": [
             {
               "source_id": "youtube-jules-vuottos-photo-focus-review-of-the-af-s-vr-zoom-nikkor-70-300mm-f45-56g-ed-if-lens",
@@ -2626,16 +2600,10 @@
               "quote": "And I really like the color with this lens."
             },
             {
-              "source_id": "youtube-retro-games-archive-nikon-nikkor-af-70-300mm-f4-56-lens-review",
-              "url": "https://www.youtube.com/watch?v=454tA5J0050",
-              "witness": "firsthand",
-              "quote": "okay so here are some example photographs taken with the 70 to 300 on the nickon d80 uh they're typically pretty sharp and clear uh they're high in saturation as well they're pretty colorful um I had the Nikon d80 set to…"
-            },
-            {
-              "source_id": "youtube-bobby-tonelli-the-good-and-bad-about-the-tamron-70-300mm-f45-63-nikon-z-mount",
-              "url": "https://www.youtube.com/watch?v=qUJEBK3CVoM",
+              "source_id": "youtube-lens-data-lens-data-nikon-af-s-70-300mm-f45-56g-ed-vr-review",
+              "url": "https://www.youtube.com/watch?v=ouxLGycFQhw",
               "witness": "unattested",
-              "quote": "It's sharp, good colors coming out of it."
+              "quote": "The images work - yes - but they clearly lack in colors, contrast and overall look, compared to obviously more expensive peers - including Canon’s top 70-300mm L-series - and lower cost f/4 300mm primes; better suited fo…"
             }
           ],
           "axis_display": "Color Rendition"
@@ -2645,6 +2613,7 @@
         "af_performance"
       ],
       "thin_axes": [
+        "handling",
         "build",
         "chromatic_aberration",
         "bokeh",
@@ -2652,7 +2621,7 @@
       ],
       "flags": [
         "missing weighted axes: af_performance",
-        "thin (< 15 claims): build, chromatic_aberration, bokeh, color_rendition"
+        "thin (< 15 claims): handling, build, chromatic_aberration, bokeh, color_rendition"
       ],
       "rank": 13
     }
@@ -2737,7 +2706,7 @@
     },
     {
       "card_id": "canon-18-150mm-f3-5",
-      "display_name": "Canon 18 150mm f3.5",
+      "display_name": "Canon RF-S 18-150mm f/3.5-6.3 IS STM",
       "reasons": [
         "require focal_length_mm >= 300: got (18, 150)"
       ]
@@ -2765,7 +2734,7 @@
     },
     {
       "card_id": "canon-24mm-f1-4",
-      "display_name": "Canon 24mm f1.4",
+      "display_name": "Canon 24mm f/1.4 (RF L VCM / EF L USM)",
       "reasons": [
         "require focal_length_mm >= 300: got 24"
       ]
@@ -2863,7 +2832,7 @@
     },
     {
       "card_id": "canon-60mm-f2-8",
-      "display_name": "Canon 60mm f2.8",
+      "display_name": "Canon EF-S 60mm f/2.8 Macro USM",
       "reasons": [
         "require focal_length_mm >= 300: got 60"
       ]
@@ -2905,7 +2874,7 @@
     },
     {
       "card_id": "fujifilm-100-200mm-f5-6",
-      "display_name": "Fujifilm 100 200mm f5.6",
+      "display_name": "Fujifilm GF 100-200mm f/5.6 R LM OIS WR",
       "reasons": [
         "require focal_length_mm >= 300: got (100, 200)"
       ]
@@ -2968,7 +2937,7 @@
     },
     {
       "card_id": "leica-35mm-f1-4",
-      "display_name": "Leica 35mm f1.4",
+      "display_name": "Leica Summilux-M 35mm f/1.4",
       "reasons": [
         "require focal_length_mm >= 300: got 35"
       ]
@@ -3010,7 +2979,7 @@
     },
     {
       "card_id": "nikon-200mm-f2",
-      "display_name": "Nikon 200mm f2",
+      "display_name": "Nikon AF-S Nikkor 200mm f/2G ED VR II",
       "reasons": [
         "require focal_length_mm >= 300: got 200"
       ]
@@ -3024,7 +2993,7 @@
     },
     {
       "card_id": "nikon-20mm-f1-8",
-      "display_name": "Nikon 20mm f1.8",
+      "display_name": "Nikon AF-S NIKKOR 20mm f/1.8G ED",
       "reasons": [
         "require focal_length_mm >= 300: got 20"
       ]
@@ -3045,7 +3014,7 @@
     },
     {
       "card_id": "nikon-35mm-f1-2",
-      "display_name": "Nikon 35mm f1.2",
+      "display_name": "Nikon NIKKOR Z 35mm f/1.2 S",
       "reasons": [
         "require focal_length_mm >= 300: got 35"
       ]
@@ -3094,21 +3063,21 @@
     },
     {
       "card_id": "nikon-58mm-f1-4",
-      "display_name": "Nikon 58mm f1.4",
+      "display_name": "Nikon AF-S Nikkor 58mm f/1.4G",
       "reasons": [
         "require focal_length_mm >= 300: got 58"
       ]
     },
     {
       "card_id": "nikon-70-200mm-f4",
-      "display_name": "Nikon 70 200mm f4",
+      "display_name": "Nikon AF-S Nikkor 70-200mm f/4G ED VR",
       "reasons": [
         "require focal_length_mm >= 300: got (70, 200)"
       ]
     },
     {
       "card_id": "nikon-85mm-f1-4",
-      "display_name": "Nikon 85mm f1.4",
+      "display_name": "Nikon 85mm f/1.4 (AF-S G / AF D / AI-S)",
       "reasons": [
         "require focal_length_mm >= 300: got 85"
       ]
@@ -3178,14 +3147,14 @@
     },
     {
       "card_id": "panasonic-15mm-f1-7",
-      "display_name": "Panasonic 15mm f1.7",
+      "display_name": "Panasonic Leica DG Summilux 15mm f/1.7 ASPH",
       "reasons": [
         "require focal_length_mm >= 300: got 15"
       ]
     },
     {
       "card_id": "panasonic-24-105mm-f4",
-      "display_name": "Panasonic 24 105mm f4",
+      "display_name": "Panasonic Lumix S 24-105mm f/4 Macro OIS",
       "reasons": [
         "require focal_length_mm >= 300: got (24, 105)"
       ]
@@ -3213,7 +3182,7 @@
     },
     {
       "card_id": "panasonic-85mm-f1-8",
-      "display_name": "Panasonic 85mm f1.8",
+      "display_name": "Panasonic Lumix S 85mm f/1.8",
       "reasons": [
         "require focal_length_mm >= 300: got 85"
       ]
@@ -3248,7 +3217,7 @@
     },
     {
       "card_id": "pentax-45mm-f2-8",
-      "display_name": "Pentax 45mm f2.8",
+      "display_name": "Pentax 645 45mm f/2.8",
       "reasons": [
         "require focal_length_mm >= 300: got 45"
       ]
@@ -3262,7 +3231,7 @@
     },
     {
       "card_id": "sigma-10-18mm-f2-8",
-      "display_name": "Sigma 10 18mm f2.8",
+      "display_name": "Sigma 10-18mm f/2.8 DC DN Contemporary",
       "reasons": [
         "require focal_length_mm >= 300: got (10, 18)"
       ]
@@ -3311,7 +3280,7 @@
     },
     {
       "card_id": "sigma-20-200mm-f3-5",
-      "display_name": "Sigma 20 200mm f3.5",
+      "display_name": "Sigma 20-200mm f/3.5-6.3 DG Contemporary",
       "reasons": [
         "require focal_length_mm >= 300: got (20, 200)"
       ]
@@ -3339,7 +3308,7 @@
     },
     {
       "card_id": "sigma-28-105mm-f2-8",
-      "display_name": "Sigma 28 105mm f2.8",
+      "display_name": "Sigma 28-105mm f/2.8 DG DN Art",
       "reasons": [
         "require focal_length_mm >= 300: got (28, 105)"
       ]
@@ -3367,7 +3336,7 @@
     },
     {
       "card_id": "sigma-35-art-dg-dn-ii",
-      "display_name": "Sigma 35mm f/1.4 DG DN Art II",
+      "display_name": "Sigma 35mm f/1.4 DG II Art",
       "reasons": [
         "require focal_length_mm >= 300: got 35"
       ]
@@ -3395,7 +3364,7 @@
     },
     {
       "card_id": "sigma-50-120mm-f2-8",
-      "display_name": "Sigma 50 120mm f2.8",
+      "display_name": "Sigma 50-120mm f/2.8 DC OS Contemporary",
       "reasons": [
         "require focal_length_mm >= 300: got (50, 120)"
       ]
@@ -3437,7 +3406,7 @@
     },
     {
       "card_id": "sirui-35mm-f1-8",
-      "display_name": "Sirui 35mm f1.8",
+      "display_name": "Sirui 35mm f/1.8 1.33x Anamorphic",
       "reasons": [
         "require focal_length_mm >= 300: got 35"
       ]
@@ -3451,7 +3420,7 @@
     },
     {
       "card_id": "sony-11mm-f1-8",
-      "display_name": "Sony 11mm f1.8",
+      "display_name": "Sony E 11mm f/1.8",
       "reasons": [
         "require focal_length_mm >= 300: got 11"
       ]
@@ -3584,7 +3553,7 @@
     },
     {
       "card_id": "tamron-17-70mm-f2-8",
-      "display_name": "Tamron 17 70mm f2.8",
+      "display_name": "Tamron 17-70mm f/2.8 Di III-A VC RXD",
       "reasons": [
         "require focal_length_mm >= 300: got (17, 70)"
       ]
@@ -3612,21 +3581,21 @@
     },
     {
       "card_id": "viltrox-35mm-f1-4",
-      "display_name": "Viltrox 35mm f1.4",
+      "display_name": "Viltrox 35mm f/1.4",
       "reasons": [
         "require focal_length_mm >= 300: got 35"
       ]
     },
     {
       "card_id": "viltrox-40mm-f2-5",
-      "display_name": "Viltrox 40mm f2.5",
+      "display_name": "Viltrox AF 40mm f/2.5 Air",
       "reasons": [
         "require focal_length_mm >= 300: got 40"
       ]
     },
     {
       "card_id": "voigtlander-21mm-f1-4",
-      "display_name": "Voigtlander 21mm f1.4",
+      "display_name": "Voigtlander Nokton 21mm f/1.4 Aspherical",
       "reasons": [
         "require focal_length_mm >= 300: got 21"
       ]

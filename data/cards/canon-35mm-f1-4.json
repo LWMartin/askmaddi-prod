@@ -10,6 +10,7 @@
     "category": "lens",
     "subcategory": "prime",
     "year_introduced": null,
+    "body_type": null,
     "image_thumb": "https://i.ebayimg.com/images/g/uyUAAeSw0DZql0B0/s-l1600.jpg",
     "image_source": "ebay_listing"
   },
@@ -21,26 +22,20 @@
     "affiliate_url": null,
     "used_market": {
       "source": "ebay",
-      "bands": {
-        "pre_owned": 380.0,
-        "open_box": 990.0,
-        "refurbished": 419.0
-      },
+      "bands": {},
       "sold_last_90d": 0,
       "search_url": null,
-      "affiliate_url": null,
-      "sample_size": 34,
-      "price_updated_at": "2026-12-14T10:10:17.675262+00:00"
+      "affiliate_url": null
     },
-    "price_updated_at": "2026-11-21T18:51:23.239768+00:00"
+    "price_updated_at": "2026-12-15T07:38:42.276036+00:00"
   },
   "freshness": {
     "created_at": "2026-08-23T11:40:13.815861+00:00",
-    "last_built": "2026-11-21T18:51:23.231826+00:00",
-    "last_checked": "2026-11-21T18:51:23.231826+00:00",
-    "source_count": 9,
+    "last_built": "2026-12-15T07:38:42.248655+00:00",
+    "last_checked": "2026-12-15T07:38:42.248655+00:00",
+    "source_count": 8,
     "source_types": {
-      "pro": 9
+      "pro": 8
     },
     "build_model": "claude-sonnet-4-5-20250929",
     "build_version": "stage6-v0.1"
@@ -76,10 +71,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 20,
+        "pos": 14,
         "neu": 6,
-        "neg": 19,
-        "total": 45,
+        "neg": 16,
+        "total": 36,
         "sources": [
           {
             "source_id": "youtube-aperture-atlas-canon-35mm-f14-vs-sigma-35mm-f14-sharpness-test-no7",
@@ -87,7 +82,8 @@
             "url": "https://www.youtube.com/watch?v=HBJ7AMvF1Ns",
             "weight": 0.75,
             "quote_excerpt": "today we will test the sharpness of two 35 millimeter prime lenses they are fast both of them have an F 1.4 aperture at the ending of this clip we will find out which one wins let me show you the lenses the first one is the Canon EF 35 millimeter F 1.4 USM L this is the first version",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-aperture-atlas-canon-35mm-f14-vs-sigma-35mm-f14-sharpness-test-no7",
@@ -95,7 +91,8 @@
             "url": "https://www.youtube.com/watch?v=HBJ7AMvF1Ns",
             "weight": 0.75,
             "quote_excerpt": "in the middle it's better to watch this video in full screen mode to better see the differences above we have the lenses tested on a full frame camera and Below on an aps-c sensor camera here we are at F 1.4 the Sigma lens seems a bit sharper at its widest aperture and we can notice that on both",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-aperture-atlas-canon-35mm-f14-vs-sigma-35mm-f14-sharpness-test-no7",
@@ -103,7 +100,8 @@
             "url": "https://www.youtube.com/watch?v=HBJ7AMvF1Ns",
             "weight": 0.75,
             "quote_excerpt": "cameras the Canon lens is doing okay on full frame but not on aps-c let's now close the aperture to F 1.6 where both lenses improved on full frame there is no more ghosting on the Canon lens and the Sigma lens looks great on aps-c in the left side we see sharpness but a lot of ghosting on the",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-aperture-atlas-canon-35mm-f14-vs-sigma-35mm-f14-sharpness-test-no7",
@@ -111,7 +109,8 @@
             "url": "https://www.youtube.com/watch?v=HBJ7AMvF1Ns",
             "weight": 0.75,
             "quote_excerpt": "right side it looks better closing to F 1.8 and on full frame finally the Canon is as sharp as the sigma on aps-c ghosting is still visible on the left side but the right side looks decent at F 2.2 we have similar performances on full frame below we have good sharpness on the Sigma lens but the…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-aperture-atlas-canon-35mm-f14-vs-sigma-35mm-f14-sharpness-test-no7",
@@ -119,7 +118,8 @@
             "url": "https://www.youtube.com/watch?v=HBJ7AMvF1Ns",
             "weight": 0.75,
             "quote_excerpt": "good performances especially on full frame cameras but the right side proved to be better the Sigma lens won the first round it gets sharper faster in the middle of the image let's now see who wins the second round sharpness in the corners at F 1.4 on both lenses we don't see a good performance but…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-aperture-atlas-canon-35mm-f14-vs-sigma-35mm-f14-sharpness-test-no7",
@@ -127,7 +127,8 @@
             "url": "https://www.youtube.com/watch?v=HBJ7AMvF1Ns",
             "weight": 0.75,
             "quote_excerpt": "aps-c sigma's aps-c is not as sharp as what we see above but it's good closing to f8 and in the bottom left side the Canon lens never quite gets as sharp as what we see on the right again the Sigma lens wins it is sharper in the corner of the image we will now move to close-up image",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-aperture-atlas-canon-35mm-f14-vs-sigma-35mm-f14-sharpness-test-no7",
@@ -135,7 +136,8 @@
             "url": "https://www.youtube.com/watch?v=HBJ7AMvF1Ns",
             "weight": 0.75,
             "quote_excerpt": "quality I will take a photo at the minimum focusing distance for both lenses the third round starts now at F 1.4 we see some ghosting but the right side looks a bit better closing 2 F 1.6 we see improvements but both lenses have the same result at f2 Great Performances it seems that the image…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-aperture-atlas-canon-35mm-f14-vs-sigma-35mm-f14-sharpness-test-no7",
@@ -143,7 +145,8 @@
             "url": "https://www.youtube.com/watch?v=HBJ7AMvF1Ns",
             "weight": 0.75,
             "quote_excerpt": "and second round it is sharper in the middle and in the corner of the image on both full frame and aps-c sensor cameras the Canon lens 1 the third and fourth round it is just a bit better in close-ups and it also handles diffraction better we can say that this sharpness battle ended in a tie the two",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-carlos-fauske-canon-ef-35mm-f1-4l-an-imperfect-classic",
@@ -151,7 +154,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "And this lens existed long before YouTube reviews, before sharpness and corner sharpness and >> And maybe that's what many of us still respond to.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-carlos-fauske-canon-ef-35mm-f1-4l-an-imperfect-classic",
@@ -159,7 +163,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "Wide open at 1.4, the contrast drops slightly.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-carlos-fauske-canon-ef-35mm-f1-4l-an-imperfect-classic",
@@ -167,7 +172,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "And edges aren't perfectly sharp.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-carlos-fauske-canon-ef-35mm-f1-4l-an-imperfect-classic",
@@ -175,7 +181,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "Wide open, there's a slight softness that takes the edge of high contrast scenes.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-carlos-fauske-canon-ef-35mm-f1-4l-an-imperfect-classic",
@@ -183,7 +190,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "Modern lenses often make everything look very crisp, very clean.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-carlos-fauske-canon-ef-35mm-f1-4l-an-imperfect-classic",
@@ -191,7 +199,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "Wide open, corners soften, contrast drops a little.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-carlos-fauske-canon-ef-35mm-f1-4l-an-imperfect-classic",
@@ -199,7 +208,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "It's not clinically precise, and no, it isn't perfect, but neither are the images we remember the most.",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-carlos-fauske-canon-ef-35mm-f1-4l-an-imperfect-classic",
@@ -207,7 +217,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "If you're looking for maximum sharpness, there are better options.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
@@ -215,7 +226,8 @@
             "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
             "weight": 0.75,
             "quote_excerpt": "and good to talk about the lens but let's now take a look at a couple of sample images that I've taken with this 35 one-point-four now I really have been impressed with just how nice the images have been out of this lens especially on a crop sensor body because you know you're getting that 56…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
@@ -223,7 +235,8 @@
             "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
             "weight": 0.75,
             "quote_excerpt": "and that's something that I really do like now like I said before at F 1.4 it's not as sharp as you'd probably expect it to be for you know a $1500 lens but it is still pretty good and once you knock it down to around about f/2 the results are very impressive now I did notice that there",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -231,7 +244,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "this lens is really nice because it is really nice and sharp and just because there is a decrease in quality of the contrast doing you know direct light source hitting into the lens doesn't mean you cannot fix it or doesn't mean that the image quality overall doesn't look nice it still look really…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -239,7 +253,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "to this lens when you shoot with this lens and i really love that it's such a fun lens to really use of course it's not for every scenarios but it is still nice and if you're mounting this lens with a crop centered camera let's say the 1000d the m50 they will still be able to produce nice image",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -247,7 +262,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "quality out of this lens despite being a first generation lens and you know having to magnify the resolution of the lens because of the crop sensor it still will deliver really nice images and you can use it as like a 50 millimeter on those lenses and you still have the 1.4 the l quality build the…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -255,7 +271,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "good thing because like sometimes if you're shooting portraits you don't want everything to be super sharp especially on the face because you can bring like a lot of wrinkles or details that you don't really see with the naked eye more pronounced like certain scar or certain wrinkles that you don't…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -263,7 +280,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "because of the sharpness of the lens and also the higher resolution of more modern cameras bringing those flaws out it can look more unpleasant and you know with the face you usually kind of smooth the skin a little bit but still remaining natural you know so this lens still has just the right…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -271,7 +289,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "if you're working with portraits of course i heard that the newer mark ii version of this lens is going to be sharper of course but also has much more accurate and better auto focusing system but at the end of the day if you're not working a lot like of extreme auto focusing needs then this lens…",
-            "witness": "reported"
+            "witness": "reported",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-lens-data-lens-data-canon-ef-35mm-f14-l-usm-review",
@@ -279,7 +298,8 @@
             "url": "https://www.youtube.com/watch?v=aVEXs0D58EY",
             "weight": 0.75,
             "quote_excerpt": "From a time we used to shoot film, that itself offered some field curvature, meant to be focused by an spherical lens, this 35mm f/1.4 can’t really deliver details around the corners; no matter how Canon position the sensor’s micro-lenses to deal with these vintage designs.",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-lens-data-lens-data-canon-ef-35mm-f14-l-usm-review",
@@ -287,79 +307,8 @@
             "url": "https://www.youtube.com/watch?v=aVEXs0D58EY",
             "weight": 0.75,
             "quote_excerpt": "The geometry is fine; the lateral chromatic aberration is neglect-able; and the contrast is really high.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "a lens that has character but is also clinically sharp particularly in the center of frame which is a big difference compared to a lot of full-frame cheapap lenses out there it also gives you an image quality there is a combination of an ultra sharp modern lens but with a little bit of that vintage…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "first time this lens was sent out to me it was a pre-production or beta copy of the lens this is going back probably a couple years ago and in my review of that lens it was not a very sharp lens and the only way to get it sharp was to stop it down at f1.4 it was quite",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "soft even in the center of frame since releasing that video I've had a number of comments saying that this is one of their favorite manual focus full-frame lenses on a budget and they all said Ultra sharp in the center frame so I re-bought it and after reing it and using it I'm like oh yeah this is…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "is basically the standard for street photography it's a standard for travel photography and although I haven't used it for street photography yet in my travels and just general purpose photography you can just see how well it works and as I go through the image quality test and I give you that…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "actually not too hard to avoid the other place that inexpensive lenses that go to f1.4 often suffer is close-up image quality but in my testing the close-up image quality on the lens was very good you still had reasonably good contrast and you had halfway decent magnification so it's okay if you're…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "you want to get product photos or food photos or just detail photos in your travel it's going to do that very well for you looking at sharpness this is probably the biggest surprise for this lens at f1.4 wide open in the center frame it is very sharp but it gives you this very interesting fallof as…",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "to the corners of the frame so in the center frame it's very sharp mid-frame it's starting to get a little bit less sharp and there's a little bit blur and lack of clarity and by the time you get to the corners it's reasonably soft but this is really one of the key aspects or the key image…",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "really cleans up it gets very sharp so if you are shooting something you want a deep depth of field you want everything all the way to the corners to be reasonably sharp you can stop it down and you can actually get a pretty sharp image across the whole frame but another important aspect about…",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "that renders a very sharp image in the middle of frame is the quality of the outof focus areas and background blur and I would say for the most part most images and backgrounds are rendered nice and smooth and the variety of real world situations it looked really nice and you get that sharp thing…",
-            "witness": "firsthand"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -367,7 +316,8 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "these are Minor Details to test the important part the optical quality I started by taking a stroll down to the Seattle waterfront to take some test shots I used the same testing methodology as usual I shot with my 5D Mark III from a tripod with the mirror locked up I used a remote release shot raw…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -375,7 +325,8 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "the center of an image like this away from the center things still look a little sharper on the sigma side but mostly it's pretty close except for the fringing up here in the corner especially on the top railing of the building in the upper left the sigma clearly provides higher resolution and more…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -383,7 +334,8 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "still shows some really strong color fringing in the center but it also seems a bit more contrasty a little further away from the center things are still about the same with the sigma a bit sharper but it's not a very significant difference and up in the corner things still haven't really improved…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -391,7 +343,8 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "down in the corner here neither one is super sharp but I'd give the edge to the sigma notice how smudgy looking the yellow lemon is in both cases at f2 the fringing is somewhat improved on the cannon side and gone from the sigma otherwise resolution and sharpness look about the same further out the…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -399,7 +352,8 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "bit sharper especially the fine details in the concrete but there closer down here in the corner things are still not looking good for the cannon look at the round street light to the right of the lemon it's still very smudgy on the Canon side but it looks okay on the sigma side and the same is…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -407,7 +361,8 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "at f8 where the lens should be the sharpest this is actually just chromatic aberration which I would never expect to see at f8 it can be corrected in postprocessing but correction does cause some loss in resolution putting the chromatic aberration issue aside resolution for the two lenses gets…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -415,7 +370,8 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "contrasty blur with darker edges while the sigmas is a bit smoother in the center of the image quality is still about the same though the focus is in slightly different places down in the corner there's really nothing helpful to look at here so let's move on to the next image I decided to play…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -423,7 +379,8 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "is a little bit better so where does that leave us I think it was pretty clear that the sigma was the winner in terms of resolution and sharpness and it was also the clear winner in terms of vignetting with autofocus performance I would say it was a toss up and of course the sigma is the clear…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-thephotosisters-canon-35mm-f14-l-lens-review",
@@ -431,7 +388,8 @@
             "url": "https://www.youtube.com/watch?v=VMEfCnuNn0k",
             "weight": 0.75,
             "quote_excerpt": "though people I'm Ali and then Lizzy and we're the photo sisters and pirates and today we are going to be telling you about cannons 35-millimeter 1.4 l series lens this is my second-favorite lens so i absolutely adore the 35 1.4 i think that it's really great because even though it's a wide lens…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-thephotosisters-canon-35mm-f14-l-lens-review",
@@ -439,16 +397,17 @@
             "url": "https://www.youtube.com/watch?v=VMEfCnuNn0k",
             "weight": 0.75,
             "quote_excerpt": "sharpness and the quality that this lens produces is just amazing and that's why I one of the reasons why I really love it I also love it because it gives a really great lifestyle look to the portrait and I love to shoot with backlighting so I feel like this lens handles backlighting and Sun flare…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           }
         ]
       },
       "confidence": "low",
       "convergence": {
-        "source_count": 8,
-        "polarity_agreement": 0.5,
-        "dominant_polarity": "pos",
-        "max_source_share": 0.2,
+        "source_count": 7,
+        "polarity_agreement": 0.429,
+        "dominant_polarity": "neg",
+        "max_source_share": 0.222,
         "contested": true
       },
       "notes": [],
@@ -476,7 +435,8 @@
               "url": "https://www.youtube.com/watch?v=BqboEV54iis",
               "weight": 0.75,
               "quote_excerpt": "The autofocus isn't fast by today's standards.",
-              "witness": "unattested"
+              "witness": "unattested",
+              "polarity": "neg"
             },
             {
               "source_id": "youtube-carlos-fauske-canon-ef-35mm-f1-4l-an-imperfect-classic",
@@ -484,7 +444,8 @@
               "url": "https://www.youtube.com/watch?v=BqboEV54iis",
               "weight": 0.75,
               "quote_excerpt": "Face tracking doesn't always work that well with this lens.",
-              "witness": "unattested"
+              "witness": "unattested",
+              "polarity": "neg"
             },
             {
               "source_id": "youtube-carlos-fauske-canon-ef-35mm-f1-4l-an-imperfect-classic",
@@ -492,7 +453,8 @@
               "url": "https://www.youtube.com/watch?v=BqboEV54iis",
               "weight": 0.75,
               "quote_excerpt": "And I don't rely too much on face tracking with this lens.",
-              "witness": "firsthand"
+              "witness": "firsthand",
+              "polarity": "neg"
             },
             {
               "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -500,7 +462,8 @@
               "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
               "weight": 0.75,
               "quote_excerpt": "af speed but rather the af performance in terms of like how accurate it is this lens doesn't really hunt a lot once it finds a subject it will just lock quickly in focus and it stays in focus and it's just a really pleasant lens to use when you have to do let's say continuous af or just you",
-              "witness": "unattested"
+              "witness": "unattested",
+              "polarity": "pos"
             },
             {
               "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -508,7 +471,8 @@
               "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
               "weight": 0.75,
               "quote_excerpt": "really needed to focus really accurately on a really specific part of the subject this lens will get it really spot on and usually it doesn't hunt it's also easy to focus with this lens in low light with a lot of modern cameras or like even some of the older cameras like the 5d mark ii 5d mark iii",
-              "witness": "unattested"
+              "witness": "unattested",
+              "polarity": "pos"
             },
             {
               "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -516,7 +480,8 @@
               "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
               "weight": 0.75,
               "quote_excerpt": "it's such an easy lens for those cameras to work with as well for focusing because some lenses like for example the older 24 to 70 millimeter f28 is kind of a struggle for even newer cameras to focus with even in low light so yeah having such a lens that's so easy for the camera to work with is",
-              "witness": "unattested"
+              "witness": "unattested",
+              "polarity": "pos"
             },
             {
               "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -524,7 +489,8 @@
               "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
               "weight": 0.75,
               "quote_excerpt": "the job done and it will do it really well and you know at 35 millimeter i don't think you need such a quick snappy auto focusing system because it is still kind of a wide angle lens or standard angle lens in my opinion so yeah so now into the conclusion now this lens of course it's been…",
-              "witness": "firsthand"
+              "witness": "firsthand",
+              "polarity": "neg"
             },
             {
               "source_id": "youtube-lens-data-lens-data-canon-ef-35mm-f14-l-usm-review",
@@ -532,7 +498,8 @@
               "url": "https://www.youtube.com/watch?v=aVEXs0D58EY",
               "weight": 0.75,
               "quote_excerpt": "But for 17 years, and still today, this 1998 EF L-series is the fastest to lock focus.",
-              "witness": "unattested"
+              "witness": "unattested",
+              "polarity": "pos"
             },
             {
               "source_id": "youtube-lens-data-lens-data-canon-ef-35mm-f14-l-usm-review",
@@ -540,7 +507,8 @@
               "url": "https://www.youtube.com/watch?v=aVEXs0D58EY",
               "weight": 0.75,
               "quote_excerpt": "the so-called “floating focus design”, to support high performance imagery no matter the focusing distance, indeed what the EF 35mm f/1.4 L USM delivers optically is excellent; not the best at this time on the market; but far from the worst.",
-              "witness": "unattested"
+              "witness": "unattested",
+              "polarity": "neg"
             },
             {
               "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -548,7 +516,8 @@
               "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
               "weight": 0.75,
               "quote_excerpt": "in the action Department I ended up with a lot more blurry pictures than I'd expected I guess I expected the Canon to give me better performance because it sounded like it was focusing faster and because of my past experience with Cannon lenses it turned out though that I got more misses with the…",
-              "witness": "firsthand"
+              "witness": "firsthand",
+              "polarity": "neg"
             },
             {
               "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -556,7 +525,8 @@
               "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
               "weight": 0.75,
               "quote_excerpt": "it was close I haven't run the statistics to see whether it's a significant difference what I did notice with the cannon was this for some bursts I'd track just fine and the first shot would be in Focus like this but the following shots would be more and more out of focus the autofocus just…",
-              "witness": "firsthand"
+              "witness": "firsthand",
+              "polarity": "neg"
             },
             {
               "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -564,7 +534,8 @@
               "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
               "weight": 0.75,
               "quote_excerpt": "sigma also was not perfect sometimes I just didn't achieve focus in time both lenses of course were better than something like a kit 18 to 55 mm lens though with the sigma I did see things like this series the first shot of the burst was not perfectly in Focus but by the time the shutter released…",
-              "witness": "firsthand"
+              "witness": "firsthand",
+              "polarity": "neg"
             },
             {
               "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -572,7 +543,8 @@
               "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
               "weight": 0.75,
               "quote_excerpt": "was perfectly sharp and it continued tracking just fine for the subsequent shots without spending a lot more time and running some statistics I can't say for sure whether the sigma really provides better autofocus performance but it certainly is not any worse than the Canon I'm willing to call this…",
-              "witness": "firsthand"
+              "witness": "firsthand",
+              "polarity": "neu"
             }
           ]
         },
@@ -600,7 +572,8 @@
               "url": "https://www.youtube.com/watch?v=BqboEV54iis",
               "weight": 0.75,
               "quote_excerpt": "I found it works much better when I use a single focus point.",
-              "witness": "firsthand"
+              "witness": "firsthand",
+              "polarity": "pos"
             },
             {
               "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
@@ -608,7 +581,8 @@
               "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
               "weight": 0.75,
               "quote_excerpt": "whatsoever with focus you know for a big prime lens a big F one point for prime lens that is a very impressive autofocus system very happy with that okay so what I'm going to do right now is put the Canon 35 1.4 on my Canon 70d and we'll test out its video autofocus performance because that's got…",
-              "witness": "firsthand"
+              "witness": "firsthand",
+              "polarity": "neu"
             },
             {
               "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
@@ -616,7 +590,8 @@
               "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
               "weight": 0.75,
               "quote_excerpt": "really designed for video autofocus so much but this one's actually performing really quite well okay so let's kind of test out the face tracking autofocus with the 35 1.4 move in and out we are shooting at F 1.4 and just like it did before it seems like it's working pretty quick especially paired…",
-              "witness": "firsthand"
+              "witness": "firsthand",
+              "polarity": "pos"
             },
             {
               "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
@@ -624,7 +599,8 @@
               "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
               "weight": 0.75,
               "quote_excerpt": "seems like it works pretty well there you go that was the 35 1.4 in video mode I just like to say one other thing that I really do like about this lens and it is that it's got a focus window now it's not a huge thing but it does make it a lot easier to you know pull",
-              "witness": "firsthand"
+              "witness": "firsthand",
+              "polarity": "pos"
             },
             {
               "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
@@ -632,7 +608,8 @@
               "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
               "weight": 0.75,
               "quote_excerpt": "focus especially if you're going to be doing video and you know it's not a massive deal but I've got to say I really like it on this lens and it's one of those extra reasons that make these L lenses so good now over the time that I've been testing this lens one thing that's really stood out to",
-              "witness": "firsthand"
+              "witness": "firsthand",
+              "polarity": "pos"
             }
           ]
         },
@@ -654,8 +631,8 @@
       "sentiment": {
         "pos": 8,
         "neu": 0,
-        "neg": 5,
-        "total": 13,
+        "neg": 4,
+        "total": 12,
         "sources": [
           {
             "source_id": "youtube-carlos-fauske-canon-ef-35mm-f1-4l-an-imperfect-classic",
@@ -663,7 +640,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "But if you're drawn to lenses with a vintage feel, with a rendering that isn't overly polished, then you'll understand why it still is in my bag.",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
@@ -671,7 +649,8 @@
             "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
             "weight": 0.75,
             "quote_excerpt": "let's check out this lens and see just why I like it so much now ever since I rented this lens out from Brisbane camera hire one thing that's really stood out to me is just how well it's built the 35 really is a great example of how L lens from Canon should be made you know it's solid",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
@@ -679,7 +658,8 @@
             "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
             "weight": 0.75,
             "quote_excerpt": "something that you'd expect on an L lens but something that is missing that have kind of been a little bit disappointed that it is missing its where the ceiling it doesn't have it and you know for a lens that comes in at around about $2,000 or Australian it should actually have weather sealing I…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
@@ -687,7 +667,8 @@
             "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
             "weight": 0.75,
             "quote_excerpt": "the focus ring it's fantastic it's incredibly smooth it's a nice big focus ring and it has quite a long focus through which is actually really important if you're going to be doing any video work because you can do it nice and slowly and have some really nice focus pools so yeah other than the…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -695,7 +676,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "then i'll go into the conclusion so let's first start with the build quality usability so this lens is really nicely built the downside though is it's not weather sealed i love weather sealed lenses and this lens is not weather sealed at all yes you can take it out through like light rain light…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -703,7 +685,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "things like that but you know don't expect it to like really work intensively in the rain or in the desert in the dust storms and you know really heavy environment that usually landscape photographers or extreme photographers will usually have to endure so don't do that with this particular lens…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -711,7 +694,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "well built and it will protect or because of the build quality it will protect the actual inside of the lens from you know minor harsh weathers this lens does have this focus distance which i really like and talking about the focus distance um the focus ring here is really nice and smooth you can't…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -719,7 +703,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "is also really nice but really smooth even after so many years of using it you can see from the quality it's been beaten up been dropped been scratched so many times i don't baby my gear at all um so it really survived and it's still really nice particularly smooth on this particular lens so it…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -727,7 +712,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "glass albeit that it's you know an older l quality standards things like that but it is still really nice and there's characteristics and if you're shooting a lot of portrait with this lens in my opinion and also kind of in my taste personal taste not being like the most sharpest lens at 35…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -735,7 +721,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "you can call it that way of course it's not going to be really well protected but if you can live with that or if you're not going to be going through a lot of harsh environment again i really recommend this lens and for around 500 euros it's just a nice bargain of a lens to really go for",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -743,7 +730,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "the build quality aside from lack of weather stealing is also great i dropped this lens before and it survived and it still focuses really well very accurately so i don't condone dropping your lenses often though even though i dropped a lot of my lenses but don't do that it's bad for your gear…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -751,24 +739,17 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "you do drop it there's also a higher chance for it to really survive compared to like some really cheap brand new 35 millimeter lenses or knock off 35 millimeter lenses out there so yeah just keep in mind if you really want a long-term investment but also under a budget then this lens is seriously…",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "you also might get all those common problems that you can get with vintage lenses which is like oil on the aperture blades or even the aperture blades getting stuck or delaminating out of the elements or dust inside so all kinds of issues that you can have with the Vintage lens that you're not…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           }
         ]
       },
       "confidence": "low",
       "convergence": {
-        "source_count": 4,
-        "polarity_agreement": 0.75,
+        "source_count": 3,
+        "polarity_agreement": 1.0,
         "dominant_polarity": "pos",
-        "max_source_share": 0.615,
+        "max_source_share": 0.667,
         "contested": false
       },
       "notes": [],
@@ -790,10 +771,10 @@
       "crop_factor_implications": "",
       "current_body_compatibility": [],
       "sentiment": {
-        "pos": 4,
-        "neu": 5,
+        "pos": 2,
+        "neu": 4,
         "neg": 0,
-        "total": 9,
+        "total": 6,
         "sources": [
           {
             "source_id": "youtube-aperture-atlas-canon-35mm-f14-vs-sigma-35mm-f14-sharpness-test-no7",
@@ -801,7 +782,8 @@
             "url": "https://www.youtube.com/watch?v=HBJ7AMvF1Ns",
             "weight": 0.75,
             "quote_excerpt": "it was released back in 1998 it has the EF letters and the full name so of course it can work on both full frame and aps-c sensor cameras the second one is the Sigma 35 millimeter F 1.4 DG HSM art a more recent lens released in 2012 same as the Canon one it works on both full frame",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-carlos-fauske-canon-ef-35mm-f1-4l-an-imperfect-classic",
@@ -809,7 +791,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": ">> And I'm using it on the Canon R6 with an EF mount adapter.",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
@@ -817,7 +800,8 @@
             "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
             "weight": 0.75,
             "quote_excerpt": "photos this is a great lens for you now make sure to check out the link in the description box below where I've taken a lot of different photos and sample images with this lens I'm sure you'll get something out of that and make sure to leave a thumbs up if you want to see me review the Sigma",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-dan-allouche-a-legendary-35mm-lens-canon-35mm-f14l",
@@ -825,7 +809,8 @@
             "url": "https://www.youtube.com/watch?v=-SEP2xGz0C8",
             "weight": 0.75,
             "quote_excerpt": "released at a time EF mount this lens is constructed with 11 elements in nine groups with one of those elements being a spherical ground glass the autofocus system is fast and reliable on dslrs and it's even better on my R3 nowadays the lenss also features a full-time manual focus override which…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-lens-data-lens-data-canon-ef-35mm-f14-l-usm-review",
@@ -833,7 +818,8 @@
             "url": "https://www.youtube.com/watch?v=aVEXs0D58EY",
             "weight": 0.75,
             "quote_excerpt": "The 1998 EF 35mm f/1.4 L USM, was the largest aperture-of-its-time, autofocus prime 35mm lens, made for the 135, “full-frame” format.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-lens-data-lens-data-canon-ef-35mm-f14-l-usm-review",
@@ -841,40 +827,17 @@
             "url": "https://www.youtube.com/watch?v=aVEXs0D58EY",
             "weight": 0.75,
             "quote_excerpt": "You see, the 35mm f/1.4 market is very popular: Sigma has one; Nikon has one; Pentax has one.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "ring it also has a polished metal lens mount it's available in all the popular full-frame mirrorless mounts but you can also use it on your crop sensor mirrorless camera if it's got the right once again check the description Out Below that will have the links to the different mounts that you can…",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "you a very vintage lens shooting and feel experience without all the disadvantages of adapting a vintage lens and the first one is the lens is actually small and it's made to work on a mirrorless camera if you're using a vintage lens a 35mm f1.4 vintage lens it's going to be bigger it's going to…",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "having a maximum aperture at f1.4 means that lens is also going to be very good in low light so you've got a very versatile focal length and you you've also got a lens that once the light goes down you're still going to be able to use it and get clean photos or clean videos and third 45 mm",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           }
         ]
       },
       "convergence": {
-        "source_count": 6,
-        "polarity_agreement": 0.5,
+        "source_count": 5,
+        "polarity_agreement": 0.6,
         "dominant_polarity": "neu",
         "max_source_share": 0.333,
-        "contested": true
+        "contested": false
       },
       "face_quote": {
         "quote_excerpt": "released at a time EF mount this lens is constructed with 11 elements in nine groups with one of those elements being a spherical ground glass the autofocus system is fast and reliable on dslrs and it's even better on my R3 nowadays the lenss also features a full-time manual focus override which…",
@@ -908,10 +871,10 @@
         "sample_size": 0
       },
       "sentiment": {
-        "pos": 5,
+        "pos": 2,
         "neu": 1,
         "neg": 0,
-        "total": 6,
+        "total": 3,
         "sources": [
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -919,7 +882,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "but i think for the price that you can get it around 500 euros nowadays it's a really no-brainer i think that you know if 35 millimeter is a focal length that you really like whether it's for street or for portraits or events or what have you it's really worth it getting this lens you're getting…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-lens-data-lens-data-canon-ef-35mm-f14-l-usm-review",
@@ -927,31 +891,8 @@
             "url": "https://www.youtube.com/watch?v=aVEXs0D58EY",
             "weight": 0.75,
             "quote_excerpt": "In these 17 years a lot of the market changed: we’ve got accessible, comercial full-frame digital cameras, thirsty for resolution; we’ve got revamped optical formulas, mainly for third-party brands, costing 1/3 of the price; and we’ve got better mechanics, for more durable designs.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "this is the world's cheapest f1.4 full-frame camera lens and even though I have lenses that cost thousands of dollars more than this over the past month when I'm walking out the door and I have a choice of taking any lens with me this is the lens I've been taking and it's not just a cheap character…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "think it represents good value for somebody who wants to shoot a lens that's got a bit of a feel to it has a bit of a vintage character to it even feels like a vintage lens but is still sharp in the center of frame and really takes advantage of their High megapixel modern sensor cameras and I think",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "for the money so if you're on an ultra tight budget you want something good in low light you want to get a blurry background then I really can't go past this lens now if you want to know what the best budget full-frame autofocus lens release this year is I've just thrown a video on screen now this…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -959,15 +900,16 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "in term of price with BCA that's a personal preference but the sigma's a little bit smoother the Canon's a little more contrasty this means it's pretty hard to come to any conclusion other than the fact that the sigma is the better lens and the better buy people are always telling me you get what…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           }
         ]
       },
       "convergence": {
-        "source_count": 4,
-        "polarity_agreement": 0.75,
+        "source_count": 3,
+        "polarity_agreement": 0.667,
         "dominant_polarity": "pos",
-        "max_source_share": 0.5,
+        "max_source_share": 0.333,
         "contested": false
       },
       "face_quote": {
@@ -984,10 +926,10 @@
       "successor": null,
       "siblings": [],
       "sentiment": {
-        "pos": 5,
+        "pos": 3,
         "neu": 2,
         "neg": 2,
-        "total": 9,
+        "total": 7,
         "sources": [
           {
             "source_id": "youtube-aperture-atlas-canon-35mm-f14-vs-sigma-35mm-f14-sharpness-test-no7",
@@ -995,7 +937,8 @@
             "url": "https://www.youtube.com/watch?v=HBJ7AMvF1Ns",
             "weight": 0.75,
             "quote_excerpt": "lenses have very similar performances but as we saw on aps-c sensor cameras the Sigma lens is better we also have to remember that we tested the first version of the Canon 135 millimeter a lens that was released in 1998 but with surprising results I will make more videos like this one I will test…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-dan-allouche-a-legendary-35mm-lens-canon-35mm-f14l",
@@ -1003,7 +946,8 @@
             "url": "https://www.youtube.com/watch?v=-SEP2xGz0C8",
             "weight": 0.75,
             "quote_excerpt": "and the reason behind it is this lens was released in 1998 lens manufacturers nowadays are trying to make the most optically perfect glass at all cost this older Legend wasn't made with Optical perfection in mind but with optical character and slay the Canon 35 male f1.4 L was one of the original…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -1011,7 +955,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "hello and welcome to yet another video and in this video i'll be talking about this lens right here it's the original canon ef 35 millimeter f 1.4 l now this lens has been out for a little while now i know and it's also been long discontinued that being said this lens in my opinion still deliver…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-lens-data-lens-data-canon-ef-35mm-f14-l-usm-review",
@@ -1019,7 +964,8 @@
             "url": "https://www.youtube.com/watch?v=aVEXs0D58EY",
             "weight": 0.75,
             "quote_excerpt": "A classic design from Canon’s first batch of EF L-series primes, it stayed 17 years on the lineup, as one of the best regarded prime lens on the market; on par with Leica’s Summilux 35mm f/1.4, a spec invented in Germany.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-lens-data-lens-data-canon-ef-35mm-f14-l-usm-review",
@@ -1027,23 +973,8 @@
             "url": "https://www.youtube.com/watch?v=aVEXs0D58EY",
             "weight": 0.75,
             "quote_excerpt": "So compared to newer designs, be it Canon’s own 35mm Mark II, or most importantly Sigma’s half-priced Art Series, this vintage lens can’t be compared at f/1.4; not around the corners.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "new lens that comes straight out of the box brand new with warranty so for that reason if you're looking to shoot this focal length I would probably take this lens over any vintage lens I know particularly if you are on a budget now I've got to say this is the second time I've actually reviewed…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "like the original copy I got and all the recent reviews that I've seen on this lens have said the same thing so some of the older copies may be soft maybe it was just mine but I think the current ones that you're going to buy the brand new ones all seem to be very good one of the",
-            "witness": "firsthand"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -1051,7 +982,8 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "a link to them in the description too incidentally with support from Boral lenses.com I expect to be back next month with another lens comparison video and if you'd like to see it make sure that you subscribe to my channel here so that you get the update if you have any suggestions for further…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-thephotosisters-canon-35mm-f14-l-lens-review",
@@ -1059,15 +991,16 @@
             "url": "https://www.youtube.com/watch?v=VMEfCnuNn0k",
             "weight": 0.75,
             "quote_excerpt": "the first L Series lens that I bought I said in a different video that the 51.2 L is my favorite lens but this is a really close second because it's just really bright and vibrant and crisp but the 51.2 I think is a little bit creamier which is why I like that lens more but this is like",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           }
         ]
       },
       "convergence": {
-        "source_count": 7,
-        "polarity_agreement": 0.571,
+        "source_count": 6,
+        "polarity_agreement": 0.5,
         "dominant_polarity": "pos",
-        "max_source_share": 0.222,
+        "max_source_share": 0.286,
         "contested": true
       }
     },
@@ -1094,7 +1027,8 @@
             "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
             "weight": 0.75,
             "quote_excerpt": "but it's not extremely heavy and if 35 here it's actually a little bit smaller than you'd normally get on a L lens from Canon on the front of the lens we've got a 72 millimeter filter thread and a very nice front element and of course on the back of the lens we have a metallic mount which is",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -1102,7 +1036,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "light so you can fit this in your camera bag and not really having to worry too much about the weight of this lens you know for something that's really well built this is surprisingly quite light in my opinion i think it's something that you also will have to try it in the shop or try it out…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-lens-data-lens-data-canon-ef-35mm-f14-l-usm-review",
@@ -1110,7 +1045,8 @@
             "url": "https://www.youtube.com/watch?v=aVEXs0D58EY",
             "weight": 0.75,
             "quote_excerpt": "At 72 x 186mm of 580 grams of mostly metals, the first thing we always notice on Canon’s L-series is the build quality; meant for a lifetime of photography.",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-thephotosisters-canon-35mm-f14-l-lens-review",
@@ -1118,7 +1054,8 @@
             "url": "https://www.youtube.com/watch?v=VMEfCnuNn0k",
             "weight": 0.75,
             "quote_excerpt": "the fun lens you can do a lot of really fun things with this and I just I love it I can't go wrong with it so let's talk the logistics of the lens kind of a size weight kind of what it looks like so here is the lens there you have your numbers and kind of if we",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           }
         ]
       },
@@ -1140,8 +1077,8 @@
       "sentiment": {
         "pos": 0,
         "neu": 0,
-        "neg": 3,
-        "total": 3,
+        "neg": 1,
+        "total": 1,
         "sources": [
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -1149,40 +1086,14 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "definitely will need a lot of time to fix the contrast side of things in post especially with this lens that being said things like chromatic aberration the distortion is easily fixable in post it does show up and sometimes it can be pronounced but it's not too pronounced that it's so distracting…",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "just got this combination of character and features that just really makes the images pop and just have something special about them now to start with just having a look at Distortion there is noticeable Barrel Distortion I mean it's not terrible or anything and could correct it in Lightroom but…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "in this video have not been corrected but it definitely has an element of barrel Distortion which is not uncommon for vintage lenses either so I think that's a little bit of the Vintage vibe that you're getting out of this lens the other thing you're going to get from this lens is heavy vignette…",
-            "witness": "firsthand"
+            "witness": "unattested",
+            "polarity": "neg"
           }
         ]
       },
       "confidence": "low",
-      "convergence": {
-        "source_count": 2,
-        "polarity_agreement": 1.0,
-        "dominant_polarity": "neg",
-        "max_source_share": 0.667,
-        "contested": false
-      },
-      "notes": [],
-      "face_quote": {
-        "quote_excerpt": "just got this combination of character and features that just really makes the images pop and just have something special about them now to start with just having a look at Distortion there is noticeable Barrel Distortion I mean it's not terrible or anything and could correct it in Lightroom but…",
-        "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-        "url": "https://www.youtube.com/watch?v=3yxCThQbmd8"
-      }
+      "convergence": null,
+      "notes": []
     },
     {
       "axis_id": "vignetting",
@@ -1190,10 +1101,10 @@
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 2,
-        "neu": 6,
+        "pos": 1,
+        "neu": 3,
         "neg": 4,
-        "total": 12,
+        "total": 8,
         "sources": [
           {
             "source_id": "youtube-carlos-fauske-canon-ef-35mm-f1-4l-an-imperfect-classic",
@@ -1201,7 +1112,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "Transitions between light and shadows feel smoother.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
@@ -1209,39 +1121,8 @@
             "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
             "weight": 0.75,
             "quote_excerpt": "was a little bit of chromatic aberration in the shots which is a little bit disappointing but nothing that you can't fix in Lightroom there is a little bit of vignette especially at F 1.4 but if you do stop it down it can get a little bit better but other than that just had a really good time…",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "you stop it down to f2.8 it gets quite low and at F4 it's pretty much gone I actually like a lens like this to have heavy viette at f1.4 that's because when I'm shooting an f1.4 I'm almost always putting a subject either in the center of frame or somewhere on the rule of thirds and I'm trying to",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "draw attention to them I'm never putting something in the corner that I want something someone to be looking at in that photo or video so having that darken in the edges just really works well with those kind of photos and in generally a photo like that with a lens that doesn't have heavy vignette…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "vignette in editing anyway so this is just going to give you that look straight out of camera straight on the back of the camera looking at the photos on the screen this is the way that I really want them to look so I do like that heavy vignette once again if you want to stop it down for",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "world results it was quite easy for me to just twist the frame a little bit or use my hand to shade the front of the lens or you could even use a lens Hood to avoid that so it's there if you want it you can really get some trippy flares but if you want to avoid it it's",
-            "witness": "firsthand"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -1249,7 +1130,8 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "fringing is pretty well controlled on the cannon side but it is still visible along the most contrasty edges a bit more towards the edge here things are close there's really no significant difference and up in the corner things look just about equivalent certainly stopping down another stop would…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -1257,7 +1139,8 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "it may be measurably sharper on the sigma in any case it seems clear that the sigma is the winner when it comes to sharpness so let's move on to another aspect of image quality vignetting if you're not familiar with the term refers to light falloff and underexposure around the borders of the image…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -1265,7 +1148,8 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "with large aperture lenses here's an image with no vignetting and here's the same image with fake vignetting added on which is a popular effect that helps draw the eye towards the center of an image when it's caused by the lens design it is something that can be corrected with lens profiles in…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -1273,7 +1157,8 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "image quality so it's better to start off with a lens that needs less correction so to check the vignetting caused by these two lenses I took some shots of a plain white wall a little bit underexposed with no vignetting the tones should be pretty even across the frame these frames are turned…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -1281,7 +1166,8 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "this video frame better with the cannon on the left and the sigma on the right starting here at f8 I'm considering these to have no vignetting any differences in tonality here are just caused by uneven light but look what happens when I open up the aperture and change the shutter speed to…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -1289,17 +1175,18 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "a little Darkness creeping in at the corners of the cannon but we don't really see any changes in the sigma until f2.8 check that out again the cannon ends up with some shockingly heavy vignetting very dark in the corners there at least two full stops underexposed the sigma also shows some…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           }
         ]
       },
       "confidence": "low",
       "convergence": {
-        "source_count": 4,
-        "polarity_agreement": 0.5,
+        "source_count": 3,
+        "polarity_agreement": 0.667,
         "dominant_polarity": "neg",
-        "max_source_share": 0.5,
-        "contested": true
+        "max_source_share": 0.75,
+        "contested": false
       },
       "notes": [],
       "face_quote": {
@@ -1315,9 +1202,9 @@
       "measurement": null,
       "sentiment": {
         "pos": 0,
-        "neu": 2,
+        "neu": 1,
         "neg": 2,
-        "total": 4,
+        "total": 3,
         "sources": [
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -1325,7 +1212,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "and this is actually normal for a lot of older canon lenses as well a lot of older lenses in general so for example this is really common with the older 24 to 70 the older 24 to 105 lenses the very first generation 7200 f28 so it's really common and you can definitely fix it in post but you",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-lens-data-lens-data-canon-ef-35mm-f14-l-usm-review",
@@ -1333,15 +1221,8 @@
             "url": "https://www.youtube.com/watch?v=aVEXs0D58EY",
             "weight": 0.75,
             "quote_excerpt": "Other issue that was fixed on the new “Blue Refractive Optics” Mark II, is the axial chromatic aberration, that is visible on high-contrast subjects at f/1.4; that turn to purple fringing and green halos, that must be fixed in-post.",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "of the image there is no purple or color fringing so in normal situations you are not going to notice it but if you shoot something like trees or foliage and they are backlit by the Sun or the sky you do notice some reasonably heavy chromatic aberration so this really depends on the situation but…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -1349,17 +1230,18 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "that I noticed here was that wide open the cannon produces some very strong chromatic aberration this is most obvious around the high contrast edges like along the white window frames here on the aquarium there's some very serious magenta fringing it actually looks better here in the video than in…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           }
         ]
       },
       "confidence": "low",
       "convergence": {
-        "source_count": 4,
-        "polarity_agreement": 0.5,
-        "dominant_polarity": "neu",
-        "max_source_share": 0.25,
-        "contested": true
+        "source_count": 3,
+        "polarity_agreement": 0.667,
+        "dominant_polarity": "neg",
+        "max_source_share": 0.333,
+        "contested": false
       },
       "notes": []
     },
@@ -1380,7 +1262,8 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "there were more prominent differences near the focal point things are pretty similar again where we see significant difference though is in the lights in the background on the sigma side the light bulbs in the background are maybe a little irregular but they're pretty round whereas on the cannon…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           }
         ]
       },
@@ -1395,9 +1278,9 @@
       "measurement": null,
       "sentiment": {
         "pos": 5,
-        "neu": 1,
+        "neu": 0,
         "neg": 2,
-        "total": 8,
+        "total": 7,
         "sources": [
           {
             "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
@@ -1405,7 +1288,8 @@
             "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
             "weight": 0.75,
             "quote_excerpt": "me is just how nice the bokeh is especially with that 1.4 aperture now at F 1.4 this has a seriously shallow depth of field and it can actually quite difficult getting everything that you want to be in focus so you actually need to be a little bit careful with that it's not as sharp as I would like",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
@@ -1413,7 +1297,8 @@
             "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
             "weight": 0.75,
             "quote_excerpt": "it to be at F 1.4 so I generally have been shooting it around f 2.8 and you're going to get be getting a little bit sharper images but that bokeh is just really nice it's very smooth it's very creamy and it's just so easy to get that really nice out-of-focus area with this lens so it's all well",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
@@ -1421,7 +1306,8 @@
             "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
             "weight": 0.75,
             "quote_excerpt": "with this lens especially at F 1.4 because you can shoot in low light and get some really nice shots with that shallow depth of field now if you want to see way more photos I didn't put that many in this video what I would do is I'll put a link in the description box below and you can",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-dan-allouche-a-legendary-35mm-lens-canon-35mm-f14l",
@@ -1429,7 +1315,8 @@
             "url": "https://www.youtube.com/watch?v=-SEP2xGz0C8",
             "weight": 0.75,
             "quote_excerpt": "without switching to manual focus [Music] the standout feature of this lens is its fast maximum aperture of f1.4 and the wide angles feel the vision of this lens which allows for some incredibly cinematic photos and videos even in low light the boka with this lens is super smooth and have a…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-dan-allouche-a-legendary-35mm-lens-canon-35mm-f14l",
@@ -1437,15 +1324,8 @@
             "url": "https://www.youtube.com/watch?v=-SEP2xGz0C8",
             "weight": 0.75,
             "quote_excerpt": "with a fast upper sh like this and you're left with a wide shot which has some amazing separation and pop to it this lens produces imagery that is just stunning there is no other way to describe the images coming from this lens I want more new lenses that are floating design that will give the…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "now this isn't uncommon you also see this in the Helios 44 range of lenses a very popular vintage lens those backgrounds can get a bit uh busy too so I think the optical formula they're using in this lens is probably very similar to a lot of vintage lenses out there so there isn't a better f1.4…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -1453,7 +1333,8 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "effect is modest and it's really only an issue at f2 and wide open this isn't another clear win for the sigma considering that these are large aperture lenses I think it's important to briefly look at one last aspect of image quality the bokeh or bokeh if you prefer either way if you're not…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -1461,17 +1342,18 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "refers to the aesthetic quality of the blur in the out of focus portion of the photo usually in the background for example here are a couple shots of a band player taken at the Pike Place Market in Seattle if we look at the background of each in the upper corner you'll notice that the Canon…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           }
         ]
       },
       "confidence": "low",
       "convergence": {
-        "source_count": 4,
-        "polarity_agreement": 0.5,
+        "source_count": 3,
+        "polarity_agreement": 0.667,
         "dominant_polarity": "pos",
-        "max_source_share": 0.375,
-        "contested": true
+        "max_source_share": 0.429,
+        "contested": false
       },
       "notes": [],
       "face_quote": {
@@ -1488,8 +1370,8 @@
       "sentiment": {
         "pos": 5,
         "neu": 2,
-        "neg": 2,
-        "total": 9,
+        "neg": 1,
+        "total": 8,
         "sources": [
           {
             "source_id": "youtube-carlos-fauske-canon-ef-35mm-f1-4l-an-imperfect-classic",
@@ -1497,7 +1379,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "What I've always liked about this lens is the color.",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-carlos-fauske-canon-ef-35mm-f1-4l-an-imperfect-classic",
@@ -1505,7 +1388,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "From this generation of Canon glass, the tones feel warm, muted, slightly nostalgic.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-carlos-fauske-canon-ef-35mm-f1-4l-an-imperfect-classic",
@@ -1513,7 +1397,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "Without color, you pay more attention to light, how shadows fall, how bright areas fade into the darker ones.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -1521,7 +1406,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "if you start shooting against direct sunlight or any direct light source pretty much that is strong the contrast starts to decrease a little bit and the image kind of you know starts to have this faded effect and the color is not really rich anymore once you have especially really strong sunlight…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -1529,7 +1415,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "taking portraits against the really strong sunset or sunrise light that is really hitting the camera directly or directly into the lens rather the uh vibrancy or the richness in the other color tones from your image will dramatically decrease into just like a really faded two-tone image i can't…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-lens-data-lens-data-canon-ef-35mm-f14-l-usm-review",
@@ -1537,15 +1424,8 @@
             "url": "https://www.youtube.com/watch?v=aVEXs0D58EY",
             "weight": 0.75,
             "quote_excerpt": "But as we’ll see on its images, it’s no joke when it comes to the image quality, often rendering beautiful files.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "exhibit is some logitudinal chromatic aberration that is where you get a shift in color before and after the plane of focus there is a very modest amount when I tried to bring it on in a test chart but in real world situations it's hardly noticeable at all now one place that you're going to find…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-thephotosisters-canon-35mm-f14-l-lens-review",
@@ -1553,7 +1433,8 @@
             "url": "https://www.youtube.com/watch?v=VMEfCnuNn0k",
             "weight": 0.75,
             "quote_excerpt": "to say I think this lens produces some images that cannot be replicated from other lenses because I feel like the color in this lens definitely pulls out a lot of the really bright crisp tones and towards the end of the video will show you some photo examples that were taken with this lens but the…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-thephotosisters-canon-35mm-f14-l-lens-review",
@@ -1561,16 +1442,17 @@
             "url": "https://www.youtube.com/watch?v=VMEfCnuNn0k",
             "weight": 0.75,
             "quote_excerpt": "if you're looking for a really great lens to showcase life style portraiture Sun flare have really bright vibrant crisp colors I think this is your best bet and there's also a cheaper option there's the 35 millimeter F 2.0 but I really don't think that it gives you the same color rendition that…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           }
         ]
       },
       "confidence": "low",
       "convergence": {
-        "source_count": 5,
-        "polarity_agreement": 0.6,
+        "source_count": 4,
+        "polarity_agreement": 0.75,
         "dominant_polarity": "pos",
-        "max_source_share": 0.333,
+        "max_source_share": 0.375,
         "contested": false
       },
       "notes": [],
@@ -1597,7 +1479,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "it this lens just like some other prime lenses from canon like the 82 millimeter f 1.2 mark ii from canon has the same filter thread the 72 millimeter filter size here so if you have that laying around it's also gonna fit on here and you know being one of the more common or popular filter size that…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -1605,7 +1488,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "means you will be able to get really nice accessories or filters for this camera sorry for this lens for a really low price so that's another positive thing for me and there's also this focusing window up here which is really nice and it's also accurate and talking about focusing the focusing ring…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-lens-data-lens-data-canon-ef-35mm-f14-l-usm-review",
@@ -1613,7 +1497,8 @@
             "url": "https://www.youtube.com/watch?v=aVEXs0D58EY",
             "weight": 0.75,
             "quote_excerpt": "Finally at the front the ø72mm filter thread doesn’t rotate; it supports polarizers that fits inside the supplied-in-the-box lens-hood, that sports a petal shape to better protect it against flaring.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           }
         ]
       },
@@ -1644,7 +1529,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "35 mm is a strange focal length.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -1652,7 +1538,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "a traditional size mug called like coffee mug or a small coffee mug depending on where you live so yeah it's a really nice adorable lens to actually carry it's not that much taller than the 50 millimeter 1.2 but it's also much lighter and for the size and especially for the aperture size as well…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -1660,7 +1547,8 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "the same size but the Cannon's a little lighter due to the liberal use of plastic in its construction but the plastic didn't help keep the price down the Canon costs over $1,300 while the sigma with its metal body costs about $900 so are those Canon Optics worth the extra $400 we'll take a look at…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           }
         ]
       },
@@ -1680,10 +1568,10 @@
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 7,
+        "pos": 5,
         "neu": 0,
         "neg": 2,
-        "total": 9,
+        "total": 7,
         "sources": [
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -1691,7 +1579,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "lot about the you know quality of the build and this manual and af focusing switch here is also stiff it's not too stiff like the older 24 to 70 millimeter but it's really nice stiff that you can't really accidentally knock it so let's say if you don't use camera bags at all and just throw your…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -1699,7 +1588,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "carrying the lens it's really that light you don't you will not really mind it and also with that bonus of f 1.4 you will be able to get really nice stunning images with the f 1.4 so it's really well designed and also well built yet light quality lens and another point about the af is actually not…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-lens-data-lens-data-canon-ef-35mm-f14-l-usm-review",
@@ -1707,7 +1597,8 @@
             "url": "https://www.youtube.com/watch?v=aVEXs0D58EY",
             "weight": 0.75,
             "quote_excerpt": "The ergonomics are not as streamlined as newer lenses, with tactile bumps for yours fingers to adapt to the position of the controls: a single focusing ring; and an autofocus switch.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-lens-data-lens-data-canon-ef-35mm-f14-l-usm-review",
@@ -1715,23 +1606,8 @@
             "url": "https://www.youtube.com/watch?v=aVEXs0D58EY",
             "weight": 0.75,
             "quote_excerpt": "So I’d easily recommend it to most photographers, for the great build, AF performance and IQ.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "but check the links just to confirm now just having a look at the lens itself the lens is a manual focus manual aperture lens it is an allmetal lens it feels much High higher quality than what the price point would W make you think it has a clicked aperture ring and it has a nice smooth turning…",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "great things about a 35mm lens is it's just good for a variety of things in fact the 35mm focal length is generally considered the best allpurpose focal length so if you got a full-frame camera and you can only have one prime lens on that camera or fixed focal length lens it's going to be a 35mm…",
-            "witness": "unattested"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -1739,7 +1615,8 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "same thing across the frame the orientation changes a bit but you still get lemons on the cannon side and something a little smoother and rounder on the sigma but Optical performance isn't the only thing worth considering the autofocus performance is also an important factor 35 mm lenses are not…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-thephotosisters-canon-35mm-f14-l-lens-review",
@@ -1747,7 +1624,8 @@
             "url": "https://www.youtube.com/watch?v=VMEfCnuNn0k",
             "weight": 0.75,
             "quote_excerpt": "when you use it the edges are distorted or vignette it so even if you're wanting to use this lens for portraits i think it's a really great option especially if you're shooting with a canon 7d or a rebel because the 35 is going to give you more of the looks of a 50 millimeter lens but even if",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-thephotosisters-canon-35mm-f14-l-lens-review",
@@ -1755,17 +1633,18 @@
             "url": "https://www.youtube.com/watch?v=VMEfCnuNn0k",
             "weight": 0.75,
             "quote_excerpt": "to have is the ring to adjust the manual focus and you can see it's pretty big and when this lens focuses it focuses really quickly it's it kind of snaps into focus and it's really quiet you barely hear it does a really great job focusing quickly so the focus internal focus elements are great all…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           }
         ]
       },
       "confidence": "low",
       "convergence": {
-        "source_count": 5,
-        "polarity_agreement": 0.6,
+        "source_count": 4,
+        "polarity_agreement": 0.5,
         "dominant_polarity": "pos",
-        "max_source_share": 0.222,
-        "contested": false
+        "max_source_share": 0.286,
+        "contested": true
       },
       "notes": []
     },
@@ -1786,7 +1665,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "There's a slight mechanical sound when it focuses, especially if you're using an on-camera microphone.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
@@ -1794,7 +1674,8 @@
             "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
             "weight": 0.75,
             "quote_excerpt": "mean it's got some pretty quiet and fast autofocus so let's test it out right now I've got a couple of vintage cameras here and I'm going to focus on them or listen out for that confirmation beep just hear how quick it is it does feel very responsive it's definitely not dead quiet but it is having…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -1802,7 +1683,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "the rf version it's not completely silent but you know if you're talking about like the normal usm motor this is actually quite silence for the usm motor on an old lens so yeah take it as what it is this lens in my opinion also has a really nice compact design so it's a really small lens it's like",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -1810,7 +1692,8 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "moment but first let's see how the lenses sound when focusing for comparison here's a lens that just about everybody's familiar with the Canon 50mm f1.8 with a standard micro motor it's a little noisy and one more time for good measure and now here's the velvety smooth focusing of the sigma…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -1818,7 +1701,8 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "again see if you can hear it now here's the cannon it's also nearly silent in most situations if you listen closely though you can hear the sound of plastic sliding against plastic it's not bad and it actually sounds a little faster than the sigma but it doesn't have that polish you'd expect from…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           }
         ]
       },
@@ -1860,7 +1744,7 @@
         "license": "",
         "reason": "",
         "extraction": {
-          "key": "model",
+          "key": "display_name",
           "section": [],
           "via": "designation"
         }
@@ -1872,7 +1756,7 @@
         "license": "",
         "reason": "",
         "extraction": {
-          "key": "model",
+          "key": "display_name",
           "section": [],
           "via": "designation"
         }
@@ -1881,14 +1765,14 @@
     "conflicts": []
   },
   "synthesis": {
-    "consensus_paragraph": "Synthesized from 9 reviewer sources for Canon EF 35mm f/1.4L USM. Optical performance draws the most discussion: 20 positive, 6 neutral, and 19 negative across 45 sentiment markers. AF performance splits by use case: stills sentiment runs net negative (4/1/8 across 13), while video sentiment runs net positive (4/1/0 across 5).",
+    "consensus_paragraph": "Synthesized from 8 reviewer sources for Canon EF 35mm f/1.4L USM. Optical performance draws the most discussion: 14 positive, 6 neutral, and 16 negative across 36 sentiment markers. AF performance splits by use case: stills sentiment runs net negative (4/1/8 across 13), while video sentiment runs net positive (4/1/0 across 5).",
     "aspect_breakdown": [
       {
         "aspect": "optical_performance",
-        "pos": 20,
+        "pos": 14,
         "neu": 6,
-        "neg": 19,
-        "total": 45,
+        "neg": 16,
+        "total": 36,
         "top_quote_refs": [
           {
             "source_id": "youtube-aperture-atlas-canon-35mm-f14-vs-sigma-35mm-f14-sharpness-test-no7",
@@ -1896,7 +1780,8 @@
             "url": "https://www.youtube.com/watch?v=HBJ7AMvF1Ns",
             "weight": 0.75,
             "quote_excerpt": "today we will test the sharpness of two 35 millimeter prime lenses they are fast both of them have an F 1.4 aperture at the ending of this clip we will find out which one wins let me show you the lenses the first one is the Canon EF 35 millimeter F 1.4 USM L this is the first version",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-aperture-atlas-canon-35mm-f14-vs-sigma-35mm-f14-sharpness-test-no7",
@@ -1904,7 +1789,8 @@
             "url": "https://www.youtube.com/watch?v=HBJ7AMvF1Ns",
             "weight": 0.75,
             "quote_excerpt": "in the middle it's better to watch this video in full screen mode to better see the differences above we have the lenses tested on a full frame camera and Below on an aps-c sensor camera here we are at F 1.4 the Sigma lens seems a bit sharper at its widest aperture and we can notice that on both",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-aperture-atlas-canon-35mm-f14-vs-sigma-35mm-f14-sharpness-test-no7",
@@ -1912,7 +1798,8 @@
             "url": "https://www.youtube.com/watch?v=HBJ7AMvF1Ns",
             "weight": 0.75,
             "quote_excerpt": "cameras the Canon lens is doing okay on full frame but not on aps-c let's now close the aperture to F 1.6 where both lenses improved on full frame there is no more ghosting on the Canon lens and the Sigma lens looks great on aps-c in the left side we see sharpness but a lot of ghosting on the",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           }
         ]
       },
@@ -1929,7 +1816,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "The autofocus isn't fast by today's standards.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-carlos-fauske-canon-ef-35mm-f1-4l-an-imperfect-classic",
@@ -1937,7 +1825,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "Face tracking doesn't always work that well with this lens.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-carlos-fauske-canon-ef-35mm-f1-4l-an-imperfect-classic",
@@ -1945,7 +1834,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "And I don't rely too much on face tracking with this lens.",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           }
         ]
       },
@@ -1962,7 +1852,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "I found it works much better when I use a single focus point.",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
@@ -1970,7 +1861,8 @@
             "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
             "weight": 0.75,
             "quote_excerpt": "whatsoever with focus you know for a big prime lens a big F one point for prime lens that is a very impressive autofocus system very happy with that okay so what I'm going to do right now is put the Canon 35 1.4 on my Canon 70d and we'll test out its video autofocus performance because that's got…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
@@ -1978,7 +1870,8 @@
             "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
             "weight": 0.75,
             "quote_excerpt": "really designed for video autofocus so much but this one's actually performing really quite well okay so let's kind of test out the face tracking autofocus with the 35 1.4 move in and out we are shooting at F 1.4 and just like it did before it seems like it's working pretty quick especially paired…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           }
         ]
       },
@@ -1986,72 +1879,6 @@
         "aspect": "build",
         "pos": 8,
         "neu": 0,
-        "neg": 5,
-        "total": 13,
-        "top_quote_refs": [
-          {
-            "source_id": "youtube-carlos-fauske-canon-ef-35mm-f1-4l-an-imperfect-classic",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=BqboEV54iis",
-            "weight": 0.75,
-            "quote_excerpt": "But if you're drawn to lenses with a vintage feel, with a rendering that isn't overly polished, then you'll understand why it still is in my bag.",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
-            "weight": 0.75,
-            "quote_excerpt": "let's check out this lens and see just why I like it so much now ever since I rented this lens out from Brisbane camera hire one thing that's really stood out to me is just how well it's built the 35 really is a great example of how L lens from Canon should be made you know it's solid",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
-            "weight": 0.75,
-            "quote_excerpt": "something that you'd expect on an L lens but something that is missing that have kind of been a little bit disappointed that it is missing its where the ceiling it doesn't have it and you know for a lens that comes in at around about $2,000 or Australian it should actually have weather sealing I…",
-            "witness": "firsthand"
-          }
-        ]
-      },
-      {
-        "aspect": "distortion",
-        "pos": 0,
-        "neu": 0,
-        "neg": 3,
-        "total": 3,
-        "top_quote_refs": [
-          {
-            "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
-            "weight": 0.75,
-            "quote_excerpt": "definitely will need a lot of time to fix the contrast side of things in post especially with this lens that being said things like chromatic aberration the distortion is easily fixable in post it does show up and sometimes it can be pronounced but it's not too pronounced that it's so distracting…",
-            "witness": "unattested"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "just got this combination of character and features that just really makes the images pop and just have something special about them now to start with just having a look at Distortion there is noticeable Barrel Distortion I mean it's not terrible or anything and could correct it in Lightroom but…",
-            "witness": "firsthand"
-          },
-          {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-            "weight": 0.75,
-            "quote_excerpt": "in this video have not been corrected but it definitely has an element of barrel Distortion which is not uncommon for vintage lenses either so I think that's a little bit of the Vintage vibe that you're getting out of this lens the other thing you're going to get from this lens is heavy vignette…",
-            "witness": "firsthand"
-          }
-        ]
-      },
-      {
-        "aspect": "vignetting",
-        "pos": 2,
-        "neu": 6,
         "neg": 4,
         "total": 12,
         "top_quote_refs": [
@@ -2060,8 +1887,63 @@
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
+            "quote_excerpt": "But if you're drawn to lenses with a vintage feel, with a rendering that isn't overly polished, then you'll understand why it still is in my bag.",
+            "witness": "firsthand",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
+            "weight": 0.75,
+            "quote_excerpt": "let's check out this lens and see just why I like it so much now ever since I rented this lens out from Brisbane camera hire one thing that's really stood out to me is just how well it's built the 35 really is a great example of how L lens from Canon should be made you know it's solid",
+            "witness": "firsthand",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
+            "weight": 0.75,
+            "quote_excerpt": "something that you'd expect on an L lens but something that is missing that have kind of been a little bit disappointed that it is missing its where the ceiling it doesn't have it and you know for a lens that comes in at around about $2,000 or Australian it should actually have weather sealing I…",
+            "witness": "firsthand",
+            "polarity": "neg"
+          }
+        ]
+      },
+      {
+        "aspect": "distortion",
+        "pos": 0,
+        "neu": 0,
+        "neg": 1,
+        "total": 1,
+        "top_quote_refs": [
+          {
+            "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
+            "weight": 0.75,
+            "quote_excerpt": "definitely will need a lot of time to fix the contrast side of things in post especially with this lens that being said things like chromatic aberration the distortion is easily fixable in post it does show up and sometimes it can be pronounced but it's not too pronounced that it's so distracting…",
+            "witness": "unattested",
+            "polarity": "neg"
+          }
+        ]
+      },
+      {
+        "aspect": "vignetting",
+        "pos": 1,
+        "neu": 3,
+        "neg": 4,
+        "total": 8,
+        "top_quote_refs": [
+          {
+            "source_id": "youtube-carlos-fauske-canon-ef-35mm-f1-4l-an-imperfect-classic",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=BqboEV54iis",
+            "weight": 0.75,
             "quote_excerpt": "Transitions between light and shadows feel smoother.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
@@ -2069,24 +1951,26 @@
             "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
             "weight": 0.75,
             "quote_excerpt": "was a little bit of chromatic aberration in the shots which is a little bit disappointing but nothing that you can't fix in Lightroom there is a little bit of vignette especially at F 1.4 but if you do stop it down it can get a little bit better but other than that just had a really good time…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
+            "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
             "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
+            "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
-            "quote_excerpt": "you stop it down to f2.8 it gets quite low and at F4 it's pretty much gone I actually like a lens like this to have heavy viette at f1.4 that's because when I'm shooting an f1.4 I'm almost always putting a subject either in the center of frame or somewhere on the rule of thirds and I'm trying to",
-            "witness": "firsthand"
+            "quote_excerpt": "fringing is pretty well controlled on the cannon side but it is still visible along the most contrasty edges a bit more towards the edge here things are close there's really no significant difference and up in the corner things look just about equivalent certainly stopping down another stop would…",
+            "witness": "firsthand",
+            "polarity": "neg"
           }
         ]
       },
       {
         "aspect": "chromatic_aberration",
         "pos": 0,
-        "neu": 2,
+        "neu": 1,
         "neg": 2,
-        "total": 4,
+        "total": 3,
         "top_quote_refs": [
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -2094,7 +1978,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "and this is actually normal for a lot of older canon lenses as well a lot of older lenses in general so for example this is really common with the older 24 to 70 the older 24 to 105 lenses the very first generation 7200 f28 so it's really common and you can definitely fix it in post but you",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-lens-data-lens-data-canon-ef-35mm-f14-l-usm-review",
@@ -2102,15 +1987,17 @@
             "url": "https://www.youtube.com/watch?v=aVEXs0D58EY",
             "weight": 0.75,
             "quote_excerpt": "Other issue that was fixed on the new “Blue Refractive Optics” Mark II, is the axial chromatic aberration, that is visible on high-contrast subjects at f/1.4; that turn to purple fringing and green halos, that must be fixed in-post.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
-            "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
+            "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
             "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
+            "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
-            "quote_excerpt": "of the image there is no purple or color fringing so in normal situations you are not going to notice it but if you shoot something like trees or foliage and they are backlit by the Sun or the sky you do notice some reasonably heavy chromatic aberration so this really depends on the situation but…",
-            "witness": "unattested"
+            "quote_excerpt": "that I noticed here was that wide open the cannon produces some very strong chromatic aberration this is most obvious around the high contrast edges like along the white window frames here on the aquarium there's some very serious magenta fringing it actually looks better here in the video than in…",
+            "witness": "firsthand",
+            "polarity": "neg"
           }
         ]
       },
@@ -2127,16 +2014,17 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "there were more prominent differences near the focal point things are pretty similar again where we see significant difference though is in the lights in the background on the sigma side the light bulbs in the background are maybe a little irregular but they're pretty round whereas on the cannon…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           }
         ]
       },
       {
         "aspect": "bokeh",
         "pos": 5,
-        "neu": 1,
+        "neu": 0,
         "neg": 2,
-        "total": 8,
+        "total": 7,
         "top_quote_refs": [
           {
             "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
@@ -2144,7 +2032,8 @@
             "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
             "weight": 0.75,
             "quote_excerpt": "me is just how nice the bokeh is especially with that 1.4 aperture now at F 1.4 this has a seriously shallow depth of field and it can actually quite difficult getting everything that you want to be in focus so you actually need to be a little bit careful with that it's not as sharp as I would like",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
@@ -2152,7 +2041,8 @@
             "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
             "weight": 0.75,
             "quote_excerpt": "it to be at F 1.4 so I generally have been shooting it around f 2.8 and you're going to get be getting a little bit sharper images but that bokeh is just really nice it's very smooth it's very creamy and it's just so easy to get that really nice out-of-focus area with this lens so it's all well",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
@@ -2160,7 +2050,8 @@
             "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
             "weight": 0.75,
             "quote_excerpt": "with this lens especially at F 1.4 because you can shoot in low light and get some really nice shots with that shallow depth of field now if you want to see way more photos I didn't put that many in this video what I would do is I'll put a link in the description box below and you can",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           }
         ]
       },
@@ -2168,8 +2059,8 @@
         "aspect": "color_rendition",
         "pos": 5,
         "neu": 2,
-        "neg": 2,
-        "total": 9,
+        "neg": 1,
+        "total": 8,
         "top_quote_refs": [
           {
             "source_id": "youtube-carlos-fauske-canon-ef-35mm-f1-4l-an-imperfect-classic",
@@ -2177,7 +2068,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "What I've always liked about this lens is the color.",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-carlos-fauske-canon-ef-35mm-f1-4l-an-imperfect-classic",
@@ -2185,7 +2077,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "From this generation of Canon glass, the tones feel warm, muted, slightly nostalgic.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-carlos-fauske-canon-ef-35mm-f1-4l-an-imperfect-classic",
@@ -2193,7 +2086,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "Without color, you pay more attention to light, how shadows fall, how bright areas fade into the darker ones.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           }
         ]
       },
@@ -2210,7 +2104,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "it this lens just like some other prime lenses from canon like the 82 millimeter f 1.2 mark ii from canon has the same filter thread the 72 millimeter filter size here so if you have that laying around it's also gonna fit on here and you know being one of the more common or popular filter size that…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -2218,7 +2113,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "means you will be able to get really nice accessories or filters for this camera sorry for this lens for a really low price so that's another positive thing for me and there's also this focusing window up here which is really nice and it's also accurate and talking about focusing the focusing ring…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-lens-data-lens-data-canon-ef-35mm-f14-l-usm-review",
@@ -2226,7 +2122,8 @@
             "url": "https://www.youtube.com/watch?v=aVEXs0D58EY",
             "weight": 0.75,
             "quote_excerpt": "Finally at the front the ø72mm filter thread doesn’t rotate; it supports polarizers that fits inside the supplied-in-the-box lens-hood, that sports a petal shape to better protect it against flaring.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neu"
           }
         ]
       },
@@ -2243,7 +2140,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "35 mm is a strange focal length.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -2251,7 +2149,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "a traditional size mug called like coffee mug or a small coffee mug depending on where you live so yeah it's a really nice adorable lens to actually carry it's not that much taller than the 50 millimeter 1.2 but it's also much lighter and for the size and especially for the aperture size as well…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -2259,16 +2158,17 @@
             "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
             "weight": 0.75,
             "quote_excerpt": "the same size but the Cannon's a little lighter due to the liberal use of plastic in its construction but the plastic didn't help keep the price down the Canon costs over $1,300 while the sigma with its metal body costs about $900 so are those Canon Optics worth the extra $400 we'll take a look at…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           }
         ]
       },
       {
         "aspect": "handling",
-        "pos": 7,
+        "pos": 5,
         "neu": 0,
         "neg": 2,
-        "total": 9,
+        "total": 7,
         "top_quote_refs": [
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -2276,7 +2176,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "lot about the you know quality of the build and this manual and af focusing switch here is also stiff it's not too stiff like the older 24 to 70 millimeter but it's really nice stiff that you can't really accidentally knock it so let's say if you don't use camera bags at all and just throw your…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -2284,7 +2185,8 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "carrying the lens it's really that light you don't you will not really mind it and also with that bonus of f 1.4 you will be able to get really nice stunning images with the f 1.4 so it's really well designed and also well built yet light quality lens and another point about the af is actually not…",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-lens-data-lens-data-canon-ef-35mm-f14-l-usm-review",
@@ -2292,7 +2194,8 @@
             "url": "https://www.youtube.com/watch?v=aVEXs0D58EY",
             "weight": 0.75,
             "quote_excerpt": "The ergonomics are not as streamlined as newer lenses, with tactile bumps for yours fingers to adapt to the position of the controls: a single focusing ring; and an autofocus switch.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           }
         ]
       },
@@ -2309,7 +2212,8 @@
             "url": "https://www.youtube.com/watch?v=BqboEV54iis",
             "weight": 0.75,
             "quote_excerpt": "There's a slight mechanical sound when it focuses, especially if you're using an on-camera microphone.",
-            "witness": "unattested"
+            "witness": "unattested",
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-chris-winter-canon-35mm-14l-lens-in-depth-review-video-test",
@@ -2317,7 +2221,8 @@
             "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
             "weight": 0.75,
             "quote_excerpt": "mean it's got some pretty quiet and fast autofocus so let's test it out right now I've got a couple of vintage cameras here and I'm going to focus on them or listen out for that confirmation beep just hear how quick it is it does feel very responsive it's definitely not dead quiet but it is having…",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -2325,18 +2230,19 @@
             "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
             "weight": 0.75,
             "quote_excerpt": "the rf version it's not completely silent but you know if you're talking about like the normal usm motor this is actually quite silence for the usm motor on an old lens so yeah take it as what it is this lens in my opinion also has a really nice compact design so it's a really small lens it's like",
-            "witness": "firsthand"
+            "witness": "firsthand",
+            "polarity": "neg"
           }
         ]
       }
     ],
     "issue_clusters": [],
     "attestation": {
-      "examined": 161,
-      "evaluated": 137,
-      "non_evaluative": 24,
+      "examined": 132,
+      "evaluated": 113,
+      "non_evaluative": 19,
       "non_evaluative_breakdown": {
-        "non_claim": 24
+        "non_claim": 19
       },
       "off_axis": 0,
       "ruleset": {
@@ -2344,7 +2250,7 @@
         "version": "",
         "ref": ""
       },
-      "receipt_line": "161 examined · 137 evaluated under askmaddi-polarity",
+      "receipt_line": "132 examined · 113 evaluated under askmaddi-polarity",
       "off_axis_line": ""
     }
   },
@@ -2353,10 +2259,10 @@
     "successor": null,
     "siblings": [],
     "sentiment": {
-      "pos": 5,
+      "pos": 3,
       "neu": 2,
       "neg": 2,
-      "total": 9,
+      "total": 7,
       "sources": [
         {
           "source_id": "youtube-aperture-atlas-canon-35mm-f14-vs-sigma-35mm-f14-sharpness-test-no7",
@@ -2364,7 +2270,8 @@
           "url": "https://www.youtube.com/watch?v=HBJ7AMvF1Ns",
           "weight": 0.75,
           "quote_excerpt": "lenses have very similar performances but as we saw on aps-c sensor cameras the Sigma lens is better we also have to remember that we tested the first version of the Canon 135 millimeter a lens that was released in 1998 but with surprising results I will make more videos like this one I will test…",
-          "witness": "firsthand"
+          "witness": "firsthand",
+          "polarity": "neu"
         },
         {
           "source_id": "youtube-dan-allouche-a-legendary-35mm-lens-canon-35mm-f14l",
@@ -2372,7 +2279,8 @@
           "url": "https://www.youtube.com/watch?v=-SEP2xGz0C8",
           "weight": 0.75,
           "quote_excerpt": "and the reason behind it is this lens was released in 1998 lens manufacturers nowadays are trying to make the most optically perfect glass at all cost this older Legend wasn't made with Optical perfection in mind but with optical character and slay the Canon 35 male f1.4 L was one of the original…",
-          "witness": "unattested"
+          "witness": "unattested",
+          "polarity": "neg"
         },
         {
           "source_id": "youtube-david-cuhls-canon-ef-35mm-f14-l-a-budget-professional-reliable-lens",
@@ -2380,7 +2288,8 @@
           "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
           "weight": 0.75,
           "quote_excerpt": "hello and welcome to yet another video and in this video i'll be talking about this lens right here it's the original canon ef 35 millimeter f 1.4 l now this lens has been out for a little while now i know and it's also been long discontinued that being said this lens in my opinion still deliver…",
-          "witness": "firsthand"
+          "witness": "firsthand",
+          "polarity": "pos"
         },
         {
           "source_id": "youtube-lens-data-lens-data-canon-ef-35mm-f14-l-usm-review",
@@ -2388,7 +2297,8 @@
           "url": "https://www.youtube.com/watch?v=aVEXs0D58EY",
           "weight": 0.75,
           "quote_excerpt": "A classic design from Canon’s first batch of EF L-series primes, it stayed 17 years on the lineup, as one of the best regarded prime lens on the market; on par with Leica’s Summilux 35mm f/1.4, a spec invented in Germany.",
-          "witness": "unattested"
+          "witness": "unattested",
+          "polarity": "pos"
         },
         {
           "source_id": "youtube-lens-data-lens-data-canon-ef-35mm-f14-l-usm-review",
@@ -2396,23 +2306,8 @@
           "url": "https://www.youtube.com/watch?v=aVEXs0D58EY",
           "weight": 0.75,
           "quote_excerpt": "So compared to newer designs, be it Canon’s own 35mm Mark II, or most importantly Sigma’s half-priced Art Series, this vintage lens can’t be compared at f/1.4; not around the corners.",
-          "witness": "unattested"
-        },
-        {
-          "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-          "source_type": "youtube",
-          "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-          "weight": 0.75,
-          "quote_excerpt": "new lens that comes straight out of the box brand new with warranty so for that reason if you're looking to shoot this focal length I would probably take this lens over any vintage lens I know particularly if you are on a budget now I've got to say this is the second time I've actually reviewed…",
-          "witness": "firsthand"
-        },
-        {
-          "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-          "source_type": "youtube",
-          "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-          "weight": 0.75,
-          "quote_excerpt": "like the original copy I got and all the recent reviews that I've seen on this lens have said the same thing so some of the older copies may be soft maybe it was just mine but I think the current ones that you're going to buy the brand new ones all seem to be very good one of the",
-          "witness": "firsthand"
+          "witness": "unattested",
+          "polarity": "neg"
         },
         {
           "source_id": "youtube-matthew-gore-lens-comparison-sigma-35mm-f14-art-vs-canon-35mm-f14l-usm",
@@ -2420,7 +2315,8 @@
           "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
           "weight": 0.75,
           "quote_excerpt": "a link to them in the description too incidentally with support from Boral lenses.com I expect to be back next month with another lens comparison video and if you'd like to see it make sure that you subscribe to my channel here so that you get the update if you have any suggestions for further…",
-          "witness": "firsthand"
+          "witness": "firsthand",
+          "polarity": "neu"
         },
         {
           "source_id": "youtube-thephotosisters-canon-35mm-f14-l-lens-review",
@@ -2428,7 +2324,8 @@
           "url": "https://www.youtube.com/watch?v=VMEfCnuNn0k",
           "weight": 0.75,
           "quote_excerpt": "the first L Series lens that I bought I said in a different video that the 51.2 L is my favorite lens but this is a really close second because it's just really bright and vibrant and crisp but the 51.2 I think is a little bit creamier which is why I like that lens more but this is like",
-          "witness": "firsthand"
+          "witness": "firsthand",
+          "polarity": "pos"
         }
       ]
     }
@@ -2448,7 +2345,7 @@
       "url": "https://www.youtube.com/watch?v=HBJ7AMvF1Ns",
       "title": "Canon 35mm f1.4 vs Sigma 35mm f1.4 - Sharpness Test no.7",
       "publication_date": "",
-      "ingested_at": "2026-11-21T18:51:23.235906+00:00",
+      "ingested_at": "2026-12-15T07:38:42.252398+00:00",
       "weight": 0.75
     },
     {
@@ -2459,7 +2356,7 @@
       "url": "https://www.youtube.com/watch?v=BqboEV54iis",
       "title": "Canon EF 35mm f1 4L   An Imperfect Classic",
       "publication_date": "",
-      "ingested_at": "2026-11-21T18:51:23.235914+00:00",
+      "ingested_at": "2026-12-15T07:38:42.252405+00:00",
       "weight": 0.75
     },
     {
@@ -2470,7 +2367,7 @@
       "url": "https://www.youtube.com/watch?v=z_FZV1lHzkk",
       "title": "Canon 35mm 1.4L Lens In-Depth Review & Video Test",
       "publication_date": "",
-      "ingested_at": "2026-11-21T18:51:23.235918+00:00",
+      "ingested_at": "2026-12-15T07:38:42.252409+00:00",
       "weight": 0.75
     },
     {
@@ -2481,7 +2378,7 @@
       "url": "https://www.youtube.com/watch?v=-SEP2xGz0C8",
       "title": "A Legendary 35mm lens // Canon 35MM F1.4L",
       "publication_date": "",
-      "ingested_at": "2026-11-21T18:51:23.235921+00:00",
+      "ingested_at": "2026-12-15T07:38:42.252412+00:00",
       "weight": 0.75
     },
     {
@@ -2492,7 +2389,7 @@
       "url": "https://www.youtube.com/watch?v=4YVVPVyd1W8",
       "title": "Canon ef 35mm f/1.4 L - A Budget Professional Reliable Lens",
       "publication_date": "",
-      "ingested_at": "2026-11-21T18:51:23.235924+00:00",
+      "ingested_at": "2026-12-15T07:38:42.252414+00:00",
       "weight": 0.75
     },
     {
@@ -2503,18 +2400,7 @@
       "url": "https://www.youtube.com/watch?v=aVEXs0D58EY",
       "title": "Lens Data - Canon EF 35mm f/1.4 L USM Review",
       "publication_date": "",
-      "ingested_at": "2026-11-21T18:51:23.235926+00:00",
-      "weight": 0.75
-    },
-    {
-      "source_id": "youtube-mark-wiemels-im-obsessed-with-the-worlds-cheapest-f14-full-frame-lens",
-      "source_type": "pro",
-      "reviewer": "Mark Wiemels",
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=3yxCThQbmd8",
-      "title": "I'm OBSESSED with the World's Cheapest f1.4 Full Frame Lens!",
-      "publication_date": "",
-      "ingested_at": "2026-11-21T18:51:23.235929+00:00",
+      "ingested_at": "2026-12-15T07:38:42.252417+00:00",
       "weight": 0.75
     },
     {
@@ -2525,7 +2411,7 @@
       "url": "https://www.youtube.com/watch?v=3OuN1ywuufg",
       "title": "Lens Comparison: Sigma 35mm f/1.4 \"Art\" vs. Canon 35mm f/1.4L USM",
       "publication_date": "",
-      "ingested_at": "2026-11-21T18:51:23.235931+00:00",
+      "ingested_at": "2026-12-15T07:38:42.252419+00:00",
       "weight": 0.75
     },
     {
@@ -2536,17 +2422,17 @@
       "url": "https://www.youtube.com/watch?v=VMEfCnuNn0k",
       "title": "Canon 35mm f/1.4 L Lens Review",
       "publication_date": "",
-      "ingested_at": "2026-11-21T18:51:23.235934+00:00",
+      "ingested_at": "2026-12-15T07:38:42.252422+00:00",
       "weight": 0.75
     }
   ],
   "export": {
     "permalink": "https://askmaddi.com/cards/canon-35mm-f1-4/",
-    "reddit": "Canon EF 35mm f/1.4L USM\n\nSynthesized from 9 reviewer sources for Canon EF 35mm f/1.4L USM. Optical performance draws the most discussion: 20 positive, 6 neutral, and 19 negative across 45 sentiment markers. AF performance splits by use case: stills sentiment runs net negative (4/1/8 across 13), while video sentiment runs net positive (4/1/0 across 5).\n\nI pulled together all 9 reviews in one place: https://askmaddi.com/cards/canon-35mm-f1-4/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
-    "discord": "**Canon EF 35mm f/1.4L USM**\nSynthesized from 9 reviewer sources for Canon EF 35mm f/1.4L USM. Optical performance draws the most discussion: 20 positive, 6 neutral, and 19 negative across 45 sentiment markers. AF performance splits by use case: stills sentiment runs net negative (4/1/8 across 13), while video sentiment runs net positive (4/1/0 across 5).\nAll 9 reviews in one place: https://askmaddi.com/cards/canon-35mm-f1-4/\n_(disclosure: I built this)_",
+    "reddit": "Canon EF 35mm f/1.4L USM\n\nSynthesized from 8 reviewer sources for Canon EF 35mm f/1.4L USM. Optical performance draws the most discussion: 14 positive, 6 neutral, and 16 negative across 36 sentiment markers. AF performance splits by use case: stills sentiment runs net negative (4/1/8 across 13), while video sentiment runs net positive (4/1/0 across 5).\n\nI pulled together all 8 reviews in one place: https://askmaddi.com/cards/canon-35mm-f1-4/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
+    "discord": "**Canon EF 35mm f/1.4L USM**\nSynthesized from 8 reviewer sources for Canon EF 35mm f/1.4L USM. Optical performance draws the most discussion: 14 positive, 6 neutral, and 16 negative across 36 sentiment markers. AF performance splits by use case: stills sentiment runs net negative (4/1/8 across 13), while video sentiment runs net positive (4/1/0 across 5).\nAll 8 reviews in one place: https://askmaddi.com/cards/canon-35mm-f1-4/\n_(disclosure: I built this)_",
     "og": {
       "title": "Canon EF 35mm f/1.4L USM — Reviewed",
-      "description": "Synthesized from 9 reviewer sources for Canon EF 35mm f/1.4L USM. Optical performance draws the most discussion: 20 positive, 6 neutral, and 19 negative across 45 sentiment markers. AF performance splits by use case: stills sentiment runs net negative (4/1/8 across 13), while video sentiment runs net positive (4/1/0 across 5).",
+      "description": "Synthesized from 8 reviewer sources for Canon EF 35mm f/1.4L USM. Optical performance draws the most discussion: 14 positive, 6 neutral, and 16 negative across 36 sentiment markers. AF performance splits by use case: stills sentiment runs net negative (4/1/8 across 13), while video sentiment runs net positive (4/1/0 across 5).",
       "image": null,
       "url": "https://askmaddi.com/cards/canon-35mm-f1-4/"
     }
