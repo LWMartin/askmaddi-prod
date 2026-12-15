@@ -10,9 +10,9 @@
     "category": "body",
     "subcategory": "unknown",
     "year_introduced": null,
+    "body_type": "Film",
     "image_thumb": "https://i.ebayimg.com/images/g/piMAAeSwAzZqc~o2/s-l1600.jpg",
-    "image_source": "ebay_listing",
-    "body_type": "Film"
+    "image_source": "ebay_listing"
   },
   "pricing": {
     "msrp_usd": null,
@@ -22,48 +22,43 @@
     "affiliate_url": null,
     "used_market": {
       "source": "ebay",
-      "bands": {
-        "pre_owned": 195.0,
-        "refurbished": 489.99
-      },
+      "bands": {},
       "sold_last_90d": 0,
       "search_url": null,
-      "affiliate_url": null,
-      "sample_size": 24,
-      "price_updated_at": "2026-12-15T10:11:41.883711+00:00"
+      "affiliate_url": null
     },
-    "price_updated_at": "2026-08-24T02:17:37.828707+00:00"
+    "price_updated_at": "2026-12-15T17:08:56.384219+00:00"
   },
   "freshness": {
     "created_at": "2026-08-18T01:06:15.293820+00:00",
-    "last_built": "2026-08-24T02:17:37.810431+00:00",
-    "last_checked": "2026-08-24T02:17:37.810431+00:00",
-    "source_count": 25,
+    "last_built": "2026-12-15T17:08:56.365805+00:00",
+    "last_checked": "2026-12-15T17:08:56.365805+00:00",
+    "source_count": 21,
     "source_types": {
-      "pro": 25
+      "pro": 21
     },
     "build_model": "classifier-v1",
     "build_version": "stage6-v0.2"
   },
   "confidence": {
-    "overall": "high",
+    "overall": "medium",
     "per_axis": {
       "burst_buffer": "high",
       "mount_compat": "high",
       "generation_context": "high",
       "handling": "high",
       "evf_lcd": "high",
-      "build": "high",
       "battery_life": "high",
-      "price": "high",
-      "dimensions": "high",
+      "price": "medium",
+      "build": "high",
+      "dimensions": "medium",
       "stabilization": "medium",
       "weight": "medium",
-      "autofocus_body": "medium",
       "connectivity": "medium",
       "image_quality": "medium",
-      "sensor_performance": "medium",
-      "video_capability": "low"
+      "autofocus_body": "medium",
+      "video_capability": "low",
+      "sensor_performance": "low"
     }
   },
   "tier": {
@@ -80,10 +75,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 19,
-        "neu": 28,
-        "neg": 2,
-        "total": 49,
+        "pos": 10,
+        "neu": 30,
+        "neg": 1,
+        "total": 41,
         "sources": [
           {
             "source_id": "youtube-alex-luyckx-electric-avenue-nikon-fe2-review",
@@ -173,7 +168,7 @@
             "weight": 0.75,
             "quote_excerpt": "accessories as well um for the Nikon Fe A2 and fm2 for instance there is the Nikon md12 motor Drive which we used here that supports automatic film Advance with up to 3.2 frames per second so pretty fast and then there's also the MD the Moto Drive 11 that is optically the same but where the md-12…",
             "witness": "firsthand",
-            "polarity": "pos"
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-cameras-cats-nikon-fe2-review-with-sample-photos-adventure-in-the-columbia-river-gorge",
@@ -218,7 +213,7 @@
             "weight": 0.75,
             "quote_excerpt": "Uh, this camera takes the Nikon AI lenses like this.",
             "witness": "unattested",
-            "polarity": "pos"
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-casual-camera-reviews-nikon-fe2-review",
@@ -282,15 +277,6 @@
             "quote_excerpt": "I think it's a kit lens.",
             "witness": "firsthand",
             "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-cody-mitchell-the-film-camera-you-should-actually-buy",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=DUDKwVtj0RI",
-            "weight": 0.75,
-            "quote_excerpt": "you need to make this purchasing decision but if you stick around I might say something else interesting like the fact that this camera uses Nikon's F bayonet Mount which is a mount that has been in use since 1959 to present day that gives you access to over a half a century of lenses that means…",
-            "witness": "firsthand",
-            "polarity": "pos"
           },
           {
             "source_id": "youtube-darryl-carey-a-quick-look-at-a-nikon-legend-nikon-fe2-35yrs-old-4k",
@@ -407,7 +393,7 @@
             "weight": 0.75,
             "quote_excerpt": "these scales here you got an MD mode for using it with a motor drive you can fire up to four flashes quickly up to 3.8 frames per second got fully manual mode and you got a TTL through the lens mode uh now obviously even though it's through the lens there are some limitations uh you've got you can",
             "witness": "unattested",
-            "polarity": "neu"
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-samsung9alaxy-nikon-fe2-35mm-film-camera-md-12-sb-15-overviewreview",
@@ -416,7 +402,7 @@
             "weight": 0.75,
             "quote_excerpt": "it to the TTL mode and use it and knowing that the um shot will be exposed correctly without wasting the shot so fit that to the [Music] camera you push it onto the O shoe and tighten down the nailed knot and another nice feature of this flash is it can rotated through 290° so you can have different",
             "witness": "unattested",
-            "polarity": "pos"
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-samsung9alaxy-nikon-fe2-35mm-film-camera-md-12-sb-15-overviewreview",
@@ -428,67 +414,13 @@
             "polarity": "neu"
           },
           {
-            "source_id": "youtube-the-filmmakers-the-nikon-fe-a-timeless-classic-that-for-me-is-still-the-best-buy-in-2026",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=JgJmZ-pBfxo",
-            "weight": 0.75,
-            "quote_excerpt": "The Nikon F lens system.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-the-filmmakers-the-nikon-fe-a-timeless-classic-that-for-me-is-still-the-best-buy-in-2026",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=JgJmZ-pBfxo",
-            "weight": 0.75,
-            "quote_excerpt": "No other brand offers such a wide range of lenses with optical quality that is hard to deny.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-the-filmmakers-the-nikon-fe-a-timeless-classic-that-for-me-is-still-the-best-buy-in-2026",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=JgJmZ-pBfxo",
-            "weight": 0.75,
-            "quote_excerpt": "Just the lens ecosystem alone puts Nikon ahead of the competition.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-the-filmmakers-the-nikon-fe-a-timeless-classic-that-for-me-is-still-the-best-buy-in-2026",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=JgJmZ-pBfxo",
-            "weight": 0.75,
-            "quote_excerpt": "I give the Nikon FE 7.5 out of 10.",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-the-filmmakers-the-nikon-fe-a-timeless-classic-that-for-me-is-still-the-best-buy-in-2026",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=JgJmZ-pBfxo",
-            "weight": 0.75,
-            "quote_excerpt": "It is easy to use, reliable, and backed by the unbeatable Nikon F lens system.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-the-filmmakers-the-nikon-fe-a-timeless-classic-that-for-me-is-still-the-best-buy-in-2026",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=JgJmZ-pBfxo",
-            "weight": 0.75,
-            "quote_excerpt": "All right, that's it for the Nikon FE, the most underrated Nikon of its time.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
             "source_id": "youtube-the-gizmo-garage-nikon-fe2-35mm-analog-film-camera-review-used-buying-tips",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=WBSpsbhSuZw",
             "weight": 0.75,
             "quote_excerpt": "Um unfortunately, this camera didn't come with a Nikon lens.",
             "witness": "unattested",
-            "polarity": "neg"
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-the-gizmo-garage-nikon-fe2-35mm-analog-film-camera-review-used-buying-tips",
@@ -515,26 +447,17 @@
             "weight": 0.75,
             "quote_excerpt": "And I'm not planning on using this um as my, you know, daily day-to-day camera because I have my Sony um A7 III for it.",
             "witness": "firsthand",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-three-minute-pro-nikon-fe-in-3-minutes",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=G_jlzi0dIlw",
-            "weight": 0.75,
-            "quote_excerpt": "are able to use all the lenses from 1977 to almost today most of them you can also use camera lenses go back to the 1950s so this has got a huge range of lenses that you can use you set the film speed by pressing this button in and rotating the dial like so you can also set exposure",
-            "witness": "unattested",
-            "polarity": "pos"
+            "polarity": "neu"
           }
         ]
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 16,
-        "polarity_agreement": 0.5,
-        "dominant_polarity": "pos",
-        "max_source_share": 0.163,
-        "contested": true
+        "source_count": 13,
+        "polarity_agreement": 0.615,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.195,
+        "contested": false
       },
       "notes": [],
       "face_quote": {
@@ -549,10 +472,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 16,
-        "neu": 18,
-        "neg": 2,
-        "total": 36,
+        "pos": 12,
+        "neu": 15,
+        "neg": 6,
+        "total": 33,
         "sources": [
           {
             "source_id": "youtube-alex-luyckx-electric-avenue-nikon-fe2-review",
@@ -579,7 +502,7 @@
             "weight": 0.75,
             "quote_excerpt": "machine that rivaled in size of the original om1 and om2 the fe is essentially an el2 it's just inside a new body and could support the new md11 motor drive and it was a perfectly capable camera but even in 1977 the wheels of progress were already rolling on within nikon r d they had two major…",
             "witness": "unattested",
-            "polarity": "pos"
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-alex-luyckx-electric-avenue-nikon-fe2-review",
@@ -624,7 +547,7 @@
             "weight": 0.75,
             "quote_excerpt": "bit about my general experience with this camera alright let's go [Music] [Applause] [Music] while i wouldn't call the nikon fe2 the perfect camera it comes pretty close not that there's anything wrong with the fe the fe2 is simply a newer camera and has improved several features that are found on…",
             "witness": "firsthand",
-            "polarity": "neu"
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-alex-luyckx-electric-avenue-nikon-fe2-review",
@@ -687,7 +610,7 @@
             "weight": 0.75,
             "quote_excerpt": "looking at the old brochures that we have here the original ones the fm2 is portrayed as the camera for the cool yeah dude who appreciates design and style and so on but nevertheless there's not want the camera to make the decisions for them so a wording that is really interesting and would be…",
             "witness": "firsthand",
-            "polarity": "neu"
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-cams-more-nikon-fe2-review",
@@ -696,7 +619,7 @@
             "weight": 0.75,
             "quote_excerpt": "the nikon fe2, as you can imagine, is the successor of the faith.",
             "witness": "unattested",
-            "polarity": "pos"
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-casual-camera-reviews-nikon-fe2-review",
@@ -708,31 +631,13 @@
             "polarity": "neu"
           },
           {
-            "source_id": "youtube-cody-mitchell-the-film-camera-you-should-actually-buy",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=DUDKwVtj0RI",
-            "weight": 0.75,
-            "quote_excerpt": "of my favorites in my daily carry this guy the Nikon Fe so rather than just bore you with specs right off the bat I'm just going to tell you why I like this camera so if you want the too long didn't read version this is it this thing does everything you need and nothing that you don't it",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-cody-mitchell-the-film-camera-you-should-actually-buy",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=DUDKwVtj0RI",
-            "weight": 0.75,
-            "quote_excerpt": "professional camera this camera was kind of sat in the middle of their lineup right this was the photo Enthusiast kind of camera the camera that this would be competing with the more professional version of this that people always kind of fawn over is the Nikon F3 now this camera gets overshadowed…",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
             "source_id": "youtube-david-hancock-nikon-fe2-review-and-sample-photos",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=PF4Vhgz5ONk",
             "weight": 0.75,
             "quote_excerpt": "my perfect camera and like I said when I look at it I feel absolutely nothing the fe2 evolved from the earlier Effie one of Nikon's best-known advanced user cameras in its progression from the efi to shed the unreliable electronics and metering issues that have become increasingly common in the efi…",
             "witness": "firsthand",
-            "polarity": "neu"
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-david-hancock-nikon-fe2-review-and-sample-photos",
@@ -768,7 +673,7 @@
             "weight": 0.75,
             "quote_excerpt": "that guys I really appreciate it gonna continue to keep putting out content all right so let's get over that stuff let's get right what we came here to talk about the nikon fe 2 is it gonna focus it can do it there it goes yes sir this little bad boy alright let's talk about it [Music] [Applause]…",
             "witness": "firsthand",
-            "polarity": "pos"
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-mac-shoots-film-nikon-fe2-is-this-the-best-film-camera-ever-made",
@@ -822,7 +727,7 @@
             "weight": 0.75,
             "quote_excerpt": "this is a nikon fe2 a legendary camera manufactured from 83 to 87.",
             "witness": "unattested",
-            "polarity": "pos"
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-mdavis472000-nikon-fe2-camera-review",
@@ -840,7 +745,7 @@
             "weight": 0.75,
             "quote_excerpt": "hi everyone and welcome back to the channel on today's video I'm gonna review a camera I consider to be the worst Nikon ever made the camera you should stay away from it's this the Nikon fm2a but at the same time it's also the best Nikon ever produced the ultimate film photography machine how's…",
             "witness": "firsthand",
-            "polarity": "neu"
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-mr-analog-dan-the-worst-nikon-camera-you-should-never-buy-nikon-fm3a-vs-nikon-fe2",
@@ -858,7 +763,7 @@
             "weight": 0.75,
             "quote_excerpt": "maybe I'm going to fall in love with it and maybe it's going to be an F3 situation all over again I'm going to come to find myself really liking this Nikon camera and I do I really do like it however I don't like it enough uh I find myself wanting this to be things that it's not um",
             "witness": "firsthand",
-            "polarity": "neu"
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-samsung9alaxy-nikon-fe2-35mm-film-camera-md-12-sb-15-overviewreview",
@@ -868,24 +773,15 @@
             "quote_excerpt": "the top and these can be replaced on the fe2 uh you can buy three different types A K2 B2 and E2 uh the K2 is the standard one fited to the camera has fitted in this one which has a split microprism in the center for a focusing a the B2 is a plain mat field focusing screen and",
             "witness": "unattested",
             "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-the-filmmakers-the-nikon-fe-a-timeless-classic-that-for-me-is-still-the-best-buy-in-2026",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=JgJmZ-pBfxo",
-            "weight": 0.75,
-            "quote_excerpt": "The original Nikon F improved things, but it still require removing the entire back cover.",
-            "witness": "unattested",
-            "polarity": "neg"
           }
         ]
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 15,
-        "polarity_agreement": 0.533,
+        "source_count": 13,
+        "polarity_agreement": 0.538,
         "dominant_polarity": "neu",
-        "max_source_share": 0.306,
+        "max_source_share": 0.333,
         "contested": true
       },
       "notes": [],
@@ -901,10 +797,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 20,
-        "neu": 12,
-        "neg": 2,
-        "total": 34,
+        "pos": 10,
+        "neu": 17,
+        "neg": 3,
+        "total": 30,
         "sources": [
           {
             "source_id": "youtube-alex-luyckx-electric-avenue-nikon-fe2-review",
@@ -931,7 +827,7 @@
             "weight": 0.75,
             "quote_excerpt": "this button is also thick and very pleasant to the touch and is what allows us to release to rewind later and this would be the camera on the outside.",
             "witness": "unattested",
-            "polarity": "pos"
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-casual-camera-reviews-nikon-fe2-review",
@@ -967,25 +863,7 @@
             "weight": 0.75,
             "quote_excerpt": "Uh I have not used this camera exactly, but I have used the F and especially the same like in the feel and the ergonomics.",
             "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-cody-mitchell-the-film-camera-you-should-actually-buy",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=DUDKwVtj0RI",
-            "weight": 0.75,
-            "quote_excerpt": "manual but of course sometimes I do but the fact is that this camera works with you not against you if you just want to leisurely walk through town and capture a few things and not have to think too much about numbers easy all you got to do is choose your depth of field and focus and press the",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-cody-mitchell-the-film-camera-you-should-actually-buy",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=DUDKwVtj0RI",
-            "weight": 0.75,
-            "quote_excerpt": "button doesn't get much easier than that folks Nikon they were kind of the kings of 35 millimeter slrs you know I've shot on the Canon ae1 and the A1 and the uh AE program or whatever they're called I can't remember and those are cool they're nice cameras they're fun to use but one the metering…",
-            "witness": "firsthand",
-            "polarity": "neg"
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-darryl-carey-a-quick-look-at-a-nikon-legend-nikon-fe2-35yrs-old-4k",
@@ -1003,7 +881,7 @@
             "weight": 0.75,
             "quote_excerpt": "so you can rewind it and in all you do is you just put up a lever and you rewind like that it's as easy as that now to get into solid the camera ok you have a little tiny black lever here there's a little lever there and you flick that lever and you pull up that and pop",
             "witness": "unattested",
-            "polarity": "pos"
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-darryl-carey-a-quick-look-at-a-nikon-legend-nikon-fe2-35yrs-old-4k",
@@ -1012,7 +890,7 @@
             "weight": 0.75,
             "quote_excerpt": "any more you see so it's already cocked ready to go to fire the shot but the nice thing is actually sits as a fun wrist see my hand sits in there like that and actually helps support the camera so i rest i actually rest my thumb like that so now i've got the shot then when i take",
             "witness": "firsthand",
-            "polarity": "pos"
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-darryl-carey-a-quick-look-at-a-nikon-legend-nikon-fe2-35yrs-old-4k",
@@ -1021,7 +899,7 @@
             "weight": 0.75,
             "quote_excerpt": "just go bang take the shot and carry on now to load film this camera is incredibly easy you push little leavers look black leave they push it pull and open that okay take the model film you just slide it in like that put in there you have an sit across you line it up there's a little slit",
             "witness": "unattested",
-            "polarity": "pos"
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-david-ferebee-nikon-fe2-in-2025",
@@ -1030,7 +908,7 @@
             "weight": 0.75,
             "quote_excerpt": "This is not an overwhelming camera, but it has the right controls for like uh professionals if you, you know, like to be manual all the time.",
             "witness": "unattested",
-            "polarity": "pos"
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-david-ferebee-nikon-fe2-in-2025",
@@ -1039,7 +917,7 @@
             "weight": 0.75,
             "quote_excerpt": "And for beginners, it has the auto modes for beginners.",
             "witness": "unattested",
-            "polarity": "pos"
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-david-hancock-nikon-fe2-review-and-sample-photos",
@@ -1111,7 +989,7 @@
             "weight": 0.75,
             "quote_excerpt": "have trouble finding your verticals and then there's a basic sort of you know matte screen that you can swap out there as well unlike the fully professional bodies these ones did not have the removable pentaprism so this is the one that you get but it is one of the biggest and brightest new finders…",
             "witness": "firsthand",
-            "polarity": "pos"
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-mdavis472000-nikon-fe2-camera-review",
@@ -1129,7 +1007,7 @@
             "weight": 0.75,
             "quote_excerpt": "and therefore didn't have menuing systems for setting up the various functions of the camera this meant that buttons levers and dials were used for this function the problem is on a small camera body you can only fit so many controls on the body camera manufacturers got creative and reused controls…",
             "witness": "firsthand",
-            "polarity": "neg"
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-romping-bronco-the-nikon-fe2-experience",
@@ -1147,7 +1025,7 @@
             "weight": 0.75,
             "quote_excerpt": "having that little Auto is cool as well there's obviously some issues I have with it for one I've never really been a big fan of the advanced lever having to be protruded for the camera to be turned on I think for me I just like this feel a little bit more than having to pop it out especially",
             "witness": "firsthand",
-            "polarity": "neu"
+            "polarity": "neg"
           },
           {
             "source_id": "youtube-romping-bronco-the-nikon-fe2-experience",
@@ -1177,24 +1055,6 @@
             "polarity": "pos"
           },
           {
-            "source_id": "youtube-the-filmmakers-the-nikon-fe-a-timeless-classic-that-for-me-is-still-the-best-buy-in-2026",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=JgJmZ-pBfxo",
-            "weight": 0.75,
-            "quote_excerpt": "Then came the Nikon F2, which introduced the familiar hinged back door we know today, but it still used a separate release button under the camera.",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-the-filmmakers-the-nikon-fe-a-timeless-classic-that-for-me-is-still-the-best-buy-in-2026",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=JgJmZ-pBfxo",
-            "weight": 0.75,
-            "quote_excerpt": "There's a lever for multiple exposures, a depth of field preview, and even a meter lock, all laid out in a way that feels natural.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
             "source_id": "youtube-the-gizmo-garage-nikon-fe2-35mm-analog-film-camera-review-used-buying-tips",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=WBSpsbhSuZw",
@@ -1216,11 +1076,11 @@
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 17,
-        "polarity_agreement": 0.529,
-        "dominant_polarity": "pos",
-        "max_source_share": 0.118,
-        "contested": true
+        "source_count": 15,
+        "polarity_agreement": 0.6,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.133,
+        "contested": false
       },
       "notes": [],
       "face_quote": {
@@ -1230,15 +1090,464 @@
       }
     },
     {
-      "axis_id": "build",
-      "display_name": "Build Quality",
+      "axis_id": "battery_life",
+      "display_name": "Battery Life",
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 18,
-        "neu": 7,
-        "neg": 2,
-        "total": 27,
+        "pos": 2,
+        "neu": 16,
+        "neg": 7,
+        "total": 25,
+        "sources": [
+          {
+            "source_id": "youtube-alex-luyckx-electric-avenue-nikon-fe2-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=mW3p0RUytco",
+            "weight": 0.75,
+            "quote_excerpt": "camera powers on by filling out the film advanced lever which can be a pain for those who use their left eye rather than right the meter is activated by half push of the new larger shutter release button which helps saves batteries and speaking of battery the fe2 is powered by a pair of lr44s but…",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-analog-insights-nikon-fm2-nikon-fe2-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=qlHp0MMT4Hs",
+            "weight": 0.75,
+            "quote_excerpt": "light meter off after a few seconds of inactivity and it only becomes active after tapping the shutter release again the md-11 needs to be switched off manually each time of course you tend to forget that and then that depletes the batteries and you often end up having an empty battery because of…",
+            "witness": "unattested",
+            "polarity": "neg"
+          },
+          {
+            "source_id": "youtube-casual-camera-reviews-nikon-fe2-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=O2-GyPeL2ZQ",
+            "weight": 0.75,
+            "quote_excerpt": "Uh so that works even when there's no battery in the camera and even bob works.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-casual-camera-reviews-nikon-fe2-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=O2-GyPeL2ZQ",
+            "weight": 0.75,
+            "quote_excerpt": "Some key features on these cameras is that on the FV you have a battery check right here.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-darryl-carey-a-quick-look-at-a-nikon-legend-nikon-fe2-35yrs-old-4k",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=sH8DU-rGtuE",
+            "weight": 0.75,
+            "quote_excerpt": "the FE 2 it has a built-in light meter now that light meter is powered by two lr44 batteries now I'm not sure if those are the correct batteries you're meant to using this camera but the lr44 czar very easy available in New Zealand then around the world so that's what I use basically and they last…",
+            "witness": "firsthand",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-darryl-carey-a-quick-look-at-a-nikon-legend-nikon-fe2-35yrs-old-4k",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=sH8DU-rGtuE",
+            "weight": 0.75,
+            "quote_excerpt": "its open it's as easy as that now I will show you how to load the film in the minute but we're just going to finish up the camera first on the bottom you have your battery door now this like I said takes two al are forty four batteries that's what I like to use because they're very easy",
+            "witness": "firsthand",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-david-ferebee-nikon-fe2-in-2025",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=L1Ul8qb6eEQ",
+            "weight": 0.75,
+            "quote_excerpt": "It depends on batteries and so do digital cameras.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-david-ferebee-nikon-fe2-in-2025",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=L1Ul8qb6eEQ",
+            "weight": 0.75,
+            "quote_excerpt": "So if you run out of batteries, you only can shoot at 1 250th of a second.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-david-ferebee-nikon-fe2-in-2025",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=L1Ul8qb6eEQ",
+            "weight": 0.75,
+            "quote_excerpt": "So with film being so expensive these days, you need to carry some spare batteries.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-david-ferebee-nikon-fe2-in-2025",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=L1Ul8qb6eEQ",
+            "weight": 0.75,
+            "quote_excerpt": "But if the batteries run out, you can still shoot, but just at 1 250th of a second.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-kamerastore-how-to-use-nikon-fe2-kamerastore",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=v4yAAn6nsSQ",
+            "weight": 0.75,
+            "quote_excerpt": "but because of that they're able to have wider shutter speed ranges and also aperture priority auto exposure so they have a couple extra features that maybe make them a bit more desirable or a bit less desirable depending on what you're looking for so let's get started with putting the batteries…",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-kamerastore-how-to-use-nikon-fe2-kamerastore",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=v4yAAn6nsSQ",
+            "weight": 0.75,
+            "quote_excerpt": "two connections for the motor drive here this is for power and this is to move the film we have the rewind button here that releases tension in the camera to allow you to rewind it when the roll is done and then a tripod mount and then there's the battery cover that we dealt with earlier okay…",
+            "witness": "firsthand",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-mac-shoots-film-nikon-fe2-is-this-the-best-film-camera-ever-made",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=3PhmRpKEZyQ",
+            "weight": 0.75,
+            "quote_excerpt": "importance of not having batteries in a film camera body guys the solutions simple carry batteries and keep them like in your pocket and keep them warm if you're in a cold environment Pro photographers using digital if batteries were really an issue there would be no Pro photographers shooting…",
+            "witness": "unattested",
+            "polarity": "neg"
+          },
+          {
+            "source_id": "youtube-mac-shoots-film-nikon-fe2-is-this-the-best-film-camera-ever-made",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=3PhmRpKEZyQ",
+            "weight": 0.75,
+            "quote_excerpt": "more batteries I mean I do not get this insistence on your film camera not requiring batteries it's ludicrous this 2018 I get it we want the nostalgia and the retro traits of a film SLR but we live in 2018 things are mass-produced you can buy batteries cheap I bought a 20 pack of LR 44 batteries…",
+            "witness": "firsthand",
+            "polarity": "neg"
+          },
+          {
+            "source_id": "youtube-mac-shoots-film-nikon-fe2-is-this-the-best-film-camera-ever-made",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=3PhmRpKEZyQ",
+            "weight": 0.75,
+            "quote_excerpt": "seven dollars you know what I have a few in every one of my camera bags problem solved problem stands soft guys move on but if it does come down to it the battery dies you can shoot at 250th of a second just use a phone light meter app or a real light meter out I mean device and",
+            "witness": "firsthand",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-mac-shoots-film-nikon-fe2-is-this-the-best-film-camera-ever-made",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=3PhmRpKEZyQ",
+            "weight": 0.75,
+            "quote_excerpt": "aperture priority small robust I mean I could throw this thing into this body of water right behind me and I think it would be okay when I dug it out battery life's awesome I've been shooting up for three months probably shot 25 rolls to it know about no battery replacement yet my kind of 3 I'm…",
+            "witness": "firsthand",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-mac-shoots-film-nikon-fe2-vs-nikon-fm2-the-ultimate-film-camera-showdown",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=h5vUH6rl94w",
+            "weight": 0.75,
+            "quote_excerpt": "dead so battery went dead in my camera backup batteries were dead no way to buy more batteries in Death Valley during pandemic nothing's open that mechanical shutter saved me if I would have had two fe2s on that trip would have been done all the time off work and money invested in that trip gone so…",
+            "witness": "firsthand",
+            "polarity": "neg"
+          },
+          {
+            "source_id": "youtube-mac-shoots-film-nikon-fe2-vs-nikon-fm2-the-ultimate-film-camera-showdown",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=h5vUH6rl94w",
+            "weight": 0.75,
+            "quote_excerpt": "to be completely relying on a battery to be able to take a photo with the fe2 you can take with no battery a photo at 1 250th of a second and that's it so you better expose your aperture around that with the fm2 it's hey you can still fire away just use your iPhone or a handheld meter",
+            "witness": "unattested",
+            "polarity": "neg"
+          },
+          {
+            "source_id": "youtube-mac-shoots-film-nikon-fe2-vs-nikon-fm2-the-ultimate-film-camera-showdown",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=h5vUH6rl94w",
+            "weight": 0.75,
+            "quote_excerpt": "to take a photo always but we live in modern times s is 2024 stores are usually open other than the pandemic or if you're not far from civilization and if you have two fe2s you know one goes down you can just pull the battery out of the other one or just pick up the other one and shoot",
+            "witness": "firsthand",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-mdavis472000-nikon-fe2-camera-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=PhvyL72aTbo",
+            "weight": 0.75,
+            "quote_excerpt": "not really again these are nitpicky so if your batteries die you have to put it on this m250 so you have one 250th of a second the fm in contrast is the shutter is fully manual so if the batteries die your meter quits working and that's it you can still use the camera you could maybe use your",
+            "witness": "unattested",
+            "polarity": "neg"
+          },
+          {
+            "source_id": "youtube-mr-analog-dan-the-worst-nikon-camera-you-should-never-buy-nikon-fm3a-vs-nikon-fe2",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=w8MW44AyRgw",
+            "weight": 0.75,
+            "quote_excerpt": "it uses LR44 that are readily available everywhere and very cheap so if you're afraid that your camera is gonna die because of the batteries just keep a spare in your camera bag and you know what you can get this camera body only in that condition for around 200 bucks against 804 the same camera at…",
+            "witness": "unattested",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-romping-bronco-is-the-difference-worth-hundreds-of-dollars-nikon-fe-vs-nikon-fe2",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ilmo3b5dMwI",
+            "weight": 0.75,
+            "quote_excerpt": "If you have batteries in this camera and you pull down on this, a little red light will illuminate showing that the battery is in fact working.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-samsung9alaxy-nikon-fe2-35mm-film-camera-md-12-sb-15-overviewreview",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=IURERZMFZT8",
+            "weight": 0.75,
+            "quote_excerpt": "hi everybody today I'm having a look at the Nikon fe2 which was produced from 1983 to 1987 and it's a semi-professional 35mm film camera which came out during the time of the F3 it uses batteries for the metering and also for the electronically timed shutter so the type of batteries users are these…",
+            "witness": "firsthand",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-samsung9alaxy-nikon-fe2-35mm-film-camera-md-12-sb-15-overviewreview",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=IURERZMFZT8",
+            "weight": 0.75,
+            "quote_excerpt": "F that now the batteries will last over a year doing normal use uh and it's quite easy to carry spay here with you obviously so that's the batter is fitted I'll now run over the main controls and functions of the camera first of all looking at the top plate you've got the film Advance lever which…",
+            "witness": "firsthand",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-the-gizmo-garage-nikon-fe2-35mm-analog-film-camera-review-used-buying-tips",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=WBSpsbhSuZw",
+            "weight": 0.75,
+            "quote_excerpt": "One thing that the this camera one big problem with this camera or the Nikons FEs is that the battery terminal is very easily oxidized.",
+            "witness": "unattested",
+            "polarity": "neg"
+          }
+        ]
+      },
+      "confidence": "high",
+      "convergence": {
+        "source_count": 13,
+        "polarity_agreement": 0.538,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.16,
+        "contested": true
+      },
+      "notes": []
+    },
+    {
+      "axis_id": "price",
+      "display_name": "Price & Value",
+      "axis_type": "lead",
+      "measurement": null,
+      "sentiment": {
+        "pos": 7,
+        "neu": 8,
+        "neg": 4,
+        "total": 19,
+        "sources": [
+          {
+            "source_id": "youtube-analog-insights-nikon-fm2-nikon-fe2-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=qlHp0MMT4Hs",
+            "weight": 0.75,
+            "quote_excerpt": "encourage them to move away from their typical 1970s rangefinders with built in leaf shutters and things like that to more yeah Advanced and interesting single lens reflex cameras and of course many were willing to do so but it was really a hard to retain an overview of the market because there was…",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-analog-insights-nikon-fm2-nikon-fe2-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=qlHp0MMT4Hs",
+            "weight": 0.75,
+            "quote_excerpt": "until the camera was discontinued in 2001 and of course there is some inflation involved given the long period of time that it was sold but at the same time it also shows the willingness of the Nikon audience to pay a pretty hefty price for a high quality camera the fe2 was directed at ambitious…",
+            "witness": "unattested",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-analog-insights-nikon-fm2-nikon-fe2-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=qlHp0MMT4Hs",
+            "weight": 0.75,
+            "quote_excerpt": "Chrome and in Black the Chrome body the US list price was 446 US dollars but it was also worse than it was mentioning looking at all these prices that it was quite common to negotiate when purchasing such a camera and it was very common to get 30 to even 40 percent below the list price when…",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-analog-insights-nikon-fm2-nikon-fe2-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=qlHp0MMT4Hs",
+            "weight": 0.75,
+            "quote_excerpt": "at around 800 Euro and can go all the way up to 2000 depending on the condition and depending on whether you get a full set with all sorts of accessories and so on um yeah but we found that worth mentioning so overall a really interesting historical context of these two cameras [Music] um [Music]…",
+            "witness": "firsthand",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-casual-camera-reviews-nikon-fe2-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=O2-GyPeL2ZQ",
+            "weight": 0.75,
+            "quote_excerpt": "Let's start with the price.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-casual-camera-reviews-nikon-fe2-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=O2-GyPeL2ZQ",
+            "weight": 0.75,
+            "quote_excerpt": "Uh, and it's also a bit expensive than the Nikon FE.",
+            "witness": "unattested",
+            "polarity": "neg"
+          },
+          {
+            "source_id": "youtube-casual-camera-reviews-nikon-fe2-review",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=O2-GyPeL2ZQ",
+            "weight": 0.75,
+            "quote_excerpt": "Um, but I think paying the extra bucks um is worth on this camera cuz you get this those extra shutter speeds, the build quality, the viewfinder, everything feels perfect.",
+            "witness": "firsthand",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-david-ferebee-nikon-fe2-in-2025",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=L1Ul8qb6eEQ",
+            "weight": 0.75,
+            "quote_excerpt": "And you know, it makes you think about your shot because film is can be expensive.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-david-ferebee-nikon-fe2-in-2025",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=L1Ul8qb6eEQ",
+            "weight": 0.75,
+            "quote_excerpt": "Um, there is some cheap options out there if you're just learning, but if you're into film, film is very expensive and this is a great camera to uh shoot it with actually.",
+            "witness": "unattested",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-david-ferebee-nikon-fe2-in-2025",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=L1Ul8qb6eEQ",
+            "weight": 0.75,
+            "quote_excerpt": "It's affordable and the light meter in this thing is great to shoot with.",
+            "witness": "unattested",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-mac-shoots-film-nikon-fe2-vs-nikon-fm2-the-ultimate-film-camera-showdown",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=h5vUH6rl94w",
+            "weight": 0.75,
+            "quote_excerpt": "aren't you shooting that there's multiple reasons uh but ultimately I don't want to carry around kit that expensive when the performance isn't that much greater than what I can get out of these two camera bodies and lenses that I have right be practical and let's be honest I travel a lot if some…",
+            "witness": "firsthand",
+            "polarity": "neg"
+          },
+          {
+            "source_id": "youtube-mac-shoots-film-nikon-fe2-vs-nikon-fm2-the-ultimate-film-camera-showdown",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=h5vUH6rl94w",
+            "weight": 0.75,
+            "quote_excerpt": "copy of this camera body for less than $300 I like to shoot two different prime lenses on two different bodies ideally with two different film stocks so I need to be able to buy two of these cameras so the price per body must be reasonable four it must have a metal or alloy body no modern Plastic…",
+            "witness": "firsthand",
+            "polarity": "neg"
+          },
+          {
+            "source_id": "youtube-matt-widgery-photography-the-iconic-nikon-fe2-was-this-nikons-best-manual-focus-slr",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=0Xd2wFRy7Z4",
+            "weight": 0.75,
+            "quote_excerpt": "the time simply because it was over engineered and a little bit on the pricey side and even with Nikon's notorious habit of putting out high prices and then discounting them by 30% almost immediately it still was more expensive than things like the a1 and the om1 so that was a problem for people…",
+            "witness": "unattested",
+            "polarity": "neg"
+          },
+          {
+            "source_id": "youtube-matt-widgery-photography-the-iconic-nikon-fe2-was-this-nikons-best-manual-focus-slr",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=0Xd2wFRy7Z4",
+            "weight": 0.75,
+            "quote_excerpt": "people picking them up now not so much of an issue because even though you will pay for a good example like this between 200 and 400 pounds you can pick them up on eBay for a little bit less than that and compared to a modern camera it means that they're certainly a lot cheaper than the equivalent…",
+            "witness": "unattested",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-matt-widgery-photography-the-iconic-nikon-fe2-was-this-nikons-best-manual-focus-slr",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=0Xd2wFRy7Z4",
+            "weight": 0.75,
+            "quote_excerpt": "the lenses themselves are also very good value each of these here the 135 millimetre portrait lens the 24 millimeter wide angle lens and the 50 millimeter 1.8 can all be had for between a hundred and 300 pounds in perfect condition and you can often find bargains I picked up all three of these…",
+            "witness": "firsthand",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-mr-analog-dan-the-worst-nikon-camera-you-should-never-buy-nikon-fm3a-vs-nikon-fe2",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=w8MW44AyRgw",
+            "weight": 0.75,
+            "quote_excerpt": "I say you should stay away from it well you see in 2001 if you wanted to buy a brand new fm3a in the store it would cost you around 600 bucks brand new with Nikon warranty Etc nowadays if you want to buy an fm3a it will cost you around well eight to nine hundred bucks yes they are",
+            "witness": "firsthand",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-nicos-photography-show-nikon-fe2-alternatives-10th-most-popular-film-camera-of-2019",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=tldYiEWsi4U",
+            "weight": 0.75,
+            "quote_excerpt": "I think and the line of OM lenses are very good yeah and they're very small yeah lenses is a very big question in this price range because that Nikon is the most expensive lens well there's only Lake our lenses and contacts yasha card called size lenses that are more expensive and everything else…",
+            "witness": "firsthand",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-nicos-photography-show-nikon-fe2-alternatives-10th-most-popular-film-camera-of-2019",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=tldYiEWsi4U",
+            "weight": 0.75,
+            "quote_excerpt": "that's why these lenses usually have a little higher price point to the Canon FD s yeah and I think what we're going more into the canon FD s later in the list but there's a few still work that we didn't have here at the showroom the Pentax LX is definitely there in the price range and in amount",
+            "witness": "firsthand",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-the-gizmo-garage-nikon-fe2-35mm-analog-film-camera-review-used-buying-tips",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=WBSpsbhSuZw",
+            "weight": 0.75,
+            "quote_excerpt": "It cost me less than $100 um with the lens, of course.",
+            "witness": "unattested",
+            "polarity": "neu"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 8,
+        "polarity_agreement": 0.5,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.211,
+        "contested": true
+      },
+      "notes": [],
+      "face_quote": {
+        "quote_excerpt": "Chrome and in Black the Chrome body the US list price was 446 US dollars but it was also worse than it was mentioning looking at all these prices that it was quite common to negotiate when purchasing such a camera and it was very common to get 30 to even 40 percent below the list price when…",
+        "source_id": "youtube-analog-insights-nikon-fm2-nikon-fe2-review",
+        "url": "https://www.youtube.com/watch?v=qlHp0MMT4Hs"
+      }
+    }
+  ],
+  "detail_axes": [
+    {
+      "axis_id": "build",
+      "display_name": "Build Quality",
+      "axis_type": "detail",
+      "measurement": null,
+      "sentiment": {
+        "pos": 10,
+        "neu": 6,
+        "neg": 1,
+        "total": 17,
         "sources": [
           {
             "source_id": "youtube-alex-luyckx-electric-avenue-nikon-fe2-review",
@@ -1286,42 +1595,6 @@
             "polarity": "pos"
           },
           {
-            "source_id": "youtube-cody-mitchell-the-film-camera-you-should-actually-buy",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=DUDKwVtj0RI",
-            "weight": 0.75,
-            "quote_excerpt": "is just as capable as more sought after cameras in Nikon's lineup like the Nikon Fe but way cheaper it is super solid super durable because it's not so expensive I'm not worried about breaking it having it on my shoulder maybe hitting into some rocks keeping it in the door of my van uh this thing…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-cody-mitchell-the-film-camera-you-should-actually-buy",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=DUDKwVtj0RI",
-            "weight": 0.75,
-            "quote_excerpt": "solid it's not going anywhere it's not breaking anytime soon um did I have anything else I wanted to say oh yeah did I mention that it's a joy to shoot it is the fully manual tactile film experience just the crank the shutter everything about this is like yeah you could romanticize that that's…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-cody-mitchell-the-film-camera-you-should-actually-buy",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=DUDKwVtj0RI",
-            "weight": 0.75,
-            "quote_excerpt": "I feel like they're all a little bit more delicate but this one I just toss it in there it's good very reliable I've been shooting on this for a little over six months now and it has not failed me now normally I shoot most of my work fully manual but one of the things I like about this",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-cody-mitchell-the-film-camera-you-should-actually-buy",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=DUDKwVtj0RI",
-            "weight": 0.75,
-            "quote_excerpt": "but you're just looking for something a little bit more robust and casual and something that you can carry around and not worry about I think that this camera really has a lot to offer a lot of people and it's kind of overlooked there's so many cameras out there that are truly excellent that are…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
             "source_id": "youtube-darryl-carey-a-quick-look-at-a-nikon-legend-nikon-fe2-35yrs-old-4k",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=sH8DU-rGtuE",
@@ -1355,43 +1628,7 @@
             "weight": 0.75,
             "quote_excerpt": "Well, you know, with any film camera, film is a like a niche these days, but it's coming back.",
             "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-double-negative-nikon-fe-the-perfect-camera",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=JQVDol-FGjA",
-            "weight": 0.75,
-            "quote_excerpt": "concepts I was looking to kind of Chase with my photographer one digital images don't generally age well but film photos are like bald dudes if you cut your hair off early you trick everyone into thinking you never age and that's kind of film photography because it's grainy and messy it just looks…",
-            "witness": "firsthand",
             "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-double-negative-nikon-fe-the-perfect-camera",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=JQVDol-FGjA",
-            "weight": 0.75,
-            "quote_excerpt": "shoot it so it kind of has this out of time sort of feel and digital photography equipment is just too dang sharp now like it's just too good and so there's it's boring there's not enough there's not a ton of room for accidents or creativity as much as there used to be so when it I mean and",
-            "witness": "firsthand",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-double-negative-nikon-fe-the-perfect-camera",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=JQVDol-FGjA",
-            "weight": 0.75,
-            "quote_excerpt": "for me anymore and so the Nikon Fe is a smooth fluid experience and has a lifelong Nikon guy it just feels right in my hand so what have I been making with this camera lately I've just been walking around with it and I've been pretty loose with it overall I haven't been chasing any big concepts…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-double-negative-nikon-fe-the-perfect-camera",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=JQVDol-FGjA",
-            "weight": 0.75,
-            "quote_excerpt": "film once re-ran it shot through it again and again made a whole video about it I would say this is my favorite photo from that series of images I really like this one too a lot of these didn't work super well but that's partially because it's random I didn't know what I was gonna get out of it",
-            "witness": "firsthand",
-            "polarity": "pos"
           },
           {
             "source_id": "youtube-filtergrade-nikon-fe2-review-the-best-nikon-film-camera",
@@ -1454,7 +1691,7 @@
             "weight": 0.75,
             "quote_excerpt": "onp par film because it was expired um arago the quality is subject to question the experience of living with this camera and shooting with it is a different story altogether and I kind of want to touch on that a little bit here now because it's great like there's really I've got no complaints…",
             "witness": "firsthand",
-            "polarity": "neu"
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-the-gizmo-garage-nikon-fe2-35mm-analog-film-camera-review-used-buying-tips",
@@ -1464,33 +1701,15 @@
             "quote_excerpt": "But again, at this day of age, I'm just buying this and popping a roll film and shoot very occasionally.",
             "witness": "firsthand",
             "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-three-minute-pro-nikon-fe-in-3-minutes",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=G_jlzi0dIlw",
-            "weight": 0.75,
-            "quote_excerpt": "day when photographers used to past he's you know a really nice equipment like Penn taxis on icons on to their children and you may say that that's a bit over engineered but if they weren't made that well then none of us would be shooting with film anymore it uses the Nikon F lens now as you can see",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-three-minute-pro-nikon-fe-in-3-minutes",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=G_jlzi0dIlw",
-            "weight": 0.75,
-            "quote_excerpt": "solid well-made camera I've had mine for several years it's never given me any problems it takes a huge range of lenses you can get all the Nikon a eye lenses you've got the pre 1979 lenses going back to the 1950s you've even got a little bonuses like the Series II lenses you can get some quite…",
-            "witness": "firsthand",
-            "polarity": "pos"
           }
         ]
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 14,
-        "polarity_agreement": 0.714,
+        "source_count": 11,
+        "polarity_agreement": 0.636,
         "dominant_polarity": "pos",
-        "max_source_share": 0.148,
+        "max_source_share": 0.176,
         "contested": false
       },
       "notes": [],
@@ -1501,509 +1720,6 @@
       }
     },
     {
-      "axis_id": "battery_life",
-      "display_name": "Battery Life",
-      "axis_type": "lead",
-      "measurement": null,
-      "sentiment": {
-        "pos": 7,
-        "neu": 12,
-        "neg": 7,
-        "total": 26,
-        "sources": [
-          {
-            "source_id": "youtube-alex-luyckx-electric-avenue-nikon-fe2-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=mW3p0RUytco",
-            "weight": 0.75,
-            "quote_excerpt": "camera powers on by filling out the film advanced lever which can be a pain for those who use their left eye rather than right the meter is activated by half push of the new larger shutter release button which helps saves batteries and speaking of battery the fe2 is powered by a pair of lr44s but…",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-analog-insights-nikon-fm2-nikon-fe2-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=qlHp0MMT4Hs",
-            "weight": 0.75,
-            "quote_excerpt": "light meter off after a few seconds of inactivity and it only becomes active after tapping the shutter release again the md-11 needs to be switched off manually each time of course you tend to forget that and then that depletes the batteries and you often end up having an empty battery because of…",
-            "witness": "unattested",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-casual-camera-reviews-nikon-fe2-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=O2-GyPeL2ZQ",
-            "weight": 0.75,
-            "quote_excerpt": "Uh so that works even when there's no battery in the camera and even bob works.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-casual-camera-reviews-nikon-fe2-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=O2-GyPeL2ZQ",
-            "weight": 0.75,
-            "quote_excerpt": "Some key features on these cameras is that on the FV you have a battery check right here.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-cody-mitchell-the-film-camera-you-should-actually-buy",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=DUDKwVtj0RI",
-            "weight": 0.75,
-            "quote_excerpt": "and because this thing's not super electronic you can kind of just do whatever with it now this is not a fully manual camera so this does have a battery it does require a battery to shoot but I don't think that's really an issue and if it does run out of battery then you can shoot there's a…",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-darryl-carey-a-quick-look-at-a-nikon-legend-nikon-fe2-35yrs-old-4k",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=sH8DU-rGtuE",
-            "weight": 0.75,
-            "quote_excerpt": "the FE 2 it has a built-in light meter now that light meter is powered by two lr44 batteries now I'm not sure if those are the correct batteries you're meant to using this camera but the lr44 czar very easy available in New Zealand then around the world so that's what I use basically and they last…",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-darryl-carey-a-quick-look-at-a-nikon-legend-nikon-fe2-35yrs-old-4k",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=sH8DU-rGtuE",
-            "weight": 0.75,
-            "quote_excerpt": "its open it's as easy as that now I will show you how to load the film in the minute but we're just going to finish up the camera first on the bottom you have your battery door now this like I said takes two al are forty four batteries that's what I like to use because they're very easy",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-david-ferebee-nikon-fe2-in-2025",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=L1Ul8qb6eEQ",
-            "weight": 0.75,
-            "quote_excerpt": "It depends on batteries and so do digital cameras.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-david-ferebee-nikon-fe2-in-2025",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=L1Ul8qb6eEQ",
-            "weight": 0.75,
-            "quote_excerpt": "So if you run out of batteries, you only can shoot at 1 250th of a second.",
-            "witness": "unattested",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-david-ferebee-nikon-fe2-in-2025",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=L1Ul8qb6eEQ",
-            "weight": 0.75,
-            "quote_excerpt": "So with film being so expensive these days, you need to carry some spare batteries.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-david-ferebee-nikon-fe2-in-2025",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=L1Ul8qb6eEQ",
-            "weight": 0.75,
-            "quote_excerpt": "But if the batteries run out, you can still shoot, but just at 1 250th of a second.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-kamerastore-how-to-use-nikon-fe2-kamerastore",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=v4yAAn6nsSQ",
-            "weight": 0.75,
-            "quote_excerpt": "but because of that they're able to have wider shutter speed ranges and also aperture priority auto exposure so they have a couple extra features that maybe make them a bit more desirable or a bit less desirable depending on what you're looking for so let's get started with putting the batteries…",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-kamerastore-how-to-use-nikon-fe2-kamerastore",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=v4yAAn6nsSQ",
-            "weight": 0.75,
-            "quote_excerpt": "two connections for the motor drive here this is for power and this is to move the film we have the rewind button here that releases tension in the camera to allow you to rewind it when the roll is done and then a tripod mount and then there's the battery cover that we dealt with earlier okay…",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-mac-shoots-film-nikon-fe2-is-this-the-best-film-camera-ever-made",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3PhmRpKEZyQ",
-            "weight": 0.75,
-            "quote_excerpt": "importance of not having batteries in a film camera body guys the solutions simple carry batteries and keep them like in your pocket and keep them warm if you're in a cold environment Pro photographers using digital if batteries were really an issue there would be no Pro photographers shooting…",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-mac-shoots-film-nikon-fe2-is-this-the-best-film-camera-ever-made",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3PhmRpKEZyQ",
-            "weight": 0.75,
-            "quote_excerpt": "more batteries I mean I do not get this insistence on your film camera not requiring batteries it's ludicrous this 2018 I get it we want the nostalgia and the retro traits of a film SLR but we live in 2018 things are mass-produced you can buy batteries cheap I bought a 20 pack of LR 44 batteries…",
-            "witness": "firsthand",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-mac-shoots-film-nikon-fe2-is-this-the-best-film-camera-ever-made",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3PhmRpKEZyQ",
-            "weight": 0.75,
-            "quote_excerpt": "seven dollars you know what I have a few in every one of my camera bags problem solved problem stands soft guys move on but if it does come down to it the battery dies you can shoot at 250th of a second just use a phone light meter app or a real light meter out I mean device and",
-            "witness": "firsthand",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-mac-shoots-film-nikon-fe2-is-this-the-best-film-camera-ever-made",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=3PhmRpKEZyQ",
-            "weight": 0.75,
-            "quote_excerpt": "aperture priority small robust I mean I could throw this thing into this body of water right behind me and I think it would be okay when I dug it out battery life's awesome I've been shooting up for three months probably shot 25 rolls to it know about no battery replacement yet my kind of 3 I'm…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-mac-shoots-film-nikon-fe2-vs-nikon-fm2-the-ultimate-film-camera-showdown",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=h5vUH6rl94w",
-            "weight": 0.75,
-            "quote_excerpt": "dead so battery went dead in my camera backup batteries were dead no way to buy more batteries in Death Valley during pandemic nothing's open that mechanical shutter saved me if I would have had two fe2s on that trip would have been done all the time off work and money invested in that trip gone so…",
-            "witness": "firsthand",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-mac-shoots-film-nikon-fe2-vs-nikon-fm2-the-ultimate-film-camera-showdown",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=h5vUH6rl94w",
-            "weight": 0.75,
-            "quote_excerpt": "to be completely relying on a battery to be able to take a photo with the fe2 you can take with no battery a photo at 1 250th of a second and that's it so you better expose your aperture around that with the fm2 it's hey you can still fire away just use your iPhone or a handheld meter",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-mac-shoots-film-nikon-fe2-vs-nikon-fm2-the-ultimate-film-camera-showdown",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=h5vUH6rl94w",
-            "weight": 0.75,
-            "quote_excerpt": "to take a photo always but we live in modern times s is 2024 stores are usually open other than the pandemic or if you're not far from civilization and if you have two fe2s you know one goes down you can just pull the battery out of the other one or just pick up the other one and shoot",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-mdavis472000-nikon-fe2-camera-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=PhvyL72aTbo",
-            "weight": 0.75,
-            "quote_excerpt": "not really again these are nitpicky so if your batteries die you have to put it on this m250 so you have one 250th of a second the fm in contrast is the shutter is fully manual so if the batteries die your meter quits working and that's it you can still use the camera you could maybe use your",
-            "witness": "unattested",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-mr-analog-dan-the-worst-nikon-camera-you-should-never-buy-nikon-fm3a-vs-nikon-fe2",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=w8MW44AyRgw",
-            "weight": 0.75,
-            "quote_excerpt": "it uses LR44 that are readily available everywhere and very cheap so if you're afraid that your camera is gonna die because of the batteries just keep a spare in your camera bag and you know what you can get this camera body only in that condition for around 200 bucks against 804 the same camera at…",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-romping-bronco-is-the-difference-worth-hundreds-of-dollars-nikon-fe-vs-nikon-fe2",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=ilmo3b5dMwI",
-            "weight": 0.75,
-            "quote_excerpt": "If you have batteries in this camera and you pull down on this, a little red light will illuminate showing that the battery is in fact working.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-samsung9alaxy-nikon-fe2-35mm-film-camera-md-12-sb-15-overviewreview",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=IURERZMFZT8",
-            "weight": 0.75,
-            "quote_excerpt": "hi everybody today I'm having a look at the Nikon fe2 which was produced from 1983 to 1987 and it's a semi-professional 35mm film camera which came out during the time of the F3 it uses batteries for the metering and also for the electronically timed shutter so the type of batteries users are these…",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-samsung9alaxy-nikon-fe2-35mm-film-camera-md-12-sb-15-overviewreview",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=IURERZMFZT8",
-            "weight": 0.75,
-            "quote_excerpt": "F that now the batteries will last over a year doing normal use uh and it's quite easy to carry spay here with you obviously so that's the batter is fitted I'll now run over the main controls and functions of the camera first of all looking at the top plate you've got the film Advance lever which…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-the-gizmo-garage-nikon-fe2-35mm-analog-film-camera-review-used-buying-tips",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=WBSpsbhSuZw",
-            "weight": 0.75,
-            "quote_excerpt": "One thing that the this camera one big problem with this camera or the Nikons FEs is that the battery terminal is very easily oxidized.",
-            "witness": "unattested",
-            "polarity": "neg"
-          }
-        ]
-      },
-      "confidence": "high",
-      "convergence": {
-        "source_count": 14,
-        "polarity_agreement": 0.5,
-        "dominant_polarity": "neu",
-        "max_source_share": 0.154,
-        "contested": true
-      },
-      "notes": []
-    }
-  ],
-  "detail_axes": [
-    {
-      "axis_id": "price",
-      "display_name": "Price & Value",
-      "axis_type": "detail",
-      "measurement": null,
-      "sentiment": {
-        "pos": 10,
-        "neu": 7,
-        "neg": 7,
-        "total": 24,
-        "sources": [
-          {
-            "source_id": "youtube-analog-insights-nikon-fm2-nikon-fe2-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=qlHp0MMT4Hs",
-            "weight": 0.75,
-            "quote_excerpt": "encourage them to move away from their typical 1970s rangefinders with built in leaf shutters and things like that to more yeah Advanced and interesting single lens reflex cameras and of course many were willing to do so but it was really a hard to retain an overview of the market because there was…",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-analog-insights-nikon-fm2-nikon-fe2-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=qlHp0MMT4Hs",
-            "weight": 0.75,
-            "quote_excerpt": "until the camera was discontinued in 2001 and of course there is some inflation involved given the long period of time that it was sold but at the same time it also shows the willingness of the Nikon audience to pay a pretty hefty price for a high quality camera the fe2 was directed at ambitious…",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-analog-insights-nikon-fm2-nikon-fe2-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=qlHp0MMT4Hs",
-            "weight": 0.75,
-            "quote_excerpt": "Chrome and in Black the Chrome body the US list price was 446 US dollars but it was also worse than it was mentioning looking at all these prices that it was quite common to negotiate when purchasing such a camera and it was very common to get 30 to even 40 percent below the list price when…",
-            "witness": "unattested",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-analog-insights-nikon-fm2-nikon-fe2-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=qlHp0MMT4Hs",
-            "weight": 0.75,
-            "quote_excerpt": "at around 800 Euro and can go all the way up to 2000 depending on the condition and depending on whether you get a full set with all sorts of accessories and so on um yeah but we found that worth mentioning so overall a really interesting historical context of these two cameras [Music] um [Music]…",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-casual-camera-reviews-nikon-fe2-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=O2-GyPeL2ZQ",
-            "weight": 0.75,
-            "quote_excerpt": "Let's start with the price.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-casual-camera-reviews-nikon-fe2-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=O2-GyPeL2ZQ",
-            "weight": 0.75,
-            "quote_excerpt": "Uh, and it's also a bit expensive than the Nikon FE.",
-            "witness": "unattested",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-casual-camera-reviews-nikon-fe2-review",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=O2-GyPeL2ZQ",
-            "weight": 0.75,
-            "quote_excerpt": "Um, but I think paying the extra bucks um is worth on this camera cuz you get this those extra shutter speeds, the build quality, the viewfinder, everything feels perfect.",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-cody-mitchell-the-film-camera-you-should-actually-buy",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=DUDKwVtj0RI",
-            "weight": 0.75,
-            "quote_excerpt": "so I was on eBay oogling the cameras out of my price range you probably know the feeling and I decided you know what this time is going to be a little bit different I'm going to set the max price to a hundred dollars naturally most of the options were point-and-shoots and plastic nightmares from…",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-cody-mitchell-the-film-camera-you-should-actually-buy",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=DUDKwVtj0RI",
-            "weight": 0.75,
-            "quote_excerpt": "lot but what I did find painted a picture of incredible value a camera that could rival some of Nikon's more professional cameras but at a fraction of the cost that's the camera that we're gonna be talking about today one that's been heavily overlooked one that I found on eBay for seventy dollars…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-cody-mitchell-the-film-camera-you-should-actually-buy",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=DUDKwVtj0RI",
-            "weight": 0.75,
-            "quote_excerpt": "the same amount of camera maybe a little bit less of the hype for 20 of the cost potentially now I want to make a disclaimer I found this one for seventy dollars your mileage may vary I chose one that wasn't in mint condition because it was seventy dollars I'm totally okay with the Cosmetic defects…",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-cody-mitchell-the-film-camera-you-should-actually-buy",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=DUDKwVtj0RI",
-            "weight": 0.75,
-            "quote_excerpt": "lives to be given to them and we you know as consumers we look for the best we're always looking for the best and we arrive at what is the best maybe it's the f3s or the Mia 7s or you know the x-pands or whatever that option is and then you know those prices Skyrocket we end up paying",
-            "witness": "firsthand",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-david-ferebee-nikon-fe2-in-2025",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=L1Ul8qb6eEQ",
-            "weight": 0.75,
-            "quote_excerpt": "And you know, it makes you think about your shot because film is can be expensive.",
-            "witness": "unattested",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-david-ferebee-nikon-fe2-in-2025",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=L1Ul8qb6eEQ",
-            "weight": 0.75,
-            "quote_excerpt": "Um, there is some cheap options out there if you're just learning, but if you're into film, film is very expensive and this is a great camera to uh shoot it with actually.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-david-ferebee-nikon-fe2-in-2025",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=L1Ul8qb6eEQ",
-            "weight": 0.75,
-            "quote_excerpt": "It's affordable and the light meter in this thing is great to shoot with.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-mac-shoots-film-nikon-fe2-vs-nikon-fm2-the-ultimate-film-camera-showdown",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=h5vUH6rl94w",
-            "weight": 0.75,
-            "quote_excerpt": "aren't you shooting that there's multiple reasons uh but ultimately I don't want to carry around kit that expensive when the performance isn't that much greater than what I can get out of these two camera bodies and lenses that I have right be practical and let's be honest I travel a lot if some…",
-            "witness": "firsthand",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-mac-shoots-film-nikon-fe2-vs-nikon-fm2-the-ultimate-film-camera-showdown",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=h5vUH6rl94w",
-            "weight": 0.75,
-            "quote_excerpt": "copy of this camera body for less than $300 I like to shoot two different prime lenses on two different bodies ideally with two different film stocks so I need to be able to buy two of these cameras so the price per body must be reasonable four it must have a metal or alloy body no modern Plastic…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-matt-widgery-photography-the-iconic-nikon-fe2-was-this-nikons-best-manual-focus-slr",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=0Xd2wFRy7Z4",
-            "weight": 0.75,
-            "quote_excerpt": "the time simply because it was over engineered and a little bit on the pricey side and even with Nikon's notorious habit of putting out high prices and then discounting them by 30% almost immediately it still was more expensive than things like the a1 and the om1 so that was a problem for people…",
-            "witness": "unattested",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-matt-widgery-photography-the-iconic-nikon-fe2-was-this-nikons-best-manual-focus-slr",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=0Xd2wFRy7Z4",
-            "weight": 0.75,
-            "quote_excerpt": "people picking them up now not so much of an issue because even though you will pay for a good example like this between 200 and 400 pounds you can pick them up on eBay for a little bit less than that and compared to a modern camera it means that they're certainly a lot cheaper than the equivalent…",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-matt-widgery-photography-the-iconic-nikon-fe2-was-this-nikons-best-manual-focus-slr",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=0Xd2wFRy7Z4",
-            "weight": 0.75,
-            "quote_excerpt": "the lenses themselves are also very good value each of these here the 135 millimetre portrait lens the 24 millimeter wide angle lens and the 50 millimeter 1.8 can all be had for between a hundred and 300 pounds in perfect condition and you can often find bargains I picked up all three of these…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-mr-analog-dan-the-worst-nikon-camera-you-should-never-buy-nikon-fm3a-vs-nikon-fe2",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=w8MW44AyRgw",
-            "weight": 0.75,
-            "quote_excerpt": "I say you should stay away from it well you see in 2001 if you wanted to buy a brand new fm3a in the store it would cost you around 600 bucks brand new with Nikon warranty Etc nowadays if you want to buy an fm3a it will cost you around well eight to nine hundred bucks yes they are",
-            "witness": "firsthand",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-nicos-photography-show-nikon-fe2-alternatives-10th-most-popular-film-camera-of-2019",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=tldYiEWsi4U",
-            "weight": 0.75,
-            "quote_excerpt": "I think and the line of OM lenses are very good yeah and they're very small yeah lenses is a very big question in this price range because that Nikon is the most expensive lens well there's only Lake our lenses and contacts yasha card called size lenses that are more expensive and everything else…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-nicos-photography-show-nikon-fe2-alternatives-10th-most-popular-film-camera-of-2019",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=tldYiEWsi4U",
-            "weight": 0.75,
-            "quote_excerpt": "that's why these lenses usually have a little higher price point to the Canon FD s yeah and I think what we're going more into the canon FD s later in the list but there's a few still work that we didn't have here at the showroom the Pentax LX is definitely there in the price range and in amount",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-the-filmmakers-the-nikon-fe-a-timeless-classic-that-for-me-is-still-the-best-buy-in-2026",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=JgJmZ-pBfxo",
-            "weight": 0.75,
-            "quote_excerpt": "But for me, the FE is one of the most valuable choices you can make if you want a film camera that is practical, affordable, and still gives you the full Nikon experience.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-the-gizmo-garage-nikon-fe2-35mm-analog-film-camera-review-used-buying-tips",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=WBSpsbhSuZw",
-            "weight": 0.75,
-            "quote_excerpt": "It cost me less than $100 um with the lens, of course.",
-            "witness": "unattested",
-            "polarity": "neu"
-          }
-        ]
-      },
-      "confidence": "high",
-      "convergence": {
-        "source_count": 10,
-        "polarity_agreement": 0.4,
-        "dominant_polarity": "neu",
-        "max_source_share": 0.167,
-        "contested": true
-      },
-      "notes": [],
-      "face_quote": {
-        "quote_excerpt": "Chrome and in Black the Chrome body the US list price was 446 US dollars but it was also worse than it was mentioning looking at all these prices that it was quite common to negotiate when purchasing such a camera and it was very common to get 30 to even 40 percent below the list price when…",
-        "source_id": "youtube-analog-insights-nikon-fm2-nikon-fe2-review",
-        "url": "https://www.youtube.com/watch?v=qlHp0MMT4Hs"
-      }
-    },
-    {
       "axis_id": "dimensions",
       "display_name": "Dimensions",
       "axis_type": "detail",
@@ -2011,8 +1727,8 @@
       "sentiment": {
         "pos": 9,
         "neu": 4,
-        "neg": 1,
-        "total": 14,
+        "neg": 0,
+        "total": 13,
         "sources": [
           {
             "source_id": "youtube-alex-luyckx-electric-avenue-nikon-fe2-review",
@@ -2048,7 +1764,7 @@
             "weight": 0.75,
             "quote_excerpt": "size as you can see it's quite slim and it fits in the hand really well the fe2 uses it vertical travel focal plane titanium shutter yes I remember that right and that's part of the reason why this camera can shoot at 4,000 of a second and has a flash sync of 250 of a second you can actually",
             "witness": "firsthand",
-            "polarity": "pos"
+            "polarity": "neu"
           },
           {
             "source_id": "youtube-filtergrade-nikon-fe2-review-the-best-nikon-film-camera",
@@ -2057,7 +1773,7 @@
             "weight": 0.75,
             "quote_excerpt": "day i got it and you know to me that's all that matters if it can still do its job that's really important um in terms of uh design and the actual build of the camera as well it's not as small and compact as a leica camera would be but at the same time it's not as expensive and",
             "witness": "firsthand",
-            "polarity": "neu"
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-filtergrade-nikon-fe2-review-the-best-nikon-film-camera",
@@ -2130,24 +1846,15 @@
             "quote_excerpt": "of field and that can really be achieved with a lot of other cameras so for that I would say that the size kind of makes up for it I'm just kind of a sucker for a smaller camera I'm like a really big fan of the MX as people might know the me super uh even the om1 to",
             "witness": "firsthand",
             "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-the-filmmakers-the-nikon-fe-a-timeless-classic-that-for-me-is-still-the-best-buy-in-2026",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=JgJmZ-pBfxo",
-            "weight": 0.75,
-            "quote_excerpt": "But hey, don't go too far because in the next video we're going to step up in size, way up.",
-            "witness": "firsthand",
-            "polarity": "neg"
           }
         ]
       },
-      "confidence": "high",
+      "confidence": "medium",
       "convergence": {
-        "source_count": 10,
-        "polarity_agreement": 0.6,
+        "source_count": 9,
+        "polarity_agreement": 0.667,
         "dominant_polarity": "pos",
-        "max_source_share": 0.214,
+        "max_source_share": 0.231,
         "contested": false
       },
       "notes": []
@@ -2158,10 +1865,10 @@
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 4,
-        "neu": 3,
+        "pos": 3,
+        "neu": 2,
         "neg": 0,
-        "total": 7,
+        "total": 5,
         "sources": [
           {
             "source_id": "youtube-cameras-cats-nikon-fe2-review-with-sample-photos-adventure-in-the-columbia-river-gorge",
@@ -2178,15 +1885,6 @@
             "url": "https://www.youtube.com/watch?v=drKrEyS_4jI",
             "weight": 0.75,
             "quote_excerpt": "very easy to carry and We have a tremendously large and bright display where on the left it indicates the speed that the is going to be used in this case because I am in priority to the aperture and above we can see the aperture that we are using in the purest style of the Nikon F.",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-cody-mitchell-the-film-camera-you-should-actually-buy",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=DUDKwVtj0RI",
-            "weight": 0.75,
-            "quote_excerpt": "90 here so you can shoot your photos at 9 190th of a second use your brains on that one folks now this thing is durable enough where I just kind of toss it around it's just like a brick not heavy brick it's a small brick a nice small light brick but I even just keep this in the",
             "witness": "firsthand",
             "polarity": "pos"
           },
@@ -2216,25 +1914,16 @@
             "quote_excerpt": "okay so it's a lot of talking what is my decision for which one of these should and could be my everyday camera everyday carry I guess it all depends and I know that's the worst answer for someone coming here looking for a decision on which one they should buy if you're just going out for a walk and",
             "witness": "firsthand",
             "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-the-filmmakers-the-nikon-fe-a-timeless-classic-that-for-me-is-still-the-best-buy-in-2026",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=JgJmZ-pBfxo",
-            "weight": 0.75,
-            "quote_excerpt": "At that time, Nikon was facing competition from Olympus, Canon, and Pentax, who were all pushing smaller, lighter SLRs.",
-            "witness": "unattested",
-            "polarity": "neu"
           }
         ]
       },
       "confidence": "medium",
       "convergence": {
-        "source_count": 7,
-        "polarity_agreement": 0.571,
+        "source_count": 5,
+        "polarity_agreement": 0.6,
         "dominant_polarity": "pos",
-        "max_source_share": 0.143,
-        "contested": true
+        "max_source_share": 0.2,
+        "contested": false
       },
       "notes": []
     },
@@ -2244,8 +1933,8 @@
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 3,
-        "neu": 1,
+        "pos": 4,
+        "neu": 0,
         "neg": 0,
         "total": 4,
         "sources": [
@@ -2265,7 +1954,7 @@
             "weight": 0.75,
             "quote_excerpt": "way you can get an idea of you know some examples from this photo or from this camera one of the things that i always notice when i'm looking at the nikon fe2 photos that i've taken in the past is just how you know how different i am able to make a lot of them come out and a",
             "witness": "firsthand",
-            "polarity": "neu"
+            "polarity": "pos"
           },
           {
             "source_id": "youtube-filtergrade-nikon-fe2-review-the-best-nikon-film-camera",
@@ -2290,7 +1979,7 @@
       "confidence": "medium",
       "convergence": {
         "source_count": 3,
-        "polarity_agreement": 0.667,
+        "polarity_agreement": 1.0,
         "dominant_polarity": "pos",
         "max_source_share": 0.5,
         "contested": false
@@ -2300,14 +1989,6 @@
   ],
   "facts": {
     "specs": {
-      "mount": {
-        "value": "Nikon F-mount",
-        "low": null,
-        "high": null,
-        "anchor": null,
-        "anchor_source": "",
-        "unit": ""
-      },
       "weight_g": {
         "value": "550 g",
         "low": null,
@@ -2355,21 +2036,29 @@
         "anchor": null,
         "anchor_source": "",
         "unit": ""
+      },
+      "af_coverage_pct": {
+        "value": "93%",
+        "low": null,
+        "high": null,
+        "anchor": null,
+        "anchor_source": "",
+        "unit": ""
+      },
+      "mount": {
+        "value": "Nikon F-mount",
+        "low": null,
+        "high": null,
+        "anchor": null,
+        "anchor_source": "",
+        "unit": ""
       }
     },
     "provenance": {
-      "specs.mount": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q3341827",
-        "fetched_at": "2026-09-15T15:58:26.196486+00:00",
-        "license": "",
-        "reason": "",
-        "extraction": null
-      },
       "specs.weight_g": {
         "source": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Nikon_FE2?action=raw",
-        "fetched_at": "2026-09-15T15:58:26.191979+00:00",
+        "fetched_at": "2026-12-15T17:06:44.705360+00:00",
         "license": "",
         "reason": "",
         "extraction": {
@@ -2381,7 +2070,7 @@
       "specs.dimensions_mm": {
         "source": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Nikon_FE2?action=raw",
-        "fetched_at": "2026-09-15T15:58:26.191979+00:00",
+        "fetched_at": "2026-12-15T17:06:44.705360+00:00",
         "license": "",
         "reason": "",
         "extraction": {
@@ -2393,7 +2082,7 @@
       "specs.iso_native": {
         "source": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Nikon_FE2?action=raw",
-        "fetched_at": "2026-09-15T15:58:26.191979+00:00",
+        "fetched_at": "2026-12-15T17:06:44.705360+00:00",
         "license": "",
         "reason": "",
         "extraction": {
@@ -2405,7 +2094,7 @@
       "specs.evf_magnification": {
         "source": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Nikon_FE2?action=raw",
-        "fetched_at": "2026-09-15T15:58:26.191979+00:00",
+        "fetched_at": "2026-12-15T17:06:44.705360+00:00",
         "license": "",
         "reason": "",
         "extraction": {
@@ -2417,7 +2106,7 @@
       "specs.shutter_speed_range": {
         "source": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Nikon_FE2?action=raw",
-        "fetched_at": "2026-09-15T15:58:26.191979+00:00",
+        "fetched_at": "2026-12-15T17:06:44.705360+00:00",
         "license": "",
         "reason": "",
         "extraction": {
@@ -2429,7 +2118,7 @@
       "specs.battery_model": {
         "source": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Nikon_FE2?action=raw",
-        "fetched_at": "2026-09-15T15:58:26.191979+00:00",
+        "fetched_at": "2026-12-15T17:06:44.705360+00:00",
         "license": "",
         "reason": "",
         "extraction": {
@@ -2437,93 +2126,104 @@
           "section": [],
           "via": "slot_name"
         }
+      },
+      "specs.af_coverage_pct": {
+        "source": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nikon_FE2?action=raw",
+        "fetched_at": "2026-12-15T17:06:44.705360+00:00",
+        "license": "",
+        "reason": "",
+        "extraction": {
+          "key": "coverage",
+          "section": [],
+          "via": "llm"
+        }
+      },
+      "specs.mount": {
+        "source": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q3341827",
+        "fetched_at": "2026-12-15T17:08:55.359907+00:00",
+        "license": "",
+        "reason": "",
+        "extraction": null
       }
     },
-    "conflicts": [
-      {
-        "field": "identity.image_thumb",
-        "canonical": "https://i.ebayimg.com/images/g/piMAAeSwAzZqc~o2/s-l1600.jpg",
-        "divergent": "https://commons.wikimedia.org/wiki/Special:FilePath/NikonFE2blkfrt50f14.jpg",
-        "canonical_source": "card",
-        "divergent_source": "wikidata",
-        "note": "fetched identity differs from curated card value; kept card"
-      }
-    ]
+    "conflicts": []
   },
   "synthesis": {
-    "consensus_paragraph": "Reviewers are most positive about build quality (67% positive, 26% neutral, 7% negative across 27 claims). The most criticism lands on battery life: 27% positive, 46% neutral, 27% negative across 26 claims.",
+    "consensus_paragraph": "Reviewers are most positive about build quality (59% positive, 35% neutral, 6% negative across 17 claims). The most criticism lands on battery life: 8% positive, 64% neutral, 28% negative across 25 claims. Coverage of handling is mostly neutral: 33% positive, 57% neutral, 10% negative across 30 claims.",
     "aspect_breakdown": [
       {
         "aspect": "mount_compat",
-        "pos": 19,
-        "neu": 28,
-        "neg": 2,
-        "total": 49
+        "pos": 10,
+        "neu": 30,
+        "neg": 1,
+        "total": 41
       },
       {
         "aspect": "generation_context",
-        "pos": 16,
-        "neu": 18,
-        "neg": 2,
-        "total": 36
+        "pos": 12,
+        "neu": 15,
+        "neg": 6,
+        "total": 33
       },
       {
         "aspect": "handling",
-        "pos": 20,
-        "neu": 12,
-        "neg": 2,
-        "total": 34
-      },
-      {
-        "aspect": "build",
-        "pos": 18,
-        "neu": 7,
-        "neg": 2,
-        "total": 27
+        "pos": 10,
+        "neu": 17,
+        "neg": 3,
+        "total": 30
       },
       {
         "aspect": "battery_life",
-        "pos": 7,
-        "neu": 12,
+        "pos": 2,
+        "neu": 16,
         "neg": 7,
-        "total": 26
+        "total": 25
       },
       {
         "aspect": "price",
+        "pos": 7,
+        "neu": 8,
+        "neg": 4,
+        "total": 19
+      },
+      {
+        "aspect": "build",
         "pos": 10,
-        "neu": 7,
-        "neg": 7,
-        "total": 24
+        "neu": 6,
+        "neg": 1,
+        "total": 17
       },
       {
         "aspect": "dimensions",
         "pos": 9,
         "neu": 4,
-        "neg": 1,
-        "total": 14
+        "neg": 0,
+        "total": 13
       },
       {
         "aspect": "weight",
-        "pos": 4,
-        "neu": 3,
+        "pos": 3,
+        "neu": 2,
         "neg": 0,
-        "total": 7
+        "total": 5
       },
       {
         "aspect": "image_quality",
-        "pos": 3,
-        "neu": 1,
+        "pos": 4,
+        "neu": 0,
         "neg": 0,
         "total": 4
       }
     ],
     "issue_clusters": [],
     "attestation": {
-      "examined": 432,
-      "evaluated": 271,
-      "non_evaluative": 161,
+      "examined": 375,
+      "evaluated": 166,
+      "non_evaluative": 209,
       "non_evaluative_breakdown": {
-        "non_claim": 161
+        "non_claim": 209
       },
       "off_axis": 0,
       "ruleset": {
@@ -2531,7 +2231,7 @@
         "version": "",
         "ref": ""
       },
-      "receipt_line": "432 examined · 271 evaluated under askmaddi-polarity",
+      "receipt_line": "375 examined · 166 evaluated under askmaddi-polarity",
       "off_axis_line": ""
     }
   },
@@ -2556,7 +2256,7 @@
       "url": "https://www.youtube.com/watch?v=mW3p0RUytco",
       "title": "Electric Avenue | Nikon FE2 Review",
       "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827538+00:00",
+      "ingested_at": "2026-12-15T17:08:56.372783+00:00",
       "weight": 0.75
     },
     {
@@ -2567,7 +2267,7 @@
       "url": "https://www.youtube.com/watch?v=qlHp0MMT4Hs",
       "title": "Nikon FM2 & Nikon FE2 Review",
       "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827557+00:00",
+      "ingested_at": "2026-12-15T17:08:56.372795+00:00",
       "weight": 0.75
     },
     {
@@ -2578,7 +2278,7 @@
       "url": "https://www.youtube.com/watch?v=5NBJ7iKrkZg",
       "title": "Nikon FE2 Review with Sample Photos | Adventure in the Columbia River Gorge",
       "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827561+00:00",
+      "ingested_at": "2026-12-15T17:08:56.372799+00:00",
       "weight": 0.75
     },
     {
@@ -2589,7 +2289,7 @@
       "url": "https://www.youtube.com/watch?v=drKrEyS_4jI",
       "title": "Nikon FE2 - review",
       "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827564+00:00",
+      "ingested_at": "2026-12-15T17:08:56.372801+00:00",
       "weight": 0.75
     },
     {
@@ -2600,18 +2300,7 @@
       "url": "https://www.youtube.com/watch?v=O2-GyPeL2ZQ",
       "title": "Nikon fe2 review",
       "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827567+00:00",
-      "weight": 0.75
-    },
-    {
-      "source_id": "youtube-cody-mitchell-the-film-camera-you-should-actually-buy",
-      "source_type": "pro",
-      "reviewer": "Cody Mitchell",
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=DUDKwVtj0RI",
-      "title": "The Film Camera You Should Actually Buy",
-      "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827570+00:00",
+      "ingested_at": "2026-12-15T17:08:56.372804+00:00",
       "weight": 0.75
     },
     {
@@ -2622,7 +2311,7 @@
       "url": "https://www.youtube.com/watch?v=sH8DU-rGtuE",
       "title": "A quick look at a Nikon Legend | Nikon FE2 | 35yrs old | 4K",
       "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827573+00:00",
+      "ingested_at": "2026-12-15T17:08:56.372807+00:00",
       "weight": 0.75
     },
     {
@@ -2633,7 +2322,7 @@
       "url": "https://www.youtube.com/watch?v=L1Ul8qb6eEQ",
       "title": "NIKON FE2 IN 2025",
       "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827576+00:00",
+      "ingested_at": "2026-12-15T17:08:56.372809+00:00",
       "weight": 0.75
     },
     {
@@ -2644,18 +2333,7 @@
       "url": "https://www.youtube.com/watch?v=PF4Vhgz5ONk",
       "title": "Nikon FE2 Review and Sample Photos",
       "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827579+00:00",
-      "weight": 0.75
-    },
-    {
-      "source_id": "youtube-double-negative-nikon-fe-the-perfect-camera",
-      "source_type": "pro",
-      "reviewer": "Double Negative ",
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=JQVDol-FGjA",
-      "title": "Nikon FE: The Perfect Camera",
-      "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827582+00:00",
+      "ingested_at": "2026-12-15T17:08:56.372812+00:00",
       "weight": 0.75
     },
     {
@@ -2666,7 +2344,7 @@
       "url": "https://www.youtube.com/watch?v=3ovnLeDVXco",
       "title": "Nikon FE2 - Film Photography Review",
       "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827584+00:00",
+      "ingested_at": "2026-12-15T17:08:56.372814+00:00",
       "weight": 0.75
     },
     {
@@ -2677,7 +2355,7 @@
       "url": "https://www.youtube.com/watch?v=Gvw8vhPKu1s",
       "title": "NIKON FE2 REVIEW - The Best Nikon Film Camera",
       "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827588+00:00",
+      "ingested_at": "2026-12-15T17:08:56.372816+00:00",
       "weight": 0.75
     },
     {
@@ -2688,7 +2366,7 @@
       "url": "https://www.youtube.com/watch?v=v4yAAn6nsSQ",
       "title": "How To Use: Nikon FE2 - Kamerastore",
       "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827590+00:00",
+      "ingested_at": "2026-12-15T17:08:56.372819+00:00",
       "weight": 0.75
     },
     {
@@ -2699,7 +2377,7 @@
       "url": "https://www.youtube.com/watch?v=3PhmRpKEZyQ",
       "title": "Nikon FE2 - Is This the Best Film Camera Ever Made?!?!",
       "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827593+00:00",
+      "ingested_at": "2026-12-15T17:08:56.372821+00:00",
       "weight": 0.75
     },
     {
@@ -2710,7 +2388,7 @@
       "url": "https://www.youtube.com/watch?v=h5vUH6rl94w",
       "title": "Nikon FE2 vs. Nikon FM2: The Ultimate Film Camera Showdown!",
       "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827596+00:00",
+      "ingested_at": "2026-12-15T17:08:56.372824+00:00",
       "weight": 0.75
     },
     {
@@ -2721,7 +2399,7 @@
       "url": "https://www.youtube.com/watch?v=0Xd2wFRy7Z4",
       "title": "The Iconic Nikon FE2: Was this Nikon's Best Manual Focus SLR?",
       "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827598+00:00",
+      "ingested_at": "2026-12-15T17:08:56.372826+00:00",
       "weight": 0.75
     },
     {
@@ -2732,7 +2410,7 @@
       "url": "https://www.youtube.com/watch?v=PhvyL72aTbo",
       "title": "Nikon FE2 camera review",
       "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827601+00:00",
+      "ingested_at": "2026-12-15T17:08:56.372829+00:00",
       "weight": 0.75
     },
     {
@@ -2743,7 +2421,7 @@
       "url": "https://www.youtube.com/watch?v=w8MW44AyRgw",
       "title": "The WORST Nikon camera you should NEVER buy (Nikon FM3a vs Nikon FE2)",
       "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827604+00:00",
+      "ingested_at": "2026-12-15T17:08:56.372831+00:00",
       "weight": 0.75
     },
     {
@@ -2754,7 +2432,7 @@
       "url": "https://www.youtube.com/watch?v=tldYiEWsi4U",
       "title": "Nikon FE2 Alternatives - 10th Most Popular Film Camera of 2019",
       "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827606+00:00",
+      "ingested_at": "2026-12-15T17:08:56.372834+00:00",
       "weight": 0.75
     },
     {
@@ -2765,7 +2443,7 @@
       "url": "https://www.youtube.com/watch?v=ilmo3b5dMwI",
       "title": "Is The Difference Worth HUNDREDS OF DOLLARS?? (Nikon FE vs Nikon FE2)",
       "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827609+00:00",
+      "ingested_at": "2026-12-15T17:08:56.372836+00:00",
       "weight": 0.75
     },
     {
@@ -2776,7 +2454,7 @@
       "url": "https://www.youtube.com/watch?v=dnoVroiejcg",
       "title": "The Nikon FE2 Experience",
       "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827612+00:00",
+      "ingested_at": "2026-12-15T17:08:56.372839+00:00",
       "weight": 0.75
     },
     {
@@ -2787,18 +2465,7 @@
       "url": "https://www.youtube.com/watch?v=IURERZMFZT8",
       "title": "Nikon FE2 35mm Film Camera, MD-12 & SB-15 Overview/Review",
       "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827614+00:00",
-      "weight": 0.75
-    },
-    {
-      "source_id": "youtube-the-filmmakers-the-nikon-fe-a-timeless-classic-that-for-me-is-still-the-best-buy-in-2026",
-      "source_type": "pro",
-      "reviewer": "The Filmmakers",
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=JgJmZ-pBfxo",
-      "title": "The Nikon FE: A Timeless Classic That, For Me, Is Still the Best Buy in 2026",
-      "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827617+00:00",
+      "ingested_at": "2026-12-15T17:08:56.372841+00:00",
       "weight": 0.75
     },
     {
@@ -2809,35 +2476,24 @@
       "url": "https://www.youtube.com/watch?v=WBSpsbhSuZw",
       "title": "Nikon FE2 35mm Analog Film Camera Review & Used Buying Tips",
       "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827620+00:00",
-      "weight": 0.75
-    },
-    {
-      "source_id": "youtube-three-minute-pro-nikon-fe-in-3-minutes",
-      "source_type": "pro",
-      "reviewer": "Three Minute Pro",
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=G_jlzi0dIlw",
-      "title": "Nikon FE in 3 minutes",
-      "publication_date": "",
-      "ingested_at": "2026-08-24T02:17:37.827622+00:00",
+      "ingested_at": "2026-12-15T17:08:56.372844+00:00",
       "weight": 0.75
     }
   ],
   "export": {
     "permalink": "https://askmaddi.com/cards/nikon-fe2/",
-    "reddit": "Nikon FE2\n\nReviewers are most positive about build quality (67% positive, 26% neutral, 7% negative across 27 claims). The most criticism lands on battery life: 27% positive, 46% neutral, 27% negative across 26 claims.\n\nI pulled together all 25 reviews in one place: https://askmaddi.com/cards/nikon-fe2/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
-    "discord": "**Nikon FE2**\nReviewers are most positive about build quality (67% positive, 26% neutral, 7% negative across 27 claims). The most criticism lands on battery life: 27% positive, 46% neutral, 27% negative across 26 claims.\nAll 25 reviews in one place: https://askmaddi.com/cards/nikon-fe2/\n_(disclosure: I built this)_",
+    "reddit": "Nikon FE2\n\nReviewers are most positive about build quality (59% positive, 35% neutral, 6% negative across 17 claims). The most criticism lands on battery life: 8% positive, 64% neutral, 28% negative across 25 claims. Coverage of handling is mostly neutral: 33% positive, 57% neutral, 10% negative across 30 claims.\n\nI pulled together all 21 reviews in one place: https://askmaddi.com/cards/nikon-fe2/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
+    "discord": "**Nikon FE2**\nReviewers are most positive about build quality (59% positive, 35% neutral, 6% negative across 17 claims). The most criticism lands on battery life: 8% positive, 64% neutral, 28% negative across 25 claims. Coverage of handling is mostly neutral: 33% positive, 57% neutral, 10% negative across 30 claims.\nAll 21 reviews in one place: https://askmaddi.com/cards/nikon-fe2/\n_(disclosure: I built this)_",
     "og": {
       "title": "Nikon FE2 — Reviewed",
-      "description": "Reviewers are most positive about build quality (67% positive, 26% neutral, 7% negative across 27 claims). The most criticism lands on battery life: 27% positive, 46% neutral, 27% negative across 26 claims.",
+      "description": "Reviewers are most positive about build quality (59% positive, 35% neutral, 6% negative across 17 claims). The most criticism lands on battery life: 8% positive, 64% neutral, 28% negative across 25 claims. Coverage of handling is mostly neutral: 33% positive, 57% neutral, 10% negative across 30 claims.",
       "image": null,
       "url": "https://askmaddi.com/cards/nikon-fe2/"
     }
   },
   "_build_provenance": {
     "driver": "build_card.py",
-    "enrich_client": "flask",
+    "enrich_client": "forced_choice",
     "facts": {
       "stage": "ran",
       "artifact": "fresh"
