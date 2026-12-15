@@ -1,7 +1,7 @@
 {
   "_description": "Curated '<A> vs <B>' comparison pairs. Selection is a human judgment (or, later, the materialized comparator fork), NOT an on-card heuristic: no reliable on-card signal distinguishes a genuine cross-shop from a coincidence of category+price. build_vs_pages.py reads pairs[].{a,b} (card_ids), renders each as a grounded, verdict-free side-by-side, and skips any pair whose cards are missing or share too few axes. The comparator-fork fast-follow appends demand-true pairs here with source='comparator_fork'. Ratify/prune the 'proposed' entries before they go live.",
   "version": "1",
-  "as_of": "2026-09-03",
+  "as_of": "2026-12-15",
   "pairs": [
     {
       "a": "canon-r6",
@@ -226,7 +226,203 @@
       "reason": "comparator fork (3 sources)",
       "source": "comparator_fork",
       "status": "live"
+    },
+    {
+      "a": "nikon-z50",
+      "b": "nikon-z50-ii",
+      "reason": "succession; 15 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "sony-a9",
+      "b": "sony-a9-ii",
+      "reason": "succession; 15 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "nikon-z5",
+      "b": "nikon-z5-ii",
+      "reason": "succession; 14 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "nikon-d800",
+      "b": "nikon-d810",
+      "reason": "succession; 13 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "insta360-go-3s-4k",
+      "b": "insta360-go-ultra-4k-action",
+      "reason": "succession; 12 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "sony-a7s-ii",
+      "b": "sony-a7s-iii",
+      "reason": "succession; 11 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "sony-a6000",
+      "b": "sony-a6300",
+      "reason": "succession; 11 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "fujifilm-x100f",
+      "b": "fujifilm-x100v",
+      "reason": "succession; 7 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "sony-a7iv",
+      "b": "sony-a7-v",
+      "reason": "succession; 6 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "dji-mini-4-pro",
+      "b": "dji-mini-5-pro-dji-rc2",
+      "reason": "succession; 4 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "nikon-z6-iii",
+      "b": "nikon-z8",
+      "reason": "cross-shop; 17 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "fujifilm-x-e4",
+      "b": "fujifilm-x100v",
+      "reason": "cross-shop; 12 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "nikon-d500",
+      "b": "nikon-d7500",
+      "reason": "cross-shop; 12 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "dji-mini-5-pro-dji-rc2",
+      "b": "dji-neo-2",
+      "reason": "cross-shop; 8 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "nikon-z-30",
+      "b": "nikon-z50",
+      "reason": "cross-shop; 7 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "dji-air-2s-da2sue1",
+      "b": "dji-mavic-2-pro",
+      "reason": "cross-shop; 7 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "dji-osmo-360",
+      "b": "gopro-max-8k-360-action",
+      "reason": "cross-shop; 6 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "fujifilm-x-e5",
+      "b": "fujifilm-x-t50",
+      "reason": "cross-shop; 5 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "fujifilm-x100vi",
+      "b": "panasonic-lumix-l10",
+      "reason": "cross-shop; 5 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "canon-eos-r7",
+      "b": "sony-a6600",
+      "reason": "cross-shop; 5 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "sony-a6600",
+      "b": "sony-a7c",
+      "reason": "cross-shop; 5 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "sony-400mm-f4-5",
+      "b": "sony-600mm-f6-3",
+      "reason": "cross-shop; 5 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "canon-eos-r10",
+      "b": "canon-eos-r7",
+      "reason": "cross-shop; 4 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "canon-eos-r10",
+      "b": "canon-eos-r50",
+      "reason": "cross-shop; 3 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "fujifilm-x-e5",
+      "b": "fujifilm-x100vi",
+      "reason": "cross-shop; 3 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "canon-eos-r6-ii",
+      "b": "sony-a7iv",
+      "reason": "cross-shop; 3 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "panasonic-lumix-s5-ii",
+      "b": "sony-a7iv",
+      "reason": "cross-shop; 3 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
+    },
+    {
+      "a": "sony-a7iv",
+      "b": "sony-fx3",
+      "reason": "cross-shop; 3 review sources on our cards mention the other product",
+      "source": "curated",
+      "status": "live"
     }
   ],
-  "_ratified": "2026-09-03 \u2014 all 15 ratified by Lee (ship all) | 2026-09-04 \u2014 17 comparator_fork pairs ratified live by Lee"
+  "_ratified": "2026-09-03 \u2014 all 15 ratified by Lee (ship all) | 2026-09-04 \u2014 17 comparator_fork pairs ratified live by Lee | 2026-12-15 \u2014 28 pairs ratified live by Lee (mention counts read, not model-typed)"
 }
