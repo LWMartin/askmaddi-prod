@@ -258,7 +258,13 @@ def test_clamp_matches_the_aggregator_when_present():
 def test_every_live_card_reconstructs_from_a_corpus_shaped_like_its_refs(tmp_path):
     """Shape check over the real 298: give each card a corpus built from its
     own refs with labels apportioned to its counts; every axis must stamp and
-    nothing but polarity may change."""
+    nothing but polarity may change.
+
+    Starts from each card with its labels REMOVED. This runs in the
+    machine-commit gate against whatever data/cards holds at that moment, so it
+    must not assume the backfill has not happened: on 2026-12-14 it did, the
+    apply made every axis "already-stamped", and the gate refused every bot
+    commit until this was changed."""
     cards_dir = REPO / "data" / "cards"
     files = sorted(cards_dir.glob("*.json"))
     if not files:
@@ -268,8 +274,9 @@ def test_every_live_card_reconstructs_from_a_corpus_shaped_like_its_refs(tmp_pat
     kd.mkdir()
     expect = 0
     for f in files:
-        card = json.loads(f.read_text(encoding="utf-8"))
-        (cd / f.name).write_bytes(f.read_bytes())
+        card = S._strip_polarity(json.loads(f.read_text(encoding="utf-8")))
+        (cd / f.name).write_text(json.dumps(card, indent=2, ensure_ascii=False),
+                                 encoding="utf-8")
         by_sid = {}
         for a in S.card_axes(card):
             refs = S.axis_refs(a)
