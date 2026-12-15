@@ -46,7 +46,8 @@ AXES = {
 }
 
 
-def _setup(tmp_path, cards, corpora, newline=False):
+def _setup(tmp_path, cards, corpora, newline=False, enriched=None):
+    """corpora -> classifier_corpus.json per folder; enriched -> enriched.json."""
     cd, kd = tmp_path / "cards", tmp_path / "corpora"
     cd.mkdir()
     kd.mkdir()
@@ -56,6 +57,9 @@ def _setup(tmp_path, cards, corpora, newline=False):
     for name, corp in corpora.items():
         (kd / name).mkdir()
         (kd / name / S.CORPUS_NAME).write_text(json.dumps(corp), encoding="utf-8")
+    for name, corp in (enriched or {}).items():
+        (kd / name).mkdir(exist_ok=True)
+        (kd / name / S.ENRICHED_NAME).write_text(json.dumps(corp), encoding="utf-8")
     return cd, kd
 
 
@@ -164,7 +168,7 @@ def test_unreadable_corpus_is_reported_not_fatal(tmp_path):
     (kd / "broken").mkdir()
     (kd / "broken" / S.CORPUS_NAME).write_text("not json")
     plan = S.build_plan(cd, kd)
-    assert plan["unreadable_corpora"] == ["broken"]
+    assert plan["unreadable_corpora"] == ["broken/classifier_corpus.json"]
     assert plan["summary"]["axes_stampable"] == 2
 
 
@@ -311,3 +315,55 @@ def test_any_change_beyond_polarity_is_refused(tmp_path, monkeypatch):
     done, _, refused = S.apply_plan(plan, cd, write=True)
     assert done == 0 and "other than polarity" in refused[0][1]
     assert (cd / "cam.json").read_bytes() == before
+
+
+
+# ── which file: the assemble input, enriched.json ────────────────────────────
+
+# The trap the first box plan exposed: the pre-enrichment (SST2) labels tally to
+# the card's counts on this axis, but two quotes are swapped relative to the
+# enriched labels the card was actually built from.
+SST2 = {**AXES, "build": [("a", "Solid metal.", "neu"), ("b", "Creaks a bit.", "neg"),
+                          ("a", "Weather sealed.", "pos"), ("b", "Loose ring.", "neg")]}
+
+
+def test_enriched_labels_win_over_earlier_labels_that_also_tally(tmp_path):
+    cd, kd = _setup(tmp_path, {"cam": _card("cam", AXES)},
+                    {"cam": _corpus(SST2)}, enriched={"cam": _corpus(AXES)})
+    plan = S.build_plan(cd, kd)
+    assert plan["cards"]["cam.json"]["axes"]["build"] == ["pos", "neg", "neu", "neg"]
+    assert plan["cards"]["cam.json"]["from"] == ["cam/enriched.json"]
+
+
+def test_earlier_file_is_never_read_when_enriched_exists(tmp_path):
+    # enriched does not reconstruct; the tallying SST2 file must NOT be used.
+    stale = {**AXES, "build": [(s, q, "pos") for s, q, _ in AXES["build"]]}
+    cd, kd = _setup(tmp_path, {"cam": _card("cam", AXES)},
+                    {"cam": _corpus(SST2)}, enriched={"cam": _corpus(stale)})
+    plan = S.build_plan(cd, kd)
+    assert "build" not in plan["cards"]["cam.json"]["axes"]
+    assert plan["cards"]["cam.json"]["skipped"]["build"] == "no-reconstruction"
+
+
+def test_pre_enrichment_build_falls_back_to_classifier_corpus(tmp_path):
+    cd, kd = _setup(tmp_path, {"cam": _card("cam", AXES)}, {"cam": _corpus(AXES)})
+    plan = S.build_plan(cd, kd)
+    assert plan["cards"]["cam.json"]["from"] == ["cam/classifier_corpus.json"]
+
+
+def test_a_plan_from_the_old_version_is_refused(tmp_path):
+    cd, kd = _setup(tmp_path, {"cam": _card("cam", AXES)}, {"cam": _corpus(AXES)})
+    plan = S.build_plan(cd, kd)
+    plan["version"] = 1
+    with pytest.raises(SystemExit):
+        S.apply_plan(plan, cd, write=True)
+
+
+def test_plan_output_names_the_file_kind(tmp_path, capsys):
+    cd, kd = _setup(tmp_path, {"cam": _card("cam", AXES)},
+                    {"cam": _corpus(SST2)}, enriched={"cam": _corpus(AXES)})
+    S.main(["plan", "--corpora", str(kd), "--cards", str(cd),
+            "--out", str(tmp_path / "p.json")])
+    out = capsys.readouterr().out
+    assert "labels taken from enriched.json: 1 cards" in out
+    assert "classifier_corpus.json" not in out

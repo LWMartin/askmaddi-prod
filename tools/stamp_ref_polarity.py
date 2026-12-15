@@ -8,8 +8,19 @@ refs were built. So a card knows an axis is 35% negative but not WHICH of its
 quotes are the complaints, and the one card-face quote is chosen blind to side.
 New builds now carry the field; this fills it in for cards already published.
 
-NO FETCHING. Everything comes from /var/lib/askmaddi-cards/<slug>/
-classifier_corpus.json, written by the build that produced the card.
+NO FETCHING. Everything comes from the build folders under
+/var/lib/askmaddi-cards/<slug>/, written by the build that produced the card.
+
+WHICH FILE. The assemble stage reads `enriched.json` (build_card STAGE 3 output:
+classifier_corpus.json with every claim re-judged by the Gemma orienter, its
+`polarity` re-emitted as the alias of `valence`). Those are the labels the
+card's counts were tallied from. `classifier_corpus.json` keeps the EARLIER
+SST2 labels, so it is read only in a folder with no enriched.json (a build that
+predates enrichment). First box plan (2026-12-14) read classifier_corpus.json
+only: 87,314 of 87,405 quotes found on-topic, yet 3,884 axes failed to tally —
+the enrich pass had moved the labels. Worse, an axis can tally from the SST2
+labels while individual quotes differ, so reading the wrong file is not merely
+low-yield; it can write a wrong label. Hence enriched first, always.
 
 MATCHED BY CONTENT, NOT BY FOLDER NAME. A card does not record its build folder,
 names have been renamed, and a folder can hold a newer UNPUBLISHED rebuild
@@ -45,8 +56,9 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 POLARITIES = ("pos", "neu", "neg")
-CORPUS_NAME = "classifier_corpus.json"
-PLAN_VERSION = 1
+CORPUS_NAME = "classifier_corpus.json"   # pre-enrichment fallback
+ENRICHED_NAME = "enriched.json"           # what assemble actually reads
+PLAN_VERSION = 2  # 2: reads enriched.json (v1 plans read the pre-enrichment labels)
 
 # Port of phantom-ops aggregator normalize._clamp_quote (QUOTE_EXCERPT_MAX_CHARS
 # = 300). The two repos cannot import each other; test_stamp_ref_polarity pins
@@ -113,28 +125,43 @@ class Corpus:
         return out
 
 
+def corpus_file(folder):
+    """The assemble input in a build folder: enriched.json, else the
+    pre-enrichment classifier_corpus.json, else None."""
+    for name in (ENRICHED_NAME, CORPUS_NAME):
+        f = Path(folder) / name
+        if f.is_file():
+            return f
+    return None
+
+
 def load_corpora(root):
     corpora, unreadable = [], []
-    for f in sorted(Path(root).glob(f"*/{CORPUS_NAME}")):
+    for folder in sorted(p for p in Path(root).iterdir() if p.is_dir()):
+        f = corpus_file(folder)
+        if f is None:
+            continue
         try:
             data = json.loads(f.read_text(encoding="utf-8"))
         except (OSError, ValueError):
-            unreadable.append(f.parent.name)
+            unreadable.append(f"{folder.name}/{f.name}")
             continue
-        corpora.append(Corpus(f.parent.name, data))
+        corpora.append(Corpus(f"{folder.name}/{f.name}", data))
     return corpora, unreadable
 
 
 # ── plan ─────────────────────────────────────────────────────────────────────
 
 def plan_card(card, corpora):
-    """-> (axes: {axis_id: [labels]}, report: {axis_id: reason})."""
+    """-> (axes: {axis_id: [labels]}, report: {axis_id: reason},
+    files the stamped labels came from)."""
     card_id = card.get("card_id") or ""
     sids = {r.get("source_id") or "" for a in card_axes(card) for r in axis_refs(a)}
     # Same-named folder first (the common case), then any covering corpus.
     cands = sorted((c for c in corpora if sids <= c.source_ids),
-                   key=lambda c: (c.name != card_id, c.name))
+                   key=lambda c: (c.name.split("/")[0] != card_id, c.name))
     axes, report = {}, {}
+    sources_used = set()
     for axis in card_axes(card):
         aid = axis.get("axis_id") or ""
         refs = axis_refs(axis)
@@ -149,12 +176,14 @@ def plan_card(card, corpora):
             if labels is not None:
                 found.setdefault(tuple(labels), []).append(c.name)
         if len(found) == 1:
-            axes[aid] = list(next(iter(found)))
+            labels, names = next(iter(found.items()))
+            axes[aid] = list(labels)
+            sources_used.update(names)
         elif not found:
             report[aid] = "no-reconstruction" if cands else "no-covering-corpus"
         else:
             report[aid] = "ambiguous"
-    return axes, report
+    return axes, report, sorted(sources_used)
 
 
 def sha256_bytes(b):
@@ -169,14 +198,14 @@ def build_plan(cards_dir, corpora_dir):
     for f in sorted(Path(cards_dir).glob("*.json")):
         raw = f.read_bytes()
         card = json.loads(raw.decode("utf-8"))
-        axes, report = plan_card(card, corpora)
+        axes, report, used = plan_card(card, corpora)
         reasons.update(report.values())
         stats["cards"] += 1
         stats["axes_stampable"] += len(axes)
         if axes:
             stats["cards_with_stamps"] += 1
             plan["cards"][f.name] = {"sha256": sha256_bytes(raw), "axes": axes,
-                                     "skipped": report}
+                                     "skipped": report, "from": used}
         elif report:
             plan["cards"][f.name] = {"sha256": sha256_bytes(raw), "axes": {},
                                      "skipped": report}
@@ -270,6 +299,10 @@ def main(argv=None):
         print(f"plan: {s.get('cards', 0)} cards, {s['corpora']} corpora, "
               f"{s.get('cards_with_stamps', 0)} cards / "
               f"{s.get('axes_stampable', 0)} axes stampable")
+        kinds = Counter(name.split("/")[-1] for e in plan["cards"].values()
+                        for name in e.get("from", []))
+        for kind, n in sorted(kinds.items()):
+            print(f"  labels taken from {kind}: {n} cards")
         for reason, n in sorted(s["skipped_by_reason"].items()):
             print(f"  skipped axes, {reason}: {n}")
         if plan["unreadable_corpora"]:
