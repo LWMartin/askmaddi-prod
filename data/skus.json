@@ -1,7 +1,7 @@
 {
   "_description": "eBay-resolved canonical identity layer. Bridges to the editorial contamination registry via contamination_key; does not subsume it.",
   "version": "0.1.0",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "skus": {
     "peak-design-pro-tripod": {
       "contamination_key": "peak-design-pro-tripod",
@@ -73823,7 +73823,7 @@
       "gtin": null,
       "marketplace_ids": {
         "ebay_epid": "",
-        "ebay_legacy_item_id": "287765753252",
+        "ebay_legacy_item_id": "920240464714",
         "amazon_asin": null
       },
       "unspsc": null,
@@ -73832,30 +73832,30 @@
         "ebay_category_id": "179697"
       },
       "identity": {
-        "brand": "BETAFPV",
+        "brand": "Unbranded",
         "mpn": "",
         "gtin_provenance": {
           "chosen_source": null,
           "conflict": false,
           "observations": []
         },
-        "market_title": "BETAFPV PAVO Series Whoop Drone FPV Quadcopter - Pavo 20 pro II-DJI O4 Pro",
-        "image": "https://i.ebayimg.com/images/g/wH4AAeSw61FrCx~3/s-l1600.jpg",
+        "market_title": "BETAFPV Pavo20 Pro II Brushless Whoop Quadcopter for O4/Wide/Pro-PNP",
+        "image": "https://i.ebayimg.com/images/g/SA0AAeSwVAJrGtE~/s-l1600.jpg",
         "image_catalog": "",
         "price_seen": {
-          "value": "415.00",
+          "value": "194.99",
           "currency": "USD",
-          "as_of": "2026-11-29T04:45:52Z"
+          "as_of": "2026-12-16T04:45:53Z"
         }
       },
       "affiliate": {
-        "ebay_epn_url": "https://www.ebay.com/itm/287765753252?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "ebay_epn_url": "https://www.ebay.com/itm/920240464714?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BZxW7ufgj5dYarhDJBwkbbOwgsTGRtgD%2Fs8sfRl7O73C%2BQHSaVeoPbrDBs4S0Z7g5MmW55LPyuKLChCLgdyWkqv6RsHeHrTabKZyzeC%2BFGjkWFTaxXx9IOKUAUaq7kjBdFmT7P4haA4UZnOsn%2FnlbnvwvjnVVO3pQq1NT%2Fwl8KDXy2NK59Xgx2MDe57gqF3js%3D",
         "amazon_asin": null
       },
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-12-03T22:02:06Z"
+      "resolved_at": "2026-12-16T04:45:53Z"
     },
     "hoverair-x1-pro-max-model-x1-pro-max": {
       "contamination_key": "hoverair-x1-pro-max-model-x1-pro-max",
@@ -76967,7 +76967,22 @@
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-12-15T15:40:32Z"
+      "resolved_at": "2026-12-15T15:40:32Z",
+      "rebind_rejected": {
+        "ts": "2026-12-16T04:46:40Z",
+        "item_id": "128197153291",
+        "title": "HOVERAir X1 Self-Flying Camera Drone – Brand New in Sealed Box",
+        "price_seen": {
+          "value": "259.00",
+          "currency": "USD",
+          "as_of": "2026-12-16T04:46:40Z"
+        },
+        "signals": [
+          "mpn_wiped",
+          "category_flip"
+        ],
+        "hard": false
+      }
     },
     "leica-24-70mm-f2.8": {
       "contamination_key": "leica-24-70mm-f2.8",
@@ -76988,7 +77003,35 @@
         "mpn": "11189",
         "brand": "Leica",
         "market_title": "Leica Vario-Elmarit-SL 24-70 f/2.8 ASPH Lens",
-        "image": "https://www.adorama.com/images/Large/LCSL2470.jpg"
+        "image": "https://www.adorama.com/images/Large/LCSL2470.jpg",
+        "image_catalog": "https://i.ebayimg.com/images/g/9C8AAOSwIpJlQiHu/s-l1200.jpg",
+        "image_provenance": {
+          "recovered_by": "image-second-pass",
+          "recovered_at": "2026-12-16T04:49:09Z",
+          "query": "Leica 11189",
+          "winner": {
+            "item_id": "v1|801030616831|0",
+            "epid": "10047758697",
+            "title": "Leica Vario-Elmarit-SL 24-70mm F/2.8 ASPH. (11189) SL mount US Stock"
+          },
+          "epid_match": false,
+          "inspected": [
+            {
+              "item_id": "v1|307287868138|0",
+              "epid": "19059127051",
+              "title": "Leica Vario-Elmarit-SL 24-70mm F/2.8 (Leica L 11189) Lens - Used Once for Test",
+              "had_catalog": false,
+              "accepted": false
+            },
+            {
+              "item_id": "v1|801030616831|0",
+              "epid": "10047758697",
+              "title": "Leica Vario-Elmarit-SL 24-70mm F/2.8 ASPH. (11189) SL mount US Stock",
+              "had_catalog": true,
+              "accepted": true
+            }
+          ]
+        }
       },
       "affiliate": {
         "ebay_epn_url": "https://adorama.prf.hn/click/camref:1101l5Pw9q/creativeref:1110l15401/destination:https%3A%2F%2Fwww.adorama.com%2Fused-leica-vario-elmarit-sl-24-70-f-28-asph-lens%2Fp%2Fus2104383",
@@ -77114,11 +77157,31 @@
         },
         "market_title": "Skydio SDRC2V1 Skydio 2 Camera Drone w/ Controller & 4 Batteries ",
         "image": "https://i.ebayimg.com/images/g/ZqkAAeSwCq9q8xGO/s-l1600.jpg",
-        "image_catalog": "",
+        "image_catalog": "https://i.ebayimg.com/images/g/Jo8AAOSwKfZePBHe/s-l640.jpg",
         "price_seen": {
           "value": "780.00",
           "currency": "USD",
           "as_of": "2026-12-10T04:48:44Z"
+        },
+        "image_provenance": {
+          "recovered_by": "image-second-pass",
+          "recovered_at": "2026-12-16T04:49:13Z",
+          "query": "Skydio SDRC2V1",
+          "winner": {
+            "item_id": "v1|116997618004|0",
+            "epid": "19034602427",
+            "title": "Skydio 2 Drone SDRC2V1 Black – Replacement Aircraft Only - Minor Scuff"
+          },
+          "epid_match": false,
+          "inspected": [
+            {
+              "item_id": "v1|116997618004|0",
+              "epid": "19034602427",
+              "title": "Skydio 2 Drone SDRC2V1 Black – Replacement Aircraft Only - Minor Scuff",
+              "had_catalog": true,
+              "accepted": true
+            }
+          ]
         }
       },
       "affiliate": {
@@ -77190,7 +77253,28 @@
         "mpn": "H-F007014",
         "brand": "Panasonic",
         "market_title": "Panasonic 7-14mm f/4 Wide Angle Zoom Lens for Micro Four Thirds Lens Mount Systems",
-        "image": "https://www.adorama.com/images/Large/IPC714.jpg"
+        "image": "https://www.adorama.com/images/Large/IPC714.jpg",
+        "image_catalog": "https://i.ebayimg.com/images/g/FWgAAMXQ~6VQ9DhV/s-l640.jpg",
+        "image_provenance": {
+          "recovered_by": "image-second-pass",
+          "recovered_at": "2026-12-16T04:49:14Z",
+          "query": "Panasonic H-F007014",
+          "winner": {
+            "item_id": "v1|820450753754|0",
+            "epid": "99691712",
+            "title": "Panasonic H-F007014 Lumix G Vario 7-14mm F4 ASPH for Micro 4/3 #0001"
+          },
+          "epid_match": false,
+          "inspected": [
+            {
+              "item_id": "v1|820450753754|0",
+              "epid": "99691712",
+              "title": "Panasonic H-F007014 Lumix G Vario 7-14mm F4 ASPH for Micro 4/3 #0001",
+              "had_catalog": true,
+              "accepted": true
+            }
+          ]
+        }
       },
       "affiliate": {
         "ebay_epn_url": "https://adorama.prf.hn/click/camref:1101l5Pw9q/creativeref:1110l15401/destination:https%3A%2F%2Fwww.adorama.com%2Fused-panasonic-7-14mm-f-4-wide-angle-zoom-lens-for-micro-four-thirds-lens-mount-systems%2Fp%2Fus2120376",
@@ -77290,7 +77374,28 @@
         "mpn": "16463670",
         "brand": "Fujifilm",
         "market_title": "Fujifilm XF 16mm f/1.4 R WR Lens",
-        "image": "https://www.adorama.com/images/Large/IFJ16XF.jpg"
+        "image": "https://www.adorama.com/images/Large/IFJ16XF.jpg",
+        "image_catalog": "https://i.ebayimg.com/images/g/NVcAAOSwPiVlCCXN/s-l1600.jpg",
+        "image_provenance": {
+          "recovered_by": "image-second-pass",
+          "recovered_at": "2026-12-16T04:49:15Z",
+          "query": "Fujifilm 16463670",
+          "winner": {
+            "item_id": "v1|168930135186|0",
+            "epid": "14026725392",
+            "title": "FUJIFILM XF 16mm f/1.4 R WR Lens"
+          },
+          "epid_match": false,
+          "inspected": [
+            {
+              "item_id": "v1|168930135186|0",
+              "epid": "14026725392",
+              "title": "FUJIFILM XF 16mm f/1.4 R WR Lens",
+              "had_catalog": true,
+              "accepted": true
+            }
+          ]
+        }
       },
       "affiliate": {
         "ebay_epn_url": "https://adorama.prf.hn/click/camref:1101l5Pw9q/creativeref:1110l15401/destination:https%3A%2F%2Fwww.adorama.com%2Ffujifilm-xf-16-mm-f-1-4-r-wr-lens%2Fp%2Fifj16xf",
@@ -78030,6 +78135,211 @@
       "source": "resolved",
       "minted_needs_review": false,
       "resolved_at": "2026-12-15T22:55:57Z"
+    },
+    "minolta-5400hs-flash": {
+      "contamination_key": "minolta-5400hs-flash",
+      "vendor": "Minolta",
+      "model": "5400hs flash",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "257557847084",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "48515"
+      },
+      "identity": {
+        "brand": "Konica Minolta",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "MINOLTA PROGRAM 5400 HS FLASH MINT W~ SOFT CASE. EXCELLENT",
+        "image": "https://i.ebayimg.com/images/g/HKoAAeSwINlqKWNi/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "68.99",
+          "currency": "USD",
+          "as_of": "2026-12-16T04:02:30Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/257557847084?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-16T04:02:30Z"
+    },
+    "insta360-x6-8k-360-action": {
+      "contamination_key": "insta360-x6-8k-360-action",
+      "vendor": "Insta360",
+      "model": "x6 8k 360 action",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "287800954817",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "action_cam",
+      "marketplace_categories": {
+        "ebay_category_id": "11724"
+      },
+      "identity": {
+        "brand": "Insta360",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Insta360 X6 8K 360 Degree Action Camera - Midnight Black, Standard",
+        "image": "https://i.ebayimg.com/images/g/9SYAAeSwzjZrIgnp/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "725.00",
+          "currency": "USD",
+          "as_of": "2026-12-16T04:03:30Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/287800954817?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-16T04:03:30Z"
+    },
+    "photogenic-powerlight-1250-500ws-monolight": {
+      "contamination_key": "photogenic-powerlight-1250-500ws-monolight",
+      "vendor": "Photogenic",
+      "model": "powerlight 1250 500ws monolight",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "117563575813",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "87637"
+      },
+      "identity": {
+        "brand": "Photogenic",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Photogenic PowerLight 1250 Monolight Portable Flash - READ",
+        "image": "https://www.uscamerapro.com/media/catalog/product/z/0/z0904602.jpg?v=e18b45a4e8b407480722d6d7ffc35efc",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "67.15",
+          "currency": "USD",
+          "as_of": "2026-12-16T04:03:50Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/117563575813?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8kaIpPlWaastDEz7lq9I08N%2FHBtk60FHDEeiuRpQqALAPX3lRwfZVZaDeC1EebjGMR%2BFgx2jYBrwec1ybQWGI17p7RX6ONb2Qw9QmjU6Vq5WJskkXFFBWmL1I5zKiObg7aSPXcyhS0YjR54UdSVRezwcb9bm5S7pUqsz3CfdzU%2FxQIMQ4F0%2BT%2BtEAXEIjDsAM%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-16T04:03:50Z"
+    },
+    "dji-pocket-4p": {
+      "contamination_key": "dji-pocket-4p",
+      "vendor": "DJI",
+      "model": "pocket 4p",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "920253348424",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "body",
+      "marketplace_categories": {
+        "ebay_category_id": "31388"
+      },
+      "identity": {
+        "brand": "DJI",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "US DJI Osmo Pocket 4 Essential standard Combo, Gimbal Vlog Camera new",
+        "image": "https://i.ebayimg.com/images/g/J7kAAeSw4I9qoTVy/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "499.00",
+          "currency": "USD",
+          "as_of": "2026-12-16T04:04:41Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/920253348424?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8xrfs8RtvA2Fehq4ZRdi0xbUrYZpQvA0OvLsU8i9edh%2Bby4%2FtApaW9bDFtL9Sk%2Bkg9CQhAAgpcl1H4%2FYfJ03Pb9ssFl7NbGvXyf4t6PfDu9vqFTfgOMSsNKXWkE4poC0uSWuHk836gunwdOCRoVthde5qL%2FdKIoGL0YNJPOnBYqByjk5yyaPoDbNXbxrMdgyY%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-16T04:04:41Z"
+    },
+    "hoverair-aqua-sp08h006-orange-value-set-waterproof-ai-flying": {
+      "contamination_key": "hoverair-aqua-sp08h006-orange-value-set-waterproof-ai-flying",
+      "vendor": "HoverAir",
+      "model": "AQUA SP08H006 Orange Value Set Waterproof AI Flying",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "398295051520",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "drone",
+      "marketplace_categories": {
+        "ebay_category_id": "179697"
+      },
+      "identity": {
+        "brand": "HOVERAir",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "HOVERAir AQUA SP08H006 Orange Value Set Waterproof Drone AI Flying Camera New",
+        "image": "https://i.ebayimg.com/images/g/MKcAAeSwlyZqgsEk/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "1999.00",
+          "currency": "USD",
+          "as_of": "2026-12-16T04:47:41Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/398295051520?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BTX6pxN2adJToNxDpGIA%2BpGUTJvroclPBSXeIe7eRm0oyEwuaSr21eDCUbFt3e5MujihVVaSFUfZ0PgNwaYNSjKyLQRrgBALbOIix5BJSfKt2sHK0%2FeI3pa1gZfAiV8QRHHHzlUlyd%2F49N2ED%2F8B3WgUOP4MNwp24LecT6Fa0maiMqB6tE5OPK%2Bp4Ls6anDEE%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-16T04:47:41Z"
     }
   },
   "substrate": [
