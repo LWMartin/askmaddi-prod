@@ -8,11 +8,11 @@
     "model": "gh5",
     "sku_alt_names": [],
     "category": "body",
-    "subcategory": "mirrorless",
+    "subcategory": "unknown",
     "year_introduced": null,
+    "body_type": "Mirrorless",
     "image_thumb": "https://i.ebayimg.com/images/g/EeMAAOSwpDZjWigb/s-l640.jpg",
-    "image_source": "ebay_listing",
-    "body_type": "Mirrorless"
+    "image_source": "ebay_catalog"
   },
   "pricing": {
     "msrp_usd": null,
@@ -22,32 +22,20 @@
     "affiliate_url": null,
     "used_market": {
       "source": "ebay",
-      "bands": {
-        "open_box": 576.0,
-        "refurbished": 487.81,
-        "pre_owned": 412.0
-      },
+      "bands": {},
       "sold_last_90d": 0,
       "search_url": null,
-      "affiliate_url": null,
-      "sample_size": 24,
-      "price_updated_at": "2026-12-17T10:11:58.916062+00:00"
+      "affiliate_url": null
     },
-    "price_updated_at": "2026-09-01T09:45:19.749987+00:00",
-    "withdrawn_pin": {
-      "url": "https://adorama.prf.hn/click/camref:1101l5Pw9q/creativeref:1110l15401/destination:https%3A%2F%2Fwww.adorama.com%2Fpanasonic-lumix-gh5ii-mirrorless-camera-body-dc-gh5ii-4k-6k%2Fp%2Fipcdcgh5m2",
-      "price": null,
-      "evidence": "identity: generation: product is II, card is not",
-      "withdrawn_at": "2026-11-18T18:28:16Z"
-    }
+    "price_updated_at": "2026-12-17T05:06:01.468038+00:00"
   },
   "freshness": {
     "created_at": "2026-09-01T09:45:19.742253+00:00",
-    "last_built": "2026-09-01T09:45:19.742253+00:00",
-    "last_checked": "2026-09-01T09:45:19.742253+00:00",
-    "source_count": 16,
+    "last_built": "2026-12-17T05:06:01.459070+00:00",
+    "last_checked": "2026-12-17T05:06:01.459070+00:00",
+    "source_count": 15,
     "source_types": {
-      "pro": 16
+      "pro": 15
     },
     "build_model": "classifier-v1",
     "build_version": "stage6-v0.2"
@@ -57,14 +45,14 @@
     "per_axis": {
       "video_capability": "high",
       "stabilization": "high",
-      "sensor_performance": "high",
-      "handling": "high",
-      "mount_compat": "high",
+      "sensor_performance": "medium",
       "burst_buffer": "medium",
-      "generation_context": "high",
+      "handling": "high",
+      "mount_compat": "medium",
+      "generation_context": "medium",
       "evf_lcd": "medium",
-      "autofocus_body": "medium",
       "battery_life": "medium",
+      "autofocus_body": "medium",
       "price": "medium",
       "image_quality": "medium",
       "build": "medium",
@@ -87,10 +75,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 65,
-        "neu": 35,
+        "pos": 63,
+        "neu": 34,
         "neg": 25,
-        "total": 125,
+        "total": 122,
         "sources": [
           {
             "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
@@ -593,33 +581,6 @@
             "url": "https://www.youtube.com/watch?v=Ie6EN7ZyZj8",
             "weight": 0.75,
             "quote_excerpt": "double SD card slots now so it'll continuously record and if you guys know the GH4 at all it only records in 10-minute segments now it can record one super long file and cross over onto the other SD card if you're running out of room has a much bigger door now than the GH4 so that is interesting…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "the gh5 was released it was actually punching well beyond its weight it was holding up with full frame cameras even in a low light scenario there's plenty of great tests you can watch on YouTube it's also an extremely capable camera in 2022 gives us 10 bit codecs UHD DCI 4K HD up to 240 frames per…",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "recording no overheating dual SD card slots so there's a lot to love about this particular camera the gh5s allows us to change regions from pal to ntsc so it can shoot in the 30 and 60 frame rate if you're in North America or 25 and 50 in pal but we also get a third which is true 24",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "exposure isn't as good the gh5s along with the bgh1 has 14 stops of dynamic range so there's plenty of dynamic range in this camera when shooting v-log L if you can't get this to work you're doing something wrong at the end of the day would I recommend the Panasonic gh5s for someone looking to get…",
             "witness": "firsthand",
             "polarity": "pos"
           },
@@ -1221,10 +1182,10 @@
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 16,
-        "polarity_agreement": 0.5,
+        "source_count": 15,
+        "polarity_agreement": 0.467,
         "dominant_polarity": "pos",
-        "max_source_share": 0.152,
+        "max_source_share": 0.156,
         "contested": true
       },
       "notes": [],
@@ -1241,9 +1202,9 @@
       "measurement": null,
       "sentiment": {
         "pos": 26,
-        "neu": 10,
-        "neg": 5,
-        "total": 41,
+        "neu": 9,
+        "neg": 4,
+        "total": 39,
         "sources": [
           {
             "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
@@ -1406,24 +1367,6 @@
             "quote_excerpt": "stabilization the focus 200 and something points of autofocus compared to 49 on the old one that's just insane it's an upgrade Head Over Heels better than the old one so I'm excited to be making more and more videos as I get adjusted to this camera but just wanted to share what's going on with you…",
             "witness": "firsthand",
             "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "or if I need to hold something up to the camera like this is the mode I will use but I am kind of constricted to the box that I set up on the screen what I Trust auto focus to nail Focus 100 of the time with the gh5s no but for standing shots like this I'm in autofocus",
-            "witness": "firsthand",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "in-body image stabilization but you can still make this work if you're shooting handheld depending on the lens you're using and depending on the overall rig for example if I'm shooting slow motion out here in the park I can get a great shot of the plants just moving in the breeze or whatever the…",
-            "witness": "firsthand",
-            "polarity": "neu"
           },
           {
             "source_id": "youtube-jake-hayden-why-the-panasonic-gh5-is-still-amazing",
@@ -1618,11 +1561,11 @@
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 14,
-        "polarity_agreement": 0.571,
+        "source_count": 13,
+        "polarity_agreement": 0.615,
         "dominant_polarity": "pos",
-        "max_source_share": 0.244,
-        "contested": true
+        "max_source_share": 0.256,
+        "contested": false
       },
       "notes": [],
       "face_quote": {
@@ -1637,10 +1580,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 14,
+        "pos": 11,
         "neu": 9,
         "neg": 12,
-        "total": 35,
+        "total": 32,
         "sources": [
           {
             "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
@@ -1731,33 +1674,6 @@
             "quote_excerpt": "the gh5 so even though we're working with a smaller sensor you will be able to achieve much better results in low light and that is something to consider if you've been looking at this system and we'll cover this in future videos coming up in the differences between the two in which you might want…",
             "witness": "firsthand",
             "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "is a micro four thirds camera so we are getting a smaller sensor than aps-c or full frame but don't let the sensor size sway you away from micro four thirds under most shooting conditions this camera will get the job done before we get into the review I just wanted to touch on why I ended up buying…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "allows you to get really Pro results it might not give me the same sort of subject separation that I'd be able to achieve with the same lens on my Sony fx3 or A7 S3 but the image quality is awesome the dynamic range looks great I have no problems with the image quality out of these cameras [Music]…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "make the world of difference to my particular workflow the gh5s is a bit of an anomaly when it comes to micro four thirds not only is this a multi aspect ratio sensor but it also gives us great low light performance dual gain ISO as well as a 1.8 times crop giving us more background blue and a…",
-            "witness": "firsthand",
-            "polarity": "pos"
           },
           {
             "source_id": "youtube-jake-hayden-why-the-panasonic-gh5-is-still-amazing",
@@ -1959,12 +1875,12 @@
           }
         ]
       },
-      "confidence": "high",
+      "confidence": "medium",
       "convergence": {
-        "source_count": 10,
-        "polarity_agreement": 0.4,
-        "dominant_polarity": "pos",
-        "max_source_share": 0.229,
+        "source_count": 9,
+        "polarity_agreement": 0.444,
+        "dominant_polarity": "neg",
+        "max_source_share": 0.25,
         "contested": true
       },
       "notes": [],
@@ -1975,15 +1891,295 @@
       }
     },
     {
+      "axis_id": "burst_buffer",
+      "display_name": "Burst & Buffer",
+      "axis_type": "lead",
+      "measurement": null,
+      "sentiment": {
+        "pos": 14,
+        "neu": 8,
+        "neg": 6,
+        "total": 28,
+        "sources": [
+          {
+            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
+            "weight": 0.75,
+            "quote_excerpt": "So that's going to help reduce the rolling shutter.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
+            "weight": 0.75,
+            "quote_excerpt": "The GH5 can now shoot 180 frames per second at full HD compared to 96 frames per second on the GH4.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
+            "weight": 0.75,
+            "quote_excerpt": "The way I use the GH5 with weddings and my YouTube videos, I haven't had the need to really use the 180 frames per second.",
+            "witness": "firsthand",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
+            "weight": 0.75,
+            "quote_excerpt": "So, shooting at 4K 60 and editing on a 24 frames per second timeline, you can punch in with no quality loss.",
+            "witness": "unattested",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
+            "weight": 0.75,
+            "quote_excerpt": "However, the 60 frames per second allows me to not only punch in without quality loss, but slow the footage down to a 24 frames per second timeline, and it results in smooth slow motion.",
+            "witness": "unattested",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
+            "weight": 0.75,
+            "quote_excerpt": "Like I said, when I shoot in 4K 60 frames per second, that helps out a lot with the shakiness as well.",
+            "witness": "firsthand",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
+            "weight": 0.75,
+            "quote_excerpt": "Uh the way I use autofocus in video mode is I half press the shutter button and it focuses on the subject and then I record.",
+            "witness": "firsthand",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-cvp-kai-w-reviews-the-panasonic-gh5-for-cvptv",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=jB1VFsrzA4s",
+            "weight": 0.75,
+            "quote_excerpt": "think we could do something else with the G5 crash the boat I mean a rolling shutter shouldn't be too bad woo rolling shutter minimal low light performance appears to be marginally better than the GH4 not quite a stop of improvement noise starts to become ISO 6400 and a slightly annoying thing is…",
+            "witness": "firsthand",
+            "polarity": "neg"
+          },
+          {
+            "source_id": "youtube-dan-watson-panasonic-gh5-full-review-4k-powerhouse-camera",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=wSJz9XjI180",
+            "weight": 0.75,
+            "quote_excerpt": "a short clip into your wedding film and when you're shooting at 60 frames per second it means that I can take that clip and extend it out and post and make it a 5 6 second long clip and that clip is now really easy to integrate and some moments just look better in slow motion so I love",
+            "witness": "firsthand",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-dan-watson-panasonic-gh5-full-review-4k-powerhouse-camera",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=wSJz9XjI180",
+            "weight": 0.75,
+            "quote_excerpt": "shooting at 4k 60 frames per second I do it for a lot of details I do it for the intro and when they're exiting as well there's just so many really cool shots that you're able to get with it and it's absolutely astonishing that we're able to get it in the gh 5 we also have under cranking",
+            "witness": "firsthand",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-dan-watson-panasonic-gh5-full-review-4k-powerhouse-camera",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=wSJz9XjI180",
+            "weight": 0.75,
+            "quote_excerpt": "record that slow motion that you're going to lose those features and if you don't want to require that slow motion and you just want to be able to do it in post then you're going to be able to get up to 4k at 60 frames per second there was a little bit of quality loss when I was",
+            "witness": "firsthand",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-dan-watson-panasonic-gh5-full-review-4k-powerhouse-camera",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=wSJz9XjI180",
+            "weight": 0.75,
+            "quote_excerpt": "shooting at 180 frames per second so just keep that in mind it was still very good but just not as clean not as detailed as we were getting in the other settings and then also a big improvement has now been rolling shutter which is really almost unnoticeable in most of my general shooting you…",
+            "witness": "firsthand",
+            "polarity": "neg"
+          },
+          {
+            "source_id": "youtube-everythingapplepro-e-a-p-my-new-camera-is-incredible-panasonic-gh5-review-life-vlog",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=Ie6EN7ZyZj8",
+            "weight": 0.75,
+            "quote_excerpt": "asked for it damn I'm so beyond impressed take note Apple this is how shutter should go from light to dark smooth transition very gentle on the iPhone on the other hand I just wanted to show you guys a couple projects I'm working on so this just got delivered today all these warning messages in…",
+            "witness": "firsthand",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-jake-hayden-why-the-panasonic-gh5-is-still-amazing",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=lmiaVe5u_Nw",
+            "weight": 0.75,
+            "quote_excerpt": "shutter comes in at around 13 milliseconds which is a great result you shouldn't see skewing in your shots unless you do something crazy my other main gripe with the gh5 and the biggest reason I ended up selling it has to do with color science I remember it having the tendency to shift into magenta…",
+            "witness": "firsthand",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-the-hybrid-shooter-panasonic-gh5-2020-review-update-better-than-ever",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=MvZBhFNW9bI",
+            "weight": 0.75,
+            "quote_excerpt": "thanks to that there is just negligible amount of rolling shutter in this regard it is still one of the best sensors for video I have talked about the dynamic range and the ISO performance of the sensor in the past so here's just a quick summary it has very decent dynamic range with plenty of…",
+            "witness": "firsthand",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
+            "weight": 0.75,
+            "quote_excerpt": "plays back in camera at a fifth slo-mo for me yes uh and usually when i'm shooting slow-mo i really want to make sure the effect works in slow-mo of course absolutely a lot of other cameras you'll shoot at 120.",
+            "witness": "firsthand",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
+            "weight": 0.75,
+            "quote_excerpt": "a7s all of those other a7r ii shooting super 35 mode it's excellent rolling shutter performance which is also used in the still photography as well absolutely and just really smart because it opens up this camera to somebody who might be doing more handheld running good documentary style they're…",
+            "witness": "unattested",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
+            "weight": 0.75,
+            "quote_excerpt": "of the time it second guesses itself and it just wobbles a little bit we see that quite frequently and it is a big issue with these now i'm generally using manual focus with it so it's not a huge drawback for me but a lot of people looking to use it for vlogging or an unmanned camera or something",
+            "witness": "firsthand",
+            "polarity": "neg"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
+            "weight": 0.75,
+            "quote_excerpt": "like that yeah it's not a totally dependable thing and if you're shooting a lens with a bright aperture like you know forty two and a half hours or so notice that you see that constant little jitter there uh how i like to use it is you can just put it on single point auto focus on your subject",
+            "witness": "firsthand",
+            "polarity": "neg"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
+            "weight": 0.75,
+            "quote_excerpt": "it's really sweet so you can set a start point an end point you can choose different speeds and you can just trigger it to start and stop doing focus pulls for you if you're doing filmmaking this is great it's basically the same process we'd be doing of taping down focus marks but it's doing it in…",
+            "witness": "firsthand",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
+            "weight": 0.75,
+            "quote_excerpt": "that they're really underrated full frame is really overrated the other thing that really blows me away on this camera though is because it is a video based camera and has the processing power and buffer to handle that also translates into making this an excellent sports and journalism shooting…",
+            "witness": "unattested",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
+            "weight": 0.75,
+            "quote_excerpt": "it with the mechanical shutter it's what like 11 frames a second you can go 12 frames per second with fixed autofocus and if you're doing continuous autofocus you're still getting nine so that's very respectable and you're right with mechanical shutter the buffer is something ridiculous i mean 100…",
+            "witness": "firsthand",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
+            "weight": 0.75,
+            "quote_excerpt": "well thought out stuff now to take the whole buffer thing even farther this camera has a very unique feature because we can go into 4k and 6k photo mode we're going to talk about that now let's first off say a state off the bat this is electronic shutter not mechanical shutter anymore so you are…",
+            "witness": "firsthand",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
+            "weight": 0.75,
+            "quote_excerpt": "panasonic like the gh4 before exactly and you can find it on cameras even like the zs60 and stuff like that now but what it basically does is let you shoot 30 frames per second at almost nine megapixels yeah not bad you know great for capturing that facial expression that moment when you don't need…",
+            "witness": "unattested",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
+            "weight": 0.75,
+            "quote_excerpt": "it's quite a bit different from just shooting a video they've done some smart stuff with it so they've got it doing focus stacking for example where you can choose the depth of field you want in the shot uh it'll do pre-record and yeah and i know it's going to get compared a lot to the pro capture…",
+            "witness": "firsthand",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
+            "weight": 0.75,
+            "quote_excerpt": "just getting nice full realistic animation as you're buffering the shot and yeah you can just burst it down and machine gun the scene or you can even do my favorite where you have the pre-record where you just watch things happen see the moment touch the shutter and it saves the second before and…",
+            "witness": "firsthand",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
+            "weight": 0.75,
+            "quote_excerpt": "even go into the playback menu and you can pull out frames from that video essentially that you want it'll save them as jpegs i mean it's a really nice handy way to do it in camera with all the metadata and everything like that the only advantage i'll give the olympus camera yes it's choppy when…",
+            "witness": "firsthand",
+            "polarity": "neg"
+          },
+          {
+            "source_id": "youtube-tony-chelsea-northrup-panasonic-gh5-review-4k60p-autofocus-vlogging-stills-vs-e-m1-mk-ii",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=bm4K8alqNyk",
+            "weight": 0.75,
+            "quote_excerpt": "about autofocus while recording is not great but autofocus while recording with the GH4 was not great autofocus with any Sony maybe it's a little bit better but it's still not great none of those pass the question is it good enough for us anyway so we don't use continuous autofocus on any of those…",
+            "witness": "firsthand",
+            "polarity": "neg"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 8,
+        "polarity_agreement": 0.625,
+        "dominant_polarity": "pos",
+        "max_source_share": 0.429,
+        "contested": false
+      },
+      "notes": [],
+      "face_quote": {
+        "quote_excerpt": "a short clip into your wedding film and when you're shooting at 60 frames per second it means that I can take that clip and extend it out and post and make it a 5 6 second long clip and that clip is now really easy to integrate and some moments just look better in slow motion so I love",
+        "source_id": "youtube-dan-watson-panasonic-gh5-full-review-4k-powerhouse-camera",
+        "url": "https://www.youtube.com/watch?v=wSJz9XjI180"
+      }
+    },
+    {
       "axis_id": "handling",
       "display_name": "Handling",
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 23,
+        "pos": 19,
         "neu": 2,
         "neg": 5,
-        "total": 30,
+        "total": 26,
         "sources": [
           {
             "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
@@ -2027,42 +2223,6 @@
             "url": "https://www.youtube.com/watch?v=Ie6EN7ZyZj8",
             "weight": 0.75,
             "quote_excerpt": "got oh a little joystick here that's new very interesting overall the orientation is very familiar all of the same buttons pretty much up here and a record button instead of down here is now up here um these are less rubbery I believe oh no they're very similar actually and this is an OLED display…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "the camera itself and this will give me more subject separation but it's not the be-all and end-all anymore I much prefer having a great shooting experience great battery life and I love having the app on my phone so I can connect to the camera and double check all my settings at a distance these…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "my original review one of my favorite things about this is just the overall ergonomics I love the grip on this camera but the gh6 does have a nicer grip in the hand it's a little bit more prominent sort of like an Olympus OMD camera or Sony fx3 but this group I have nothing to complain about it my",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "fingers don't get in the way of a lens being mounted onto the camera so that's always a good thing the wheels and dials are all in great positions here and I have no complaints whatsoever my favorite thing about this camera is the fact we get matching SD card slots over here which I allow us to get…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "the S5 or gh6 you can use them in here and get even extended run times the gh5s is fully customizable when it comes to its custom function buttons I always assign different roles to different buttons on the back of the camera to make life a bit easier and I always assign the vector scope and…",
             "witness": "firsthand",
             "polarity": "pos"
           },
@@ -2259,17 +2419,17 @@
       },
       "confidence": "high",
       "convergence": {
-        "source_count": 12,
-        "polarity_agreement": 0.833,
+        "source_count": 11,
+        "polarity_agreement": 0.818,
         "dominant_polarity": "pos",
-        "max_source_share": 0.333,
+        "max_source_share": 0.385,
         "contested": false
       },
       "notes": [],
       "face_quote": {
-        "quote_excerpt": "my original review one of my favorite things about this is just the overall ergonomics I love the grip on this camera but the gh6 does have a nicer grip in the hand it's a little bit more prominent sort of like an Olympus OMD camera or Sony fx3 but this group I have nothing to complain about it my",
-        "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-        "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ"
+        "quote_excerpt": "in a minute okay so i think we should talk about just the overall handling because one of the things that really made the gh cameras so popular and one of the biggest selling points is incredible ergonomics thoughtful menu system easy to handle great battery life and these are all such important…",
+        "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
+        "url": "https://www.youtube.com/watch?v=N6BcaykMp88"
       }
     },
     {
@@ -2278,10 +2438,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 16,
+        "pos": 12,
         "neu": 8,
         "neg": 6,
-        "total": 30,
+        "total": 26,
         "sources": [
           {
             "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
@@ -2410,42 +2570,6 @@
             "polarity": "neg"
           },
           {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "to adapt lenses to the system as well as shoot in DCI 4K then this camera will be the one you're looking for I think a lot of people who complain about low light performance with micro four thirds haven't used a gh5s in any real capacity or at least compared the footage up against current camera…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "anytime you're thinking about buying into a system or a new Mount like micro four thirds the lens selection should be of the utmost importance and one of the great things about micro four thirds there's plenty of great lenses on the market already from Panasonic Olympus Sigma T Artisans Mikey and…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "second best system when it comes to choosing lenses right behind that of the Sony e-mount which has lots of great third-party support if you want a one and done lens I can highly recommend this 10 to 25 millimeter F 1.7 zoom lens it covers all of them main focal lengths for shooting with micro…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "will give you some of the most 3D pop on this particular camera system so this is my recommendation for the best lens for micro four thirds but if you're on a budget I'll also link down to the 25 millimeter F 1.7 prime lens it gives you a spectacular look at an affordable price it's only a couple of",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
             "source_id": "youtube-jake-mchugh-panasonic-gh5-in-2025-still-worth-buying",
             "source_type": "youtube",
             "url": "https://www.youtube.com/watch?v=PgP0pPPctCU",
@@ -2555,308 +2679,19 @@
           }
         ]
       },
-      "confidence": "high",
-      "convergence": {
-        "source_count": 10,
-        "polarity_agreement": 0.4,
-        "dominant_polarity": "pos",
-        "max_source_share": 0.233,
-        "contested": true
-      },
-      "notes": [],
-      "face_quote": {
-        "quote_excerpt": "to get an AC adapter if you want to go long times with that without a doubt this made the GH 5 really one of the best cameras for me but this is not we're not done with anything yet Panasonic is growing out ton more features into this little tiny camera let's talk about this camera body for a",
-        "source_id": "youtube-dan-watson-panasonic-gh5-full-review-4k-powerhouse-camera",
-        "url": "https://www.youtube.com/watch?v=wSJz9XjI180"
-      }
-    },
-    {
-      "axis_id": "burst_buffer",
-      "display_name": "Burst & Buffer",
-      "axis_type": "lead",
-      "measurement": null,
-      "sentiment": {
-        "pos": 14,
-        "neu": 8,
-        "neg": 7,
-        "total": 29,
-        "sources": [
-          {
-            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
-            "weight": 0.75,
-            "quote_excerpt": "So that's going to help reduce the rolling shutter.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
-            "weight": 0.75,
-            "quote_excerpt": "The GH5 can now shoot 180 frames per second at full HD compared to 96 frames per second on the GH4.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
-            "weight": 0.75,
-            "quote_excerpt": "The way I use the GH5 with weddings and my YouTube videos, I haven't had the need to really use the 180 frames per second.",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
-            "weight": 0.75,
-            "quote_excerpt": "So, shooting at 4K 60 and editing on a 24 frames per second timeline, you can punch in with no quality loss.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
-            "weight": 0.75,
-            "quote_excerpt": "However, the 60 frames per second allows me to not only punch in without quality loss, but slow the footage down to a 24 frames per second timeline, and it results in smooth slow motion.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
-            "weight": 0.75,
-            "quote_excerpt": "Like I said, when I shoot in 4K 60 frames per second, that helps out a lot with the shakiness as well.",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
-            "weight": 0.75,
-            "quote_excerpt": "Uh the way I use autofocus in video mode is I half press the shutter button and it focuses on the subject and then I record.",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-cvp-kai-w-reviews-the-panasonic-gh5-for-cvptv",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jB1VFsrzA4s",
-            "weight": 0.75,
-            "quote_excerpt": "think we could do something else with the G5 crash the boat I mean a rolling shutter shouldn't be too bad woo rolling shutter minimal low light performance appears to be marginally better than the GH4 not quite a stop of improvement noise starts to become ISO 6400 and a slightly annoying thing is…",
-            "witness": "firsthand",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-dan-watson-panasonic-gh5-full-review-4k-powerhouse-camera",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=wSJz9XjI180",
-            "weight": 0.75,
-            "quote_excerpt": "a short clip into your wedding film and when you're shooting at 60 frames per second it means that I can take that clip and extend it out and post and make it a 5 6 second long clip and that clip is now really easy to integrate and some moments just look better in slow motion so I love",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-dan-watson-panasonic-gh5-full-review-4k-powerhouse-camera",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=wSJz9XjI180",
-            "weight": 0.75,
-            "quote_excerpt": "shooting at 4k 60 frames per second I do it for a lot of details I do it for the intro and when they're exiting as well there's just so many really cool shots that you're able to get with it and it's absolutely astonishing that we're able to get it in the gh 5 we also have under cranking",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-dan-watson-panasonic-gh5-full-review-4k-powerhouse-camera",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=wSJz9XjI180",
-            "weight": 0.75,
-            "quote_excerpt": "record that slow motion that you're going to lose those features and if you don't want to require that slow motion and you just want to be able to do it in post then you're going to be able to get up to 4k at 60 frames per second there was a little bit of quality loss when I was",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-dan-watson-panasonic-gh5-full-review-4k-powerhouse-camera",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=wSJz9XjI180",
-            "weight": 0.75,
-            "quote_excerpt": "shooting at 180 frames per second so just keep that in mind it was still very good but just not as clean not as detailed as we were getting in the other settings and then also a big improvement has now been rolling shutter which is really almost unnoticeable in most of my general shooting you…",
-            "witness": "firsthand",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-everythingapplepro-e-a-p-my-new-camera-is-incredible-panasonic-gh5-review-life-vlog",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=Ie6EN7ZyZj8",
-            "weight": 0.75,
-            "quote_excerpt": "asked for it damn I'm so beyond impressed take note Apple this is how shutter should go from light to dark smooth transition very gentle on the iPhone on the other hand I just wanted to show you guys a couple projects I'm working on so this just got delivered today all these warning messages in…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "some of my own manual intervention in getting the shots that I want and I'm more concerned about Framing and content than I am now about just getting lots of ridiculous background blur without question getting the background blur can lend itself to having a more professional look if you're a…",
-            "witness": "firsthand",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-jake-hayden-why-the-panasonic-gh5-is-still-amazing",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=lmiaVe5u_Nw",
-            "weight": 0.75,
-            "quote_excerpt": "shutter comes in at around 13 milliseconds which is a great result you shouldn't see skewing in your shots unless you do something crazy my other main gripe with the gh5 and the biggest reason I ended up selling it has to do with color science I remember it having the tendency to shift into magenta…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-the-hybrid-shooter-panasonic-gh5-2020-review-update-better-than-ever",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=MvZBhFNW9bI",
-            "weight": 0.75,
-            "quote_excerpt": "thanks to that there is just negligible amount of rolling shutter in this regard it is still one of the best sensors for video I have talked about the dynamic range and the ISO performance of the sensor in the past so here's just a quick summary it has very decent dynamic range with plenty of…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
-            "weight": 0.75,
-            "quote_excerpt": "plays back in camera at a fifth slo-mo for me yes uh and usually when i'm shooting slow-mo i really want to make sure the effect works in slow-mo of course absolutely a lot of other cameras you'll shoot at 120.",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
-            "weight": 0.75,
-            "quote_excerpt": "a7s all of those other a7r ii shooting super 35 mode it's excellent rolling shutter performance which is also used in the still photography as well absolutely and just really smart because it opens up this camera to somebody who might be doing more handheld running good documentary style they're…",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
-            "weight": 0.75,
-            "quote_excerpt": "of the time it second guesses itself and it just wobbles a little bit we see that quite frequently and it is a big issue with these now i'm generally using manual focus with it so it's not a huge drawback for me but a lot of people looking to use it for vlogging or an unmanned camera or something",
-            "witness": "firsthand",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
-            "weight": 0.75,
-            "quote_excerpt": "like that yeah it's not a totally dependable thing and if you're shooting a lens with a bright aperture like you know forty two and a half hours or so notice that you see that constant little jitter there uh how i like to use it is you can just put it on single point auto focus on your subject",
-            "witness": "firsthand",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
-            "weight": 0.75,
-            "quote_excerpt": "it's really sweet so you can set a start point an end point you can choose different speeds and you can just trigger it to start and stop doing focus pulls for you if you're doing filmmaking this is great it's basically the same process we'd be doing of taping down focus marks but it's doing it in…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
-            "weight": 0.75,
-            "quote_excerpt": "that they're really underrated full frame is really overrated the other thing that really blows me away on this camera though is because it is a video based camera and has the processing power and buffer to handle that also translates into making this an excellent sports and journalism shooting…",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
-            "weight": 0.75,
-            "quote_excerpt": "it with the mechanical shutter it's what like 11 frames a second you can go 12 frames per second with fixed autofocus and if you're doing continuous autofocus you're still getting nine so that's very respectable and you're right with mechanical shutter the buffer is something ridiculous i mean 100…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
-            "weight": 0.75,
-            "quote_excerpt": "well thought out stuff now to take the whole buffer thing even farther this camera has a very unique feature because we can go into 4k and 6k photo mode we're going to talk about that now let's first off say a state off the bat this is electronic shutter not mechanical shutter anymore so you are…",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
-            "weight": 0.75,
-            "quote_excerpt": "panasonic like the gh4 before exactly and you can find it on cameras even like the zs60 and stuff like that now but what it basically does is let you shoot 30 frames per second at almost nine megapixels yeah not bad you know great for capturing that facial expression that moment when you don't need…",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
-            "weight": 0.75,
-            "quote_excerpt": "it's quite a bit different from just shooting a video they've done some smart stuff with it so they've got it doing focus stacking for example where you can choose the depth of field you want in the shot uh it'll do pre-record and yeah and i know it's going to get compared a lot to the pro capture…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
-            "weight": 0.75,
-            "quote_excerpt": "just getting nice full realistic animation as you're buffering the shot and yeah you can just burst it down and machine gun the scene or you can even do my favorite where you have the pre-record where you just watch things happen see the moment touch the shutter and it saves the second before and…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
-            "weight": 0.75,
-            "quote_excerpt": "even go into the playback menu and you can pull out frames from that video essentially that you want it'll save them as jpegs i mean it's a really nice handy way to do it in camera with all the metadata and everything like that the only advantage i'll give the olympus camera yes it's choppy when…",
-            "witness": "firsthand",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-tony-chelsea-northrup-panasonic-gh5-review-4k60p-autofocus-vlogging-stills-vs-e-m1-mk-ii",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=bm4K8alqNyk",
-            "weight": 0.75,
-            "quote_excerpt": "about autofocus while recording is not great but autofocus while recording with the GH4 was not great autofocus with any Sony maybe it's a little bit better but it's still not great none of those pass the question is it good enough for us anyway so we don't use continuous autofocus on any of those…",
-            "witness": "firsthand",
-            "polarity": "neg"
-          }
-        ]
-      },
       "confidence": "medium",
       "convergence": {
         "source_count": 9,
-        "polarity_agreement": 0.556,
-        "dominant_polarity": "pos",
-        "max_source_share": 0.414,
+        "polarity_agreement": 0.333,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.269,
         "contested": true
       },
       "notes": [],
       "face_quote": {
-        "quote_excerpt": "it with the mechanical shutter it's what like 11 frames a second you can go 12 frames per second with fixed autofocus and if you're doing continuous autofocus you're still getting nine so that's very respectable and you're right with mechanical shutter the buffer is something ridiculous i mean 100…",
-        "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
-        "url": "https://www.youtube.com/watch?v=N6BcaykMp88"
+        "quote_excerpt": "a few of them I really like having shutter angle when I'm setting my exposure but most importantly for me with the gh 5 we have support for the XLR 1 adapter to plug XLR mics in that is incompatible with the g9 now there's a bunch of smaller things as well no anamorphic support on this no synchro…",
+        "source_id": "youtube-dpreview-tv-panasonic-g9-firmware-is-there-still-a-reason-to-buy-a-gh5",
+        "url": "https://www.youtube.com/watch?v=iA0LrHje760"
       }
     },
     {
@@ -2865,10 +2700,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 8,
-        "neu": 11,
+        "pos": 7,
+        "neu": 10,
         "neg": 2,
-        "total": 21,
+        "total": 19,
         "sources": [
           {
             "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
@@ -2912,24 +2747,6 @@
             "url": "https://www.youtube.com/watch?v=iA0LrHje760",
             "weight": 0.75,
             "quote_excerpt": "to you the g9 is a better camera to buy and it's less expensive thanks for joining us for our look at the new and improved Panasonic g9 there's a lot of cool new firmware out there so let us know if you'd like us to check that out and which cameras you think we should look at don't forget",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "welcome to the channel folks my name's Shane in today's video I'm re-reviewing the Panasonic Lumix gh5s micro four thirds Powerhouse there's a few reasons why I wanted to re-review this camera one I just purchased two of these recently and secondly I just got on the rumor sites and it looks like…",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "of cancel that out so you'll either like it or you won't but I think this is a big upgrade over the original gh5 I don't think it's quite as nice as the gh6 but it's very close let's talk about audio and the internal preamp so we get a 3.5 millimeter audio input on this camera which handles these",
             "witness": "firsthand",
             "polarity": "pos"
           },
@@ -3061,13 +2878,13 @@
           }
         ]
       },
-      "confidence": "high",
+      "confidence": "medium",
       "convergence": {
-        "source_count": 10,
-        "polarity_agreement": 0.6,
+        "source_count": 9,
+        "polarity_agreement": 0.556,
         "dominant_polarity": "neu",
-        "max_source_share": 0.19,
-        "contested": false
+        "max_source_share": 0.211,
+        "contested": true
       },
       "notes": []
     }
@@ -3079,10 +2896,10 @@
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 9,
+        "pos": 8,
         "neu": 5,
         "neg": 5,
-        "total": 19,
+        "total": 18,
         "sources": [
           {
             "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
@@ -3135,15 +2952,6 @@
             "url": "https://www.youtube.com/watch?v=Ie6EN7ZyZj8",
             "weight": 0.75,
             "quote_excerpt": "so there it is I am beyond impressed with this camera like wow it's blowing my mind how good it is the screen um on the side is so sharp I love the colors it's OLED it looks really good the viewfinder I haven't had a chance to look at that yet but I love the double SD cards the",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "shooting in autofocus they all have the same functionality the flippy screen is nice and easy to see even Outdoors on a bright sunny day I'm having no problems looking at the gh5s that I'm filming with right now there's always a couple of trade-offs with any camera system the First with the gh5s is…",
             "witness": "firsthand",
             "polarity": "pos"
           },
@@ -3259,176 +3067,18 @@
       },
       "confidence": "medium",
       "convergence": {
-        "source_count": 8,
-        "polarity_agreement": 0.625,
-        "dominant_polarity": "pos",
-        "max_source_share": 0.263,
-        "contested": false
-      },
-      "notes": [],
-      "face_quote": {
-        "quote_excerpt": "but most of those are very advanced features I would say very few people are actually you using and let's not forget the g9 is still a much better photographic tool we get the high-res shot better autofocus the viewfinder is quite a bit better so if you're looking for an all rounder and Stills and…",
-        "source_id": "youtube-dpreview-tv-panasonic-g9-firmware-is-there-still-a-reason-to-buy-a-gh5",
-        "url": "https://www.youtube.com/watch?v=iA0LrHje760"
-      }
-    },
-    {
-      "axis_id": "autofocus_body",
-      "display_name": "Autofocus",
-      "axis_type": "detail",
-      "measurement": null,
-      "sentiment": {
-        "pos": 9,
-        "neu": 3,
-        "neg": 3,
-        "total": 15,
-        "sources": [
-          {
-            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
-            "weight": 0.75,
-            "quote_excerpt": "So you're not going to get a crop and it's going to be actually it's going to capture more light and also it's going to help with the noise performance.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
-            "weight": 0.75,
-            "quote_excerpt": "You can set three different points and automatically the camera will go from point to point and rack focus automatically, which is really cool.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
-            "weight": 0.75,
-            "quote_excerpt": "It has uh 225 autofocus points compared to the 49 on the GH4 and it even has customizable autofocus settings within the camera now.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
-            "weight": 0.75,
-            "quote_excerpt": "Now, I know that a lot of people like to use autofocus on gimbals and it does work if you are actually, you know, you lock onto the subject first and you do it in really well lit situations.",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
-            "weight": 0.75,
-            "quote_excerpt": "It helps quickly go through uh settings and it also helps with autofocus when you're setting an autofocus point.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "youtube-dan-watson-panasonic-gh5-full-review-4k-powerhouse-camera",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=wSJz9XjI180",
-            "weight": 0.75,
-            "quote_excerpt": "really nice for getting a nice smooth rack focus and even with these lenses right here that are electronic it's really difficult to get a nice rack focus with that without using some manual lenses and so if you have lenses like this it's a great way to get that nice smooth focus transition between…",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-dan-watson-panasonic-gh5-full-review-4k-powerhouse-camera",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=wSJz9XjI180",
-            "weight": 0.75,
-            "quote_excerpt": "would feel very confident about that those systems are great for tracking brides coming down the aisle I can't do it with this camera this is going to be manual focus only for that it's very good for a single point they're there but when you're trying to track people and using in continuous it's…",
-            "witness": "firsthand",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-dan-watson-panasonic-gh5-full-review-4k-powerhouse-camera",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=wSJz9XjI180",
-            "weight": 0.75,
-            "quote_excerpt": "and you can choose the areas that you want in focus or if you want everything in focus after the fact a really cool unbelievable technology and its really kind of exploiting the use of mirrorless technology and it's nice to see features like that in cameras like this the focus system for photos is…",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-dpreview-tv-panasonic-g9-firmware-is-there-still-a-reason-to-buy-a-gh5",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=iA0LrHje760",
-            "weight": 0.75,
-            "quote_excerpt": "and a huge change now is we have the animal detect focusing systems now here I tried it on my dog you can see it picks him up as a subject which is very good around the frame didn't always go to his eye in the situation we were testing it but unlike a lot of other camera companies that",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-dpreview-tv-panasonic-g9-firmware-is-there-still-a-reason-to-buy-a-gh5",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=iA0LrHje760",
-            "weight": 0.75,
-            "quote_excerpt": "are featuring animal detect AF Panasonic goes further than just sort of pets and domesticated animals it goes into birds and other kinds of wildlife and that should actually be really well suited if that's something you're trying to shoot more often the Panasonic introduced a high res multi shot…",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "detection autofocus on micro four thirds this is one of the better cameras and it improved over time so credit to Panasonic for actually releasing firmware updates to this to help fix the auto focus I'm using one area mode with body tracking right now and this is the mode that I choose to use…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-the-hybrid-shooter-panasonic-gh5-2020-review-update-better-than-ever",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=MvZBhFNW9bI",
-            "weight": 0.75,
-            "quote_excerpt": "such as this one where I focus from close distance to infinity you can see just a bit of back-and-forth movement even the tracking is very impressive three years ago I wouldn't believe that the gh 5 will be able to do this there is also an option to customize the autofocus but I use custom settings…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
-            "weight": 0.75,
-            "quote_excerpt": "fuji has great video systems for autofocus and i guess we should say i mean this is a mixed bag i mean there's good and bad right panasonic still has probably some of the fastest most accurate point to point focusing but when it comes to video tracking motion that way during video and live view it…",
-            "witness": "firsthand",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
-            "weight": 0.75,
-            "quote_excerpt": "ability to focus you know contrast detectors can ensure that when things are in focus they are where you want them to be in focus uh still the dfd system is for my money the fastest point-to-point focusing system consistently hang on really this camera is a very respectable sports and action camera…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-tony-chelsea-northrup-panasonic-gh5-review-4k60p-autofocus-vlogging-stills-vs-e-m1-mk-ii",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=bm4K8alqNyk",
-            "weight": 0.75,
-            "quote_excerpt": "a single small AF point in fact it performed perfectly at times but at other times it took way too long to switch Focus if you're doing this type of video regularly you should choose a Canon add or a Canon EOS M6 instead they were the only cameras with great continuous AF while recording and a…",
-            "witness": "unattested",
-            "polarity": "neg"
-          }
-        ]
-      },
-      "confidence": "medium",
-      "convergence": {
         "source_count": 7,
         "polarity_agreement": 0.571,
         "dominant_polarity": "pos",
-        "max_source_share": 0.333,
+        "max_source_share": 0.278,
         "contested": true
       },
-      "notes": []
+      "notes": [],
+      "face_quote": {
+        "quote_excerpt": "pixels now more colors and the viewfinder is bigger in here too it's going to be hard to show you that on camera uh let's get that lens open pop it on here and it's going to be hard to compare both of these cameras because I'm filming with that one but I want to get some test footage with",
+        "source_id": "youtube-everythingapplepro-e-a-p-my-new-camera-is-incredible-panasonic-gh5-review-life-vlog",
+        "url": "https://www.youtube.com/watch?v=Ie6EN7ZyZj8"
+      }
     },
     {
       "axis_id": "battery_life",
@@ -3594,15 +3244,164 @@
       }
     },
     {
+      "axis_id": "autofocus_body",
+      "display_name": "Autofocus",
+      "axis_type": "detail",
+      "measurement": null,
+      "sentiment": {
+        "pos": 8,
+        "neu": 3,
+        "neg": 3,
+        "total": 14,
+        "sources": [
+          {
+            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
+            "weight": 0.75,
+            "quote_excerpt": "So you're not going to get a crop and it's going to be actually it's going to capture more light and also it's going to help with the noise performance.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
+            "weight": 0.75,
+            "quote_excerpt": "You can set three different points and automatically the camera will go from point to point and rack focus automatically, which is really cool.",
+            "witness": "unattested",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
+            "weight": 0.75,
+            "quote_excerpt": "It has uh 225 autofocus points compared to the 49 on the GH4 and it even has customizable autofocus settings within the camera now.",
+            "witness": "unattested",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
+            "weight": 0.75,
+            "quote_excerpt": "Now, I know that a lot of people like to use autofocus on gimbals and it does work if you are actually, you know, you lock onto the subject first and you do it in really well lit situations.",
+            "witness": "firsthand",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
+            "weight": 0.75,
+            "quote_excerpt": "It helps quickly go through uh settings and it also helps with autofocus when you're setting an autofocus point.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "youtube-dan-watson-panasonic-gh5-full-review-4k-powerhouse-camera",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=wSJz9XjI180",
+            "weight": 0.75,
+            "quote_excerpt": "really nice for getting a nice smooth rack focus and even with these lenses right here that are electronic it's really difficult to get a nice rack focus with that without using some manual lenses and so if you have lenses like this it's a great way to get that nice smooth focus transition between…",
+            "witness": "unattested",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-dan-watson-panasonic-gh5-full-review-4k-powerhouse-camera",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=wSJz9XjI180",
+            "weight": 0.75,
+            "quote_excerpt": "would feel very confident about that those systems are great for tracking brides coming down the aisle I can't do it with this camera this is going to be manual focus only for that it's very good for a single point they're there but when you're trying to track people and using in continuous it's…",
+            "witness": "firsthand",
+            "polarity": "neg"
+          },
+          {
+            "source_id": "youtube-dan-watson-panasonic-gh5-full-review-4k-powerhouse-camera",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=wSJz9XjI180",
+            "weight": 0.75,
+            "quote_excerpt": "and you can choose the areas that you want in focus or if you want everything in focus after the fact a really cool unbelievable technology and its really kind of exploiting the use of mirrorless technology and it's nice to see features like that in cameras like this the focus system for photos is…",
+            "witness": "unattested",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-dpreview-tv-panasonic-g9-firmware-is-there-still-a-reason-to-buy-a-gh5",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=iA0LrHje760",
+            "weight": 0.75,
+            "quote_excerpt": "and a huge change now is we have the animal detect focusing systems now here I tried it on my dog you can see it picks him up as a subject which is very good around the frame didn't always go to his eye in the situation we were testing it but unlike a lot of other camera companies that",
+            "witness": "firsthand",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-dpreview-tv-panasonic-g9-firmware-is-there-still-a-reason-to-buy-a-gh5",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=iA0LrHje760",
+            "weight": 0.75,
+            "quote_excerpt": "are featuring animal detect AF Panasonic goes further than just sort of pets and domesticated animals it goes into birds and other kinds of wildlife and that should actually be really well suited if that's something you're trying to shoot more often the Panasonic introduced a high res multi shot…",
+            "witness": "unattested",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-the-hybrid-shooter-panasonic-gh5-2020-review-update-better-than-ever",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=MvZBhFNW9bI",
+            "weight": 0.75,
+            "quote_excerpt": "such as this one where I focus from close distance to infinity you can see just a bit of back-and-forth movement even the tracking is very impressive three years ago I wouldn't believe that the gh 5 will be able to do this there is also an option to customize the autofocus but I use custom settings…",
+            "witness": "firsthand",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
+            "weight": 0.75,
+            "quote_excerpt": "fuji has great video systems for autofocus and i guess we should say i mean this is a mixed bag i mean there's good and bad right panasonic still has probably some of the fastest most accurate point to point focusing but when it comes to video tracking motion that way during video and live view it…",
+            "witness": "firsthand",
+            "polarity": "neg"
+          },
+          {
+            "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
+            "weight": 0.75,
+            "quote_excerpt": "ability to focus you know contrast detectors can ensure that when things are in focus they are where you want them to be in focus uh still the dfd system is for my money the fastest point-to-point focusing system consistently hang on really this camera is a very respectable sports and action camera…",
+            "witness": "firsthand",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "youtube-tony-chelsea-northrup-panasonic-gh5-review-4k60p-autofocus-vlogging-stills-vs-e-m1-mk-ii",
+            "source_type": "youtube",
+            "url": "https://www.youtube.com/watch?v=bm4K8alqNyk",
+            "weight": 0.75,
+            "quote_excerpt": "a single small AF point in fact it performed perfectly at times but at other times it took way too long to switch Focus if you're doing this type of video regularly you should choose a Canon add or a Canon EOS M6 instead they were the only cameras with great continuous AF while recording and a…",
+            "witness": "unattested",
+            "polarity": "neg"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 6,
+        "polarity_agreement": 0.5,
+        "dominant_polarity": "pos",
+        "max_source_share": 0.357,
+        "contested": true
+      },
+      "notes": []
+    },
+    {
       "axis_id": "price",
       "display_name": "Price & Value",
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 5,
+        "pos": 4,
         "neu": 4,
         "neg": 6,
-        "total": 15,
+        "total": 14,
         "sources": [
           {
             "source_id": "youtube-dpreview-tv-panasonic-g9-firmware-is-there-still-a-reason-to-buy-a-gh5",
@@ -3621,15 +3420,6 @@
             "quote_excerpt": "let me start with this disclaimer i purchased this camera without any discount and in no way was paid to do this review with that out of the way this review was very difficult to make for a few reasons the first was research the gh5 is hands down the most advanced camera in its price range and for…",
             "witness": "firsthand",
             "polarity": "neg"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "hundred bucks and you get lots of subject separation at small and light if you plan on doing any type of travel it's a really great lens for that as well if you've just purchased the gh5s it's a really special micro for thirds camera it will give you excellent results and it will serve you well for…",
-            "witness": "unattested",
-            "polarity": "pos"
           },
           {
             "source_id": "youtube-matt-southam-should-you-still-buy-a-panasonic-gh5-in-2025-is-this-camera-still-worth-buy",
@@ -3743,10 +3533,10 @@
       },
       "confidence": "medium",
       "convergence": {
-        "source_count": 7,
-        "polarity_agreement": 0.429,
+        "source_count": 6,
+        "polarity_agreement": 0.5,
         "dominant_polarity": "neg",
-        "max_source_share": 0.267,
+        "max_source_share": 0.286,
         "contested": true
       },
       "notes": [],
@@ -3762,10 +3552,10 @@
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 6,
+        "pos": 4,
         "neu": 2,
-        "neg": 4,
-        "total": 12,
+        "neg": 3,
+        "total": 9,
         "sources": [
           {
             "source_id": "youtube-cvp-kai-w-reviews-the-panasonic-gh5-for-cvptv",
@@ -3775,33 +3565,6 @@
             "quote_excerpt": "in April and Beyond sharpness bump down saturation all the way down even with sharpness at minus 4 looks extraordinary sharp I mean almost to the point where it's too sharp all right I've already had a sneak peek at the files and they are super sharp it should carry a health warning it's that sharp…",
             "witness": "firsthand",
             "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "all an end-all sure it's great being able to get that and I can get plenty of shallow depth of field with this I'm shooting F2 I'm micro four thirds right now which gives us that F4 equivalent background blue but if I want more I can get it with a faster lens or I can just walk closer to",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "will look great but if I'm doing a follow shot at least with my skill level it won't look great this is where the gh5 or the gh6 will make more sense the second trade-off with the gh5s is a subjective one it's the color Science Now personally I really love the look of this it does give your skin",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "a little bit more of a magenta look which can be corrected in post very easily or in camera just by shifting around the Hue this was a big problem with the original gh5 it gave the skin a sickly green look so I always had to move the Hue down towards the red a little bit more to kind",
-            "witness": "firsthand",
-            "polarity": "neg"
           },
           {
             "source_id": "youtube-jake-mchugh-panasonic-gh5-in-2025-still-worth-buying",
@@ -3879,10 +3642,10 @@
       },
       "confidence": "medium",
       "convergence": {
-        "source_count": 6,
-        "polarity_agreement": 0.5,
+        "source_count": 5,
+        "polarity_agreement": 0.4,
         "dominant_polarity": "pos",
-        "max_source_share": 0.25,
+        "max_source_share": 0.333,
         "contested": true
       },
       "notes": [],
@@ -3898,10 +3661,10 @@
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 5,
+        "pos": 4,
         "neu": 1,
         "neg": 2,
-        "total": 8,
+        "total": 7,
         "sources": [
           {
             "source_id": "youtube-dan-watson-panasonic-gh5-full-review-4k-powerhouse-camera",
@@ -3909,15 +3672,6 @@
             "url": "https://www.youtube.com/watch?v=wSJz9XjI180",
             "weight": 0.75,
             "quote_excerpt": "minute ergonomics wise this is probably the most unbelievable body that you're going to get any small type cameras I mean this thing is built like a tank it has all the customization you could possibly want on this it's actually good 214 degrees plenty of freeze proof and dust proof and waterproof…",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-            "source_type": "youtube",
-            "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-            "weight": 0.75,
-            "quote_excerpt": "that I've done videos about it I really feel like the gh5s holds up even in 2022.",
             "witness": "firsthand",
             "polarity": "pos"
           },
@@ -3979,10 +3733,10 @@
       },
       "confidence": "medium",
       "convergence": {
-        "source_count": 6,
-        "polarity_agreement": 0.667,
+        "source_count": 5,
+        "polarity_agreement": 0.6,
         "dominant_polarity": "pos",
-        "max_source_share": 0.375,
+        "max_source_share": 0.429,
         "contested": false
       },
       "notes": []
@@ -4223,7 +3977,7 @@
       "specs.weight": {
         "source": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q28456857",
-        "fetched_at": "2026-09-01T09:45:17.426223+00:00",
+        "fetched_at": "2026-12-17T05:06:00.621957+00:00",
         "license": "",
         "reason": "",
         "extraction": null
@@ -4231,7 +3985,7 @@
       "specs.mount": {
         "source": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q28456857",
-        "fetched_at": "2026-09-01T09:45:17.426223+00:00",
+        "fetched_at": "2026-12-17T05:06:00.621957+00:00",
         "license": "",
         "reason": "",
         "extraction": null
@@ -4239,7 +3993,7 @@
       "specs.material": {
         "source": "wikidata",
         "url": "https://www.wikidata.org/wiki/Q28456857",
-        "fetched_at": "2026-09-01T09:45:17.426223+00:00",
+        "fetched_at": "2026-12-17T05:06:00.621957+00:00",
         "license": "",
         "reason": "",
         "extraction": null
@@ -4248,70 +4002,63 @@
     "conflicts": []
   },
   "synthesis": {
-    "consensus_paragraph": "Reviewers are most positive about handling (77% positive, 6% neutral, 17% negative across 30 claims). The most criticism lands on sensor performance: 40% positive, 26% neutral, 34% negative across 35 claims. Opinion is split on burst & buffer (14 positive, 8 neutral, 7 negative claims).",
+    "consensus_paragraph": "Reviewers are most positive about handling (73% positive, 8% neutral, 19% negative across 26 claims). The most criticism lands on sensor performance: 34% positive, 28% neutral, 38% negative across 32 claims. Opinion is split on mount compatibility (12 positive, 8 neutral, 6 negative claims).",
     "aspect_breakdown": [
       {
         "aspect": "video_capability",
-        "pos": 65,
-        "neu": 35,
+        "pos": 63,
+        "neu": 34,
         "neg": 25,
-        "total": 125
+        "total": 122
       },
       {
         "aspect": "stabilization",
         "pos": 26,
-        "neu": 10,
-        "neg": 5,
-        "total": 41
+        "neu": 9,
+        "neg": 4,
+        "total": 39
       },
       {
         "aspect": "sensor_performance",
-        "pos": 14,
+        "pos": 11,
         "neu": 9,
         "neg": 12,
-        "total": 35
-      },
-      {
-        "aspect": "handling",
-        "pos": 23,
-        "neu": 2,
-        "neg": 5,
-        "total": 30
-      },
-      {
-        "aspect": "mount_compat",
-        "pos": 16,
-        "neu": 8,
-        "neg": 6,
-        "total": 30
+        "total": 32
       },
       {
         "aspect": "burst_buffer",
         "pos": 14,
         "neu": 8,
-        "neg": 7,
-        "total": 29
+        "neg": 6,
+        "total": 28
+      },
+      {
+        "aspect": "handling",
+        "pos": 19,
+        "neu": 2,
+        "neg": 5,
+        "total": 26
+      },
+      {
+        "aspect": "mount_compat",
+        "pos": 12,
+        "neu": 8,
+        "neg": 6,
+        "total": 26
       },
       {
         "aspect": "generation_context",
-        "pos": 8,
-        "neu": 11,
+        "pos": 7,
+        "neu": 10,
         "neg": 2,
-        "total": 21
-      },
-      {
-        "aspect": "evf_lcd",
-        "pos": 9,
-        "neu": 5,
-        "neg": 5,
         "total": 19
       },
       {
-        "aspect": "autofocus_body",
-        "pos": 9,
-        "neu": 3,
-        "neg": 3,
-        "total": 15
+        "aspect": "evf_lcd",
+        "pos": 8,
+        "neu": 5,
+        "neg": 5,
+        "total": 18
       },
       {
         "aspect": "battery_life",
@@ -4321,25 +4068,32 @@
         "total": 15
       },
       {
+        "aspect": "autofocus_body",
+        "pos": 8,
+        "neu": 3,
+        "neg": 3,
+        "total": 14
+      },
+      {
         "aspect": "price",
-        "pos": 5,
+        "pos": 4,
         "neu": 4,
         "neg": 6,
-        "total": 15
+        "total": 14
       },
       {
         "aspect": "image_quality",
-        "pos": 6,
+        "pos": 4,
         "neu": 2,
-        "neg": 4,
-        "total": 12
+        "neg": 3,
+        "total": 9
       },
       {
         "aspect": "build",
-        "pos": 5,
+        "pos": 4,
         "neu": 1,
         "neg": 2,
-        "total": 8
+        "total": 7
       },
       {
         "aspect": "connectivity",
@@ -4365,11 +4119,11 @@
     ],
     "issue_clusters": [],
     "attestation": {
-      "examined": 410,
-      "evaluated": 320,
-      "non_evaluative": 90,
+      "examined": 384,
+      "evaluated": 296,
+      "non_evaluative": 88,
       "non_evaluative_breakdown": {
-        "non_claim": 90
+        "non_claim": 88
       },
       "off_axis": 0,
       "ruleset": {
@@ -4377,7 +4131,7 @@
         "version": "",
         "ref": ""
       },
-      "receipt_line": "410 examined · 320 evaluated under askmaddi-polarity",
+      "receipt_line": "384 examined · 296 evaluated under askmaddi-polarity",
       "off_axis_line": ""
     }
   },
@@ -4402,7 +4156,7 @@
       "url": "https://www.youtube.com/watch?v=zjo2I-566K4",
       "title": "Panasonic GH5 Review: Top 5 Features for Filmmakers!",
       "publication_date": "",
-      "ingested_at": "2026-09-01T09:45:19.748956+00:00",
+      "ingested_at": "2026-12-17T05:06:01.465688+00:00",
       "weight": 0.75
     },
     {
@@ -4413,7 +4167,7 @@
       "url": "https://www.youtube.com/watch?v=jB1VFsrzA4s",
       "title": "📷 Kai W reviews the Panasonic GH5 for CVP.tv",
       "publication_date": "",
-      "ingested_at": "2026-09-01T09:45:19.748967+00:00",
+      "ingested_at": "2026-12-17T05:06:01.465696+00:00",
       "weight": 0.75
     },
     {
@@ -4424,7 +4178,7 @@
       "url": "https://www.youtube.com/watch?v=wSJz9XjI180",
       "title": "Panasonic GH5 Full Review - 4K Powerhouse Camera",
       "publication_date": "",
-      "ingested_at": "2026-09-01T09:45:19.748970+00:00",
+      "ingested_at": "2026-12-17T05:06:01.465699+00:00",
       "weight": 0.75
     },
     {
@@ -4435,7 +4189,7 @@
       "url": "https://www.youtube.com/watch?v=iA0LrHje760",
       "title": "Panasonic G9 Firmware - Is there still a reason to buy a GH5?",
       "publication_date": "",
-      "ingested_at": "2026-09-01T09:45:19.748973+00:00",
+      "ingested_at": "2026-12-17T05:06:01.465702+00:00",
       "weight": 0.75
     },
     {
@@ -4446,7 +4200,7 @@
       "url": "https://www.youtube.com/watch?v=TMxSOZDnQaU",
       "title": "Panasonic GH5 Review For Video Shooters",
       "publication_date": "",
-      "ingested_at": "2026-09-01T09:45:19.748975+00:00",
+      "ingested_at": "2026-12-17T05:06:01.465705+00:00",
       "weight": 0.75
     },
     {
@@ -4457,18 +4211,7 @@
       "url": "https://www.youtube.com/watch?v=Ie6EN7ZyZj8",
       "title": "My New Camera Is Incredible! Panasonic GH5 Review & Life Vlog",
       "publication_date": "",
-      "ingested_at": "2026-09-01T09:45:19.748978+00:00",
-      "weight": 0.75
-    },
-    {
-      "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-      "source_type": "pro",
-      "reviewer": "Geeky Nerdy Techy",
-      "platform": "youtube",
-      "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-      "title": "Panasonic Lumix GH5S Review - Why I Purchased Two GH5S Cameras! (Great in 2026!)",
-      "publication_date": "",
-      "ingested_at": "2026-09-01T09:45:19.748980+00:00",
+      "ingested_at": "2026-12-17T05:06:01.465707+00:00",
       "weight": 0.75
     },
     {
@@ -4479,7 +4222,7 @@
       "url": "https://www.youtube.com/watch?v=lmiaVe5u_Nw",
       "title": "Why the Panasonic GH5 is STILL amazing",
       "publication_date": "",
-      "ingested_at": "2026-09-01T09:45:19.748982+00:00",
+      "ingested_at": "2026-12-17T05:06:01.465710+00:00",
       "weight": 0.75
     },
     {
@@ -4490,7 +4233,7 @@
       "url": "https://www.youtube.com/watch?v=PgP0pPPctCU",
       "title": "Panasonic GH5 in 2025 – Still Worth Buying?",
       "publication_date": "",
-      "ingested_at": "2026-09-01T09:45:19.748985+00:00",
+      "ingested_at": "2026-12-17T05:06:01.465712+00:00",
       "weight": 0.75
     },
     {
@@ -4501,7 +4244,7 @@
       "url": "https://www.youtube.com/watch?v=QB2_X7eoOfA",
       "title": "Should You Still Buy a Panasonic GH5 in 2025? Is this Camera still worth buying? My Honest Take",
       "publication_date": "",
-      "ingested_at": "2026-09-01T09:45:19.748987+00:00",
+      "ingested_at": "2026-12-17T05:06:01.465714+00:00",
       "weight": 0.75
     },
     {
@@ -4512,7 +4255,7 @@
       "url": "https://www.youtube.com/watch?v=pqh2rZKZ3Pk",
       "title": "5 reasons to love the GH5 in 2025",
       "publication_date": "",
-      "ingested_at": "2026-09-01T09:45:19.748990+00:00",
+      "ingested_at": "2026-12-17T05:06:01.465717+00:00",
       "weight": 0.75
     },
     {
@@ -4523,7 +4266,7 @@
       "url": "https://www.youtube.com/watch?v=HF_Df2kisB8",
       "title": "Why I Can’t Stop Using the GH5 in 2026 (And What I’ve Learned)",
       "publication_date": "",
-      "ingested_at": "2026-09-01T09:45:19.748992+00:00",
+      "ingested_at": "2026-12-17T05:06:01.465719+00:00",
       "weight": 0.75
     },
     {
@@ -4534,7 +4277,7 @@
       "url": "https://www.youtube.com/watch?v=XxOaZLnKHjM",
       "title": "The Panasonic GH5 is NOW a Perfect Camera!",
       "publication_date": "",
-      "ingested_at": "2026-09-01T09:45:19.748994+00:00",
+      "ingested_at": "2026-12-17T05:06:01.465721+00:00",
       "weight": 0.75
     },
     {
@@ -4545,7 +4288,7 @@
       "url": "https://www.youtube.com/watch?v=MvZBhFNW9bI",
       "title": "Panasonic GH5 - 2020 Review / Update: Better Than Ever",
       "publication_date": "",
-      "ingested_at": "2026-09-01T09:45:19.748997+00:00",
+      "ingested_at": "2026-12-17T05:06:01.465724+00:00",
       "weight": 0.75
     },
     {
@@ -4556,7 +4299,7 @@
       "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
       "title": "Panasonic GH5 Review (After 6 Months!)",
       "publication_date": "",
-      "ingested_at": "2026-09-01T09:45:19.748999+00:00",
+      "ingested_at": "2026-12-17T05:06:01.465726+00:00",
       "weight": 0.75
     },
     {
@@ -4567,17 +4310,17 @@
       "url": "https://www.youtube.com/watch?v=bm4K8alqNyk",
       "title": "Panasonic GH5 Review: 4K/60p, Autofocus, Vlogging, Stills (vs E-M1 Mk II)",
       "publication_date": "",
-      "ingested_at": "2026-09-01T09:45:19.749001+00:00",
+      "ingested_at": "2026-12-17T05:06:01.465728+00:00",
       "weight": 0.75
     }
   ],
   "export": {
     "permalink": "https://askmaddi.com/cards/panasonic-gh5/",
-    "reddit": "Panasonic Lumix DC-GH5\n\nReviewers are most positive about handling (77% positive, 6% neutral, 17% negative across 30 claims). The most criticism lands on sensor performance: 40% positive, 26% neutral, 34% negative across 35 claims. Opinion is split on burst & buffer (14 positive, 8 neutral, 7 negative claims).\n\nI pulled together all 16 reviews in one place: https://askmaddi.com/cards/panasonic-gh5/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
-    "discord": "**Panasonic Lumix DC-GH5**\nReviewers are most positive about handling (77% positive, 6% neutral, 17% negative across 30 claims). The most criticism lands on sensor performance: 40% positive, 26% neutral, 34% negative across 35 claims. Opinion is split on burst & buffer (14 positive, 8 neutral, 7 negative claims).\nAll 16 reviews in one place: https://askmaddi.com/cards/panasonic-gh5/\n_(disclosure: I built this)_",
+    "reddit": "Panasonic Lumix DC-GH5\n\nReviewers are most positive about handling (73% positive, 8% neutral, 19% negative across 26 claims). The most criticism lands on sensor performance: 34% positive, 28% neutral, 38% negative across 32 claims. Opinion is split on mount compatibility (12 positive, 8 neutral, 6 negative claims).\n\nI pulled together all 15 reviews in one place: https://askmaddi.com/cards/panasonic-gh5/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
+    "discord": "**Panasonic Lumix DC-GH5**\nReviewers are most positive about handling (73% positive, 8% neutral, 19% negative across 26 claims). The most criticism lands on sensor performance: 34% positive, 28% neutral, 38% negative across 32 claims. Opinion is split on mount compatibility (12 positive, 8 neutral, 6 negative claims).\nAll 15 reviews in one place: https://askmaddi.com/cards/panasonic-gh5/\n_(disclosure: I built this)_",
     "og": {
       "title": "Panasonic Lumix DC-GH5 — Reviewed",
-      "description": "Reviewers are most positive about handling (77% positive, 6% neutral, 17% negative across 30 claims). The most criticism lands on sensor performance: 40% positive, 26% neutral, 34% negative across 35 claims. Opinion is split on burst & buffer (14 positive, 8 neutral, 7 negative claims).",
+      "description": "Reviewers are most positive about handling (73% positive, 8% neutral, 19% negative across 26 claims). The most criticism lands on sensor performance: 34% positive, 28% neutral, 38% negative across 32 claims. Opinion is split on mount compatibility (12 positive, 8 neutral, 6 negative claims).",
       "image": null,
       "url": "https://askmaddi.com/cards/panasonic-gh5/"
     }
