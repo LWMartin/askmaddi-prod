@@ -48,193 +48,6 @@
   "profile_notes": "Landscape bodies — the deliberate INVERSE of the wildlife profile (the wildlife notes explicitly flagged landscape as a needed sibling because its needs invert wildlife's). GATE: require:[] — body-level specs (resolution_mp, iso_native) are sparse in the corpus, so a hard resolution/DR gate would empty the guide; fit is expressed through axis weights. CRUX at 3: sensor_performance — dynamic range (blown skies vs dark foreground, the single most-cited landscape need) and resolution headroom for large prints/cropping both live here. SECONDARY at 2: image_quality (tonality, detail rendering) and build (weather sealing / field durability — landscape shooters work in rain, dust, cold, spray). SUPPORTING at 1: evf_lcd (composing on a tripod, live-view detail check), handling (long hikes with the kit), battery_life (cold-weather long days away from power). Deliberately UNWEIGHTED (0/omitted): autofocus_body, af_performance, burst_buffer (static tripod subjects — the OPPOSITE of wildlife), video_capability, connectivity, color_rendition, stabilization (tripod work) — real but not landscape-body differentiators. gear_class excludes novelty only. DISTINCT-FINGERPRINT CHECK: differs from astro (sensor_performance 3 too, but astro adds evf/battery for dark-field work and omits build-as-crux) chiefly by weighting build=2 for field durability; differs sharply from wildlife by dropping AF/burst entirely. Ratified by Lee 2026-09-15.",
   "ranked": [
     {
-      "card_id": "canon-eos-r6-ii",
-      "display_name": "Canon EOS R6 Mark II",
-      "rankable": true,
-      "score": 6.4587,
-      "mention_boost": 0.0,
-      "rationale": [
-        {
-          "axis": "sensor_performance",
-          "weight": 3,
-          "s": 0.587,
-          "pos": 33,
-          "neg": 6,
-          "total": 46,
-          "confidence": "high",
-          "contested": false,
-          "thin": false,
-          "contribution": 1.7609,
-          "top_sources": [
-            {
-              "source_id": "youtube-christopher-frost-canon-eos-r6-ii-full-camera-review",
-              "url": "https://www.youtube.com/watch?v=Ran8z9CWZUs",
-              "witness": "firsthand",
-              "quote": "which is a wonderful performance really let's push things a little further though at ISO 3200 everything's still looking pretty good it's only really at ISO 6400 that we are really beginning to lose detail ISO 12,800 is …"
-            },
-            {
-              "source_id": "youtube-kensei-akatsu-canon-eos-r6-mark-ii-review-from-lumix-sony-users-perspective",
-              "url": "https://www.youtube.com/watch?v=AqIsmkqKcM0",
-              "witness": "firsthand",
-              "quote": "for a while okay now let's see the Mage quantity so now ISO 400 f1.8 one50 Shadow speed using this tube light this is Canon depiction when I saw the footage from this camera for the first time I believe it was a SE loog …"
-            },
-            {
-              "source_id": "youtube-thecamerastoretv-canon-eos-r6-mark-ii-review",
-              "url": "https://www.youtube.com/watch?v=NNtFJUMppuM",
-              "witness": "firsthand",
-              "quote": "that that's been maintained so when it comes to a camera you can have a great lens a great autofocus system 40 frames per second and some improved ergonomics but really it's the sensor which is making the image is captur…"
-            }
-          ],
-          "axis_display": "Sensor Performance"
-        },
-        {
-          "axis": "image_quality",
-          "weight": 2,
-          "s": 0.8333,
-          "pos": 30,
-          "neg": 0,
-          "total": 36,
-          "confidence": "medium",
-          "contested": false,
-          "thin": false,
-          "contribution": 1.6667,
-          "top_sources": [
-            {
-              "source_id": "youtube-kensei-akatsu-canon-eos-r6-mark-ii-review-from-lumix-sony-users-perspective",
-              "url": "https://www.youtube.com/watch?v=AqIsmkqKcM0",
-              "witness": "firsthand",
-              "quote": "like I said I've never used Canon R series and never colorr the seog footages but as soon as I saw the footage from this camera I immediately recognized like this is Canon's image I can't explain by exact War but the ima…"
-            },
-            {
-              "source_id": "youtube-christopher-frost-canon-eos-r6-ii-full-camera-review",
-              "url": "https://www.youtube.com/watch?v=Ran8z9CWZUs",
-              "witness": "unattested",
-              "quote": "usual nice Canon colors you come to expect impressively the camera's jpeg images are almost as sharp which used to be a weak point of older Canon cameras this is definitely Canon's sharpest 24 map sensor ever let's look …"
-            }
-          ],
-          "axis_display": "Image Quality"
-        },
-        {
-          "axis": "build",
-          "weight": 2,
-          "s": 0.6,
-          "pos": 3,
-          "neg": 0,
-          "total": 5,
-          "confidence": "medium",
-          "contested": false,
-          "thin": true,
-          "contribution": 1.2,
-          "top_sources": [
-            {
-              "source_id": "youtube-thecamerastoretv-canon-eos-r6-mark-ii-review",
-              "url": "https://www.youtube.com/watch?v=NNtFJUMppuM",
-              "witness": "firsthand",
-              "quote": "the build quality of this camera it has some good weather sealing it feels quite durable and it's about 10 grams later than the original yeah they're just like shaving a little bit I don't know um now in terms of media w…"
-            }
-          ],
-          "axis_display": "Build Quality"
-        },
-        {
-          "axis": "evf_lcd",
-          "weight": 1,
-          "s": 0.7143,
-          "pos": 11,
-          "neg": 1,
-          "total": 14,
-          "confidence": "medium",
-          "contested": false,
-          "thin": true,
-          "contribution": 0.7143,
-          "top_sources": [
-            {
-              "source_id": "youtube-thecamerastoretv-canon-eos-r6-mark-ii-review",
-              "url": "https://www.youtube.com/watch?v=NNtFJUMppuM",
-              "witness": "firsthand",
-              "quote": "feature in terms of electronic viewfinder they didn't change the resolution we still have a 3.69 million dot electronic viewfinder good refresh rate it's quite smooth and because this isn't a super high resolution camera…"
-            }
-          ],
-          "axis_display": "EVF & LCD"
-        },
-        {
-          "axis": "handling",
-          "weight": 1,
-          "s": 0.5455,
-          "pos": 23,
-          "neg": 5,
-          "total": 33,
-          "confidence": "high",
-          "contested": false,
-          "thin": false,
-          "contribution": 0.5455,
-          "top_sources": [
-            {
-              "source_id": "youtube-christopher-frost-canon-eos-r6-ii-full-camera-review",
-              "url": "https://www.youtube.com/watch?v=Ran8z9CWZUs",
-              "witness": "firsthand",
-              "quote": "fits beautifully in your hand and its control layout will be instantly familiar to anyone who's used almost any serious Canon camera over the past 10 years or so everything's very well refined although I do wish Canon wo…"
-            },
-            {
-              "source_id": "youtube-kensei-akatsu-canon-eos-r6-mark-ii-review-from-lumix-sony-users-perspective",
-              "url": "https://www.youtube.com/watch?v=AqIsmkqKcM0",
-              "witness": "firsthand",
-              "quote": "dials so they are very different from cameras I usually use like Lumix s 52x Sony uh fx30 but actually it doesn't feel that weird you know never had a r Series in my life but it feels kind of home I think this is super e…"
-            },
-            {
-              "source_id": "youtube-thecamerastoretv-canon-eos-r6-mark-ii-review",
-              "url": "https://www.youtube.com/watch?v=NNtFJUMppuM",
-              "witness": "firsthand",
-              "quote": "of fun with the Canon EOS R6 and this camera steps it up a couple notches when we finally have a production copy of this camera we've had it for some time now which has been great so you've been able to do a portrait ses…"
-            }
-          ],
-          "axis_display": "Handling"
-        },
-        {
-          "axis": "battery_life",
-          "weight": 1,
-          "s": 0.5714,
-          "pos": 10,
-          "neg": 2,
-          "total": 14,
-          "confidence": "medium",
-          "contested": false,
-          "thin": true,
-          "contribution": 0.5714,
-          "top_sources": [
-            {
-              "source_id": "youtube-engadget-canon-eos-r6-ii-review-an-excellent-hybrid-camera-with-few-flaws",
-              "url": "https://www.youtube.com/watch?v=4lCvF9Qv6ZM",
-              "witness": "firsthand",
-              "quote": "is up significantly from 510 shots Max on the R6 to 760 on the r62 I've taken well over 2 000 shots in a day with one battery and shot video for nearly two hours it has microphone and headphone ports as you'd expect ther…"
-            },
-            {
-              "source_id": "youtube-thecamerastoretv-canon-eos-r6-mark-ii-review",
-              "url": "https://www.youtube.com/watch?v=NNtFJUMppuM",
-              "witness": "firsthand",
-              "quote": "because I have so many of them well they're very convenient card format though they're usually priced and they're fast enough now that when it comes to still photography and this camera is a very fast camera which we cou…"
-            },
-            {
-              "source_id": "youtube-christopher-frost-canon-eos-r6-ii-full-camera-review",
-              "url": "https://www.youtube.com/watch?v=Ran8z9CWZUs",
-              "witness": "unattested",
-              "quote": "Canon's legendary LP E6 n Batteries only enough at about 5 to 600 shots or so but that's still good enough for a modern professional mirorless camera overall this camera is very well featured handles beautifully for vide…"
-            }
-          ],
-          "axis_display": "Battery Life"
-        }
-      ],
-      "missing_axes": [],
-      "thin_axes": [
-        "build",
-        "evf_lcd",
-        "battery_life"
-      ],
-      "flags": [
-        "thin (< 15 claims): build, evf_lcd, battery_life"
-      ],
-      "rank": 1
-    },
-    {
       "card_id": "panasonic-lumix-gh5-ii",
       "display_name": "Panasonic Lumix GH5 II",
       "rankable": true,
@@ -439,7 +252,7 @@
       "flags": [
         "thin (< 15 claims): image_quality, build, evf_lcd, handling, battery_life"
       ],
-      "rank": 2
+      "rank": 1
     },
     {
       "card_id": "canon-eos-r1",
@@ -654,6 +467,193 @@
       ],
       "flags": [
         "thin (< 15 claims): build, battery_life"
+      ],
+      "rank": 2
+    },
+    {
+      "card_id": "canon-eos-r6-ii",
+      "display_name": "Canon EOS R6 Mark II",
+      "rankable": true,
+      "score": 5.2413,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "sensor_performance",
+          "weight": 3,
+          "s": 0.3696,
+          "pos": 25,
+          "neg": 8,
+          "total": 46,
+          "confidence": "high",
+          "contested": true,
+          "thin": false,
+          "contribution": 1.1087,
+          "top_sources": [
+            {
+              "source_id": "youtube-christopher-frost-canon-eos-r6-ii-full-camera-review",
+              "url": "https://www.youtube.com/watch?v=Ran8z9CWZUs",
+              "witness": "firsthand",
+              "quote": "which is a wonderful performance really let's push things a little further though at ISO 3200 everything's still looking pretty good it's only really at ISO 6400 that we are really beginning to lose detail ISO 12,800 is …"
+            },
+            {
+              "source_id": "youtube-kensei-akatsu-canon-eos-r6-mark-ii-review-from-lumix-sony-users-perspective",
+              "url": "https://www.youtube.com/watch?v=AqIsmkqKcM0",
+              "witness": "firsthand",
+              "quote": "for a while okay now let's see the Mage quantity so now ISO 400 f1.8 one50 Shadow speed using this tube light this is Canon depiction when I saw the footage from this camera for the first time I believe it was a SE loog …"
+            },
+            {
+              "source_id": "youtube-thecamerastoretv-canon-eos-r6-mark-ii-review",
+              "url": "https://www.youtube.com/watch?v=NNtFJUMppuM",
+              "witness": "firsthand",
+              "quote": "that that's been maintained so when it comes to a camera you can have a great lens a great autofocus system 40 frames per second and some improved ergonomics but really it's the sensor which is making the image is captur…"
+            }
+          ],
+          "axis_display": "Sensor Performance"
+        },
+        {
+          "axis": "image_quality",
+          "weight": 2,
+          "s": 0.7222,
+          "pos": 27,
+          "neg": 1,
+          "total": 36,
+          "confidence": "medium",
+          "contested": false,
+          "thin": false,
+          "contribution": 1.4444,
+          "top_sources": [
+            {
+              "source_id": "youtube-kensei-akatsu-canon-eos-r6-mark-ii-review-from-lumix-sony-users-perspective",
+              "url": "https://www.youtube.com/watch?v=AqIsmkqKcM0",
+              "witness": "firsthand",
+              "quote": "like I said I've never used Canon R series and never colorr the seog footages but as soon as I saw the footage from this camera I immediately recognized like this is Canon's image I can't explain by exact War but the ima…"
+            },
+            {
+              "source_id": "youtube-christopher-frost-canon-eos-r6-ii-full-camera-review",
+              "url": "https://www.youtube.com/watch?v=Ran8z9CWZUs",
+              "witness": "unattested",
+              "quote": "usual nice Canon colors you come to expect impressively the camera's jpeg images are almost as sharp which used to be a weak point of older Canon cameras this is definitely Canon's sharpest 24 map sensor ever let's look …"
+            }
+          ],
+          "axis_display": "Image Quality"
+        },
+        {
+          "axis": "build",
+          "weight": 2,
+          "s": 0.75,
+          "pos": 3,
+          "neg": 0,
+          "total": 4,
+          "confidence": "medium",
+          "contested": false,
+          "thin": true,
+          "contribution": 1.5,
+          "top_sources": [
+            {
+              "source_id": "youtube-thecamerastoretv-canon-eos-r6-mark-ii-review",
+              "url": "https://www.youtube.com/watch?v=NNtFJUMppuM",
+              "witness": "firsthand",
+              "quote": "the build quality of this camera it has some good weather sealing it feels quite durable and it's about 10 grams later than the original yeah they're just like shaving a little bit I don't know um now in terms of media w…"
+            }
+          ],
+          "axis_display": "Build Quality"
+        },
+        {
+          "axis": "evf_lcd",
+          "weight": 1,
+          "s": 0.3846,
+          "pos": 7,
+          "neg": 2,
+          "total": 13,
+          "confidence": "medium",
+          "contested": true,
+          "thin": true,
+          "contribution": 0.3846,
+          "top_sources": [
+            {
+              "source_id": "youtube-thecamerastoretv-canon-eos-r6-mark-ii-review",
+              "url": "https://www.youtube.com/watch?v=NNtFJUMppuM",
+              "witness": "firsthand",
+              "quote": "feature in terms of electronic viewfinder they didn't change the resolution we still have a 3.69 million dot electronic viewfinder good refresh rate it's quite smooth and because this isn't a super high resolution camera…"
+            }
+          ],
+          "axis_display": "EVF & LCD"
+        },
+        {
+          "axis": "handling",
+          "weight": 1,
+          "s": 0.375,
+          "pos": 19,
+          "neg": 7,
+          "total": 32,
+          "confidence": "high",
+          "contested": false,
+          "thin": false,
+          "contribution": 0.375,
+          "top_sources": [
+            {
+              "source_id": "youtube-christopher-frost-canon-eos-r6-ii-full-camera-review",
+              "url": "https://www.youtube.com/watch?v=Ran8z9CWZUs",
+              "witness": "firsthand",
+              "quote": "fits beautifully in your hand and its control layout will be instantly familiar to anyone who's used almost any serious Canon camera over the past 10 years or so everything's very well refined although I do wish Canon wo…"
+            },
+            {
+              "source_id": "youtube-kensei-akatsu-canon-eos-r6-mark-ii-review-from-lumix-sony-users-perspective",
+              "url": "https://www.youtube.com/watch?v=AqIsmkqKcM0",
+              "witness": "firsthand",
+              "quote": "dials so they are very different from cameras I usually use like Lumix s 52x Sony uh fx30 but actually it doesn't feel that weird you know never had a r Series in my life but it feels kind of home I think this is super e…"
+            },
+            {
+              "source_id": "youtube-thecamerastoretv-canon-eos-r6-mark-ii-review",
+              "url": "https://www.youtube.com/watch?v=NNtFJUMppuM",
+              "witness": "firsthand",
+              "quote": "of fun with the Canon EOS R6 and this camera steps it up a couple notches when we finally have a production copy of this camera we've had it for some time now which has been great so you've been able to do a portrait ses…"
+            }
+          ],
+          "axis_display": "Handling"
+        },
+        {
+          "axis": "battery_life",
+          "weight": 1,
+          "s": 0.4286,
+          "pos": 8,
+          "neg": 2,
+          "total": 14,
+          "confidence": "medium",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.4286,
+          "top_sources": [
+            {
+              "source_id": "youtube-engadget-canon-eos-r6-ii-review-an-excellent-hybrid-camera-with-few-flaws",
+              "url": "https://www.youtube.com/watch?v=4lCvF9Qv6ZM",
+              "witness": "firsthand",
+              "quote": "is up significantly from 510 shots Max on the R6 to 760 on the r62 I've taken well over 2 000 shots in a day with one battery and shot video for nearly two hours it has microphone and headphone ports as you'd expect ther…"
+            },
+            {
+              "source_id": "youtube-thecamerastoretv-canon-eos-r6-mark-ii-review",
+              "url": "https://www.youtube.com/watch?v=NNtFJUMppuM",
+              "witness": "firsthand",
+              "quote": "because I have so many of them well they're very convenient card format though they're usually priced and they're fast enough now that when it comes to still photography and this camera is a very fast camera which we cou…"
+            },
+            {
+              "source_id": "youtube-christopher-frost-canon-eos-r6-ii-full-camera-review",
+              "url": "https://www.youtube.com/watch?v=Ran8z9CWZUs",
+              "witness": "unattested",
+              "quote": "Canon's legendary LP E6 n Batteries only enough at about 5 to 600 shots or so but that's still good enough for a modern professional mirorless camera overall this camera is very well featured handles beautifully for vide…"
+            }
+          ],
+          "axis_display": "Battery Life"
+        }
+      ],
+      "missing_axes": [],
+      "thin_axes": [
+        "build",
+        "evf_lcd",
+        "battery_life"
+      ],
+      "flags": [
+        "thin (< 15 claims): build, evf_lcd, battery_life"
       ],
       "rank": 3
     },
@@ -5231,216 +5231,6 @@
       "rank": 26
     },
     {
-      "card_id": "canon-eos-5d",
-      "display_name": "Canon EOS 5D",
-      "rankable": true,
-      "score": 3.2536,
-      "mention_boost": 0.0,
-      "rationale": [
-        {
-          "axis": "sensor_performance",
-          "weight": 3,
-          "s": 0.2381,
-          "pos": 12,
-          "neg": 2,
-          "total": 42,
-          "confidence": "medium",
-          "contested": false,
-          "thin": false,
-          "contribution": 0.7143,
-          "top_sources": [
-            {
-              "source_id": "photoreview-reviews-dslr-cameras-canon-eos-5d",
-              "url": "https://www.photoreview.com.au/reviews/dslr-cameras/canon-eos-5d/",
-              "witness": "unattested",
-              "quote": "&#8216;full frame&#8217; sensor camera, the EOS-1Ds Mark II, it&#8217;s remarkably low."
-            },
-            {
-              "source_id": "web-web-20051003235721id_-http-wwwthe-digital-picturecom80-reviews-canon-eos-5d-",
-              "url": "https://web.archive.org/web/20051003235721id_/http://www.the-digital-picture.com:80/Reviews/Canon-EOS-5D-DSLR-Digital-Camera-Press-Release.aspx",
-              "witness": "unattested",
-              "quote": "Review New Canon EOS 5D is a Premium Digital SLR at an Affordable Price Offering a Full-Frame Sensor with 12.8 Megapixels of Resolution &nbsp; The."
-            },
-            {
-              "source_id": "web-web-20051124065202id_-http-wwwthe-digital-picturecom80-reviews-canon-eos-5d-",
-              "url": "https://web.archive.org/web/20051124065202id_/http://www.the-digital-picture.com:80/Reviews/Canon-EOS-5D-DSLR-Digital-Camera-Press-Release-UK.aspx",
-              "witness": "unattested",
-              "quote": "of in-house CMOS development since the original EOS D30, Canon’s latest CMOS sensor features 12.8 Megapixels, and the same second generation on-chip noise reduction circuitry."
-            }
-          ],
-          "axis_display": "Sensor Performance"
-        },
-        {
-          "axis": "image_quality",
-          "weight": 2,
-          "s": 0.1458,
-          "pos": 10,
-          "neg": 3,
-          "total": 48,
-          "confidence": "medium",
-          "contested": false,
-          "thin": false,
-          "contribution": 0.2917,
-          "top_sources": [
-            {
-              "source_id": "photoreview-reviews-dslr-cameras-canon-eos-5d",
-              "url": "https://www.photoreview.com.au/reviews/dslr-cameras/canon-eos-5d/",
-              "witness": "unattested",
-              "quote": "buffer memory is larger and will hold up to 17 RAW images."
-            },
-            {
-              "source_id": "web-web-20051003235721id_-http-wwwthe-digital-picturecom80-reviews-canon-eos-5d-",
-              "url": "https://web.archive.org/web/20051003235721id_/http://www.the-digital-picture.com:80/Reviews/Canon-EOS-5D-DSLR-Digital-Camera-Press-Release.aspx",
-              "witness": "unattested",
-              "quote": "and natural color reproduction and fast image processing, including an incredible burst performance of 60 Large/Fine JPEGs or 17 RAW images at 3 fps."
-            },
-            {
-              "source_id": "web-web-20051124065202id_-http-wwwthe-digital-picturecom80-reviews-canon-eos-5d-",
-              "url": "https://web.archive.org/web/20051124065202id_/http://www.the-digital-picture.com:80/Reviews/Canon-EOS-5D-DSLR-Digital-Camera-Press-Release-UK.aspx",
-              "witness": "unattested",
-              "quote": "It provides tighter control over depth of field and improves image quality by capturing more light with its large pixels."
-            }
-          ],
-          "axis_display": "Image Quality"
-        },
-        {
-          "axis": "build",
-          "weight": 2,
-          "s": 0.8571,
-          "pos": 6,
-          "neg": 0,
-          "total": 7,
-          "confidence": "medium",
-          "contested": false,
-          "thin": true,
-          "contribution": 1.7143,
-          "top_sources": [
-            {
-              "source_id": "photoreview-reviews-dslr-cameras-canon-eos-5d",
-              "url": "https://www.photoreview.com.au/reviews/dslr-cameras/canon-eos-5d/",
-              "witness": "unattested",
-              "quote": "sealing or a pop-up flash, professional photographers looking for an additional body, wedding and portrait photographers seeking newer technology and higher resolution, and affluent amateurs."
-            },
-            {
-              "source_id": "web-web-20051003235721id_-http-wwwthe-digital-picturecom80-reviews-canon-eos-5d-",
-              "url": "https://web.archive.org/web/20051003235721id_/http://www.the-digital-picture.com:80/Reviews/Canon-EOS-5D-DSLR-Digital-Camera-Press-Release.aspx",
-              "witness": "unattested",
-              "quote": "made from light and highly durable magnesium alloy, this new model is truly a premium camera ."
-            },
-            {
-              "source_id": "web-web-20051124065202id_-http-wwwthe-digital-picturecom80-reviews-canon-eos-5d-",
-              "url": "https://web.archive.org/web/20051124065202id_/http://www.the-digital-picture.com:80/Reviews/Canon-EOS-5D-DSLR-Digital-Camera-Press-Release-UK.aspx",
-              "witness": "unattested",
-              "quote": "with the same magnesium alloy as the camera’s exterior, it has a solid and comfortable hold."
-            }
-          ],
-          "axis_display": "Build Quality"
-        },
-        {
-          "axis": "evf_lcd",
-          "weight": 1,
-          "s": -0.0667,
-          "pos": 0,
-          "neg": 1,
-          "total": 15,
-          "confidence": "medium",
-          "contested": false,
-          "thin": false,
-          "contribution": -0.0667,
-          "top_sources": [
-            {
-              "source_id": "photoreview-reviews-dslr-cameras-canon-eos-5d",
-              "url": "https://www.photoreview.com.au/reviews/dslr-cameras/canon-eos-5d/",
-              "witness": "unattested",
-              "quote": "Another re-designed feature is the viewfinder, which."
-            },
-            {
-              "source_id": "web-web-20051003235721id_-http-wwwthe-digital-picturecom80-reviews-canon-eos-5d-",
-              "url": "https://web.archive.org/web/20051003235721id_/http://www.the-digital-picture.com:80/Reviews/Canon-EOS-5D-DSLR-Digital-Camera-Press-Release.aspx",
-              "witness": "unattested",
-              "quote": "LCD/TFT screen with 230,000 pixels that's viewable even at extreme angles ."
-            },
-            {
-              "source_id": "web-web-20051124065202id_-http-wwwthe-digital-picturecom80-reviews-canon-eos-5d-",
-              "url": "https://web.archive.org/web/20051124065202id_/http://www.the-digital-picture.com:80/Reviews/Canon-EOS-5D-DSLR-Digital-Camera-Press-Release-UK.aspx",
-              "witness": "unattested",
-              "quote": "The improved screen retains brightness and visibility throughout a wide 170?"
-            }
-          ],
-          "axis_display": "EVF & LCD"
-        },
-        {
-          "axis": "handling",
-          "weight": 1,
-          "s": 0.2667,
-          "pos": 5,
-          "neg": 1,
-          "total": 15,
-          "confidence": "medium",
-          "contested": false,
-          "thin": false,
-          "contribution": 0.2667,
-          "top_sources": [
-            {
-              "source_id": "photoreview-reviews-dslr-cameras-canon-eos-5d",
-              "url": "https://www.photoreview.com.au/reviews/dslr-cameras/canon-eos-5d/",
-              "witness": "unattested",
-              "quote": "Its control layout is very similar to the EOS 20D but its body is slightly bulkier."
-            },
-            {
-              "source_id": "web-web-20051124065202id_-http-wwwthe-digital-picturecom80-reviews-canon-eos-5d-",
-              "url": "https://web.archive.org/web/20051124065202id_/http://www.the-digital-picture.com:80/Reviews/Canon-EOS-5D-DSLR-Digital-Camera-Press-Release-UK.aspx",
-              "witness": "unattested",
-              "quote": "be stored and assigned to the C (camera settings) position on the Mode Dial."
-            }
-          ],
-          "axis_display": "Handling"
-        },
-        {
-          "axis": "battery_life",
-          "weight": 1,
-          "s": 0.3333,
-          "pos": 1,
-          "neg": 0,
-          "total": 3,
-          "confidence": "medium",
-          "contested": false,
-          "thin": true,
-          "contribution": 0.3333,
-          "top_sources": [
-            {
-              "source_id": "photoreview-reviews-dslr-cameras-canon-eos-5d",
-              "url": "https://www.photoreview.com.au/reviews/dslr-cameras/canon-eos-5d/",
-              "witness": "unattested",
-              "quote": "The camera powered up and shut down almost instantaneously and."
-            },
-            {
-              "source_id": "web-web-20051003235721id_-http-wwwthe-digital-picturecom80-reviews-canon-eos-5d-",
-              "url": "https://web.archive.org/web/20051003235721id_/http://www.the-digital-picture.com:80/Reviews/Canon-EOS-5D-DSLR-Digital-Camera-Press-Release.aspx",
-              "witness": "unattested",
-              "quote": "The sensor's low power consumption extends battery life and lowers noise ."
-            },
-            {
-              "source_id": "web-web-20051124065202id_-http-wwwthe-digital-picturecom80-reviews-canon-eos-5d-",
-              "url": "https://web.archive.org/web/20051124065202id_/http://www.the-digital-picture.com:80/Reviews/Canon-EOS-5D-DSLR-Digital-Camera-Press-Release-UK.aspx",
-              "witness": "unattested",
-              "quote": "file size, quality, network speed and traffic levels [2] Excluding EF-S lenses [3] When using AA batteries the maximum continuous shooting rate is 2.5fps [4]."
-            }
-          ],
-          "axis_display": "Battery Life"
-        }
-      ],
-      "missing_axes": [],
-      "thin_axes": [
-        "build",
-        "battery_life"
-      ],
-      "flags": [
-        "thin (< 15 claims): build, battery_life"
-      ],
-      "rank": 27
-    },
-    {
       "card_id": "sony-rx10-v",
       "display_name": "Sony RX10 V",
       "rankable": true,
@@ -5653,203 +5443,7 @@
       "flags": [
         "thin (< 15 claims): build"
       ],
-      "rank": 28
-    },
-    {
-      "card_id": "minolta-maxxum-5000",
-      "display_name": "Minolta Maxxum 5000",
-      "rankable": true,
-      "score": 3.2328,
-      "mention_boost": 0.0,
-      "rationale": [
-        {
-          "axis": "sensor_performance",
-          "weight": 3,
-          "s": 0.4,
-          "pos": 3,
-          "neg": 1,
-          "total": 5,
-          "confidence": "medium",
-          "contested": false,
-          "thin": true,
-          "contribution": 1.2,
-          "top_sources": [
-            {
-              "source_id": "youtube-prime-studios-how-to-use-a-minolta-maxxum-5000-35mm-film-camera",
-              "url": "https://www.youtube.com/watch?v=UslYWmBEnyc",
-              "witness": "unattested",
-              "quote": "The Minolta Maxxum 5000 has the ability to read the DX coding information on most rolls of 35mm film."
-            }
-          ],
-          "axis_display": "Sensor Performance"
-        },
-        {
-          "axis": "image_quality",
-          "weight": 2,
-          "s": 0.4,
-          "pos": 3,
-          "neg": 1,
-          "total": 5,
-          "confidence": "medium",
-          "contested": false,
-          "thin": true,
-          "contribution": 0.8,
-          "top_sources": [
-            {
-              "source_id": "youtube-ike-bowers-minolta-maxxum-5000-overview-sporty-and-high-tech",
-              "url": "https://www.youtube.com/watch?v=YXoPjWuc1K8",
-              "witness": "firsthand",
-              "quote": "to really oh if you start to really go into the photos okay i really should end on this photo um because i honestly think this shows the absolute truest potential that this camera can offer um i'd love this photo and i a…"
-            },
-            {
-              "source_id": "youtube-gadget-sphere4-minolta-maxxum-5000-best-renewed-35mm-film-camera-for-beginners",
-              "url": "https://www.youtube.com/watch?v=NVD_FpIWljo",
-              "witness": "unattested",
-              "quote": "The distinct grain, color rendition, and character only 35 film delivers."
-            }
-          ],
-          "axis_display": "Image Quality"
-        },
-        {
-          "axis": "build",
-          "weight": 2,
-          "s": 0.3636,
-          "pos": 6,
-          "neg": 2,
-          "total": 11,
-          "confidence": "medium",
-          "contested": false,
-          "thin": true,
-          "contribution": 0.7273,
-          "top_sources": [
-            {
-              "source_id": "youtube-ike-bowers-minolta-maxxum-5000-overview-sporty-and-high-tech",
-              "url": "https://www.youtube.com/watch?v=YXoPjWuc1K8",
-              "witness": "firsthand",
-              "quote": "but i sure have uh film photography reviews have done very well on my channel so i think that is going to be the primary focus of this channel now so if you don't like it bye because that's mainly what i'm going to be do…"
-            },
-            {
-              "source_id": "youtube-gadget-sphere4-minolta-maxxum-5000-best-renewed-35mm-film-camera-for-beginners",
-              "url": "https://www.youtube.com/watch?v=NVD_FpIWljo",
-              "witness": "unattested",
-              "quote": "Picking up this camera, its build quality feels substantial, a testament to its era."
-            }
-          ],
-          "axis_display": "Build Quality"
-        },
-        {
-          "axis": "evf_lcd",
-          "weight": 1,
-          "s": 0.25,
-          "pos": 2,
-          "neg": 0,
-          "total": 8,
-          "confidence": "medium",
-          "contested": false,
-          "thin": true,
-          "contribution": 0.25,
-          "top_sources": [
-            {
-              "source_id": "youtube-ike-bowers-minolta-maxxum-5000-overview-sporty-and-high-tech",
-              "url": "https://www.youtube.com/watch?v=YXoPjWuc1K8",
-              "witness": "firsthand",
-              "quote": "camera uh and we'll talk about them and then i'll give you guys my honest thoughts about the camera [Music] okay so i have it pulled up on both screens can you see this screen over here no you can't really i have a secon…"
-            },
-            {
-              "source_id": "youtube-mostly-vintage-cameras-how-to-use-a-minolta-5000-af-maxxum-5000",
-              "url": "https://www.youtube.com/watch?v=Uo_Zfhrmdgc",
-              "witness": "firsthand",
-              "quote": "the viewfinder display so it's a little tricky to film if you find the displays but we'll give it a go let's get to the viewfinder camera so here we're in program mode and we can see that it says p for program uh it disp…"
-            },
-            {
-              "source_id": "youtube-gadget-sphere4-minolta-maxxum-5000-best-renewed-35mm-film-camera-for-beginners",
-              "url": "https://www.youtube.com/watch?v=NVD_FpIWljo",
-              "witness": "unattested",
-              "quote": "It features a clear viewfinder, making composition a joy, and controls are intuitively placed."
-            }
-          ],
-          "axis_display": "EVF & LCD"
-        },
-        {
-          "axis": "handling",
-          "weight": 1,
-          "s": 0.5556,
-          "pos": 6,
-          "neg": 1,
-          "total": 9,
-          "confidence": "medium",
-          "contested": false,
-          "thin": true,
-          "contribution": 0.5556,
-          "top_sources": [
-            {
-              "source_id": "youtube-ike-bowers-minolta-maxxum-5000-overview-sporty-and-high-tech",
-              "url": "https://www.youtube.com/watch?v=YXoPjWuc1K8",
-              "witness": "firsthand",
-              "quote": "going to do a nice little walk around get ourselves acquainted with the camera so that's what we're going to do right now okay so first of all you have the lens yeah so you got the lens and then you have this little i'm …"
-            },
-            {
-              "source_id": "youtube-mostly-vintage-cameras-how-to-use-a-minolta-5000-af-maxxum-5000",
-              "url": "https://www.youtube.com/watch?v=Uo_Zfhrmdgc",
-              "witness": "unattested",
-              "quote": "want to call it an alter a series and to put it back on again line the red box up and twist all face back forward so looking at the top plate this is where most of the controls are this particular camera is in uh cosmeti…"
-            },
-            {
-              "source_id": "youtube-prime-studios-how-to-use-a-minolta-maxxum-5000-35mm-film-camera",
-              "url": "https://www.youtube.com/watch?v=UslYWmBEnyc",
-              "witness": "unattested",
-              "quote": "You can switch between these two modes by pressing the “P/M” switch on the top left of the camera."
-            }
-          ],
-          "axis_display": "Handling"
-        },
-        {
-          "axis": "battery_life",
-          "weight": 1,
-          "s": -0.3,
-          "pos": 0,
-          "neg": 3,
-          "total": 10,
-          "confidence": "medium",
-          "contested": false,
-          "thin": true,
-          "contribution": -0.3,
-          "top_sources": [
-            {
-              "source_id": "youtube-ike-bowers-minolta-maxxum-5000-overview-sporty-and-high-tech",
-              "url": "https://www.youtube.com/watch?v=YXoPjWuc1K8",
-              "witness": "firsthand",
-              "quote": "where the batteries go in it takes a lot of triple a's i believe um so that's kind of annoying but you know old tech that's what you got to deal with but yeah that's pretty much everything on this camera there's no built…"
-            },
-            {
-              "source_id": "youtube-steve-a-drehel-minolta-maxxum-5000i",
-              "url": "https://www.youtube.com/watch?v=0gj4rtZV2mY",
-              "witness": "firsthand",
-              "quote": "got the i on it which stands for intelligent you can believe that it's supposed to do all the thinking for you but it had intelligent mode on it too the older one did so like to know what the key is for another bad camer…"
-            },
-            {
-              "source_id": "youtube-mostly-vintage-cameras-how-to-use-a-minolta-5000-af-maxxum-5000",
-              "url": "https://www.youtube.com/watch?v=Uo_Zfhrmdgc",
-              "witness": "unattested",
-              "quote": "other cameras were available and that sort of thing so this is more or less a how to use a minolta 5000 af video so let's get into it and let's start as always with the batteries the battery is set in this compartment he…"
-            }
-          ],
-          "axis_display": "Battery Life"
-        }
-      ],
-      "missing_axes": [],
-      "thin_axes": [
-        "sensor_performance",
-        "image_quality",
-        "build",
-        "evf_lcd",
-        "handling",
-        "battery_life"
-      ],
-      "flags": [
-        "thin (< 15 claims): sensor_performance, image_quality, build, evf_lcd, handling, battery_life"
-      ],
-      "rank": 29
+      "rank": 27
     },
     {
       "card_id": "nikon-d7500",
@@ -6065,7 +5659,7 @@
       "flags": [
         "thin (< 15 claims): build, battery_life"
       ],
-      "rank": 30
+      "rank": 28
     },
     {
       "card_id": "fujifilm-x-e4",
@@ -6280,7 +5874,7 @@
       "flags": [
         "thin (< 15 claims): battery_life"
       ],
-      "rank": 31
+      "rank": 29
     },
     {
       "card_id": "nikon-d810",
@@ -6496,7 +6090,7 @@
       "flags": [
         "thin (< 15 claims): build, battery_life"
       ],
-      "rank": 32
+      "rank": 30
     },
     {
       "card_id": "fujifilm-x-t20",
@@ -6712,7 +6306,7 @@
       "flags": [
         "thin (< 15 claims): build, battery_life"
       ],
-      "rank": 33
+      "rank": 31
     },
     {
       "card_id": "minolta-maxxum-70",
@@ -6889,7 +6483,7 @@
         "missing weighted axes: sensor_performance",
         "thin (< 15 claims): image_quality, build, evf_lcd, handling, battery_life"
       ],
-      "rank": 34
+      "rank": 32
     },
     {
       "card_id": "nikon-fe2",
@@ -7042,7 +6636,7 @@
         "missing weighted axes: sensor_performance, evf_lcd",
         "thin (< 15 claims): image_quality"
       ],
-      "rank": 35
+      "rank": 33
     },
     {
       "card_id": "sony-a7c",
@@ -7253,7 +6847,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 36
+      "rank": 34
     },
     {
       "card_id": "nikon-d3400",
@@ -7472,7 +7066,7 @@
       "flags": [
         "thin (< 15 claims): sensor_performance, image_quality, build, evf_lcd, battery_life"
       ],
-      "rank": 37
+      "rank": 35
     },
     {
       "card_id": "fujifilm-x-t50",
@@ -7683,7 +7277,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 38
+      "rank": 36
     },
     {
       "card_id": "nikon-d780",
@@ -7898,176 +7492,7 @@
       "flags": [
         "thin (< 15 claims): build"
       ],
-      "rank": 39
-    },
-    {
-      "card_id": "sony-a7s",
-      "display_name": "Sony A7S",
-      "rankable": true,
-      "score": 2.8677,
-      "mention_boost": 0.0,
-      "rationale": [
-        {
-          "axis": "sensor_performance",
-          "weight": 3,
-          "s": 0.3016,
-          "pos": 25,
-          "neg": 6,
-          "total": 63,
-          "confidence": "medium",
-          "contested": false,
-          "thin": false,
-          "contribution": 0.9048,
-          "top_sources": [
-            {
-              "source_id": "mirrorlessons-2014-09-10-enjoy-the-light-love-the-dark-the-sony-a7s-full-review",
-              "url": "https://www.mirrorlessons.com/2014/09/10/enjoy-the-light-love-the-dark-the-sony-a7s-full-review/",
-              "witness": "firsthand",
-              "quote": "the camera I had been hoping to see from Sony, a camera that would concentrate less on megapixels and more on other features."
-            },
-            {
-              "source_id": "dxomark-sony-a7s-preview-a-low-resolution-marvel-for-low-light-video",
-              "url": "https://www.dxomark.com/sony-a7s-preview-a-low-resolution-marvel-for-low-light-video/",
-              "witness": "unattested",
-              "quote": "Sony A7S Preview – A low resolution marvel for low-light &amp; video?"
-            },
-            {
-              "source_id": "mirrorlessons-tag-sony-a7s-review",
-              "url": "https://www.mirrorlessons.com/tag/sony-a7s-review/",
-              "witness": "unattested",
-              "quote": "had been hoping to see from Sony, a camera that would concentrate less on megapixels and more on other features."
-            }
-          ],
-          "axis_display": "Sensor Performance"
-        },
-        {
-          "axis": "image_quality",
-          "weight": 2,
-          "s": 0.125,
-          "pos": 6,
-          "neg": 4,
-          "total": 16,
-          "confidence": "low",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.25,
-          "top_sources": [
-            {
-              "source_id": "mirrorlessons-2014-09-10-enjoy-the-light-love-the-dark-the-sony-a7s-full-review",
-              "url": "https://www.mirrorlessons.com/2014/09/10/enjoy-the-light-love-the-dark-the-sony-a7s-full-review/",
-              "witness": "firsthand",
-              "quote": "light and secondly, it produces some of the best image quality I’ve seen on an MILC camera."
-            }
-          ],
-          "axis_display": "Image Quality"
-        },
-        {
-          "axis": "build",
-          "weight": 2,
-          "s": 0.6,
-          "pos": 3,
-          "neg": 0,
-          "total": 5,
-          "confidence": "medium",
-          "contested": false,
-          "thin": true,
-          "contribution": 1.2,
-          "top_sources": [
-            {
-              "source_id": "dxomark-sony-a7s-preview-a-low-resolution-marvel-for-low-light-video",
-              "url": "https://www.dxomark.com/sony-a7s-preview-a-low-resolution-marvel-for-low-light-video/",
-              "witness": "unattested",
-              "quote": "as well as Translucent Mirror DSLRs like the SLT A77 ."
-            },
-            {
-              "source_id": "mirrorlessons-2014-09-10-enjoy-the-light-love-the-dark-the-sony-a7s-full-review",
-              "url": "https://www.mirrorlessons.com/2014/09/10/enjoy-the-light-love-the-dark-the-sony-a7s-full-review/",
-              "witness": "unattested",
-              "quote": "It is solid and makes holding the camera quite comfortable."
-            }
-          ],
-          "axis_display": "Build Quality"
-        },
-        {
-          "axis": "evf_lcd",
-          "weight": 1,
-          "s": 0.1379,
-          "pos": 7,
-          "neg": 3,
-          "total": 29,
-          "confidence": "medium",
-          "contested": false,
-          "thin": false,
-          "contribution": 0.1379,
-          "top_sources": [
-            {
-              "source_id": "dxomark-sony-a7s-preview-a-low-resolution-marvel-for-low-light-video",
-              "url": "https://www.dxomark.com/sony-a7s-preview-a-low-resolution-marvel-for-low-light-video/",
-              "witness": "unattested",
-              "quote": "video mode, there&rsquo;s a tilting LCD screen for waist-level shooting, and alongside the AVCHD codex used on the Sony A7 &amp; A7R cameras, the A7S."
-            },
-            {
-              "source_id": "mirrorlessons-2014-09-10-enjoy-the-light-love-the-dark-the-sony-a7s-full-review",
-              "url": "https://www.mirrorlessons.com/2014/09/10/enjoy-the-light-love-the-dark-the-sony-a7s-full-review/",
-              "witness": "unattested",
-              "quote": "OLED electronic viewfinder with 2,359k dots, approx."
-            }
-          ],
-          "axis_display": "EVF & LCD"
-        },
-        {
-          "axis": "handling",
-          "weight": 1,
-          "s": 0.25,
-          "pos": 6,
-          "neg": 3,
-          "total": 12,
-          "confidence": "low",
-          "contested": false,
-          "thin": true,
-          "contribution": 0.25,
-          "top_sources": [
-            {
-              "source_id": "mirrorlessons-2014-09-10-enjoy-the-light-love-the-dark-the-sony-a7s-full-review",
-              "url": "https://www.mirrorlessons.com/2014/09/10/enjoy-the-light-love-the-dark-the-sony-a7s-full-review/",
-              "witness": "unattested",
-              "quote": "Well first of all, it is a camera that loves."
-            }
-          ],
-          "axis_display": "Handling"
-        },
-        {
-          "axis": "battery_life",
-          "weight": 1,
-          "s": 0.125,
-          "pos": 3,
-          "neg": 2,
-          "total": 8,
-          "confidence": "low",
-          "contested": true,
-          "thin": true,
-          "contribution": 0.125,
-          "top_sources": [
-            {
-              "source_id": "mirrorlessons-2014-09-10-enjoy-the-light-love-the-dark-the-sony-a7s-full-review",
-              "url": "https://www.mirrorlessons.com/2014/09/10/enjoy-the-light-love-the-dark-the-sony-a7s-full-review/",
-              "witness": "unattested",
-              "quote": "The battery life is a weak spot."
-            }
-          ],
-          "axis_display": "Battery Life"
-        }
-      ],
-      "missing_axes": [],
-      "thin_axes": [
-        "build",
-        "handling",
-        "battery_life"
-      ],
-      "flags": [
-        "thin (< 15 claims): build, handling, battery_life"
-      ],
-      "rank": 40
+      "rank": 37
     },
     {
       "card_id": "sony-fx2",
@@ -8214,7 +7639,7 @@
       "flags": [
         "thin (< 15 claims): sensor_performance, image_quality, build, handling, battery_life"
       ],
-      "rank": 41
+      "rank": 38
     },
     {
       "card_id": "fujifilm-x100vi",
@@ -8347,44 +7772,44 @@
         "missing weighted axes: build",
         "thin (< 15 claims): image_quality, handling, battery_life"
       ],
-      "rank": 42
+      "rank": 39
     },
     {
-      "card_id": "canon-eos-r6-mark-iii",
-      "display_name": "Canon EOS R6 Mark III",
+      "card_id": "sony-a7s",
+      "display_name": "Sony A7S",
       "rankable": true,
-      "score": 2.6949,
+      "score": 2.6821,
       "mention_boost": 0.0,
       "rationale": [
         {
           "axis": "sensor_performance",
           "weight": 3,
-          "s": 0.1919,
-          "pos": 40,
-          "neg": 21,
-          "total": 99,
-          "confidence": "high",
-          "contested": true,
+          "s": 0.325,
+          "pos": 16,
+          "neg": 3,
+          "total": 40,
+          "confidence": "medium",
+          "contested": false,
           "thin": false,
-          "contribution": 0.5758,
+          "contribution": 0.975,
           "top_sources": [
             {
-              "source_id": "youtube-vanessa-joy-the-canon-eos-r6-mark-iii-the-game-changer-weve-been-waiting-for",
-              "url": "https://www.youtube.com/watch?v=foxOw5FMkh0",
+              "source_id": "mirrorlessons-2014-09-10-enjoy-the-light-love-the-dark-the-sony-a7s-full-review",
+              "url": "https://www.mirrorlessons.com/2014/09/10/enjoy-the-light-love-the-dark-the-sony-a7s-full-review/",
               "witness": "firsthand",
-              "quote": "Now, I'm shooting this in open gate, so I'm going to be able to film with my full sensor and get both vertical and horizontal cuts from [music] this, which is really going to help me out and make my editor's life a whole…"
+              "quote": "the camera I had been hoping to see from Sony, a camera that would concentrate less on megapixels and more on other features."
             },
             {
-              "source_id": "youtube-canonusa-discover-the-benefits-of-the-eos-r6-mark-iii-with-rudy-winston",
-              "url": "https://www.youtube.com/watch?v=fypen1h3Ez4",
+              "source_id": "dxomark-sony-a7s-preview-a-low-resolution-marvel-for-low-light-video",
+              "url": "https://www.dxomark.com/sony-a7s-preview-a-low-resolution-marvel-for-low-light-video/",
               "witness": "unattested",
-              "quote": "This is not a stacked sensor, but its readout speeds are faster than the previous R6 Mark II, even with a higher pixel count, and rolling shutter distortion is well controlled."
+              "quote": "Sony A7S Preview – A low resolution marvel for low-light &amp; video?"
             },
             {
-              "source_id": "youtube-dustin-abbott-canon-eos-r6-mark-iii-review-the-perfect-midlevel-camera",
-              "url": "https://www.youtube.com/watch?v=J3va9Ss-8uk",
+              "source_id": "mirrorlessons-tag-sony-a7s-review",
+              "url": "https://www.mirrorlessons.com/tag/sony-a7s-review/",
               "witness": "unattested",
-              "quote": "All right, let's take a look at the sensor performance here."
+              "quote": "had been hoping to see from Sony, a camera that would concentrate less on megapixels and more on other features."
             }
           ],
           "axis_display": "Sensor Performance"
@@ -8392,32 +7817,20 @@
         {
           "axis": "image_quality",
           "weight": 2,
-          "s": 0.4789,
-          "pos": 40,
-          "neg": 6,
-          "total": 71,
-          "confidence": "high",
-          "contested": true,
+          "s": 0.1333,
+          "pos": 6,
+          "neg": 4,
+          "total": 15,
+          "confidence": "low",
+          "contested": false,
           "thin": false,
-          "contribution": 0.9577,
+          "contribution": 0.2667,
           "top_sources": [
             {
-              "source_id": "youtube-wex-photo-video-review-the-canon-eos-r6-mark-iii",
-              "url": "https://www.youtube.com/watch?v=zoF5RjkuJqg",
+              "source_id": "mirrorlessons-2014-09-10-enjoy-the-light-love-the-dark-the-sony-a7s-full-review",
+              "url": "https://www.mirrorlessons.com/2014/09/10/enjoy-the-light-love-the-dark-the-sony-a7s-full-review/",
               "witness": "firsthand",
-              "quote": "So, we're actually shooting JPEG."
-            },
-            {
-              "source_id": "youtube-wilkinson-cameras-review-canon-eos-r6-mark-iii-whats-new-and-how-does-it-perform-in-a-re",
-              "url": "https://www.youtube.com/watch?v=lxdr139VSLU",
-              "witness": "firsthand",
-              "quote": "So, we can't zoom into the images and they might not be equal to the final production quality."
-            },
-            {
-              "source_id": "youtube-canonusa-discover-the-benefits-of-the-eos-r6-mark-iii-with-rudy-winston",
-              "url": "https://www.youtube.com/watch?v=fypen1h3Ez4",
-              "witness": "unattested",
-              "quote": "Still images or sharp results in the studio to advanced video productions."
+              "quote": "light and secondly, it produces some of the best image quality I’ve seen on an MILC camera."
             }
           ],
           "axis_display": "Image Quality"
@@ -8425,26 +7838,26 @@
         {
           "axis": "build",
           "weight": 2,
-          "s": 0.3333,
-          "pos": 9,
-          "neg": 3,
-          "total": 18,
-          "confidence": "high",
+          "s": 0.75,
+          "pos": 3,
+          "neg": 0,
+          "total": 4,
+          "confidence": "low",
           "contested": true,
-          "thin": false,
-          "contribution": 0.6667,
+          "thin": true,
+          "contribution": 1.5,
           "top_sources": [
             {
-              "source_id": "youtube-tony-chelsea-northrup-canon-eos-r6-mark-iii-complete-review-32mp-40-fps-7k-video-real-wo",
-              "url": "https://www.youtube.com/watch?v=-xrzYSPNUXs",
-              "witness": "firsthand",
-              "quote": "When I took it out and was taking wildlife pictures, it feels seamless."
+              "source_id": "dxomark-sony-a7s-preview-a-low-resolution-marvel-for-low-light-video",
+              "url": "https://www.dxomark.com/sony-a7s-preview-a-low-resolution-marvel-for-low-light-video/",
+              "witness": "unattested",
+              "quote": "as well as Translucent Mirror DSLRs like the SLT A77 ."
             },
             {
-              "source_id": "youtube-dustin-abbott-canon-eos-r6-mark-iii-review-the-perfect-midlevel-camera",
-              "url": "https://www.youtube.com/watch?v=J3va9Ss-8uk",
+              "source_id": "mirrorlessons-2014-09-10-enjoy-the-light-love-the-dark-the-sony-a7s-full-review",
+              "url": "https://www.mirrorlessons.com/2014/09/10/enjoy-the-light-love-the-dark-the-sony-a7s-full-review/",
               "witness": "unattested",
-              "quote": "Again, a compelling camera there."
+              "quote": "It is solid and makes holding the camera quite comfortable."
             }
           ],
           "axis_display": "Build Quality"
@@ -8452,26 +7865,26 @@
         {
           "axis": "evf_lcd",
           "weight": 1,
-          "s": 0.0278,
-          "pos": 8,
-          "neg": 7,
-          "total": 36,
-          "confidence": "high",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.0278,
+          "s": -0.1429,
+          "pos": 0,
+          "neg": 1,
+          "total": 7,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": -0.1429,
           "top_sources": [
             {
-              "source_id": "youtube-dustin-abbott-canon-eos-r6-mark-iii-review-the-perfect-midlevel-camera",
-              "url": "https://www.youtube.com/watch?v=J3va9Ss-8uk",
+              "source_id": "dxomark-sony-a7s-preview-a-low-resolution-marvel-for-low-light-video",
+              "url": "https://www.dxomark.com/sony-a7s-preview-a-low-resolution-marvel-for-low-light-video/",
               "witness": "unattested",
-              "quote": "Now, as far as some of the basic specifications, the there's not a lot of difference here when it comes to either the LCD or the viewfinder itself."
+              "quote": "video mode, there&rsquo;s a tilting LCD screen for waist-level shooting, and alongside the AVCHD codex used on the Sony A7 &amp; A7R cameras, the A7S."
             },
             {
-              "source_id": "youtube-wilkinson-cameras-review-canon-eos-r6-mark-iii-whats-new-and-how-does-it-perform-in-a-re",
-              "url": "https://www.youtube.com/watch?v=lxdr139VSLU",
+              "source_id": "mirrorlessons-2014-09-10-enjoy-the-light-love-the-dark-the-sony-a7s-full-review",
+              "url": "https://www.mirrorlessons.com/2014/09/10/enjoy-the-light-love-the-dark-the-sony-a7s-full-review/",
               "witness": "unattested",
-              "quote": "The [music] screen fully articulates so you can film or shoot from all angles."
+              "quote": "OLED electronic viewfinder with 2,359k dots, approx."
             }
           ],
           "axis_display": "EVF & LCD"
@@ -8479,32 +7892,20 @@
         {
           "axis": "handling",
           "weight": 1,
-          "s": 0.4324,
-          "pos": 19,
-          "neg": 3,
-          "total": 37,
-          "confidence": "high",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.4324,
+          "s": 0.3333,
+          "pos": 3,
+          "neg": 1,
+          "total": 6,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.3333,
           "top_sources": [
             {
-              "source_id": "youtube-dustin-abbott-canon-eos-r6-mark-iii-review-the-perfect-midlevel-camera",
-              "url": "https://www.youtube.com/watch?v=J3va9Ss-8uk",
-              "witness": "firsthand",
-              "quote": "I appreciate the fact that we have dual setup options and so we can switch between stills and video setup."
-            },
-            {
-              "source_id": "youtube-tony-chelsea-northrup-canon-eos-r6-mark-iii-complete-review-32mp-40-fps-7k-video-real-wo",
-              "url": "https://www.youtube.com/watch?v=-xrzYSPNUXs",
-              "witness": "firsthand",
-              "quote": "Hi, I'm Chelsea and I'm a photographer and a camera gear reviewer and I love to teach make it fun, make it easy to understand."
-            },
-            {
-              "source_id": "youtube-vanessa-joy-the-canon-eos-r6-mark-iii-the-game-changer-weve-been-waiting-for",
-              "url": "https://www.youtube.com/watch?v=foxOw5FMkh0",
-              "witness": "firsthand",
-              "quote": "Most of the time people will ask me like, \"Hey, what camera should I get?\" And usually my response is like, \"Well, what do you photograph?"
+              "source_id": "mirrorlessons-2014-09-10-enjoy-the-light-love-the-dark-the-sony-a7s-full-review",
+              "url": "https://www.mirrorlessons.com/2014/09/10/enjoy-the-light-love-the-dark-the-sony-a7s-full-review/",
+              "witness": "unattested",
+              "quote": "Well first of all, it is a camera that loves."
             }
           ],
           "axis_display": "Handling"
@@ -8512,35 +7913,36 @@
         {
           "axis": "battery_life",
           "weight": 1,
-          "s": 0.0345,
-          "pos": 9,
-          "neg": 8,
-          "total": 29,
-          "confidence": "high",
+          "s": -0.25,
+          "pos": 1,
+          "neg": 2,
+          "total": 4,
+          "confidence": "low",
           "contested": false,
-          "thin": false,
-          "contribution": 0.0345,
+          "thin": true,
+          "contribution": -0.25,
           "top_sources": [
             {
-              "source_id": "youtube-vanessa-joy-the-canon-eos-r6-mark-iii-the-game-changer-weve-been-waiting-for",
-              "url": "https://www.youtube.com/watch?v=foxOw5FMkh0",
-              "witness": "firsthand",
-              "quote": "doesn't have that same type of battery, but because it has a CF Express and SD card slot, it really is bumping up their performance of being able to shoot at 40 frames per second in burst mode for I think it was up to 32…"
-            },
-            {
-              "source_id": "youtube-tony-chelsea-northrup-canon-eos-r6-mark-iii-complete-review-32mp-40-fps-7k-video-real-wo",
-              "url": "https://www.youtube.com/watch?v=-xrzYSPNUXs",
+              "source_id": "mirrorlessons-2014-09-10-enjoy-the-light-love-the-dark-the-sony-a7s-full-review",
+              "url": "https://www.mirrorlessons.com/2014/09/10/enjoy-the-light-love-the-dark-the-sony-a7s-full-review/",
               "witness": "unattested",
-              "quote": "It's got a new battery."
+              "quote": "The battery life is a weak spot."
             }
           ],
           "axis_display": "Battery Life"
         }
       ],
       "missing_axes": [],
-      "thin_axes": [],
-      "flags": [],
-      "rank": 43
+      "thin_axes": [
+        "build",
+        "evf_lcd",
+        "handling",
+        "battery_life"
+      ],
+      "flags": [
+        "thin (< 15 claims): build, evf_lcd, handling, battery_life"
+      ],
+      "rank": 40
     },
     {
       "card_id": "hasselblad-x1d-ii",
@@ -8756,216 +8158,7 @@
       "flags": [
         "thin (< 15 claims): build, battery_life"
       ],
-      "rank": 44
-    },
-    {
-      "card_id": "canon-eos-r50",
-      "display_name": "Canon EOS R50",
-      "rankable": true,
-      "score": 2.6394,
-      "mention_boost": 0.0,
-      "rationale": [
-        {
-          "axis": "sensor_performance",
-          "weight": 3,
-          "s": 0.2,
-          "pos": 15,
-          "neg": 7,
-          "total": 40,
-          "confidence": "high",
-          "contested": false,
-          "thin": false,
-          "contribution": 0.6,
-          "top_sources": [
-            {
-              "source_id": "youtube-christopher-frost-canon-eos-r50-full-camera-review",
-              "url": "https://www.youtube.com/watch?v=YJyeem9SVYM",
-              "witness": "firsthand",
-              "quote": "of resolution which was a weak point of older Canon cameras they are still looking fairly crisp let's look at noise levels now ISO 100 400 is clean at ISO 800 you can see noise creeping into finer details and ISO 1600 is…"
-            },
-            {
-              "source_id": "youtube-dpreview-tv-canon-eos-r50-review",
-              "url": "https://www.youtube.com/watch?v=N83GVsCb7qo",
-              "witness": "firsthand",
-              "quote": "for that although I know some of you out there are probably into like that whole ASMR thing and this is you know making you feel comfortable and going to sleep so considered ASMR I don't know man there's some weirdos out…"
-            },
-            {
-              "source_id": "youtube-gordon-laing-canon-eos-r50-review-best-budget-mirrorless-camera",
-              "url": "https://www.youtube.com/watch?v=CR-XPgBZITI",
-              "witness": "firsthand",
-              "quote": "you here starting at 100 ISO and going all the way up to the highest standard value of 25,600 iso and I'll follow that with the expanded H option of 51,200 I'd say the default noise reduction keeps the images pretty clea…"
-            }
-          ],
-          "axis_display": "Sensor Performance"
-        },
-        {
-          "axis": "image_quality",
-          "weight": 2,
-          "s": 0.5256,
-          "pos": 49,
-          "neg": 8,
-          "total": 78,
-          "confidence": "high",
-          "contested": false,
-          "thin": false,
-          "contribution": 1.0513,
-          "top_sources": [
-            {
-              "source_id": "youtube-christopher-frost-canon-eos-r50-full-camera-review",
-              "url": "https://www.youtube.com/watch?v=YJyeem9SVYM",
-              "witness": "firsthand",
-              "quote": "really quite nice and certainly simple enough let's look at its till image quality now this camera has a 24 map apsc sized sensor as I mentioned as you can see here its raw images capture plenty of fine detail with all t…"
-            },
-            {
-              "source_id": "youtube-ken-rockwell-canon-eos-r50-review-by-ken-rockwell",
-              "url": "https://www.youtube.com/watch?v=e3QNAWWAbsY",
-              "witness": "firsthand",
-              "quote": "this is just how incredibly good the pictures look they're sharp and clear and bold and colorful identical to what I get from my full-frame professional Canon cameras when you shoot them down at ISO 100 which is where yo…"
-            },
-            {
-              "source_id": "youtube-tech-through-the-lens-canon-eos-r50-tutorial-complete-beginner-guide",
-              "url": "https://www.youtube.com/watch?v=ZteCI0D95YY",
-              "witness": "firsthand",
-              "quote": "bunch of options here now this is for JPEG and you can pick a bunch of different sizes I always recommend shooting L with a little curve next to it this is going to give you the best quality jpegs and if you do want to s…"
-            }
-          ],
-          "axis_display": "Image Quality"
-        },
-        {
-          "axis": "build",
-          "weight": 2,
-          "s": 0.2308,
-          "pos": 8,
-          "neg": 5,
-          "total": 13,
-          "confidence": "high",
-          "contested": false,
-          "thin": true,
-          "contribution": 0.4615,
-          "top_sources": [
-            {
-              "source_id": "youtube-ken-rockwell-canon-eos-r50-review-by-ken-rockwell",
-              "url": "https://www.youtube.com/watch?v=e3QNAWWAbsY",
-              "witness": "firsthand",
-              "quote": "much fun to carry around and make such greatl looking pictures okay here's another picture twist my arm look at all the detail in this normally I spot off all the dust on these sorts of pictures just by habit but if I do…"
-            },
-            {
-              "source_id": "youtube-andrew-bentley-6-months-in-the-good-and-the-bad-canon-eos-r50",
-              "url": "https://www.youtube.com/watch?v=YvBqR1eTyIc",
-              "witness": "unattested",
-              "quote": "This style of photo is extremely fun to play around with, especially in a city at night."
-            }
-          ],
-          "axis_display": "Build Quality"
-        },
-        {
-          "axis": "evf_lcd",
-          "weight": 1,
-          "s": 0.4865,
-          "pos": 24,
-          "neg": 6,
-          "total": 37,
-          "confidence": "high",
-          "contested": false,
-          "thin": false,
-          "contribution": 0.4865,
-          "top_sources": [
-            {
-              "source_id": "youtube-dpreview-tv-canon-eos-r50-review",
-              "url": "https://www.youtube.com/watch?v=N83GVsCb7qo",
-              "witness": "firsthand",
-              "quote": "you're using the green auto mode okay so let's talk about displays next now as you would expect from an entry level camera the evf is a 2.36 million dot pretty standard for this price point actually the back panel though…"
-            },
-            {
-              "source_id": "youtube-andrew-bentley-6-months-in-the-good-and-the-bad-canon-eos-r50",
-              "url": "https://www.youtube.com/watch?v=YvBqR1eTyIc",
-              "witness": "unattested",
-              "quote": "Not to mention, there's a flip out screen."
-            },
-            {
-              "source_id": "youtube-gordon-laing-canon-eos-r50-review-best-budget-mirrorless-camera",
-              "url": "https://www.youtube.com/watch?v=CR-XPgBZITI",
-              "witness": "unattested",
-              "quote": "the same 1.62 million dot panel as the R8 and like that model along with the M50 before it it's side hinged and fully articulated allowing you to flip it to Face Forward twist it up and down for unusual angles or fold it…"
-            }
-          ],
-          "axis_display": "EVF & LCD"
-        },
-        {
-          "axis": "handling",
-          "weight": 1,
-          "s": 0.3444,
-          "pos": 44,
-          "neg": 13,
-          "total": 90,
-          "confidence": "high",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.3444,
-          "top_sources": [
-            {
-              "source_id": "youtube-dpreview-tv-canon-eos-r50-review",
-              "url": "https://www.youtube.com/watch?v=N83GVsCb7qo",
-              "witness": "firsthand",
-              "quote": "EOS r or RP but because of that small size I find the grip actually a little bit uncomfortable if you try to hold on to it like you would a regular camera my fingertips are jamming into the body and actually my fingers t…"
-            },
-            {
-              "source_id": "youtube-gordon-laing-canon-eos-r50-review-best-budget-mirrorless-camera",
-              "url": "https://www.youtube.com/watch?v=CR-XPgBZITI",
-              "witness": "firsthand",
-              "quote": "dedicated ISO button and a more traditional finger dial both welcome decisions in my view around the back there's a similar tiny joyad with very clicky feedback making it surprisingly easy to navigate menus despite its s…"
-            },
-            {
-              "source_id": "youtube-ken-rockwell-canon-eos-r50-review-by-ken-rockwell",
-              "url": "https://www.youtube.com/watch?v=e3QNAWWAbsY",
-              "witness": "firsthand",
-              "quote": "things like C modes and automatic modes and other automatic modes for the kind of people actually going to buy this camera you also have no rear control dial that's a little weird for me I'm always used to having a rear …"
-            }
-          ],
-          "axis_display": "Handling"
-        },
-        {
-          "axis": "battery_life",
-          "weight": 1,
-          "s": -0.3043,
-          "pos": 7,
-          "neg": 14,
-          "total": 23,
-          "confidence": "high",
-          "contested": false,
-          "thin": false,
-          "contribution": -0.3043,
-          "top_sources": [
-            {
-              "source_id": "youtube-dpreview-tv-canon-eos-r50-review",
-              "url": "https://www.youtube.com/watch?v=N83GVsCb7qo",
-              "witness": "firsthand",
-              "quote": "see in a lot of their other compact cameras including the EOS r10 and you know battery life on those small batteries it's not great now Canon is giving a lot of emphasis towards using this as an automatic camera in the A…"
-            },
-            {
-              "source_id": "youtube-andrew-bentley-6-months-in-the-good-and-the-bad-canon-eos-r50",
-              "url": "https://www.youtube.com/watch?v=YvBqR1eTyIc",
-              "witness": "unattested",
-              "quote": "The battery lasts 4 days with consistent shooting."
-            },
-            {
-              "source_id": "youtube-christopher-frost-canon-eos-r50-full-camera-review",
-              "url": "https://www.youtube.com/watch?v=YJyeem9SVYM",
-              "witness": "unattested",
-              "quote": "suddenly or seemingly suddenly run out on you be sure to keep a spare battery if you're going on a longer trip and certainly if you're doing video work and the lack of a headphone socket could be a little Annoying to som…"
-            }
-          ],
-          "axis_display": "Battery Life"
-        }
-      ],
-      "missing_axes": [],
-      "thin_axes": [
-        "build"
-      ],
-      "flags": [
-        "thin (< 15 claims): build"
-      ],
-      "rank": 45
+      "rank": 41
     },
     {
       "card_id": "sony-a6300",
@@ -9176,211 +8369,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 46
-    },
-    {
-      "card_id": "dji-osmo-action-4",
-      "display_name": "DJI Osmo Action 4",
-      "rankable": true,
-      "score": 2.517,
-      "mention_boost": 0.0,
-      "rationale": [
-        {
-          "axis": "sensor_performance",
-          "weight": 3,
-          "s": 0.04,
-          "pos": 8,
-          "neg": 7,
-          "total": 25,
-          "confidence": "high",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.12,
-          "top_sources": [
-            {
-              "source_id": "youtube-david-manning-dji-osmo-action-4-watch-this-before-you-buy",
-              "url": "https://www.youtube.com/watch?v=GkCoa4_cEjE",
-              "witness": "firsthand",
-              "quote": "talk more about low light in a second here but check out this shot from the action 4 in a totally dark parking garage that normally would look pretty terrible on any other action camera but this guy it's looking pretty d…"
-            },
-            {
-              "source_id": "youtube-dork-in-the-road-i-love-this-new-motorcycle-camera-dji-osmo-action-4-review",
-              "url": "https://www.youtube.com/watch?v=eD5ndYHUtoI",
-              "witness": "firsthand",
-              "quote": "had it in and out of Shadows at dusk at dawn and the bright heat of the day bright Sun of the day and it always looks really good the camera the auto modes in particular because I'm no photographer this camera has a ton …"
-            },
-            {
-              "source_id": "youtube-matty-dc-collins-dji-osmo-action-4-is-it-still-worth-buying",
-              "url": "https://www.youtube.com/watch?v=rlicbMl1d3w",
-              "witness": "firsthand",
-              "quote": "for the adventure combo a lot of people are talking about how this camera really isn't that good for low light performance and I got to test it in some caves in Turkey so that was a lot of fun it does have like a low lig…"
-            }
-          ],
-          "axis_display": "Sensor Performance"
-        },
-        {
-          "axis": "image_quality",
-          "weight": 2,
-          "s": 0.46,
-          "pos": 29,
-          "neg": 6,
-          "total": 50,
-          "confidence": "high",
-          "contested": false,
-          "thin": false,
-          "contribution": 0.92,
-          "top_sources": [
-            {
-              "source_id": "youtube-air-photography-dji-osmo-action-4-long-term-review",
-              "url": "https://www.youtube.com/watch?v=vs1XLMU1-YE",
-              "witness": "firsthand",
-              "quote": "own color grading the only thing is to be able to make use of that feature you do have to be capturing with the HC codette not a big issue but just something to keep in mind and as far as I'm aware this is the only actio…"
-            },
-            {
-              "source_id": "youtube-dork-in-the-road-i-love-this-new-motorcycle-camera-dji-osmo-action-4-review",
-              "url": "https://www.youtube.com/watch?v=eD5ndYHUtoI",
-              "witness": "firsthand",
-              "quote": "low light performance and it's got the 10 bit and d-log M color which gives you a lot more options if you want to do color grading if you want to mess with that kind of thing I don't so I also appreciate the Auto Options…"
-            },
-            {
-              "source_id": "youtube-matty-dc-collins-dji-osmo-action-4-is-it-still-worth-buying",
-              "url": "https://www.youtube.com/watch?v=rlicbMl1d3w",
-              "witness": "firsthand",
-              "quote": "so if it's daylight say 5500 will definitely do the trick in terms of color mode yes you get normal mode in 10 bit color but what I like to do is shoot in dlog m and this gives me the best dynamic range which is super co…"
-            }
-          ],
-          "axis_display": "Image Quality"
-        },
-        {
-          "axis": "build",
-          "weight": 2,
-          "s": 0.2,
-          "pos": 4,
-          "neg": 2,
-          "total": 10,
-          "confidence": "medium",
-          "contested": true,
-          "thin": true,
-          "contribution": 0.4,
-          "top_sources": [
-            {
-              "source_id": "youtube-air-photography-dji-osmo-action-4-long-term-review",
-              "url": "https://www.youtube.com/watch?v=vs1XLMU1-YE",
-              "witness": "firsthand",
-              "quote": "can get a little bit better feel of how the product performs now this has definitely been my go-to action camera all summer into the fall and even into the winter I find myself s tending to reach for this camera even mor…"
-            },
-            {
-              "source_id": "youtube-air-photography-dji-osmo-action-4-one-year-later-long-term-review",
-              "url": "https://www.youtube.com/watch?v=GHHvrBzdqxE",
-              "witness": "firsthand",
-              "quote": "due to its reliability this camera does not overheat I have yet to have this overheat while filming we know that GoPros can tend to overheat in certain scenarios on top of that it's just Rock Solid it's stable unlike a G…"
-            },
-            {
-              "source_id": "youtube-david-manning-dji-osmo-action-4-watch-this-before-you-buy",
-              "url": "https://www.youtube.com/watch?v=GkCoa4_cEjE",
-              "witness": "firsthand",
-              "quote": "it started raining on me this is not at all in the weather forecast let's go back to the studio we'll sit at the desk we'll talk more about the DJI action 4 oh this thing is good freaking brain about a month ago I made a…"
-            }
-          ],
-          "axis_display": "Build Quality"
-        },
-        {
-          "axis": "evf_lcd",
-          "weight": 1,
-          "s": 0.0,
-          "pos": 1,
-          "neg": 1,
-          "total": 2,
-          "confidence": "low",
-          "contested": true,
-          "thin": true,
-          "contribution": 0.0,
-          "top_sources": [
-            {
-              "source_id": "youtube-tamara-gabriel-is-the-dji-osmo-action-4-still-worth-buying-in-2025",
-              "url": "https://www.youtube.com/watch?v=gPSnzjxpr2E",
-              "witness": "firsthand",
-              "quote": "you can film in low light situations then this is potentially one of those reasons that you might want to avoid it especially if you think you'll be filming quite a lot indoors in dimly lit environments but otherwise whe…"
-            }
-          ],
-          "axis_display": "EVF & LCD"
-        },
-        {
-          "axis": "handling",
-          "weight": 1,
-          "s": 0.6296,
-          "pos": 19,
-          "neg": 2,
-          "total": 27,
-          "confidence": "high",
-          "contested": false,
-          "thin": false,
-          "contribution": 0.6296,
-          "top_sources": [
-            {
-              "source_id": "youtube-air-photography-dji-osmo-action-4-long-term-review",
-              "url": "https://www.youtube.com/watch?v=vs1XLMU1-YE",
-              "witness": "firsthand",
-              "quote": "I like to have minimal equipment with me I don't like to be bogged down with a lot of gear so this whole system is very minimal and in the past when I was filming Outdoors for YouTube I would still use my iPhone which is…"
-            },
-            {
-              "source_id": "youtube-air-photography-dji-osmo-action-4-one-year-later-long-term-review",
-              "url": "https://www.youtube.com/watch?v=GHHvrBzdqxE",
-              "witness": "firsthand",
-              "quote": "the memory card the software running the action for is just stable and reliable you just don't have to worry about that at the end of the day we all want nice footage and the DJ action 4 can capture some really beautiful…"
-            },
-            {
-              "source_id": "youtube-david-manning-dji-osmo-action-4-watch-this-before-you-buy",
-              "url": "https://www.youtube.com/watch?v=GkCoa4_cEjE",
-              "witness": "firsthand",
-              "quote": "temperature sensor cleverly hidden inside of the O when they did that on the action three I was very impressed that they use their own name to hide the color temperature sensor on this side here we still have that quick …"
-            }
-          ],
-          "axis_display": "Handling"
-        },
-        {
-          "axis": "battery_life",
-          "weight": 1,
-          "s": 0.4474,
-          "pos": 22,
-          "neg": 5,
-          "total": 38,
-          "confidence": "high",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.4474,
-          "top_sources": [
-            {
-              "source_id": "dronexl-2024-02-16-dji-osmo-action-4-long-term-review-gopro",
-              "url": "https://dronexl.co/2024/02/16/dji-osmo-action-4-long-term-review-gopro/",
-              "witness": "firsthand",
-              "quote": "fact, I quite often only ever use one battery."
-            },
-            {
-              "source_id": "youtube-air-photography-dji-osmo-action-4-long-term-review",
-              "url": "https://www.youtube.com/watch?v=vs1XLMU1-YE",
-              "witness": "firsthand",
-              "quote": "the lighting is not ideal or even later in the evening Sunset Twi highl light you know you're still going to get a fairly good image another nice feature is the quick charging capability being able to charge it up to 80%…"
-            },
-            {
-              "source_id": "youtube-david-manning-dji-osmo-action-4-watch-this-before-you-buy",
-              "url": "https://www.youtube.com/watch?v=GkCoa4_cEjE",
-              "witness": "firsthand",
-              "quote": "of these cameras with both screens on which is how I shoot them at 24 frames a second and about 75 degrees Fahrenheit I see about 110 to 115 minutes on One battery but because we have that same battery and that same trip…"
-            }
-          ],
-          "axis_display": "Battery Life"
-        }
-      ],
-      "missing_axes": [],
-      "thin_axes": [
-        "build",
-        "evf_lcd"
-      ],
-      "flags": [
-        "thin (< 15 claims): build, evf_lcd"
-      ],
-      "rank": 47
+      "rank": 42
     },
     {
       "card_id": "sony-a7-v",
@@ -9595,7 +8584,7 @@
       "flags": [
         "thin (< 15 claims): build"
       ],
-      "rank": 48
+      "rank": 43
     },
     {
       "card_id": "om-system-om-1-ii",
@@ -9800,7 +8789,7 @@
       "flags": [
         "thin (< 15 claims): build, evf_lcd, battery_life"
       ],
-      "rank": 49
+      "rank": 44
     },
     {
       "card_id": "fujifilm-x-h1",
@@ -10015,7 +9004,7 @@
       "flags": [
         "thin (< 15 claims): build"
       ],
-      "rank": 50
+      "rank": 45
     },
     {
       "card_id": "panasonic-gh5",
@@ -10231,7 +9220,206 @@
       "flags": [
         "thin (< 15 claims): image_quality, build"
       ],
-      "rank": 51
+      "rank": 46
+    },
+    {
+      "card_id": "canon-eos-r6-mark-iii",
+      "display_name": "Canon EOS R6 Mark III",
+      "rankable": true,
+      "score": 2.3881,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "sensor_performance",
+          "weight": 3,
+          "s": 0.2159,
+          "pos": 36,
+          "neg": 17,
+          "total": 88,
+          "confidence": "high",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.6477,
+          "top_sources": [
+            {
+              "source_id": "youtube-vanessa-joy-the-canon-eos-r6-mark-iii-the-game-changer-weve-been-waiting-for",
+              "url": "https://www.youtube.com/watch?v=foxOw5FMkh0",
+              "witness": "firsthand",
+              "quote": "Now, I'm shooting this in open gate, so I'm going to be able to film with my full sensor and get both vertical and horizontal cuts from [music] this, which is really going to help me out and make my editor's life a whole…"
+            },
+            {
+              "source_id": "youtube-wex-photo-video-review-the-canon-eos-r6-mark-iii",
+              "url": "https://www.youtube.com/watch?v=zoF5RjkuJqg",
+              "witness": "firsthand",
+              "quote": "We're going to talk a little bit more about the fact that this is a non-stacked sensor."
+            },
+            {
+              "source_id": "youtube-wilkinson-cameras-review-canon-eos-r6-mark-iii-whats-new-and-how-does-it-perform-in-a-re",
+              "url": "https://www.youtube.com/watch?v=lxdr139VSLU",
+              "witness": "firsthand",
+              "quote": "This is great because it gives you far more flexibility in cropping compared to [music] the R six M I's 24.2 megapixel sensor while still providing a good balance of resolution, speed, and workflow efficiency."
+            }
+          ],
+          "axis_display": "Sensor Performance"
+        },
+        {
+          "axis": "image_quality",
+          "weight": 2,
+          "s": 0.3232,
+          "pos": 35,
+          "neg": 3,
+          "total": 99,
+          "confidence": "high",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.6465,
+          "top_sources": [
+            {
+              "source_id": "youtube-dustin-abbott-canon-eos-r6-mark-iii-review-the-perfect-midlevel-camera",
+              "url": "https://www.youtube.com/watch?v=J3va9Ss-8uk",
+              "witness": "firsthand",
+              "quote": "And so if we take a look here we can see that we've recovered colors all look good."
+            },
+            {
+              "source_id": "youtube-wex-photo-video-review-the-canon-eos-r6-mark-iii",
+              "url": "https://www.youtube.com/watch?v=zoF5RjkuJqg",
+              "witness": "firsthand",
+              "quote": "So, we're actually shooting JPEG."
+            },
+            {
+              "source_id": "youtube-wilkinson-cameras-review-canon-eos-r6-mark-iii-whats-new-and-how-does-it-perform-in-a-re",
+              "url": "https://www.youtube.com/watch?v=lxdr139VSLU",
+              "witness": "firsthand",
+              "quote": "All the images [music] we shot are very good quality."
+            }
+          ],
+          "axis_display": "Image Quality"
+        },
+        {
+          "axis": "build",
+          "weight": 2,
+          "s": 0.5294,
+          "pos": 12,
+          "neg": 3,
+          "total": 17,
+          "confidence": "high",
+          "contested": false,
+          "thin": false,
+          "contribution": 1.0588,
+          "top_sources": [
+            {
+              "source_id": "youtube-dustin-abbott-canon-eos-r6-mark-iii-review-the-perfect-midlevel-camera",
+              "url": "https://www.youtube.com/watch?v=J3va9Ss-8uk",
+              "witness": "firsthand",
+              "quote": "into the actual video side of things you know watch someone like Gerald Undone who that's kind of his focus I'm more at the stills end of the spectrum and but suffice it to say this is a remarkably robust even cine camer…"
+            },
+            {
+              "source_id": "youtube-tony-chelsea-northrup-canon-eos-r6-mark-iii-complete-review-32mp-40-fps-7k-video-real-wo",
+              "url": "https://www.youtube.com/watch?v=-xrzYSPNUXs",
+              "witness": "firsthand",
+              "quote": "When I took it out and was taking wildlife pictures, it feels seamless."
+            }
+          ],
+          "axis_display": "Build Quality"
+        },
+        {
+          "axis": "evf_lcd",
+          "weight": 1,
+          "s": -0.102,
+          "pos": 4,
+          "neg": 9,
+          "total": 49,
+          "confidence": "high",
+          "contested": false,
+          "thin": false,
+          "contribution": -0.102,
+          "top_sources": [
+            {
+              "source_id": "youtube-wilkinson-cameras-review-canon-eos-r6-mark-iii-whats-new-and-how-does-it-perform-in-a-re",
+              "url": "https://www.youtube.com/watch?v=lxdr139VSLU",
+              "witness": "firsthand",
+              "quote": "The EVF and LCD screen is the same size and resolution [music] as the R six M I."
+            },
+            {
+              "source_id": "youtube-dustin-abbott-canon-eos-r6-mark-iii-review-the-perfect-midlevel-camera",
+              "url": "https://www.youtube.com/watch?v=J3va9Ss-8uk",
+              "witness": "unattested",
+              "quote": "Now, as far as some of the basic specifications, the there's not a lot of difference here when it comes to either the LCD or the viewfinder itself."
+            },
+            {
+              "source_id": "youtube-wex-photo-video-review-the-canon-eos-r6-mark-iii",
+              "url": "https://www.youtube.com/watch?v=zoF5RjkuJqg",
+              "witness": "unattested",
+              "quote": "And just to mention as well, a very nice articulating screen which you can articulate forwards in case you are recording yourself."
+            }
+          ],
+          "axis_display": "EVF & LCD"
+        },
+        {
+          "axis": "handling",
+          "weight": 1,
+          "s": 0.28,
+          "pos": 20,
+          "neg": 6,
+          "total": 50,
+          "confidence": "high",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.28,
+          "top_sources": [
+            {
+              "source_id": "youtube-tony-chelsea-northrup-canon-eos-r6-mark-iii-complete-review-32mp-40-fps-7k-video-real-wo",
+              "url": "https://www.youtube.com/watch?v=-xrzYSPNUXs",
+              "witness": "firsthand",
+              "quote": "Hi, I'm Chelsea and I'm a photographer and a camera gear reviewer and I love to teach make it fun, make it easy to understand."
+            },
+            {
+              "source_id": "youtube-vanessa-joy-the-canon-eos-r6-mark-iii-the-game-changer-weve-been-waiting-for",
+              "url": "https://www.youtube.com/watch?v=foxOw5FMkh0",
+              "witness": "firsthand",
+              "quote": "Most of the time people will ask me like, \"Hey, what camera should I get?\" And usually my response is like, \"Well, what do you photograph?"
+            },
+            {
+              "source_id": "youtube-wex-photo-video-review-the-canon-eos-r6-mark-iii",
+              "url": "https://www.youtube.com/watch?v=zoF5RjkuJqg",
+              "witness": "firsthand",
+              "quote": "So, let's talk a little bit about the controls around the camera, which I'm sure many of you will be very interested in to see if anything has changed or changed drastically."
+            }
+          ],
+          "axis_display": "Handling"
+        },
+        {
+          "axis": "battery_life",
+          "weight": 1,
+          "s": -0.1429,
+          "pos": 5,
+          "neg": 9,
+          "total": 28,
+          "confidence": "high",
+          "contested": true,
+          "thin": false,
+          "contribution": -0.1429,
+          "top_sources": [
+            {
+              "source_id": "youtube-wilkinson-cameras-review-canon-eos-r6-mark-iii-whats-new-and-how-does-it-perform-in-a-re",
+              "url": "https://www.youtube.com/watch?v=lxdr139VSLU",
+              "witness": "firsthand",
+              "quote": "And speaking of power, we know that the BGR20 battery grip from the R52 is going to be compatible with this camera as well."
+            },
+            {
+              "source_id": "youtube-tony-chelsea-northrup-canon-eos-r6-mark-iii-complete-review-32mp-40-fps-7k-video-real-wo",
+              "url": "https://www.youtube.com/watch?v=-xrzYSPNUXs",
+              "witness": "unattested",
+              "quote": "It's got a new battery."
+            }
+          ],
+          "axis_display": "Battery Life"
+        }
+      ],
+      "missing_axes": [],
+      "thin_axes": [],
+      "flags": [],
+      "rank": 47
     },
     {
       "card_id": "fujifilm-x-pro2",
@@ -10429,7 +9617,7 @@
       "flags": [
         "thin (< 15 claims): build, battery_life"
       ],
-      "rank": 52
+      "rank": 48
     },
     {
       "card_id": "nikon-d800",
@@ -10640,7 +9828,219 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 53
+      "rank": 49
+    },
+    {
+      "card_id": "canon-eos-5d",
+      "display_name": "Canon EOS 5D",
+      "rankable": true,
+      "score": 2.2936,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "sensor_performance",
+          "weight": 3,
+          "s": 0.087,
+          "pos": 4,
+          "neg": 2,
+          "total": 23,
+          "confidence": "medium",
+          "contested": false,
+          "thin": false,
+          "contribution": 0.2609,
+          "top_sources": [
+            {
+              "source_id": "photoreview-reviews-dslr-cameras-canon-eos-5d",
+              "url": "https://www.photoreview.com.au/reviews/dslr-cameras/canon-eos-5d/",
+              "witness": "unattested",
+              "quote": "&#8216;full frame&#8217; sensor camera, the EOS-1Ds Mark II, it&#8217;s remarkably low."
+            },
+            {
+              "source_id": "web-web-20051003235721id_-http-wwwthe-digital-picturecom80-reviews-canon-eos-5d-",
+              "url": "https://web.archive.org/web/20051003235721id_/http://www.the-digital-picture.com:80/Reviews/Canon-EOS-5D-DSLR-Digital-Camera-Press-Release.aspx",
+              "witness": "unattested",
+              "quote": "Review New Canon EOS 5D is a Premium Digital SLR at an Affordable Price Offering a Full-Frame Sensor with 12.8 Megapixels of Resolution &nbsp; The."
+            },
+            {
+              "source_id": "web-web-20051124065202id_-http-wwwthe-digital-picturecom80-reviews-canon-eos-5d-",
+              "url": "https://web.archive.org/web/20051124065202id_/http://www.the-digital-picture.com:80/Reviews/Canon-EOS-5D-DSLR-Digital-Camera-Press-Release-UK.aspx",
+              "witness": "unattested",
+              "quote": "of in-house CMOS development since the original EOS D30, Canon’s latest CMOS sensor features 12.8 Megapixels, and the same second generation on-chip noise reduction circuitry."
+            }
+          ],
+          "axis_display": "Sensor Performance"
+        },
+        {
+          "axis": "image_quality",
+          "weight": 2,
+          "s": 0.1053,
+          "pos": 6,
+          "neg": 2,
+          "total": 38,
+          "confidence": "medium",
+          "contested": false,
+          "thin": false,
+          "contribution": 0.2105,
+          "top_sources": [
+            {
+              "source_id": "photoreview-reviews-dslr-cameras-canon-eos-5d",
+              "url": "https://www.photoreview.com.au/reviews/dslr-cameras/canon-eos-5d/",
+              "witness": "unattested",
+              "quote": "buffer memory is larger and will hold up to 17 RAW images."
+            },
+            {
+              "source_id": "web-web-20051003235721id_-http-wwwthe-digital-picturecom80-reviews-canon-eos-5d-",
+              "url": "https://web.archive.org/web/20051003235721id_/http://www.the-digital-picture.com:80/Reviews/Canon-EOS-5D-DSLR-Digital-Camera-Press-Release.aspx",
+              "witness": "unattested",
+              "quote": "and natural color reproduction and fast image processing, including an incredible burst performance of 60 Large/Fine JPEGs or 17 RAW images at 3 fps."
+            },
+            {
+              "source_id": "web-web-20051124065202id_-http-wwwthe-digital-picturecom80-reviews-canon-eos-5d-",
+              "url": "https://web.archive.org/web/20051124065202id_/http://www.the-digital-picture.com:80/Reviews/Canon-EOS-5D-DSLR-Digital-Camera-Press-Release-UK.aspx",
+              "witness": "unattested",
+              "quote": "It provides tighter control over depth of field and improves image quality by capturing more light with its large pixels."
+            }
+          ],
+          "axis_display": "Image Quality"
+        },
+        {
+          "axis": "build",
+          "weight": 2,
+          "s": 0.8,
+          "pos": 4,
+          "neg": 0,
+          "total": 5,
+          "confidence": "medium",
+          "contested": false,
+          "thin": true,
+          "contribution": 1.6,
+          "top_sources": [
+            {
+              "source_id": "photoreview-reviews-dslr-cameras-canon-eos-5d",
+              "url": "https://www.photoreview.com.au/reviews/dslr-cameras/canon-eos-5d/",
+              "witness": "unattested",
+              "quote": "sealing or a pop-up flash, professional photographers looking for an additional body, wedding and portrait photographers seeking newer technology and higher resolution, and affluent amateurs."
+            },
+            {
+              "source_id": "web-web-20051003235721id_-http-wwwthe-digital-picturecom80-reviews-canon-eos-5d-",
+              "url": "https://web.archive.org/web/20051003235721id_/http://www.the-digital-picture.com:80/Reviews/Canon-EOS-5D-DSLR-Digital-Camera-Press-Release.aspx",
+              "witness": "unattested",
+              "quote": "made from light and highly durable magnesium alloy, this new model is truly a premium camera ."
+            },
+            {
+              "source_id": "web-web-20051124065202id_-http-wwwthe-digital-picturecom80-reviews-canon-eos-5d-",
+              "url": "https://web.archive.org/web/20051124065202id_/http://www.the-digital-picture.com:80/Reviews/Canon-EOS-5D-DSLR-Digital-Camera-Press-Release-UK.aspx",
+              "witness": "unattested",
+              "quote": "with the same magnesium alloy as the camera’s exterior, it has a solid and comfortable hold."
+            }
+          ],
+          "axis_display": "Build Quality"
+        },
+        {
+          "axis": "evf_lcd",
+          "weight": 1,
+          "s": -0.1111,
+          "pos": 0,
+          "neg": 1,
+          "total": 9,
+          "confidence": "medium",
+          "contested": false,
+          "thin": true,
+          "contribution": -0.1111,
+          "top_sources": [
+            {
+              "source_id": "photoreview-reviews-dslr-cameras-canon-eos-5d",
+              "url": "https://www.photoreview.com.au/reviews/dslr-cameras/canon-eos-5d/",
+              "witness": "unattested",
+              "quote": "Another re-designed feature is the viewfinder, which."
+            },
+            {
+              "source_id": "web-web-20051003235721id_-http-wwwthe-digital-picturecom80-reviews-canon-eos-5d-",
+              "url": "https://web.archive.org/web/20051003235721id_/http://www.the-digital-picture.com:80/Reviews/Canon-EOS-5D-DSLR-Digital-Camera-Press-Release.aspx",
+              "witness": "unattested",
+              "quote": "LCD/TFT screen with 230,000 pixels that's viewable even at extreme angles ."
+            },
+            {
+              "source_id": "web-web-20051124065202id_-http-wwwthe-digital-picturecom80-reviews-canon-eos-5d-",
+              "url": "https://web.archive.org/web/20051124065202id_/http://www.the-digital-picture.com:80/Reviews/Canon-EOS-5D-DSLR-Digital-Camera-Press-Release-UK.aspx",
+              "witness": "unattested",
+              "quote": "The improved screen retains brightness and visibility throughout a wide 170?"
+            }
+          ],
+          "axis_display": "EVF & LCD"
+        },
+        {
+          "axis": "handling",
+          "weight": 1,
+          "s": 0.0,
+          "pos": 1,
+          "neg": 1,
+          "total": 8,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.0,
+          "top_sources": [
+            {
+              "source_id": "photoreview-reviews-dslr-cameras-canon-eos-5d",
+              "url": "https://www.photoreview.com.au/reviews/dslr-cameras/canon-eos-5d/",
+              "witness": "unattested",
+              "quote": "Its control layout is very similar to the EOS 20D but its body is slightly bulkier."
+            },
+            {
+              "source_id": "web-web-20051124065202id_-http-wwwthe-digital-picturecom80-reviews-canon-eos-5d-",
+              "url": "https://web.archive.org/web/20051124065202id_/http://www.the-digital-picture.com:80/Reviews/Canon-EOS-5D-DSLR-Digital-Camera-Press-Release-UK.aspx",
+              "witness": "unattested",
+              "quote": "be stored and assigned to the C (camera settings) position on the Mode Dial."
+            }
+          ],
+          "axis_display": "Handling"
+        },
+        {
+          "axis": "battery_life",
+          "weight": 1,
+          "s": 0.3333,
+          "pos": 1,
+          "neg": 0,
+          "total": 3,
+          "confidence": "medium",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.3333,
+          "top_sources": [
+            {
+              "source_id": "photoreview-reviews-dslr-cameras-canon-eos-5d",
+              "url": "https://www.photoreview.com.au/reviews/dslr-cameras/canon-eos-5d/",
+              "witness": "unattested",
+              "quote": "The camera powered up and shut down almost instantaneously and."
+            },
+            {
+              "source_id": "web-web-20051003235721id_-http-wwwthe-digital-picturecom80-reviews-canon-eos-5d-",
+              "url": "https://web.archive.org/web/20051003235721id_/http://www.the-digital-picture.com:80/Reviews/Canon-EOS-5D-DSLR-Digital-Camera-Press-Release.aspx",
+              "witness": "unattested",
+              "quote": "The sensor's low power consumption extends battery life and lowers noise ."
+            },
+            {
+              "source_id": "web-web-20051124065202id_-http-wwwthe-digital-picturecom80-reviews-canon-eos-5d-",
+              "url": "https://web.archive.org/web/20051124065202id_/http://www.the-digital-picture.com:80/Reviews/Canon-EOS-5D-DSLR-Digital-Camera-Press-Release-UK.aspx",
+              "witness": "unattested",
+              "quote": "file size, quality, network speed and traffic levels [2] Excluding EF-S lenses [3] When using AA batteries the maximum continuous shooting rate is 2.5fps [4]."
+            }
+          ],
+          "axis_display": "Battery Life"
+        }
+      ],
+      "missing_axes": [],
+      "thin_axes": [
+        "build",
+        "evf_lcd",
+        "handling",
+        "battery_life"
+      ],
+      "flags": [
+        "thin (< 15 claims): build, evf_lcd, handling, battery_life"
+      ],
+      "rank": 50
     },
     {
       "card_id": "panasonic-gh2",
@@ -10857,7 +10257,7 @@
       "flags": [
         "thin (< 15 claims): image_quality, build, battery_life"
       ],
-      "rank": 54
+      "rank": 51
     },
     {
       "card_id": "om-system-om-5",
@@ -11072,7 +10472,7 @@
       "flags": [
         "thin (< 15 claims): battery_life"
       ],
-      "rank": 55
+      "rank": 52
     },
     {
       "card_id": "nikon-z70",
@@ -11288,7 +10688,7 @@
       "flags": [
         "thin (< 15 claims): build, battery_life"
       ],
-      "rank": 56
+      "rank": 53
     },
     {
       "card_id": "nikon-z6-iii",
@@ -11503,7 +10903,7 @@
       "flags": [
         "thin (< 15 claims): build"
       ],
-      "rank": 57
+      "rank": 54
     },
     {
       "card_id": "canon-eos-550d",
@@ -11718,7 +11118,7 @@
       "flags": [
         "thin (< 15 claims): build"
       ],
-      "rank": 58
+      "rank": 55
     },
     {
       "card_id": "fujifilm-x-e5",
@@ -11929,7 +11329,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 59
+      "rank": 56
     },
     {
       "card_id": "hasselblad-500-cm",
@@ -12084,7 +11484,7 @@
         "missing weighted axes: sensor_performance, evf_lcd",
         "thin (< 15 claims): image_quality, handling, battery_life"
       ],
-      "rank": 60
+      "rank": 57
     },
     {
       "card_id": "canon-eos-r5-c",
@@ -12300,7 +11700,7 @@
       "flags": [
         "thin (< 15 claims): build, evf_lcd"
       ],
-      "rank": 61
+      "rank": 58
     },
     {
       "card_id": "nikon-z50-ii",
@@ -12511,7 +11911,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 62
+      "rank": 59
     },
     {
       "card_id": "canon-eos-250d",
@@ -12693,7 +12093,7 @@
       "flags": [
         "thin (< 15 claims): sensor_performance, image_quality, build, battery_life"
       ],
-      "rank": 63
+      "rank": 60
     },
     {
       "card_id": "fujifilm-x-t1",
@@ -12874,7 +12274,7 @@
       "flags": [
         "thin (< 15 claims): image_quality, build, battery_life"
       ],
-      "rank": 64
+      "rank": 61
     },
     {
       "card_id": "fujifilm-x-t30",
@@ -13091,7 +12491,7 @@
       "flags": [
         "thin (< 15 claims): sensor_performance, build, battery_life"
       ],
-      "rank": 65
+      "rank": 62
     },
     {
       "card_id": "nikon-z5",
@@ -13301,7 +12701,7 @@
       "flags": [
         "thin (< 15 claims): build, battery_life"
       ],
-      "rank": 66
+      "rank": 63
     },
     {
       "card_id": "canon-powershot-sd800",
@@ -13477,7 +12877,7 @@
       "flags": [
         "thin (< 15 claims): sensor_performance, build, handling, battery_life"
       ],
-      "rank": 67
+      "rank": 64
     },
     {
       "card_id": "canon-powershot-s3",
@@ -13612,7 +13012,7 @@
         "missing weighted axes: evf_lcd",
         "thin (< 15 claims): sensor_performance, image_quality, build, handling, battery_life"
       ],
-      "rank": 68
+      "rank": 65
     },
     {
       "card_id": "sony-fx3",
@@ -13823,7 +13223,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 69
+      "rank": 66
     },
     {
       "card_id": "canon-powershot-sx70",
@@ -14022,7 +13422,7 @@
       "flags": [
         "thin (< 15 claims): image_quality, build, battery_life"
       ],
-      "rank": 70
+      "rank": 67
     },
     {
       "card_id": "fujifilm-x100v",
@@ -14233,7 +13633,7 @@
       "flags": [
         "thin (< 15 claims): sensor_performance, build, battery_life"
       ],
-      "rank": 71
+      "rank": 68
     },
     {
       "card_id": "canon-powershot-s95",
@@ -14413,7 +13813,203 @@
         "missing weighted axes: evf_lcd",
         "thin (< 15 claims): build, battery_life"
       ],
-      "rank": 72
+      "rank": 69
+    },
+    {
+      "card_id": "minolta-maxxum-5000",
+      "display_name": "Minolta Maxxum 5000",
+      "rankable": true,
+      "score": 1.6667,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "sensor_performance",
+          "weight": 3,
+          "s": 0.0,
+          "pos": 0,
+          "neg": 0,
+          "total": 1,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.0,
+          "top_sources": [
+            {
+              "source_id": "youtube-prime-studios-how-to-use-a-minolta-maxxum-5000-35mm-film-camera",
+              "url": "https://www.youtube.com/watch?v=UslYWmBEnyc",
+              "witness": "unattested",
+              "quote": "The Minolta Maxxum 5000 has the ability to read the DX coding information on most rolls of 35mm film."
+            }
+          ],
+          "axis_display": "Sensor Performance"
+        },
+        {
+          "axis": "image_quality",
+          "weight": 2,
+          "s": 0.3333,
+          "pos": 2,
+          "neg": 1,
+          "total": 3,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.6667,
+          "top_sources": [
+            {
+              "source_id": "youtube-ike-bowers-minolta-maxxum-5000-overview-sporty-and-high-tech",
+              "url": "https://www.youtube.com/watch?v=YXoPjWuc1K8",
+              "witness": "firsthand",
+              "quote": "to really oh if you start to really go into the photos okay i really should end on this photo um because i honestly think this shows the absolute truest potential that this camera can offer um i'd love this photo and i a…"
+            },
+            {
+              "source_id": "youtube-gadget-sphere4-minolta-maxxum-5000-best-renewed-35mm-film-camera-for-beginners",
+              "url": "https://www.youtube.com/watch?v=NVD_FpIWljo",
+              "witness": "unattested",
+              "quote": "The distinct grain, color rendition, and character only 35 film delivers."
+            }
+          ],
+          "axis_display": "Image Quality"
+        },
+        {
+          "axis": "build",
+          "weight": 2,
+          "s": 0.3333,
+          "pos": 1,
+          "neg": 0,
+          "total": 3,
+          "confidence": "low",
+          "contested": true,
+          "thin": true,
+          "contribution": 0.6667,
+          "top_sources": [
+            {
+              "source_id": "youtube-ike-bowers-minolta-maxxum-5000-overview-sporty-and-high-tech",
+              "url": "https://www.youtube.com/watch?v=YXoPjWuc1K8",
+              "witness": "firsthand",
+              "quote": "but i sure have uh film photography reviews have done very well on my channel so i think that is going to be the primary focus of this channel now so if you don't like it bye because that's mainly what i'm going to be do…"
+            },
+            {
+              "source_id": "youtube-gadget-sphere4-minolta-maxxum-5000-best-renewed-35mm-film-camera-for-beginners",
+              "url": "https://www.youtube.com/watch?v=NVD_FpIWljo",
+              "witness": "unattested",
+              "quote": "Picking up this camera, its build quality feels substantial, a testament to its era."
+            }
+          ],
+          "axis_display": "Build Quality"
+        },
+        {
+          "axis": "evf_lcd",
+          "weight": 1,
+          "s": 0.125,
+          "pos": 1,
+          "neg": 0,
+          "total": 8,
+          "confidence": "medium",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.125,
+          "top_sources": [
+            {
+              "source_id": "youtube-ike-bowers-minolta-maxxum-5000-overview-sporty-and-high-tech",
+              "url": "https://www.youtube.com/watch?v=YXoPjWuc1K8",
+              "witness": "firsthand",
+              "quote": "camera uh and we'll talk about them and then i'll give you guys my honest thoughts about the camera [Music] okay so i have it pulled up on both screens can you see this screen over here no you can't really i have a secon…"
+            },
+            {
+              "source_id": "youtube-mostly-vintage-cameras-how-to-use-a-minolta-5000-af-maxxum-5000",
+              "url": "https://www.youtube.com/watch?v=Uo_Zfhrmdgc",
+              "witness": "firsthand",
+              "quote": "the viewfinder display so it's a little tricky to film if you find the displays but we'll give it a go let's get to the viewfinder camera so here we're in program mode and we can see that it says p for program uh it disp…"
+            },
+            {
+              "source_id": "youtube-gadget-sphere4-minolta-maxxum-5000-best-renewed-35mm-film-camera-for-beginners",
+              "url": "https://www.youtube.com/watch?v=NVD_FpIWljo",
+              "witness": "unattested",
+              "quote": "It features a clear viewfinder, making composition a joy, and controls are intuitively placed."
+            }
+          ],
+          "axis_display": "EVF & LCD"
+        },
+        {
+          "axis": "handling",
+          "weight": 1,
+          "s": 0.3333,
+          "pos": 3,
+          "neg": 1,
+          "total": 6,
+          "confidence": "medium",
+          "contested": true,
+          "thin": true,
+          "contribution": 0.3333,
+          "top_sources": [
+            {
+              "source_id": "youtube-ike-bowers-minolta-maxxum-5000-overview-sporty-and-high-tech",
+              "url": "https://www.youtube.com/watch?v=YXoPjWuc1K8",
+              "witness": "firsthand",
+              "quote": "going to do a nice little walk around get ourselves acquainted with the camera so that's what we're going to do right now okay so first of all you have the lens yeah so you got the lens and then you have this little i'm …"
+            },
+            {
+              "source_id": "youtube-mostly-vintage-cameras-how-to-use-a-minolta-5000-af-maxxum-5000",
+              "url": "https://www.youtube.com/watch?v=Uo_Zfhrmdgc",
+              "witness": "unattested",
+              "quote": "want to call it an alter a series and to put it back on again line the red box up and twist all face back forward so looking at the top plate this is where most of the controls are this particular camera is in uh cosmeti…"
+            },
+            {
+              "source_id": "youtube-prime-studios-how-to-use-a-minolta-maxxum-5000-35mm-film-camera",
+              "url": "https://www.youtube.com/watch?v=UslYWmBEnyc",
+              "witness": "unattested",
+              "quote": "You can switch between these two modes by pressing the “P/M” switch on the top left of the camera."
+            }
+          ],
+          "axis_display": "Handling"
+        },
+        {
+          "axis": "battery_life",
+          "weight": 1,
+          "s": -0.125,
+          "pos": 0,
+          "neg": 1,
+          "total": 8,
+          "confidence": "medium",
+          "contested": false,
+          "thin": true,
+          "contribution": -0.125,
+          "top_sources": [
+            {
+              "source_id": "youtube-ike-bowers-minolta-maxxum-5000-overview-sporty-and-high-tech",
+              "url": "https://www.youtube.com/watch?v=YXoPjWuc1K8",
+              "witness": "firsthand",
+              "quote": "where the batteries go in it takes a lot of triple a's i believe um so that's kind of annoying but you know old tech that's what you got to deal with but yeah that's pretty much everything on this camera there's no built…"
+            },
+            {
+              "source_id": "youtube-steve-a-drehel-minolta-maxxum-5000i",
+              "url": "https://www.youtube.com/watch?v=0gj4rtZV2mY",
+              "witness": "firsthand",
+              "quote": "got the i on it which stands for intelligent you can believe that it's supposed to do all the thinking for you but it had intelligent mode on it too the older one did so like to know what the key is for another bad camer…"
+            },
+            {
+              "source_id": "youtube-mostly-vintage-cameras-how-to-use-a-minolta-5000-af-maxxum-5000",
+              "url": "https://www.youtube.com/watch?v=Uo_Zfhrmdgc",
+              "witness": "unattested",
+              "quote": "other cameras were available and that sort of thing so this is more or less a how to use a minolta 5000 af video so let's get into it and let's start as always with the batteries the battery is set in this compartment he…"
+            }
+          ],
+          "axis_display": "Battery Life"
+        }
+      ],
+      "missing_axes": [],
+      "thin_axes": [
+        "sensor_performance",
+        "image_quality",
+        "build",
+        "evf_lcd",
+        "handling",
+        "battery_life"
+      ],
+      "flags": [
+        "thin (< 15 claims): sensor_performance, image_quality, build, evf_lcd, handling, battery_life"
+      ],
+      "rank": 70
     },
     {
       "card_id": "canon-powershot-v1",
@@ -14595,7 +14191,7 @@
       "flags": [
         "missing weighted axes: evf_lcd"
       ],
-      "rank": 73
+      "rank": 71
     },
     {
       "card_id": "fujifilm-x-t4",
@@ -14806,7 +14402,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 74
+      "rank": 72
     },
     {
       "card_id": "panasonic-lumix-gh6",
@@ -15021,7 +14617,7 @@
       "flags": [
         "thin (< 15 claims): build"
       ],
-      "rank": 75
+      "rank": 73
     },
     {
       "card_id": "sony-a7r-vi",
@@ -15236,7 +14832,7 @@
       "flags": [
         "thin (< 15 claims): build"
       ],
-      "rank": 76
+      "rank": 74
     },
     {
       "card_id": "sony-a6600",
@@ -15425,7 +15021,7 @@
       "flags": [
         "thin (< 15 claims): image_quality, build, evf_lcd, handling, battery_life"
       ],
-      "rank": 77
+      "rank": 75
     },
     {
       "card_id": "sony-rx100-v",
@@ -15604,7 +15200,7 @@
       "flags": [
         "thin (< 15 claims): build"
       ],
-      "rank": 78
+      "rank": 76
     },
     {
       "card_id": "sony-a7",
@@ -15815,7 +15411,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 79
+      "rank": 77
     },
     {
       "card_id": "nikon-z-30",
@@ -16030,7 +15626,7 @@
       "flags": [
         "thin (< 15 claims): build"
       ],
-      "rank": 80
+      "rank": 78
     },
     {
       "card_id": "kodak-ektar",
@@ -16148,7 +15744,7 @@
       "flags": [
         "missing weighted axes: sensor_performance, evf_lcd, battery_life"
       ],
-      "rank": 81
+      "rank": 79
     },
     {
       "card_id": "panasonic-lumix-s1ii",
@@ -16363,7 +15959,7 @@
       "flags": [
         "thin (< 15 claims): battery_life"
       ],
-      "rank": 82
+      "rank": 80
     },
     {
       "card_id": "sony-rx100-ii",
@@ -16567,7 +16163,7 @@
       "flags": [
         "thin (< 15 claims): build, battery_life"
       ],
-      "rank": 83
+      "rank": 81
     },
     {
       "card_id": "fujifilm-x-e3",
@@ -16783,7 +16379,7 @@
       "flags": [
         "thin (< 15 claims): build, battery_life"
       ],
-      "rank": 84
+      "rank": 82
     },
     {
       "card_id": "sony-a6000",
@@ -16981,7 +16577,7 @@
       "flags": [
         "thin (< 15 claims): build, battery_life"
       ],
-      "rank": 85
+      "rank": 83
     },
     {
       "card_id": "om-system-om-3",
@@ -17158,7 +16754,7 @@
         "missing weighted axes: build",
         "thin (< 15 claims): sensor_performance, image_quality, evf_lcd, handling, battery_life"
       ],
-      "rank": 86
+      "rank": 84
     },
     {
       "card_id": "fujifilm-x100f",
@@ -17374,7 +16970,7 @@
       "flags": [
         "thin (< 15 claims): sensor_performance, battery_life"
       ],
-      "rank": 87
+      "rank": 85
     },
     {
       "card_id": "fujifilm-x-t30-iii",
@@ -17564,7 +17160,7 @@
       "flags": [
         "thin (< 15 claims): sensor_performance, image_quality, build, evf_lcd, handling, battery_life"
       ],
-      "rank": 88
+      "rank": 86
     },
     {
       "card_id": "panasonic-lumix-shx1",
@@ -17765,7 +17361,7 @@
       "flags": [
         "thin (< 15 claims): image_quality, build, evf_lcd, handling, battery_life"
       ],
-      "rank": 89
+      "rank": 87
     },
     {
       "card_id": "canon-eos-r7",
@@ -17981,7 +17577,7 @@
       "flags": [
         "thin (< 15 claims): build, battery_life"
       ],
-      "rank": 90
+      "rank": 88
     },
     {
       "card_id": "nikon-zf",
@@ -18196,7 +17792,7 @@
       "flags": [
         "thin (< 15 claims): battery_life"
       ],
-      "rank": 91
+      "rank": 89
     },
     {
       "card_id": "nikon-d500",
@@ -18411,7 +18007,218 @@
       "flags": [
         "thin (< 15 claims): build"
       ],
-      "rank": 92
+      "rank": 90
+    },
+    {
+      "card_id": "sony-a9",
+      "display_name": "Sony A9",
+      "rankable": true,
+      "score": 1.2112,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "sensor_performance",
+          "weight": 3,
+          "s": 0.1099,
+          "pos": 25,
+          "neg": 15,
+          "total": 91,
+          "confidence": "medium",
+          "contested": false,
+          "thin": false,
+          "contribution": 0.3297,
+          "top_sources": [
+            {
+              "source_id": "admiringlight-blog-review-sony-a9",
+              "url": "https://admiringlight.com/blog/review-sony-a9/",
+              "witness": "unattested",
+              "quote": "attributes but with the added benefit of a sensor that will at least equal if not best the D850."
+            },
+            {
+              "source_id": "cameralabs-sony-alpha-a9-review",
+              "url": "https://www.cameralabs.com/sony-alpha-a9-review/",
+              "witness": "unattested",
+              "quote": "Announced in April 2017, it features the first full-frame stacked CMOS sensor which includes integrated memory and 20 times faster data readout compared to."
+            },
+            {
+              "source_id": "dxomark-sony-a9-sensor-review-game-changer",
+              "url": "https://www.dxomark.com/sony-a9-sensor-review-game-changer/",
+              "witness": "unattested",
+              "quote": "and a maximum 204,800 ISO sensor sensitivity , the&nbsp; a9 shapes up as a performance powerhouse for professional action and low-light photographers."
+            }
+          ],
+          "axis_display": "Sensor Performance"
+        },
+        {
+          "axis": "image_quality",
+          "weight": 2,
+          "s": 0.0508,
+          "pos": 11,
+          "neg": 8,
+          "total": 59,
+          "confidence": "medium",
+          "contested": false,
+          "thin": false,
+          "contribution": 0.1017,
+          "top_sources": [
+            {
+              "source_id": "cameralabs-sony-alpha-a9-review",
+              "url": "https://www.cameralabs.com/sony-alpha-a9-review/",
+              "witness": "unattested",
+              "quote": "RAW images in a burst, this could be a deal-breaker."
+            },
+            {
+              "source_id": "dxomark-sony-a9-sensor-review-game-changer",
+              "url": "https://www.dxomark.com/sony-a9-sensor-review-game-changer/",
+              "witness": "unattested",
+              "quote": "Landscape ( dynamic range ) and Portrait ( color depth ) scores of 13.3EV and 24.9 bits, respectively, are very good, if not outstanding, but."
+            },
+            {
+              "source_id": "web-web-20260802203947id_-https-wwwdpreviewcom-reviews-4934566891-sony-a9-full-r",
+              "url": "https://web.archive.org/web/20260802203947id_/https://www.dpreview.com/reviews/4934566891/sony-a9-full-review/",
+              "witness": "unattested",
+              "quote": "Out-of-camera JPEG cropped to taste."
+            }
+          ],
+          "axis_display": "Image Quality"
+        },
+        {
+          "axis": "build",
+          "weight": 2,
+          "s": 0.0625,
+          "pos": 6,
+          "neg": 5,
+          "total": 16,
+          "confidence": "medium",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.125,
+          "top_sources": [
+            {
+              "source_id": "admiringlight-blog-review-sony-a9",
+              "url": "https://admiringlight.com/blog/review-sony-a9/",
+              "witness": "unattested",
+              "quote": "Sony A9 Construction and Handling The Sony A9 is based largely on the excellent body design of the."
+            },
+            {
+              "source_id": "cameralabs-sony-alpha-a9-review",
+              "url": "https://www.cameralabs.com/sony-alpha-a9-review/",
+              "witness": "unattested",
+              "quote": "Sony&#8217;s upgraded the build quality a little with greater use of magnesium alloy (now also in."
+            },
+            {
+              "source_id": "photographylife-reviews-sony-a9",
+              "url": "https://photographylife.com/reviews/sony-a9",
+              "witness": "unattested",
+              "quote": "Concerning weather-proofing, Sony describes the A9 as being dust and moisture resistant but."
+            }
+          ],
+          "axis_display": "Build Quality"
+        },
+        {
+          "axis": "evf_lcd",
+          "weight": 1,
+          "s": 0.0976,
+          "pos": 10,
+          "neg": 6,
+          "total": 41,
+          "confidence": "medium",
+          "contested": false,
+          "thin": false,
+          "contribution": 0.0976,
+          "top_sources": [
+            {
+              "source_id": "admiringlight-blog-review-sony-a9",
+              "url": "https://admiringlight.com/blog/review-sony-a9/",
+              "witness": "unattested",
+              "quote": "Continue: Viewfinder, Autofocus and Performance Pages: 1 2 3 Tags: Comments 2 responses to."
+            },
+            {
+              "source_id": "cameralabs-sony-alpha-a9-review",
+              "url": "https://www.cameralabs.com/sony-alpha-a9-review/",
+              "witness": "unattested",
+              "quote": "without any vibrations, and with no viewfinder blackout either."
+            },
+            {
+              "source_id": "photographylife-reviews-sony-a9",
+              "url": "https://photographylife.com/reviews/sony-a9",
+              "witness": "unattested",
+              "quote": "image stabilization 3.7M-dot OLED viewfinder (1280 x 960 pixels) with up to 120 fps update 1.44M-dot rear touchscreen LCD Oversampled UHD 4K/24p video from full."
+            }
+          ],
+          "axis_display": "EVF & LCD"
+        },
+        {
+          "axis": "handling",
+          "weight": 1,
+          "s": 0.4419,
+          "pos": 21,
+          "neg": 2,
+          "total": 43,
+          "confidence": "medium",
+          "contested": false,
+          "thin": false,
+          "contribution": 0.4419,
+          "top_sources": [
+            {
+              "source_id": "admiringlight-blog-review-sony-a9",
+              "url": "https://admiringlight.com/blog/review-sony-a9/",
+              "witness": "firsthand",
+              "quote": "lot of shooters, though I still feel the grip on the A7 II and A7R II is quite nice."
+            },
+            {
+              "source_id": "cameralabs-sony-alpha-a9-review",
+              "url": "https://www.cameralabs.com/sony-alpha-a9-review/",
+              "witness": "unattested",
+              "quote": "The handling is so assured, it's easy to forget the A9 additionally sports built-in stabilisation, decent 4k video, 1080p."
+            },
+            {
+              "source_id": "dxomark-sony-a9-sensor-review-game-changer",
+              "url": "https://www.dxomark.com/sony-a9-sensor-review-game-changer/",
+              "witness": "unattested",
+              "quote": "shots (approx.) Fiddly button layout for larger hands Overall image quality The Sony a9 &rsquo;s 24.2Mp full-frame CMOS sensor delivers outstanding overall performance, achieving a."
+            }
+          ],
+          "axis_display": "Handling"
+        },
+        {
+          "axis": "battery_life",
+          "weight": 1,
+          "s": 0.1154,
+          "pos": 5,
+          "neg": 2,
+          "total": 26,
+          "confidence": "medium",
+          "contested": false,
+          "thin": false,
+          "contribution": 0.1154,
+          "top_sources": [
+            {
+              "source_id": "admiringlight-blog-review-sony-a9",
+              "url": "https://admiringlight.com/blog/review-sony-a9/",
+              "witness": "unattested",
+              "quote": "battery, which more than doubles the capacity of the venerable NP-FW50 battery used in the A7 bodies."
+            },
+            {
+              "source_id": "cameralabs-sony-alpha-a9-review",
+              "url": "https://www.cameralabs.com/sony-alpha-a9-review/",
+              "witness": "unattested",
+              "quote": "battery with 2.2x the life of W batteries, an AF joystick and touchscreen, along with dedicated drive mode and focus mode dials, an AF ON."
+            },
+            {
+              "source_id": "web-web-20260802203947id_-https-wwwdpreviewcom-reviews-4934566891-sony-a9-full-r",
+              "url": "https://web.archive.org/web/20260802203947id_/https://www.dpreview.com/reviews/4934566891/sony-a9-full-review/",
+              "witness": "unattested",
+              "quote": "capacity, coupled with a claimed 40% reduction in power consumption compared with the a7R II, results in a CIPA rated 650 shots per charge."
+            }
+          ],
+          "axis_display": "Battery Life"
+        }
+      ],
+      "missing_axes": [],
+      "thin_axes": [],
+      "flags": [],
+      "rank": 91
     },
     {
       "card_id": "sony-rx10-ii",
@@ -18580,7 +18387,7 @@
       "flags": [
         "thin (< 15 claims): build, handling, battery_life"
       ],
-      "rank": 93
+      "rank": 92
     },
     {
       "card_id": "hasselblad-x1d",
@@ -18796,7 +18603,7 @@
       "flags": [
         "thin (< 15 claims): build, battery_life"
       ],
-      "rank": 94
+      "rank": 93
     },
     {
       "card_id": "fujifilm-x-t200",
@@ -19007,7 +18814,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 95
+      "rank": 94
     },
     {
       "card_id": "fujifilm-x-e1",
@@ -19176,7 +18983,7 @@
       "flags": [
         "thin (< 15 claims): build, handling, battery_life"
       ],
-      "rank": 96
+      "rank": 95
     },
     {
       "card_id": "nikon-z50",
@@ -19346,7 +19153,7 @@
         "missing weighted axes: image_quality",
         "thin (< 15 claims): sensor_performance, build, handling, battery_life"
       ],
-      "rank": 97
+      "rank": 96
     },
     {
       "card_id": "sony-rx100-iii",
@@ -19476,7 +19283,7 @@
         "missing weighted axes: build, battery_life",
         "thin (< 15 claims): image_quality, handling"
       ],
-      "rank": 98
+      "rank": 97
     },
     {
       "card_id": "canon-eos-r8",
@@ -19685,7 +19492,7 @@
       "flags": [
         "thin (< 15 claims): build"
       ],
-      "rank": 99
+      "rank": 98
     },
     {
       "card_id": "canon-powershot-sx1",
@@ -19868,7 +19675,7 @@
         "missing weighted axes: evf_lcd",
         "thin (< 15 claims): sensor_performance, image_quality, build, handling, battery_life"
       ],
-      "rank": 100
+      "rank": 99
     },
     {
       "card_id": "sony-a7r",
@@ -20083,7 +19890,7 @@
       "flags": [
         "thin (< 15 claims): build"
       ],
-      "rank": 101
+      "rank": 100
     },
     {
       "card_id": "canon-eos-20d",
@@ -20260,7 +20067,7 @@
       "flags": [
         "thin (< 15 claims): image_quality, build, evf_lcd, handling, battery_life"
       ],
-      "rank": 102
+      "rank": 101
     },
     {
       "card_id": "sony-rx100-iv",
@@ -20453,7 +20260,7 @@
       "flags": [
         "thin (< 15 claims): build, handling, battery_life"
       ],
-      "rank": 103
+      "rank": 102
     },
     {
       "card_id": "olympus-17mm-f1-2",
@@ -20558,7 +20365,7 @@
         "missing weighted axes: evf_lcd, handling, battery_life",
         "thin (< 15 claims): sensor_performance, image_quality, build"
       ],
-      "rank": 104
+      "rank": 103
     },
     {
       "card_id": "panasonic-s1h",
@@ -20726,7 +20533,7 @@
       "flags": [
         "thin (< 15 claims): build, battery_life"
       ],
-      "rank": 105
+      "rank": 104
     },
     {
       "card_id": "sony-zv-1",
@@ -20941,7 +20748,7 @@
       "flags": [
         "thin (< 15 claims): build"
       ],
-      "rank": 106
+      "rank": 105
     },
     {
       "card_id": "nikon-d3300",
@@ -21155,6 +20962,215 @@
       ],
       "flags": [
         "thin (< 15 claims): battery_life"
+      ],
+      "rank": 106
+    },
+    {
+      "card_id": "canon-eos-r50",
+      "display_name": "Canon EOS R50",
+      "rankable": true,
+      "score": 0.5842,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "sensor_performance",
+          "weight": 3,
+          "s": -0.025,
+          "pos": 11,
+          "neg": 12,
+          "total": 40,
+          "confidence": "high",
+          "contested": true,
+          "thin": false,
+          "contribution": -0.075,
+          "top_sources": [
+            {
+              "source_id": "youtube-christopher-frost-canon-eos-r50-full-camera-review",
+              "url": "https://www.youtube.com/watch?v=YJyeem9SVYM",
+              "witness": "firsthand",
+              "quote": "of resolution which was a weak point of older Canon cameras they are still looking fairly crisp let's look at noise levels now ISO 100 400 is clean at ISO 800 you can see noise creeping into finer details and ISO 1600 is…"
+            },
+            {
+              "source_id": "youtube-dpreview-tv-canon-eos-r50-review",
+              "url": "https://www.youtube.com/watch?v=N83GVsCb7qo",
+              "witness": "firsthand",
+              "quote": "for that although I know some of you out there are probably into like that whole ASMR thing and this is you know making you feel comfortable and going to sleep so considered ASMR I don't know man there's some weirdos out…"
+            },
+            {
+              "source_id": "youtube-gordon-laing-canon-eos-r50-review-best-budget-mirrorless-camera",
+              "url": "https://www.youtube.com/watch?v=CR-XPgBZITI",
+              "witness": "firsthand",
+              "quote": "you here starting at 100 ISO and going all the way up to the highest standard value of 25,600 iso and I'll follow that with the expanded H option of 51,200 I'd say the default noise reduction keeps the images pretty clea…"
+            }
+          ],
+          "axis_display": "Sensor Performance"
+        },
+        {
+          "axis": "image_quality",
+          "weight": 2,
+          "s": 0.2051,
+          "pos": 29,
+          "neg": 13,
+          "total": 78,
+          "confidence": "high",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.4103,
+          "top_sources": [
+            {
+              "source_id": "youtube-christopher-frost-canon-eos-r50-full-camera-review",
+              "url": "https://www.youtube.com/watch?v=YJyeem9SVYM",
+              "witness": "firsthand",
+              "quote": "really quite nice and certainly simple enough let's look at its till image quality now this camera has a 24 map apsc sized sensor as I mentioned as you can see here its raw images capture plenty of fine detail with all t…"
+            },
+            {
+              "source_id": "youtube-ken-rockwell-canon-eos-r50-review-by-ken-rockwell",
+              "url": "https://www.youtube.com/watch?v=e3QNAWWAbsY",
+              "witness": "firsthand",
+              "quote": "this is just how incredibly good the pictures look they're sharp and clear and bold and colorful identical to what I get from my full-frame professional Canon cameras when you shoot them down at ISO 100 which is where yo…"
+            },
+            {
+              "source_id": "youtube-tech-through-the-lens-canon-eos-r50-tutorial-complete-beginner-guide",
+              "url": "https://www.youtube.com/watch?v=ZteCI0D95YY",
+              "witness": "firsthand",
+              "quote": "bunch of options here now this is for JPEG and you can pick a bunch of different sizes I always recommend shooting L with a little curve next to it this is going to give you the best quality jpegs and if you do want to s…"
+            }
+          ],
+          "axis_display": "Image Quality"
+        },
+        {
+          "axis": "build",
+          "weight": 2,
+          "s": 0.1538,
+          "pos": 6,
+          "neg": 4,
+          "total": 13,
+          "confidence": "high",
+          "contested": true,
+          "thin": true,
+          "contribution": 0.3077,
+          "top_sources": [
+            {
+              "source_id": "youtube-ken-rockwell-canon-eos-r50-review-by-ken-rockwell",
+              "url": "https://www.youtube.com/watch?v=e3QNAWWAbsY",
+              "witness": "firsthand",
+              "quote": "much fun to carry around and make such greatl looking pictures okay here's another picture twist my arm look at all the detail in this normally I spot off all the dust on these sorts of pictures just by habit but if I do…"
+            },
+            {
+              "source_id": "youtube-andrew-bentley-6-months-in-the-good-and-the-bad-canon-eos-r50",
+              "url": "https://www.youtube.com/watch?v=YvBqR1eTyIc",
+              "witness": "unattested",
+              "quote": "This style of photo is extremely fun to play around with, especially in a city at night."
+            }
+          ],
+          "axis_display": "Build Quality"
+        },
+        {
+          "axis": "evf_lcd",
+          "weight": 1,
+          "s": 0.2973,
+          "pos": 14,
+          "neg": 3,
+          "total": 37,
+          "confidence": "high",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.2973,
+          "top_sources": [
+            {
+              "source_id": "youtube-dpreview-tv-canon-eos-r50-review",
+              "url": "https://www.youtube.com/watch?v=N83GVsCb7qo",
+              "witness": "firsthand",
+              "quote": "you're using the green auto mode okay so let's talk about displays next now as you would expect from an entry level camera the evf is a 2.36 million dot pretty standard for this price point actually the back panel though…"
+            },
+            {
+              "source_id": "youtube-andrew-bentley-6-months-in-the-good-and-the-bad-canon-eos-r50",
+              "url": "https://www.youtube.com/watch?v=YvBqR1eTyIc",
+              "witness": "unattested",
+              "quote": "Not to mention, there's a flip out screen."
+            },
+            {
+              "source_id": "youtube-gordon-laing-canon-eos-r50-review-best-budget-mirrorless-camera",
+              "url": "https://www.youtube.com/watch?v=CR-XPgBZITI",
+              "witness": "unattested",
+              "quote": "the same 1.62 million dot panel as the R8 and like that model along with the M50 before it it's side hinged and fully articulated allowing you to flip it to Face Forward twist it up and down for unusual angles or fold it…"
+            }
+          ],
+          "axis_display": "EVF & LCD"
+        },
+        {
+          "axis": "handling",
+          "weight": 1,
+          "s": 0.1222,
+          "pos": 29,
+          "neg": 18,
+          "total": 90,
+          "confidence": "high",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.1222,
+          "top_sources": [
+            {
+              "source_id": "youtube-dpreview-tv-canon-eos-r50-review",
+              "url": "https://www.youtube.com/watch?v=N83GVsCb7qo",
+              "witness": "firsthand",
+              "quote": "EOS r or RP but because of that small size I find the grip actually a little bit uncomfortable if you try to hold on to it like you would a regular camera my fingertips are jamming into the body and actually my fingers t…"
+            },
+            {
+              "source_id": "youtube-gordon-laing-canon-eos-r50-review-best-budget-mirrorless-camera",
+              "url": "https://www.youtube.com/watch?v=CR-XPgBZITI",
+              "witness": "firsthand",
+              "quote": "dedicated ISO button and a more traditional finger dial both welcome decisions in my view around the back there's a similar tiny joyad with very clicky feedback making it surprisingly easy to navigate menus despite its s…"
+            },
+            {
+              "source_id": "youtube-ken-rockwell-canon-eos-r50-review-by-ken-rockwell",
+              "url": "https://www.youtube.com/watch?v=e3QNAWWAbsY",
+              "witness": "firsthand",
+              "quote": "things like C modes and automatic modes and other automatic modes for the kind of people actually going to buy this camera you also have no rear control dial that's a little weird for me I'm always used to having a rear …"
+            }
+          ],
+          "axis_display": "Handling"
+        },
+        {
+          "axis": "battery_life",
+          "weight": 1,
+          "s": -0.4783,
+          "pos": 2,
+          "neg": 13,
+          "total": 23,
+          "confidence": "high",
+          "contested": true,
+          "thin": false,
+          "contribution": -0.4783,
+          "top_sources": [
+            {
+              "source_id": "youtube-dpreview-tv-canon-eos-r50-review",
+              "url": "https://www.youtube.com/watch?v=N83GVsCb7qo",
+              "witness": "firsthand",
+              "quote": "see in a lot of their other compact cameras including the EOS r10 and you know battery life on those small batteries it's not great now Canon is giving a lot of emphasis towards using this as an automatic camera in the A…"
+            },
+            {
+              "source_id": "youtube-andrew-bentley-6-months-in-the-good-and-the-bad-canon-eos-r50",
+              "url": "https://www.youtube.com/watch?v=YvBqR1eTyIc",
+              "witness": "unattested",
+              "quote": "The battery lasts 4 days with consistent shooting."
+            },
+            {
+              "source_id": "youtube-christopher-frost-canon-eos-r50-full-camera-review",
+              "url": "https://www.youtube.com/watch?v=YJyeem9SVYM",
+              "witness": "unattested",
+              "quote": "suddenly or seemingly suddenly run out on you be sure to keep a spare battery if you're going on a longer trip and certainly if you're doing video work and the lack of a headphone socket could be a little Annoying to som…"
+            }
+          ],
+          "axis_display": "Battery Life"
+        }
+      ],
+      "missing_axes": [],
+      "thin_axes": [
+        "build"
+      ],
+      "flags": [
+        "thin (< 15 claims): build"
       ],
       "rank": 107
     },
@@ -22243,182 +22259,6 @@
       "rank": 113
     },
     {
-      "card_id": "sony-a9",
-      "display_name": "Sony A9",
-      "rankable": true,
-      "score": -0.0147,
-      "mention_boost": 0.0,
-      "rationale": [
-        {
-          "axis": "sensor_performance",
-          "weight": 3,
-          "s": -0.2727,
-          "pos": 0,
-          "neg": 3,
-          "total": 11,
-          "confidence": "low",
-          "contested": false,
-          "thin": true,
-          "contribution": -0.8182,
-          "top_sources": [
-            {
-              "source_id": "cameralabs-sony-alpha-a9-review",
-              "url": "https://www.cameralabs.com/sony-alpha-a9-review/",
-              "witness": "unattested",
-              "quote": "Announced in April 2017, it features the first full-frame stacked CMOS sensor which includes integrated memory and 20 times faster data readout compared to."
-            },
-            {
-              "source_id": "wimarys-com-sony-a9-review-step-backward-move-forward",
-              "url": "https://www.wimarys.com/sony-a9-review-step-backward-move-forward/",
-              "witness": "unattested",
-              "quote": "Fast action requires fast shutter speeds and hence higher ISO levels, so the Sony engineers have customized the sensor to perform better at high ISO with less noise."
-            }
-          ],
-          "axis_display": "Sensor Performance"
-        },
-        {
-          "axis": "image_quality",
-          "weight": 2,
-          "s": -0.25,
-          "pos": 0,
-          "neg": 2,
-          "total": 8,
-          "confidence": "low",
-          "contested": false,
-          "thin": true,
-          "contribution": -0.5,
-          "top_sources": [
-            {
-              "source_id": "cameralabs-sony-alpha-a9-review",
-              "url": "https://www.cameralabs.com/sony-alpha-a9-review/",
-              "witness": "unattested",
-              "quote": "RAW images in a burst, this could be a deal-breaker."
-            }
-          ],
-          "axis_display": "Image Quality"
-        },
-        {
-          "axis": "build",
-          "weight": 2,
-          "s": 0.4,
-          "pos": 2,
-          "neg": 0,
-          "total": 5,
-          "confidence": "medium",
-          "contested": false,
-          "thin": true,
-          "contribution": 0.8,
-          "top_sources": [
-            {
-              "source_id": "cameralabs-sony-alpha-a9-review",
-              "url": "https://www.cameralabs.com/sony-alpha-a9-review/",
-              "witness": "unattested",
-              "quote": "Sony&#8217;s upgraded the build quality a little with greater use of magnesium alloy (now also in."
-            },
-            {
-              "source_id": "wimarys-com-sony-a9-review-step-backward-move-forward",
-              "url": "https://www.wimarys.com/sony-a9-review-step-backward-move-forward/",
-              "witness": "unattested",
-              "quote": "Sony again claims that it is resistant to dust and moisture, though probably not more so than previous models."
-            }
-          ],
-          "axis_display": "Build Quality"
-        },
-        {
-          "axis": "evf_lcd",
-          "weight": 1,
-          "s": 0.1034,
-          "pos": 6,
-          "neg": 3,
-          "total": 29,
-          "confidence": "low",
-          "contested": false,
-          "thin": false,
-          "contribution": 0.1034,
-          "top_sources": [
-            {
-              "source_id": "cameralabs-sony-alpha-a9-review",
-              "url": "https://www.cameralabs.com/sony-alpha-a9-review/",
-              "witness": "unattested",
-              "quote": "without any vibrations, and with no viewfinder blackout either."
-            },
-            {
-              "source_id": "wimarys-com-sony-a9-review-step-backward-move-forward",
-              "url": "https://www.wimarys.com/sony-a9-review-step-backward-move-forward/",
-              "witness": "unattested",
-              "quote": "The biggest surprise is the addition of a joystick, that can be used for both navigating the menu system and to move AF points when you're in an appropriate Focus Area setting.Both EVF and screen have received upgrades, …"
-            }
-          ],
-          "axis_display": "EVF & LCD"
-        },
-        {
-          "axis": "handling",
-          "weight": 1,
-          "s": 0.4,
-          "pos": 5,
-          "neg": 1,
-          "total": 10,
-          "confidence": "low",
-          "contested": false,
-          "thin": true,
-          "contribution": 0.4,
-          "top_sources": [
-            {
-              "source_id": "cameralabs-sony-alpha-a9-review",
-              "url": "https://www.cameralabs.com/sony-alpha-a9-review/",
-              "witness": "unattested",
-              "quote": "The handling is so assured, it's easy to forget the A9 additionally sports built-in stabilisation, decent 4k video, 1080p."
-            },
-            {
-              "source_id": "wimarys-com-sony-a9-review-step-backward-move-forward",
-              "url": "https://www.wimarys.com/sony-a9-review-step-backward-move-forward/",
-              "witness": "unattested",
-              "quote": "Every aspect of the body has been improved upon, from extra dial to change focusing and shooting modes to a new joystick controller to change AF points and new customizable buttons."
-            }
-          ],
-          "axis_display": "Handling"
-        },
-        {
-          "axis": "battery_life",
-          "weight": 1,
-          "s": 0.0,
-          "pos": 2,
-          "neg": 2,
-          "total": 15,
-          "confidence": "low",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.0,
-          "top_sources": [
-            {
-              "source_id": "cameralabs-sony-alpha-a9-review",
-              "url": "https://www.cameralabs.com/sony-alpha-a9-review/",
-              "witness": "unattested",
-              "quote": "battery with 2.2x the life of W batteries, an AF joystick and touchscreen, along with dedicated drive mode and focus mode dials, an AF ON."
-            },
-            {
-              "source_id": "wimarys-com-sony-a9-review-step-backward-move-forward",
-              "url": "https://www.wimarys.com/sony-a9-review-step-backward-move-forward/",
-              "witness": "unattested",
-              "quote": "You can select if you want to use the second slot as a backup for the first, if you want to save RAW and Jpeg to separate cards, or photo/video to separate cards.The new NP-FZ100 battery of 16.4 Wh is now capable of betw…"
-            }
-          ],
-          "axis_display": "Battery Life"
-        }
-      ],
-      "missing_axes": [],
-      "thin_axes": [
-        "sensor_performance",
-        "image_quality",
-        "build",
-        "handling"
-      ],
-      "flags": [
-        "thin (< 15 claims): sensor_performance, image_quality, build, handling"
-      ],
-      "rank": 114
-    },
-    {
       "card_id": "canon-powershot-sx30",
       "display_name": "Canon PowerShot SX30 IS",
       "rankable": true,
@@ -22591,7 +22431,7 @@
         "missing weighted axes: evf_lcd",
         "thin (< 15 claims): image_quality, build, battery_life"
       ],
-      "rank": 115
+      "rank": 114
     },
     {
       "card_id": "nikon-d3200",
@@ -22754,7 +22594,7 @@
         "missing weighted axes: evf_lcd",
         "thin (< 15 claims): build, handling, battery_life"
       ],
-      "rank": 116
+      "rank": 115
     },
     {
       "card_id": "canon-powershot-sx50",
@@ -22885,7 +22725,7 @@
         "missing weighted axes: build, evf_lcd",
         "thin (< 15 claims): image_quality, handling, battery_life"
       ],
-      "rank": 117
+      "rank": 116
     },
     {
       "card_id": "canon-eos-1d-ii",
@@ -23024,7 +22864,7 @@
         "missing weighted axes: evf_lcd",
         "thin (< 15 claims): build, handling, battery_life"
       ],
-      "rank": 118
+      "rank": 117
     },
     {
       "card_id": "canon-eos-r10",
@@ -23239,14 +23079,14 @@
       "flags": [
         "thin (< 15 claims): build"
       ],
-      "rank": 119
+      "rank": 118
     }
   ],
   "excluded": [],
   "pending_backfill": [],
   "counts": {
-    "in_scope": 119,
-    "ranked": 119,
+    "in_scope": 118,
+    "ranked": 118,
     "excluded": 0,
     "pending_backfill": 0
   }
