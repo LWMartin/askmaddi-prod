@@ -477,20 +477,20 @@
       "card_id": "panasonic-gh5",
       "display_name": "Panasonic Lumix DC-GH5",
       "rankable": true,
-      "score": 4.5949,
+      "score": 4.482,
       "mention_boost": 0.0,
       "rationale": [
         {
           "axis": "video_capability",
           "weight": 3,
-          "s": 0.32,
-          "pos": 65,
+          "s": 0.3115,
+          "pos": 63,
           "neg": 25,
-          "total": 125,
+          "total": 122,
           "confidence": "high",
           "contested": true,
           "thin": false,
-          "contribution": 0.96,
+          "contribution": 0.9344,
           "top_sources": [
             {
               "source_id": "youtube-andy-slye-panasonic-gh5-review-top-5-features-for-filmmakers",
@@ -516,14 +516,14 @@
         {
           "axis": "stabilization",
           "weight": 2,
-          "s": 0.5122,
+          "s": 0.5641,
           "pos": 26,
-          "neg": 5,
-          "total": 41,
+          "neg": 4,
+          "total": 39,
           "confidence": "high",
-          "contested": true,
+          "contested": false,
           "thin": false,
-          "contribution": 1.0244,
+          "contribution": 1.1282,
           "top_sources": [
             {
               "source_id": "youtube-cvp-kai-w-reviews-the-panasonic-gh5-for-cvptv",
@@ -549,14 +549,14 @@
         {
           "axis": "autofocus_body",
           "weight": 2,
-          "s": 0.4,
-          "pos": 9,
+          "s": 0.3571,
+          "pos": 8,
           "neg": 3,
-          "total": 15,
+          "total": 14,
           "confidence": "medium",
           "contested": true,
-          "thin": false,
-          "contribution": 0.8,
+          "thin": true,
+          "contribution": 0.7143,
           "top_sources": [
             {
               "source_id": "youtube-dpreview-tv-panasonic-g9-firmware-is-there-still-a-reason-to-buy-a-gh5",
@@ -565,16 +565,16 @@
               "quote": "and a huge change now is we have the animal detect focusing systems now here I tried it on my dog you can see it picks him up as a subject which is very good around the frame didn't always go to his eye in the situation …"
             },
             {
-              "source_id": "youtube-geeky-nerdy-techy-panasonic-lumix-gh5s-review-why-i-purchased-two-gh5s-cameras-great-in",
-              "url": "https://www.youtube.com/watch?v=jAC8M7SA-OQ",
-              "witness": "firsthand",
-              "quote": "detection autofocus on micro four thirds this is one of the better cameras and it improved over time so credit to Panasonic for actually releasing firmware updates to this to help fix the auto focus I'm using one area mo…"
-            },
-            {
               "source_id": "youtube-the-hybrid-shooter-panasonic-gh5-2020-review-update-better-than-ever",
               "url": "https://www.youtube.com/watch?v=MvZBhFNW9bI",
               "witness": "firsthand",
               "quote": "such as this one where I focus from close distance to infinity you can see just a bit of back-and-forth movement even the tracking is very impressive three years ago I wouldn't believe that the gh 5 will be able to do th…"
+            },
+            {
+              "source_id": "youtube-thecamerastoretv-panasonic-gh5-review-after-6-months",
+              "url": "https://www.youtube.com/watch?v=N6BcaykMp88",
+              "witness": "firsthand",
+              "quote": "fuji has great video systems for autofocus and i guess we should say i mean this is a mixed bag i mean there's good and bad right panasonic still has probably some of the fastest most accurate point to point focusing but…"
             }
           ],
           "axis_display": "Autofocus"
@@ -582,14 +582,14 @@
         {
           "axis": "evf_lcd",
           "weight": 1,
-          "s": 0.2105,
-          "pos": 9,
+          "s": 0.1667,
+          "pos": 8,
           "neg": 5,
-          "total": 19,
+          "total": 18,
           "confidence": "medium",
-          "contested": false,
+          "contested": true,
           "thin": false,
-          "contribution": 0.2105,
+          "contribution": 0.1667,
           "top_sources": [
             {
               "source_id": "youtube-dan-watson-panasonic-gh5-full-review-4k-powerhouse-camera",
@@ -648,14 +648,14 @@
         {
           "axis": "handling",
           "weight": 1,
-          "s": 0.6,
-          "pos": 23,
+          "s": 0.5385,
+          "pos": 19,
           "neg": 5,
-          "total": 30,
+          "total": 26,
           "confidence": "high",
           "contested": false,
           "thin": false,
-          "contribution": 0.6,
+          "contribution": 0.5385,
           "top_sources": [
             {
               "source_id": "youtube-cvp-kai-w-reviews-the-panasonic-gh5-for-cvptv",
@@ -681,10 +681,11 @@
       ],
       "missing_axes": [],
       "thin_axes": [
+        "autofocus_body",
         "connectivity"
       ],
       "flags": [
-        "thin (< 15 claims): connectivity"
+        "thin (< 15 claims): autofocus_body, connectivity"
       ],
       "rank": 3
     },
@@ -7112,217 +7113,6 @@
       "rank": 35
     },
     {
-      "card_id": "sony-a7",
-      "display_name": "Sony A7",
-      "rankable": true,
-      "score": 1.9744,
-      "mention_boost": 0.0,
-      "rationale": [
-        {
-          "axis": "video_capability",
-          "weight": 3,
-          "s": 0.087,
-          "pos": 25,
-          "neg": 17,
-          "total": 92,
-          "confidence": "high",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.2609,
-          "top_sources": [
-            {
-              "source_id": "youtube-dan-watson-sony-a7-review-a-killer-camera-with-a-small-footprint",
-              "url": "https://www.youtube.com/watch?v=M7qnb69nVgw",
-              "witness": "firsthand",
-              "quote": "day long and still be able to make large prints zoom into 100 and the images still look fantastic now this is a Sony camera after all and Sony is well known for making video cameras and the A7 does not disappoint in that…"
-            },
-            {
-              "source_id": "youtube-futc-is-the-original-sony-a7-still-worth-it-2023-full-review",
-              "url": "https://www.youtube.com/watch?v=Zmq3FQhzeoA",
-              "witness": "firsthand",
-              "quote": "really is the perfect mix of Photography and videography in my opinion I'm able to Super quickly switch between photos and videos all day with the a74 but the original A7 was definitely geared more towards photography th…"
-            },
-            {
-              "source_id": "youtube-juststeeve-photography-why-the-original-sony-a7-still-dominates-eight-years-later",
-              "url": "https://www.youtube.com/watch?v=rrJ-TRgSbBY",
-              "witness": "firsthand",
-              "quote": "do use it with a autofocus lens it will feel slow a lot slower than the newer cameras of today especially in low light and that's unfortunate but that's the technology of the time the Sony A7 mark1 only shoots in 1080P s…"
-            }
-          ],
-          "axis_display": "Video Capability"
-        },
-        {
-          "axis": "stabilization",
-          "weight": 2,
-          "s": 0.2982,
-          "pos": 25,
-          "neg": 8,
-          "total": 57,
-          "confidence": "high",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.5965,
-          "top_sources": [
-            {
-              "source_id": "youtube-focus-camera-sony-a7-hands-on-review",
-              "url": "https://www.youtube.com/watch?v=KzHMbssS8_o",
-              "witness": "firsthand",
-              "quote": "which I'm really impressed about doesn't have a mirror in this so it's not clacking up and down um I think that's also what keeps the camera really small needless to say um it has highspeed single and continuous modes an…"
-            },
-            {
-              "source_id": "youtube-gerald-undone-sony-a7-v-review-the-end-game",
-              "url": "https://www.youtube.com/watch?v=0-AzXN9b1Ow",
-              "witness": "firsthand",
-              "quote": "I did some basic tests here on a dreary, late November day and found that the Standard IBIS felt pretty normal for Sony, which means no wobbles or anything, but pretty shaky."
-            },
-            {
-              "source_id": "youtube-jake-hayden-is-the-sony-a7-iii-worth-it-in-2026",
-              "url": "https://www.youtube.com/watch?v=Cy0huMjoEl8",
-              "witness": "firsthand",
-              "quote": "So, if you come in here with something in mind like say for example, I want to change my steady shot settings."
-            }
-          ],
-          "axis_display": "Stabilization"
-        },
-        {
-          "axis": "autofocus_body",
-          "weight": 2,
-          "s": 0.2955,
-          "pos": 20,
-          "neg": 7,
-          "total": 44,
-          "confidence": "high",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.5909,
-          "top_sources": [
-            {
-              "source_id": "youtube-futc-is-the-original-sony-a7-still-worth-it-2023-full-review",
-              "url": "https://www.youtube.com/watch?v=Zmq3FQhzeoA",
-              "witness": "firsthand",
-              "quote": "Vibes iPhone preset pack which you can get for just five bucks at the link down in the description oh yeah and you're gonna support whatever the hell I'm doing here God I need to yeah this is a very janky setup oh God I …"
-            },
-            {
-              "source_id": "youtube-gerald-undone-sony-a7-v-review-the-end-game",
-              "url": "https://www.youtube.com/watch?v=0-AzXN9b1Ow",
-              "witness": "firsthand",
-              "quote": "And thankfully, the a7 V inherits all the latest video autofocus bells and whistles, including the human pose estimation and all the different subject types, as well as the auto switching option that I love on my Alpha 1…"
-            },
-            {
-              "source_id": "youtube-petapixel-sony-a7-v-review-dont-call-it-a-comeback",
-              "url": "https://www.youtube.com/watch?v=1_-05etEl6I",
-              "witness": "firsthand",
-              "quote": "But when it does come to autofocusing performance, we are getting some benefits here because again, a lot has changed since the A74."
-            }
-          ],
-          "axis_display": "Autofocus"
-        },
-        {
-          "axis": "evf_lcd",
-          "weight": 1,
-          "s": 0.0377,
-          "pos": 14,
-          "neg": 12,
-          "total": 53,
-          "confidence": "high",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.0377,
-          "top_sources": [
-            {
-              "source_id": "youtube-dan-watson-sony-a7-review-a-killer-camera-with-a-small-footprint",
-              "url": "https://www.youtube.com/watch?v=M7qnb69nVgw",
-              "witness": "firsthand",
-              "quote": "be getting in the picture in the viewfinder so that is a very nice feature however when we start getting in a dim light I did notice that it seemed to um to really start lagging and it did get very grainy on there so it'…"
-            },
-            {
-              "source_id": "youtube-jason-vong-bruh-sony-a7-v-is-actually-too-good",
-              "url": "https://www.youtube.com/watch?v=1tTDny2MGxU",
-              "witness": "firsthand",
-              "quote": "But of course, in these harsh conditions, I can really appreciate the viewfinder."
-            },
-            {
-              "source_id": "youtube-mobiletechreview-sony-a7-review",
-              "url": "https://www.youtube.com/watch?v=muS-zKgZgJs",
-              "witness": "firsthand",
-              "quote": "is no mirror in there bouncing around the light to go to the viewfinder to go out to the lens and so on so turn this guy around we take off his lens by pressing the release pretty standard stuff there we go see no little…"
-            }
-          ],
-          "axis_display": "EVF & LCD"
-        },
-        {
-          "axis": "connectivity",
-          "weight": 1,
-          "s": 0.0,
-          "pos": 4,
-          "neg": 4,
-          "total": 15,
-          "confidence": "high",
-          "contested": true,
-          "thin": false,
-          "contribution": 0.0,
-          "top_sources": [
-            {
-              "source_id": "youtube-juststeeve-photography-why-the-original-sony-a7-still-dominates-eight-years-later",
-              "url": "https://www.youtube.com/watch?v=rrJ-TRgSbBY",
-              "witness": "firsthand",
-              "quote": "for the ports it has uh micro USB that you can actually use to charge it has a micro HDMI which bummer those things are fragile and I don't like them surprisingly this has a headphone and mic Jack so you can actually use…"
-            },
-            {
-              "source_id": "youtube-mobiletechreview-sony-a7-review",
-              "url": "https://www.youtube.com/watch?v=muS-zKgZgJs",
-              "witness": "firsthand",
-              "quote": "an interesting Flash it does both video lighting and it does Flash there's a battery grip for this for 300 bucks can hold up to two batteries in the base there's a hot shoe stereo microphone that's $160 so they're pretty…"
-            },
-            {
-              "source_id": "youtube-petapixel-sony-a7-v-review-dont-call-it-a-comeback",
-              "url": "https://www.youtube.com/watch?v=1_-05etEl6I",
-              "witness": "firsthand",
-              "quote": "So, we have one that's now dedicated to power delivery, camera charging, and then we have a faster transfer USBC here, which is great for when you want to download stuff or connect to things, uh, you know, or do stuff li…"
-            }
-          ],
-          "axis_display": "Connectivity"
-        },
-        {
-          "axis": "handling",
-          "weight": 1,
-          "s": 0.4884,
-          "pos": 28,
-          "neg": 7,
-          "total": 43,
-          "confidence": "high",
-          "contested": false,
-          "thin": false,
-          "contribution": 0.4884,
-          "top_sources": [
-            {
-              "source_id": "youtube-dan-watson-sony-a7-review-a-killer-camera-with-a-small-footprint",
-              "url": "https://www.youtube.com/watch?v=M7qnb69nVgw",
-              "witness": "firsthand",
-              "quote": "it's not up at the front where we're used to it's a little bit more on the top of the camera and so that takes some getting used to and I kind of find I have to reach for that a little bit more also the movie button is u…"
-            },
-            {
-              "source_id": "youtube-focus-camera-sony-a7-hands-on-review",
-              "url": "https://www.youtube.com/watch?v=KzHMbssS8_o",
-              "witness": "firsthand",
-              "quote": "[Music] [Applause] hi focus camera people this is Ben Shaw again and I'm focusing today on the brand new Sony A7 that they've just given me everything I expect it's doing it's an all metal camera all metal body I obvious…"
-            },
-            {
-              "source_id": "youtube-jason-hermann-sony-a7-review-menus-explained-camera-set-up-sample-video-and-more",
-              "url": "https://www.youtube.com/watch?v=wQIKeAcYo3Y",
-              "witness": "firsthand",
-              "quote": "And one of my nitpicks with this camera is the but menu button is a little bit harder to hit here because of this lip."
-            }
-          ],
-          "axis_display": "Handling"
-        }
-      ],
-      "missing_axes": [],
-      "thin_axes": [],
-      "flags": [],
-      "rank": 36
-    },
-    {
       "card_id": "sony-fx3",
       "display_name": "Sony FX3",
       "rankable": true,
@@ -7535,7 +7325,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 37
+      "rank": 36
     },
     {
       "card_id": "nikon-z50-ii",
@@ -7746,7 +7536,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 38
+      "rank": 37
     },
     {
       "card_id": "canon-eos-r6-ii",
@@ -7944,7 +7734,7 @@
       "flags": [
         "thin (< 15 claims): evf_lcd, connectivity"
       ],
-      "rank": 39
+      "rank": 38
     },
     {
       "card_id": "fujifilm-x-e4",
@@ -8159,7 +7949,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 40
+      "rank": 39
     },
     {
       "card_id": "nikon-z-30",
@@ -8374,7 +8164,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 41
+      "rank": 40
     },
     {
       "card_id": "canon-eos-r50",
@@ -8577,7 +8367,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 42
+      "rank": 41
     },
     {
       "card_id": "fujifilm-x-t2",
@@ -8747,7 +8537,7 @@
         "missing weighted axes: connectivity",
         "thin (< 15 claims): video_capability, stabilization, autofocus_body, evf_lcd"
       ],
-      "rank": 43
+      "rank": 42
     },
     {
       "card_id": "panasonic-lumix-s1ii",
@@ -8958,7 +8748,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 44
+      "rank": 43
     },
     {
       "card_id": "fujifilm-x-t20",
@@ -9173,7 +8963,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 45
+      "rank": 44
     },
     {
       "card_id": "nikon-d3400",
@@ -9360,7 +9150,7 @@
         "missing weighted axes: stabilization",
         "thin (< 15 claims): video_capability, evf_lcd, connectivity"
       ],
-      "rank": 46
+      "rank": 45
     },
     {
       "card_id": "canon-powershot-sx540",
@@ -9555,7 +9345,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, autofocus_body, evf_lcd, connectivity, handling"
       ],
-      "rank": 47
+      "rank": 46
     },
     {
       "card_id": "canon-eos-20d",
@@ -9675,7 +9465,7 @@
         "missing weighted axes: video_capability, stabilization",
         "thin (< 15 claims): autofocus_body, evf_lcd, connectivity, handling"
       ],
-      "rank": 48
+      "rank": 47
     },
     {
       "card_id": "sony-a7r",
@@ -9860,7 +9650,7 @@
         "missing weighted axes: stabilization",
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 49
+      "rank": 48
     },
     {
       "card_id": "sony-a9",
@@ -10065,7 +9855,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 50
+      "rank": 49
     },
     {
       "card_id": "canon-powershot-sx710",
@@ -10241,7 +10031,7 @@
         "missing weighted axes: evf_lcd",
         "thin (< 15 claims): video_capability, stabilization, autofocus_body, connectivity"
       ],
-      "rank": 51
+      "rank": 50
     },
     {
       "card_id": "canon-eos-r7",
@@ -10456,7 +10246,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 52
+      "rank": 51
     },
     {
       "card_id": "nikon-z5",
@@ -10671,7 +10461,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 53
+      "rank": 52
     },
     {
       "card_id": "canon-eos-r8-ii",
@@ -10886,7 +10676,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 54
+      "rank": 53
     },
     {
       "card_id": "canon-powershot-sd800",
@@ -11050,7 +10840,7 @@
         "missing weighted axes: stabilization",
         "thin (< 15 claims): video_capability, autofocus_body, connectivity, handling"
       ],
-      "rank": 55
+      "rank": 54
     },
     {
       "card_id": "sony-a7r-vi",
@@ -11265,7 +11055,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 56
+      "rank": 55
     },
     {
       "card_id": "sony-fx2",
@@ -11404,7 +11194,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, autofocus_body, connectivity, handling"
       ],
-      "rank": 57
+      "rank": 56
     },
     {
       "card_id": "fujifilm-x-t30",
@@ -11621,7 +11411,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, autofocus_body, connectivity"
       ],
-      "rank": 58
+      "rank": 57
     },
     {
       "card_id": "canon-powershot-v1",
@@ -11803,7 +11593,7 @@
       "flags": [
         "missing weighted axes: evf_lcd"
       ],
-      "rank": 59
+      "rank": 58
     },
     {
       "card_id": "canon-eos-1d-ii",
@@ -11869,7 +11659,7 @@
         "missing weighted axes: video_capability, stabilization, evf_lcd, connectivity",
         "thin (< 15 claims): autofocus_body, handling"
       ],
-      "rank": 60
+      "rank": 59
     },
     {
       "card_id": "fujifilm-x-h1",
@@ -12084,7 +11874,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 61
+      "rank": 60
     },
     {
       "card_id": "fujifilm-x100f",
@@ -12238,7 +12028,7 @@
         "missing weighted axes: video_capability, stabilization",
         "thin (< 15 claims): autofocus_body, connectivity"
       ],
-      "rank": 62
+      "rank": 61
     },
     {
       "card_id": "sony-a7-v",
@@ -12453,7 +12243,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 63
+      "rank": 62
     },
     {
       "card_id": "sony-a6600",
@@ -12648,7 +12438,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, autofocus_body, evf_lcd, connectivity, handling"
       ],
-      "rank": 64
+      "rank": 63
     },
     {
       "card_id": "panasonic-s1r",
@@ -12848,7 +12638,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, evf_lcd, connectivity, handling"
       ],
-      "rank": 65
+      "rank": 64
     },
     {
       "card_id": "om-system-om-3",
@@ -13044,7 +12834,7 @@
       "flags": [
         "thin (< 15 claims): video_capability, stabilization, autofocus_body, evf_lcd, connectivity, handling"
       ],
-      "rank": 66
+      "rank": 65
     },
     {
       "card_id": "fujifilm-x-t1",
@@ -13195,7 +12985,7 @@
         "missing weighted axes: stabilization",
         "thin (< 15 claims): video_capability, autofocus_body, connectivity"
       ],
-      "rank": 67
+      "rank": 66
     },
     {
       "card_id": "nikon-zf",
@@ -13398,7 +13188,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 68
+      "rank": 67
     },
     {
       "card_id": "fujifilm-x-e3",
@@ -13614,7 +13404,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, connectivity"
       ],
-      "rank": 69
+      "rank": 68
     },
     {
       "card_id": "sony-rx100-iii",
@@ -13791,7 +13581,7 @@
       "flags": [
         "thin (< 15 claims): video_capability, stabilization, autofocus_body, connectivity, handling"
       ],
-      "rank": 70
+      "rank": 69
     },
     {
       "card_id": "panasonic-gh3",
@@ -13996,7 +13786,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, autofocus_body, connectivity"
       ],
-      "rank": 71
+      "rank": 70
     },
     {
       "card_id": "fujifilm-x-t10",
@@ -14212,7 +14002,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, connectivity"
       ],
-      "rank": 72
+      "rank": 71
     },
     {
       "card_id": "canon-powershot-sx30",
@@ -14375,7 +14165,7 @@
         "missing weighted axes: evf_lcd",
         "thin (< 15 claims): stabilization, autofocus_body, connectivity"
       ],
-      "rank": 73
+      "rank": 72
     },
     {
       "card_id": "nikon-d780",
@@ -14586,7 +14376,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 74
+      "rank": 73
     },
     {
       "card_id": "nikon-d810",
@@ -14802,7 +14592,7 @@
       "flags": [
         "thin (< 15 claims): stabilization, connectivity"
       ],
-      "rank": 75
+      "rank": 74
     },
     {
       "card_id": "canon-eos-r6-mark-iii",
@@ -15005,7 +14795,7 @@
       "flags": [
         "thin (< 15 claims): connectivity"
       ],
-      "rank": 76
+      "rank": 75
     },
     {
       "card_id": "sony-rx100-v",
@@ -15168,7 +14958,7 @@
       "missing_axes": [],
       "thin_axes": [],
       "flags": [],
-      "rank": 77
+      "rank": 76
     },
     {
       "card_id": "nikon-d500",
@@ -15319,6 +15109,221 @@
       ],
       "flags": [
         "missing weighted axes: video_capability, stabilization",
+        "thin (< 15 claims): connectivity"
+      ],
+      "rank": 77
+    },
+    {
+      "card_id": "sony-a7",
+      "display_name": "Sony A7",
+      "rankable": true,
+      "score": 0.8344,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "video_capability",
+          "weight": 3,
+          "s": 0.027,
+          "pos": 13,
+          "neg": 12,
+          "total": 37,
+          "confidence": "high",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.0811,
+          "top_sources": [
+            {
+              "source_id": "youtube-antinnyworld-is-the-sony-a7-still-worth-buying-in-2021-review-sample-footage",
+              "url": "https://www.youtube.com/watch?v=FesJuJ7oZ-o",
+              "witness": "firsthand",
+              "quote": "frame because this thing has a massive sensor which we'll discuss in a minute but I want to see if this is a camera for you so let's talk tech about this camera the Sony a7 boasts a 24.3 full-frame sensor it shoots 1080p…"
+            },
+            {
+              "source_id": "youtube-dan-watson-sony-a7-review-a-killer-camera-with-a-small-footprint",
+              "url": "https://www.youtube.com/watch?v=M7qnb69nVgw",
+              "witness": "firsthand",
+              "quote": "day long and still be able to make large prints zoom into 100 and the images still look fantastic now this is a Sony camera after all and Sony is well known for making video cameras and the A7 does not disappoint in that…"
+            },
+            {
+              "source_id": "youtube-futc-is-the-original-sony-a7-still-worth-it-2023-full-review",
+              "url": "https://www.youtube.com/watch?v=Zmq3FQhzeoA",
+              "witness": "firsthand",
+              "quote": "really is the perfect mix of Photography and videography in my opinion I'm able to Super quickly switch between photos and videos all day with the a74 but the original A7 was definitely geared more towards photography th…"
+            }
+          ],
+          "axis_display": "Video Capability"
+        },
+        {
+          "axis": "stabilization",
+          "weight": 2,
+          "s": 0.0,
+          "pos": 12,
+          "neg": 12,
+          "total": 38,
+          "confidence": "high",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.0,
+          "top_sources": [
+            {
+              "source_id": "youtube-focus-camera-sony-a7-hands-on-review",
+              "url": "https://www.youtube.com/watch?v=KzHMbssS8_o",
+              "witness": "firsthand",
+              "quote": "which I'm really impressed about doesn't have a mirror in this so it's not clacking up and down um I think that's also what keeps the camera really small needless to say um it has highspeed single and continuous modes an…"
+            },
+            {
+              "source_id": "youtube-jason-hermann-sony-a7-review-menus-explained-camera-set-up-sample-video-and-more",
+              "url": "https://www.youtube.com/watch?v=wQIKeAcYo3Y",
+              "witness": "firsthand",
+              "quote": "So now I have working Canon EFL lens with uh autofocus and image stabilization."
+            },
+            {
+              "source_id": "youtube-mobiletechreview-sony-a7-review",
+              "url": "https://www.youtube.com/watch?v=muS-zKgZgJs",
+              "witness": "firsthand",
+              "quote": "hands I'll often do handheld 140th of a second shots wide open aperture on a full-frame digital SLR and really not introduce any blur with this guy you got to be careful with that so if you're shaky Jake if you do a lot …"
+            }
+          ],
+          "axis_display": "Stabilization"
+        },
+        {
+          "axis": "autofocus_body",
+          "weight": 2,
+          "s": 0.1852,
+          "pos": 11,
+          "neg": 6,
+          "total": 27,
+          "confidence": "high",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.3704,
+          "top_sources": [
+            {
+              "source_id": "youtube-dan-watson-sony-a7-review-a-killer-camera-with-a-small-footprint",
+              "url": "https://www.youtube.com/watch?v=M7qnb69nVgw",
+              "witness": "firsthand",
+              "quote": "the Sony A7 is uh a little bit different than what we've seen on a lot of cameras tons of options you have the ability to resize your focus point from large to medium to small I love having that feature which every camer…"
+            },
+            {
+              "source_id": "youtube-futc-is-the-original-sony-a7-still-worth-it-2023-full-review",
+              "url": "https://www.youtube.com/watch?v=Zmq3FQhzeoA",
+              "witness": "firsthand",
+              "quote": "Vibes iPhone preset pack which you can get for just five bucks at the link down in the description oh yeah and you're gonna support whatever the hell I'm doing here God I need to yeah this is a very janky setup oh God I …"
+            },
+            {
+              "source_id": "youtube-juststeeve-photography-why-the-original-sony-a7-still-dominates-eight-years-later",
+              "url": "https://www.youtube.com/watch?v=rrJ-TRgSbBY",
+              "witness": "firsthand",
+              "quote": "further Ado enjoy [Music] so one of the cool things that uh it has is that it has 117 phase detection autofocus points one of the downside is that it's not really the fastest and it's quite slow personally that doesn't w…"
+            }
+          ],
+          "axis_display": "Autofocus"
+        },
+        {
+          "axis": "evf_lcd",
+          "weight": 1,
+          "s": 0.186,
+          "pos": 19,
+          "neg": 11,
+          "total": 43,
+          "confidence": "high",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.186,
+          "top_sources": [
+            {
+              "source_id": "youtube-dan-watson-sony-a7-review-a-killer-camera-with-a-small-footprint",
+              "url": "https://www.youtube.com/watch?v=M7qnb69nVgw",
+              "witness": "firsthand",
+              "quote": "electronic viewfinder which we've seen a lot of from Sony and uh the electronic viewfinder takes them getting used to if you're used to Optical however Sony makes one of the best ones on the market right now in good ligh…"
+            },
+            {
+              "source_id": "youtube-focus-camera-sony-a7-hands-on-review",
+              "url": "https://www.youtube.com/watch?v=KzHMbssS8_o",
+              "witness": "firsthand",
+              "quote": "is once you once you've adjusted the focus to meet your expectations great video quality seems really great um super steady although I'm not shaky um looks great I love the screen here gives you that ability to view it w…"
+            },
+            {
+              "source_id": "youtube-futc-is-the-original-sony-a7-still-worth-it-2023-full-review",
+              "url": "https://www.youtube.com/watch?v=Zmq3FQhzeoA",
+              "witness": "firsthand",
+              "quote": "the glossy look makes it look and feel a lot cheaper in my opinion than the newer cameras which have a matte finish the front and back dials are both made of metal and have a satisfying feel the articulating back screen …"
+            }
+          ],
+          "axis_display": "EVF & LCD"
+        },
+        {
+          "axis": "connectivity",
+          "weight": 1,
+          "s": -0.0714,
+          "pos": 3,
+          "neg": 4,
+          "total": 14,
+          "confidence": "medium",
+          "contested": true,
+          "thin": true,
+          "contribution": -0.0714,
+          "top_sources": [
+            {
+              "source_id": "youtube-juststeeve-photography-why-the-original-sony-a7-still-dominates-eight-years-later",
+              "url": "https://www.youtube.com/watch?v=rrJ-TRgSbBY",
+              "witness": "firsthand",
+              "quote": "for the ports it has uh micro USB that you can actually use to charge it has a micro HDMI which bummer those things are fragile and I don't like them surprisingly this has a headphone and mic Jack so you can actually use…"
+            },
+            {
+              "source_id": "youtube-mobiletechreview-sony-a7-review",
+              "url": "https://www.youtube.com/watch?v=muS-zKgZgJs",
+              "witness": "firsthand",
+              "quote": "an interesting Flash it does both video lighting and it does Flash there's a battery grip for this for 300 bucks can hold up to two batteries in the base there's a hot shoe stereo microphone that's $160 so they're pretty…"
+            },
+            {
+              "source_id": "youtube-the-film-alliance-why-sonys-500-full-frame-camera-is-so-valuable-in-2026",
+              "url": "https://www.youtube.com/watch?v=Mhs76TJvctE",
+              "witness": "firsthand",
+              "quote": "all just like my Sony A7 S3 it has a mic port a headphone jack usba a multi-port for transferring data and trickle charge I did find that the record button on the side was a little bit difficult to press sometimes I had …"
+            }
+          ],
+          "axis_display": "Connectivity"
+        },
+        {
+          "axis": "handling",
+          "weight": 1,
+          "s": 0.2683,
+          "pos": 21,
+          "neg": 10,
+          "total": 41,
+          "confidence": "high",
+          "contested": true,
+          "thin": false,
+          "contribution": 0.2683,
+          "top_sources": [
+            {
+              "source_id": "youtube-dan-watson-sony-a7-review-a-killer-camera-with-a-small-footprint",
+              "url": "https://www.youtube.com/watch?v=M7qnb69nVgw",
+              "witness": "firsthand",
+              "quote": "and then the right side of the camera feels a little bit more like a DSLR so we've got a nice grip on the camera good DSLR feel to it uh nice grip on the back too very easy to hold on to and then the rest of the camera i…"
+            },
+            {
+              "source_id": "youtube-focus-camera-sony-a7-hands-on-review",
+              "url": "https://www.youtube.com/watch?v=KzHMbssS8_o",
+              "witness": "firsthand",
+              "quote": "[Music] [Applause] hi focus camera people this is Ben Shaw again and I'm focusing today on the brand new Sony A7 that they've just given me everything I expect it's doing it's an all metal camera all metal body I obvious…"
+            },
+            {
+              "source_id": "youtube-futc-is-the-original-sony-a7-still-worth-it-2023-full-review",
+              "url": "https://www.youtube.com/watch?v=Zmq3FQhzeoA",
+              "witness": "firsthand",
+              "quote": "to hold especially as the camera's low weight means your setup is going to be front heavy with pretty much any medium sized lens I'm also not too big of a fan of the button placement in general Sony definitely improved t…"
+            }
+          ],
+          "axis_display": "Handling"
+        }
+      ],
+      "missing_axes": [],
+      "thin_axes": [
+        "connectivity"
+      ],
+      "flags": [
         "thin (< 15 claims): connectivity"
       ],
       "rank": 78

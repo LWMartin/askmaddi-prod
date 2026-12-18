@@ -1,7 +1,7 @@
 {
   "_description": "eBay-resolved canonical identity layer. Bridges to the editorial contamination registry via contamination_key; does not subsume it.",
   "version": "0.1.0",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "skus": {
     "peak-design-pro-tripod": {
       "contamination_key": "peak-design-pro-tripod",
@@ -62856,11 +62856,31 @@
         },
         "market_title": "DJI FPV Drone Only Powers On Flies Camera Works Crash Damage AS IS",
         "image": "https://i.ebayimg.com/images/g/u84AAeSwuRxq5M4J/s-l1600.jpg",
-        "image_catalog": "",
+        "image_catalog": "https://i.ebayimg.com/images/g/Wk0AAOSwps5labJg/s-l1600.jpg",
         "price_seen": {
           "value": "189.00",
           "currency": "USD",
           "as_of": "2026-10-31T04:47:38Z"
+        },
+        "image_provenance": {
+          "recovered_by": "image-second-pass",
+          "recovered_at": "2026-12-18T04:48:30Z",
+          "query": "DJI FD1W4K",
+          "winner": {
+            "item_id": "v1|128256841464|0",
+            "epid": "5044699675",
+            "title": "DJI FPV Advanced All-Around Drone FD1W4K"
+          },
+          "epid_match": false,
+          "inspected": [
+            {
+              "item_id": "v1|128256841464|0",
+              "epid": "5044699675",
+              "title": "DJI FPV Advanced All-Around Drone FD1W4K",
+              "had_catalog": true,
+              "accepted": true
+            }
+          ]
         }
       },
       "affiliate": {
@@ -73670,13 +73690,13 @@
       "minted_needs_review": false,
       "resolved_at": "2026-12-03T22:01:04Z",
       "rebind_rejected": {
-        "ts": "2026-12-10T04:48:20Z",
-        "item_id": "960278124470",
-        "title": "HOVERAir X1 Self-Flying Camera Drone – Brand New in Sealed Box",
+        "ts": "2026-12-18T04:45:49Z",
+        "item_id": "128197153291",
+        "title": "HOVERAir X1 Self-Flying Camera Drone – Brand New  only 1 left in Sealed Box -",
         "price_seen": {
-          "value": "229.99",
+          "value": "249.00",
           "currency": "USD",
-          "as_of": "2026-12-10T04:48:20Z"
+          "as_of": "2026-12-18T04:45:49Z"
         },
         "signals": [
           "mpn_wiped",
@@ -77191,7 +77211,21 @@
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-12-15T15:41:28Z"
+      "resolved_at": "2026-12-15T15:41:28Z",
+      "rebind_rejected": {
+        "ts": "2026-12-18T04:46:04Z",
+        "item_id": "116997618004",
+        "title": "Skydio 2 Drone SDRC2V1 Black – Replacement Aircraft Only - Minor Scuff",
+        "price_seen": {
+          "value": "688.95",
+          "currency": "USD",
+          "as_of": "2026-12-18T04:46:04Z"
+        },
+        "signals": [
+          "junk_title"
+        ],
+        "hard": true
+      }
     },
     "dji-geprc-mark5-dc-dji-o4-pro-express-lrs": {
       "contamination_key": "dji-geprc-mark5-dc-dji-o4-pro-express-lrs",
@@ -78657,6 +78691,239 @@
       "source": "generated",
       "minted_needs_review": true,
       "resolved_at": "2026-12-17T04:02:09Z"
+    },
+    "canon-powershot-s2": {
+      "contamination_key": "canon-powershot-s2",
+      "vendor": "Canon",
+      "model": "powershot s2",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "366747545230",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "body",
+      "marketplace_categories": {
+        "ebay_category_id": "31388"
+      },
+      "identity": {
+        "brand": "Canon",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Canon PowerShot S2 IS Silver 5.0MP Point & Shoot digital camera",
+        "image": "https://i.ebayimg.com/images/g/efQAAeSw5z1q13Sz/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "29.99",
+          "currency": "USD",
+          "as_of": "2026-12-18T04:01:00Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/366747545230?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-18T04:01:00Z"
+    },
+    "nikon-80-200mm-f4-5": {
+      "contamination_key": "nikon-80-200mm-f4-5",
+      "vendor": "Nikon",
+      "model": "80 200mm f4.5",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "377638053530",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Nikon",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Nikon 80-200mm f/4.5 Zoom-NIKKOR.C AI Manual Lens, without Caps",
+        "image": "https://i.ebayimg.com/images/g/WIwAAeSwOCxq9LWa/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "25.00",
+          "currency": "USD",
+          "as_of": "2026-12-18T06:00:22Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/377638053530?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9pTu2znpu2FzKdXE7VukHvnr2EwZpGYGkHWPZdtZUCavZ85lQoskGG1C%2F3DVD7tffPmrZPv9GLd3KRyo0q7YExZavw68atwfGJDVp5jiMlNWFAvLfrjJUG0lwTn7giVeN%2BhSO1vygqBFKxKWI1CNtF5U4rbN4TxQgYchUbZorc223vONjBQksMBDU1Jr1i714%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-18T06:00:22Z"
+    },
+    "profoto-acute-d4-fan-cooled": {
+      "contamination_key": "profoto-acute-d4-fan-cooled",
+      "vendor": "Profoto",
+      "model": "acute d4 fan cooled",
+      "gtin": "07340027505175",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "266657434487",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "124850"
+      },
+      "identity": {
+        "brand": "Profoto",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": "aspect",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "7340027505175",
+              "gtin14": "07340027505175",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Profoto Acute D4 Fan Cooled Flash Head",
+        "image": "https://i.ebayimg.com/images/g/jSwAAOSwoFtlwVAb/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "199.00",
+          "currency": "USD",
+          "as_of": "2026-12-18T04:01:56Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/266657434487?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-18T04:01:56Z"
+    },
+    "sony-24mm-f1-4": {
+      "contamination_key": "sony-24mm-f1-4",
+      "vendor": "Sony",
+      "model": "24mm f1.4",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "880216023376",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Sony",
+        "mpn": "SEL24F14GM",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Sony FE 24mm f/1.4 GM G Master Lens for Sony E Mount - Used",
+        "image": "https://i.ebayimg.com/images/g/BcsAAeSwKl9rJFLv/s-l1600.jpg",
+        "image_catalog": "https://i.ebayimg.com/images/g/KdEAAOSw6qReNtQa/s-l640.jpg",
+        "price_seen": {
+          "value": "679.00",
+          "currency": "USD",
+          "as_of": "2026-12-18T04:02:55Z"
+        },
+        "image_provenance": {
+          "recovered_by": "image-second-pass",
+          "recovered_at": "2026-12-18T04:54:44Z",
+          "query": "Sony SEL24F14GM",
+          "winner": {
+            "item_id": "v1|920122785237|0",
+            "epid": "13027885776",
+            "title": "Sony FE 24mm f/1.4 E-Mount High Performance Wide Angle Prime Lens SEL24F14GM"
+          },
+          "epid_match": false,
+          "inspected": [
+            {
+              "item_id": "v1|920122785237|0",
+              "epid": "13027885776",
+              "title": "Sony FE 24mm f/1.4 E-Mount High Performance Wide Angle Prime Lens SEL24F14GM",
+              "had_catalog": true,
+              "accepted": true
+            }
+          ]
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/880216023376?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-18T04:02:56Z"
+    },
+    "dji-osmo-mobile-9": {
+      "contamination_key": "dji-osmo-mobile-9",
+      "vendor": "DJI",
+      "model": "osmo mobile 9",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "168934571418",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "182969"
+      },
+      "identity": {
+        "brand": "DJI",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Original NEW DJI OM Magnetic Phone Clamp 6 For Osmo Mobile 9/8P/8/7P/ 7",
+        "image": "https://i.ebayimg.com/images/g/yOsAAeSw~pVrJKTm/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "44.25",
+          "currency": "USD",
+          "as_of": "2026-12-18T06:01:01Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/168934571418?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-18T06:01:01Z"
     }
   },
   "substrate": [
