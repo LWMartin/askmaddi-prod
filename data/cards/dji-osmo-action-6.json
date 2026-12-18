@@ -10,6 +10,7 @@
     "category": "action_cam",
     "subcategory": "action-camera",
     "year_introduced": null,
+    "body_type": null,
     "image_thumb": "https://i.ebayimg.com/images/g/xfgAAeSwBD9qjsGV/s-l1600.jpg",
     "image_source": "ebay_listing"
   },
@@ -21,26 +22,20 @@
     "affiliate_url": null,
     "used_market": {
       "source": "ebay",
-      "bands": {
-        "refurbished": 298.0,
-        "open_box": 275.0,
-        "pre_owned": 280.0
-      },
+      "bands": {},
       "sold_last_90d": 0,
       "search_url": null,
-      "affiliate_url": null,
-      "sample_size": 23,
-      "price_updated_at": "2026-12-18T10:10:49.187444+00:00"
+      "affiliate_url": null
     },
-    "price_updated_at": "2026-09-15T14:42:34.497269+00:00"
+    "price_updated_at": "2026-12-18T07:36:29.311137+00:00"
   },
   "freshness": {
     "created_at": "2026-09-15T14:42:34.492243+00:00",
-    "last_built": "2026-09-15T14:42:34.492243+00:00",
-    "last_checked": "2026-09-15T14:42:34.492243+00:00",
-    "source_count": 3,
+    "last_built": "2026-12-18T07:36:29.307330+00:00",
+    "last_checked": "2026-12-18T07:36:29.307330+00:00",
+    "source_count": 4,
     "source_types": {
-      "pro": 3
+      "pro": 4
     },
     "build_model": "classifier-v1",
     "build_version": "stage6-v0.2"
@@ -50,18 +45,18 @@
     "per_axis": {
       "field_of_view": "medium",
       "video_quality": "medium",
-      "price": "medium",
-      "image_quality": "medium",
       "ease_of_use": "medium",
-      "waterproofing": "medium",
-      "mount_compat": "low",
-      "form_factor": "low",
-      "stabilization": "low",
-      "mounting_ecosystem": "low",
+      "image_quality": "medium",
+      "mounting_ecosystem": "medium",
+      "price": "low",
+      "generation_context": "low",
       "audio_capture": "low",
+      "mount_compat": "low",
+      "weight": "low",
       "battery_runtime": "low",
       "dimensions": "low",
-      "generation_context": "low"
+      "stabilization": "low",
+      "waterproofing": "low"
     }
   },
   "tier": {
@@ -78,10 +73,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 21,
-        "neu": 27,
-        "neg": 10,
-        "total": 58,
+        "pos": 8,
+        "neu": 26,
+        "neg": 1,
+        "total": 35,
         "sources": [
           {
             "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
@@ -156,463 +151,256 @@
             "polarity": "neg"
           },
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "The best travel cameras and vacation cameras: our full list Best overall Best travel camera overall: Fujifilm X-E5 Fujifilm X-E5 with XF 27mm F2.8 R WR lens.",
+            "quote_excerpt": "Photo credit: Air Photography Automatic Lens Detection System Another really nice new feature of the DJI Osmo Action 6 is that they’ve introduced a new.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
+            "weight": 0.75,
+            "quote_excerpt": "They have a new field of view boost lens and a new macro lens.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
+            "weight": 0.75,
+            "quote_excerpt": "We’ll attach the field of view boost lens.",
             "witness": "firsthand",
             "polarity": "neu"
           },
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "Photographer verdict Combining the smooth shooting experience of a premium compact with the flexibility of interchangeable lenses, the Fujifilm X-E5 is a joy of a camera, and the best you can get for travel photography.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "It handles a lot like the phenomenally popular X100VI compact, only it doesn’t restrict you to just one lens, allowing you to chop and change X-mount glass.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "XF 23mm F2.8 R WR lens.",
+            "quote_excerpt": "that the lens is installed.",
             "witness": "unattested",
             "polarity": "neu"
           },
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "Pros Supremely rugged build F2.0 4x optical zoom lens GPS",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "It also boasts impressive close-up capability and an extensive range of underwater modes, plus an extensive range of lighting and lens accessories.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "Pros Beautifully detailed images Film Simulation modes Sublime handling and pocketable build Exceptional viewfinder Cons Fixed prime lens can be limiting Weather sealing costs extra Specifications at a glance: Scroll to see more → Specifications Fujifilm X100VI Sensor 40MP X-Trans CMOS 5 Lens 35mm…",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "The intoxicating combination of a 40MP X-Trans APS-C sensor with a stunningly sharp Fujinon 23mm F2.0 II lens, all wrapped up in a retro-styled body with dial-led controls, makes for a camera that’s just a treat to use.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "Since the lens is fixed, you are locked into a particular perspective – albeit with latitude to crop in thanks to the generous resolution.",
-            "witness": "unattested",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "Best pocket zoom Best long-zoom travel camera: Panasonic Lumix ZS99 / TZ99 The Panasonic Lumix ZS99 / TZ99 with the zoom lens extended.",
+            "quote_excerpt": "This wide-angle lens for the Osmo Action 6 allows you to capture fields of view all the way up to.",
             "witness": "unattested",
             "polarity": "neu"
           },
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "Pros 30x optical zoom Front facing touchscreen In-camera USB-C charging Cons Poor low light performance No viewfinder Specifications at a glance: Scroll to see more → Specifications Panasonic Lumix ZS99 / TZ99 Specification 20.3MP 1/2.3-inch MOS Lens 24-720mm f/3.3-6.4 (35mm) equivalent 30x zoom…",
+            "quote_excerpt": "182° and that can be really important when capturing action shots, especially point of view shots.",
             "witness": "unattested",
             "polarity": "neu"
           },
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "touch-sensitive TFT LCD Image stabilisation t 5-axis HYBRID Optical Image Stabilisation (O.I.S.) system There are many benefits to having a long zoom lens for travel – for sheer shooting versatility",
+            "quote_excerpt": "thing is also while utilizing this wide-angle lens, you can still make use of the different aspects.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
+            "weight": 0.75,
+            "quote_excerpt": "Photo credit: Air Photography Versatile Macro Lens Capabilities When we attach the macro lens,.",
             "witness": "firsthand",
             "polarity": "neu"
           },
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "The ZS99 / TZ99 is a versatile pocket-sized superzoom with a lens that provides an impressive 30x optical zoom (that’s equivalent to 24-720mm), meaning you’re covered for a broad spectrum of shooting scenarios, from wide landscapes and street scenes to fine details and distant monuments.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "However, I do appreciate the fact that it’s possible to achieve a shallow depth of field with this camera’s telephoto lens and relatively wide aperture, as this puts portrait-style images in play.",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "Photographer verdict The Lumix L10 is a fine compact camera for enthusiasts, thanks to its a bright zoom lens, clever multi-aspect ratio sensor, and fully articulated screen.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "You get a versatile, large-aperture, optically-stabilised lens, coupled with a very decent sensor.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "With a field of view equivalent to 24-75mm on full-frame, the L10’s lens can be described as a general-purpose lens that’s ideal for everyday photography.",
+            "quote_excerpt": "it’s going to automatically set the aperture to f/2.0, allowing for a shallow depth of field.",
             "witness": "unattested",
             "polarity": "neu"
           },
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "23.3 x 17.5mm Lens 28mm equivalent f/2.8 ISO 100-204800 Burst 4fps Viewfinder None Screen 3.0in",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "The 28mm equivalent focal length fixed lens is a sweet spot for capturing bustling street scenes, sweeping landscapes, or quiet alleyways without distortion.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "Pros Loads of video recording options Has built-in GPS Large mount and accessory ecosystem Waterproof and can take a beating Cons Extra lenses are costly Low light quality still struggles Specifications at a glance: Scroll to see more → Specifications GoPro Hero 13 Black Type Action camera Video…",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "If you like, you can also customise it with optional lens modules that transform the camera’s perspective, though these will all cost you extra, and I’m not sure if most users really need them, given that the baseline GoPro experience is so good.",
-            "witness": "firsthand",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "glance: Scroll to see more → Specifications Sony RX100 VII / VIIA Sensor 20MP 1-inch sensor Lens 24-200mm equivalent f/2.8-4.5 Burst 20fps Viewfinder 2.36m-dot pop-up EVF Screen 3in",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "The lens is a strong performer too, especially when stopped down.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "Image: Amy Davies Amateur Photographer verdict Its huge zoom range will cover almost any subject, from wide cityscapes to close-ups, and it’s highly affordable too – though image quality is good rather than great.",
-            "witness": "unattested",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "Pros Generous built-in zoom range Decent electronic viewfinder Very affordable price tag Cons Unexceptional image quality No Wi-Fi Specifications at a glance: Scroll to see more → Specifications Panasonic Lumix FZ80D / FZ82D Sensor 18.1MP 1/2.3-inch MOS Lens 20-1200mm equivalent f/2.8-5.9 lens (60x…",
-            "witness": "unattested",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "Stabilisation Lens-based OIS Bridge cameras combine long zoom lenses with SLR-styled handling in a body that typically costs significantly less than an equivalent setup would cost in an interchangeable-lens system.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "The Panasonic Lumix FZ80D / FZ82D (the name changes depending on where you are; hereafter I’ll call it the FZ80D for simplicity) is a fairly typical example of the form, sporting a 60x optical zoom (20-1200mm equivalent) f/2.8-f/5.9 lens and an 18MP 1/2.3-inch MOS sensor.",
+            "quote_excerpt": "What’s really interesting about the macro lens is, as you can see, we have some icons along the side.",
             "witness": "firsthand",
             "polarity": "neu"
           },
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "However, the real selling point of a camera like this is that enormous lens, and it does indeed offer tremendous versatility – you can get useable images of subjects from a tremendous distance, then zoom all the way out to get a wide-environmental shot.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "It’s only at the outer edge of the zoom lens that you’ll get shots substantially better than what your phone could achieve at the same distance.",
-            "witness": "unattested",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "Photographer verdict With its huge zoom lens, the Sony RX10 V can tackle almost any subject.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "Pros Extraordinarily versatile lens covers almost any imaginable subject Very effective subject detection autofocus Super-fast shooting with massive buffer Familiar",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "aspect ratio 3:2 Lens 24-600mm equivalent lens",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "That said, the fixed lens is fairly fast, with the fastest aperture on offer here, with a variable aperture of f/2.4 at the wide end and f/4 at the telephoto end.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "This second focal length, 60mm is better for portraits and recording people as it provides a less exaggerated perspective compared to the wide angle one while also letting you step back from your subject, to a more comfortable working distance.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "The 60mm lens delivers a tighter, zoomed-in view with superior quality to the Pocket 4’s digital zoom.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "grip and USB Type-C Impressive stabilisation system Extensive lens range Cons Not optimised for video (see below) Sensor",
-            "witness": "unattested",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "What’s more, you don’t have to spend a huge amount of money to get a matching sealed optic from the biggest lens offering of any brand out there.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "Best full-frame Best full-frame camera for travel: Nikon Z5II The Nikon Z5 II with the 24-120mm lens attached.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "It’s also possible to get all-in-one superzoom lenses for them that deliver very creditable results.",
-            "witness": "unattested",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "Small size and light weight are a given, and we’ve assumed that most users will prefer using a zoom lens , quite probably with an extended range.",
+            "quote_excerpt": "Photo credit: Air Photography Storage and New Field of View Options Now, just like the Osmo Action 5 Pro , we have some built-in.",
             "witness": "firsthand",
             "polarity": "neu"
           },
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "As such, where we’ve picked an interchangeable lens camera , we’ve also provided a lens recommendation, generally one that you can buy bundled with the camera.",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "Many travel cameras also allow you to use powerful optical zoom lenses, whether through having one attached or via an interchangeable lens mount.",
+            "quote_excerpt": "that they’ve added a new field of view.",
             "witness": "unattested",
             "polarity": "neu"
           },
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "We then take all these factors into account, along with such things as portability and lens systems, when giving our final conclusion and score.",
-            "witness": "firsthand",
+            "quote_excerpt": "it’s going to offer you a nice wide field of view, but it’s going to limit the vertical distortion.",
+            "witness": "unattested",
             "polarity": "neu"
           },
           {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "Still, with a manual-focus lens, tripod mount and full manual settings control via the app, the ATLi Eon offers a surprising depth of control for such a lightweight and affordable time-lapse camera.",
+            "quote_excerpt": "You can see that there is less distortion.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
+            "weight": 0.75,
+            "quote_excerpt": "It introduces a new flat field of view.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
+            "weight": 0.75,
+            "quote_excerpt": "Again, it’s a dewarp field of view, pretty similar to the default dewarp.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "The New Lens System with Auto-Detection The second important feature is the new lens.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Alongside the Osmo Action 6 , DJI released a wide-angle lens, a new boost lens, and a new macro lens.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "For me personally, the wide-angle lens is more beneficial and something I use on a regular basis.",
+            "witness": "firsthand",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "The macro lens is a nice addition.",
             "witness": "unattested",
             "polarity": "pos"
           },
           {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
             "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
             "weight": 0.75,
-            "quote_excerpt": "In form, shape and size it essentially resembles a GoPro with a big round lens stuck on the front, smaller and lighter than many other time-lapse cameras.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
-            "weight": 0.75,
-            "quote_excerpt": "With that said, there is one piece of manual control that I found rather delightful â€“ the manual focus lens.",
+            "quote_excerpt": "Natural Wide Field of View My.",
             "witness": "firsthand",
             "polarity": "pos"
           },
           {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
             "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
             "weight": 0.75,
-            "quote_excerpt": "This focus range makes the ATLi Eon suitable for a broad range of time-lapse applications, from tracking the growth of a houseplant to capturing the changing view outside of your bedroom window.",
+            "quote_excerpt": "fifth favorite feature is the new natural wide field of view.",
+            "witness": "unattested",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "When I’m filming on an action camera, most of the time I’m shooting wide..",
+            "witness": "firsthand",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "The problem with a wide field of view is that you’re going to introduce distortion.",
             "witness": "unattested",
             "polarity": "neu"
           },
           {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
             "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
             "weight": 0.75,
-            "quote_excerpt": "The lens turns with a smooth action, offering an appropriate level of resistance.",
+            "quote_excerpt": "included a new field of view option called “natural wide” that significantly reduces that distortion.",
             "witness": "unattested",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "When zoomed in at 2x, you get higher quality video compared to a standard digital zoom — and that can really.",
+            "witness": "unattested",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "I don’t use zoom a lot since most of the time I want a nice wide field of view, but there.",
+            "witness": "firsthand",
             "polarity": "neu"
-          },
-          {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
-            "weight": 0.75,
-            "quote_excerpt": "ATLI Eon: Verdict The ATLi Eon isnâ€™t going to produce the kinds of stunning, Einaudi-soundtracked, Icelandic starscape time-lapses youâ€™ve seen on YouTube and Vimeo â€“ those are made using proper mirrorless cameras with expensive lenses.",
-            "witness": "unattested",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
-            "weight": 0.75,
-            "quote_excerpt": "Design: â˜…â˜…â˜…â˜†â˜† Cute design in the action camera mold with a nifty MF lens, but the lack of weatherproofing hurts versatility.",
-            "witness": "unattested",
-            "polarity": "neg"
           }
         ]
       },
       "confidence": "medium",
       "convergence": {
         "source_count": 3,
-        "polarity_agreement": 1.0,
+        "polarity_agreement": 0.667,
         "dominant_polarity": "neu",
-        "max_source_share": 0.741,
+        "max_source_share": 0.457,
         "contested": false
       },
       "notes": []
@@ -623,10 +411,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 10,
-        "neu": 23,
-        "neg": 3,
-        "total": 36,
+        "pos": 9,
+        "neu": 13,
+        "neg": 5,
+        "total": 27,
         "sources": [
           {
             "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
@@ -764,541 +552,112 @@
             "polarity": "pos"
           },
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "24-100mm equivalent ISO 100-12,800 Video 4K 30/25fps Screen 3in",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "1.29x crop) Video 6K 30p",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "You can record video at 4K 30fps for up to 90 minutes and use the camera for vlogging thanks to the front-facing articulating screen.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "With the 4K photo option, you can pull stills from a video footage; this is particularly useful for fast-moving subjects like pets and children.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "It can record up to 5.6K resolution at 60fps.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "Even though the 25.7MP sensor is an incremental upgrade from the GR III’s 24MP, it delivers excellent image quality that will cover not just social media posts but crisp prints up to A3 size.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "In my opinion, the GR IV is essentially a camera with decent features, but not overwhelmed with things that will slow you down.",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "4K 120p and 900p at 360fps Waterproof 10m Connectivity Bluetooth",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "pocket-sized form factor and the ability to record video that’s good enough for professional productions",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "What’s more, it’ll shoot at 20 frames per second and record 4K video.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "1.62m-dot tilting touchscreen Video 4K 60p",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "4K 120p cropped The Sony RX10 V is at the higher end of the price scale",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "The camera’s high speed and large buffer lets you shoot bursts and choose your favourite frame later.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "You can also capture 4K video, along with support for vertical video recording to use for Instagram reels or TikTok.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "You get 30 frames per second with the electronic shutter, a decently large viewfinder, and a fully articulated screen.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "Pros Fantastic value Fully articulating touch screen Gorgeous full-frame images Superb subject detection modes Cons No top plate LCD 4K 60p crop Specifications at a glance: Scroll to see more → Specifications Nikon Z5 II Sensor 24.3MP full-frame CMOS ISO 100-64000 Burst 15fps raw",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "The Z5II addresses several shortcomings of the Z5 by adding an un-cropped 4K 30p video option and a new, fully articulating and brighter touchscreen, which helps you to get down to street level and shoot in a bright sunny location.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "Its 24MP sensor resolves just as much detail in good light, and with the new Expeed 7 processor and extended ISO range boosting low-light performance.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "AFC) 4fps n/a 20fps 10fps n/a 30fps 30fps 30fps Video 6.2K 30p 4K 30p 6K 30p 4K 30p 5.6k at 60fps Full HD 60p 5.3K 120p 4K 25p 4K 30p 4K 240p 4K 30p 4K 60p 4K 120p Viewfinder 2.36m-dot",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
-            "weight": 0.75,
-            "quote_excerpt": "ATLI Eon: Specifications Sensor 1/3in OmniVision CMOS Video resolution Full HD 1920x1080 at 25fps Photo resolution 2688x1520 px (about 4MP) Time lapse modes Video and photo Time lapse intervals 0.5sec â€“ 24 hours Lens Manual focus (7cm â€“ infinity) Field of view 72Â° HDR Yes Photo format JPEG…",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
-            "weight": 0.75,
-            "quote_excerpt": "And once youâ€™ve got a handle on the basics, its range of settings controls provide a solid platform for improving the quality of your footage â€“ before, perhaps, you upgrade to something more sophisticated.",
-            "witness": "unattested",
-            "polarity": "pos"
-          }
-        ]
-      },
-      "confidence": "medium",
-      "convergence": {
-        "source_count": 3,
-        "polarity_agreement": 1.0,
-        "dominant_polarity": "neu",
-        "max_source_share": 0.528,
-        "contested": false
-      },
-      "notes": []
-    },
-    {
-      "axis_id": "price",
-      "display_name": "Price & Value",
-      "axis_type": "lead",
-      "measurement": null,
-      "sentiment": {
-        "pos": 4,
-        "neu": 10,
-        "neg": 3,
-        "total": 17,
-        "sources": [
-          {
-            "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/action-cameras/gopro-mission-1-pro-vs-dji-osmo-action-6-vs-insta360-ace-pro-2-which-action-camera-deserves-your-cash",
-            "weight": 0.75,
-            "quote_excerpt": "DJI Osmo Action 6 and Insta360 Ace Pro 2 deals GoPro Mission 1 Pro $599.99 View See all prices DJI Osmo Action 6 $392.40 View.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/action-cameras/gopro-mission-1-pro-vs-dji-osmo-action-6-vs-insta360-ace-pro-2-which-action-camera-deserves-your-cash",
-            "weight": 0.75,
-            "quote_excerpt": "See all prices Insta360 Ace Pro 2 $449.99 View See all prices We check over 250 million products every day for the best prices GoPro.",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/action-cameras/gopro-mission-1-pro-vs-dji-osmo-action-6-vs-insta360-ace-pro-2-which-action-camera-deserves-your-cash",
-            "weight": 0.75,
-            "quote_excerpt": "expensive of the three at $699.99 / AU$1,099, dropping to $599.99 / AU$949.95 only if you already hold a GoPro subscription.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/action-cameras/gopro-mission-1-pro-vs-dji-osmo-action-6-vs-insta360-ace-pro-2-which-action-camera-deserves-your-cash",
-            "weight": 0.75,
-            "quote_excerpt": "it's since become considerably cheaper still in some markets.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/action-cameras/gopro-mission-1-pro-vs-dji-osmo-action-6-vs-insta360-ace-pro-2-which-action-camera-deserves-your-cash",
-            "weight": 0.75,
-            "quote_excerpt": "&ndash; its lowest price of the year.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/action-cameras/gopro-mission-1-pro-vs-dji-osmo-action-6-vs-insta360-ace-pro-2-which-action-camera-deserves-your-cash",
-            "weight": 0.75,
-            "quote_excerpt": "For buyers working to a budget, that makes the Ace Pro 2 hard to argue with on value.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "However, at an asking price of $2,199 / £1,599 / €1,899, it’s considerably more expensive than the full-colour GR IV, so you’ll have to be a committed B&W enthusiast.",
+            "quote_excerpt": "board for most tech has really slowed down.",
             "witness": "unattested",
             "polarity": "neg"
           },
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "We’ve also seen a few tempting price reductions that make the case even more strongly for the GoPro Hero 13 Black.",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "At a tempting price of $479 / £429 and offers bringing it even lower, it’s a solid and inexpensive option for travel.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "It’s expensive, but there’s nothing else quite like it.",
-            "witness": "unattested",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "July 2026: Availability and prices checked.",
+            "quote_excerpt": "Photo credit: Air Photography 4K 60fps Horizon Leveling Finally Arrives Another benefit of having this new large square sensor is the ability to.",
             "witness": "unattested",
             "polarity": "neu"
           },
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "October 2025 : Prices updated.",
+            "quote_excerpt": "capture horizon leveling in 4K 60fps.",
             "witness": "unattested",
             "polarity": "neu"
           },
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "September 2025 : Prices updated.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
-            "weight": 0.75,
-            "quote_excerpt": "Its price fluctuates regularly; at time of writing, it can be bought for around $179 / Â£127, either directly from ATLi or via third-party retailers like Amazon.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
-            "weight": 0.75,
-            "quote_excerpt": "I bought mine a few weeks ago for Â£97, so donâ€™t be surprised if you see the price move significantly in either direction.",
+            "quote_excerpt": "Action 5 and Action 4 , we had that option, but the max resolution we could use was 2.7K.",
             "witness": "firsthand",
             "polarity": "neu"
           },
           {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "Value â˜…â˜…â˜…â˜…â˜† Cheaper than other time-lapse cameras, itâ€™s an excellent starting point.",
+            "quote_excerpt": "leveling while filming in 4K 60fps, so that’s going to be a great feature for some people.",
             "witness": "unattested",
             "polarity": "pos"
           },
           {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "Itâ€™s much more expensive, but offers a significant quality upgrade.",
-            "witness": "unattested",
-            "polarity": "neg"
-          }
-        ]
-      },
-      "confidence": "medium",
-      "convergence": {
-        "source_count": 3,
-        "polarity_agreement": 1.0,
-        "dominant_polarity": "neu",
-        "max_source_share": 0.412,
-        "contested": false
-      },
-      "notes": [],
-      "face_quote": {
-        "quote_excerpt": "For buyers working to a budget, that makes the Ace Pro 2 hard to argue with on value.",
-        "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
-        "url": "https://www.digitalcameraworld.com/cameras/action-cameras/gopro-mission-1-pro-vs-dji-osmo-action-6-vs-insta360-ace-pro-2-which-action-camera-deserves-your-cash"
-      }
-    },
-    {
-      "axis_id": "image_quality",
-      "display_name": "Image Quality",
-      "axis_type": "lead",
-      "measurement": null,
-      "sentiment": {
-        "pos": 8,
-        "neu": 5,
-        "neg": 3,
-        "total": 16,
-        "sources": [
-          {
-            "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/action-cameras/gopro-mission-1-pro-vs-dji-osmo-action-6-vs-insta360-ace-pro-2-which-action-camera-deserves-your-cash",
-            "weight": 0.75,
-            "quote_excerpt": "camera, DJI's larger sensor and adjustable aperture give it a clear advantage in low light.",
+            "quote_excerpt": "Pro for those who are curious about the video improvements.",
             "witness": "unattested",
             "polarity": "pos"
           },
           {
-            "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
             "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/action-cameras/gopro-mission-1-pro-vs-dji-osmo-action-6-vs-insta360-ace-pro-2-which-action-camera-deserves-your-cash",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
             "weight": 0.75,
-            "quote_excerpt": "portrait and landscape after recording, without sacrificing the sensor's low-light advantage.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/action-cameras/gopro-mission-1-pro-vs-dji-osmo-action-6-vs-insta360-ace-pro-2-which-action-camera-deserves-your-cash",
-            "weight": 0.75,
-            "quote_excerpt": "In real-world low-light terms, then, it's arguably the most capable imaging system of the.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "Whether you’re looking to shoot photos, videos, or a little of both, the cameras on my list will help you capture vivid, detailed, dynamic imagery.",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "With its 40MP sensor, the X-E5 can deliver great image quality.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "It’s the kind of camera that delivers great quality under optimal conditions, but that smaller sensor means it can struggle to hold onto detail when the light gets low, as our reviewer discovered in testing.",
+            "quote_excerpt": "In my opinion, you’re not going to get much of a video quality increase going from something like the Action 5.",
             "witness": "firsthand",
             "polarity": "neg"
           },
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
             "weight": 0.75,
-            "quote_excerpt": "Crucially, the camera delivers attractive images which are a noticeable improvement over older Sony models in terms of colour rendition.",
+            "quote_excerpt": "both cameras have very similar video quality.",
             "witness": "unattested",
-            "polarity": "pos"
+            "polarity": "neu"
           },
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
             "weight": 0.75,
-            "quote_excerpt": "Our review team was hugely impressed by the quality of video and the detail captured in a host of different lighting situations.",
+            "quote_excerpt": "8K Recording (Added via Firmware) My third favorite feature is the new ability to capture in 8K.",
             "witness": "firsthand",
             "polarity": "pos"
           },
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
             "weight": 0.75,
-            "quote_excerpt": "including Starry Sky AF (for astrophotography ) and improves on the OM System OM-5 ‘s low light shooting capabilities with a new “Night Vision” and Live Time and Live Bulb",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "The camera also produces very attractive JPEG images , with well-judged exposure and white balance that complements the firm’s signature punchy colour reproduction.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "In order to attain a certain level of image quality, most also use sensors of the 1-inch type or larger .",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "We test cameras in diverse lighting, including low-light environments where many models can struggle.",
+            "quote_excerpt": "time, I film in 4K.",
             "witness": "firsthand",
             "polarity": "neu"
           },
           {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
             "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
             "weight": 0.75,
-            "quote_excerpt": "Delve into the settings on the app and youâ€™ll find a wealth of options for customising the look of your content, including exposure and white balance controls.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
-            "weight": 0.75,
-            "quote_excerpt": "In less harsh light, though, it acquits itself well, producing bright and vivid imagery with a decent amount of detail.",
+            "quote_excerpt": "Video quality is really good in 4K, file sizes are manageable, and it’s easier on the camera thermals.",
             "witness": "unattested",
             "polarity": "pos"
           },
           {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
             "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
             "weight": 0.75,
-            "quote_excerpt": "Iâ€™d call the image quality sufficient.",
+            "quote_excerpt": "Being able to do that while maintaining higher video quality is a great.",
             "witness": "unattested",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
-            "weight": 0.75,
-            "quote_excerpt": "Performance: â˜…â˜…â˜…Â½â˜† Imagery looks pretty good in the right conditions, but the small dynamic range of the sensor can cause problems.",
-            "witness": "unattested",
-            "polarity": "neg"
+            "polarity": "pos"
           }
         ]
       },
@@ -1306,16 +665,11 @@
       "convergence": {
         "source_count": 3,
         "polarity_agreement": 0.667,
-        "dominant_polarity": "pos",
-        "max_source_share": 0.562,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.556,
         "contested": false
       },
-      "notes": [],
-      "face_quote": {
-        "quote_excerpt": "With its 40MP sensor, the X-E5 can deliver great image quality.",
-        "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-        "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/"
-      }
+      "notes": []
     },
     {
       "axis_id": "ease_of_use",
@@ -1323,10 +677,10 @@
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 3,
-        "neu": 6,
-        "neg": 2,
-        "total": 11,
+        "pos": 2,
+        "neu": 7,
+        "neg": 1,
+        "total": 10,
         "sources": [
           {
             "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
@@ -1383,151 +737,151 @@
             "polarity": "neu"
           },
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "This not only makes switching between features quicker but also helps you carry less equipment as you travel.",
+            "quote_excerpt": "Every week I will be uploading new unboxings, reviews and tutorials for your GoPro and drones to help you get the.",
+            "witness": "firsthand",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "All the tools needed are built right into the DJI Mimo app.",
             "witness": "unattested",
             "polarity": "neu"
           },
           {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
             "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
             "weight": 0.75,
-            "quote_excerpt": "There are minimal physical controls â€“ just the power button on top â€“ and no screen, meaning that youâ€™re going to need to use the app to operate the camera.",
-            "witness": "unattested",
+            "quote_excerpt": "Gesture Control My sixth favorite feature is gesture control.",
+            "witness": "firsthand",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "I will be uploading new unboxings, reviews and tutorials for your GoPro and drones to help you get the most out of them.",
+            "witness": "firsthand",
             "polarity": "neu"
-          },
-          {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
-            "weight": 0.75,
-            "quote_excerpt": "The shooting interface is simple and well-designed, making it easy to set up, shoot or schedule a time-lapse, or switch to photo and straight video capture modes.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
-            "weight": 0.75,
-            "quote_excerpt": "Itâ€™s no great shakes, and your smartphone is almost certainly capable of producing better-looking video without even trying, but youâ€™re not going to leave your smartphone in front of a houseplant for two weeks â€“ and thereâ€™s a lot to be said for the straightforward time-lapse functionality…",
-            "witness": "unattested",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
-            "weight": 0.75,
-            "quote_excerpt": "Features: â˜…â˜…â˜…â˜…â˜† Much more fully featured than youâ€™d expect from its small dimensions, with full settings control via the app.",
-            "witness": "unattested",
-            "polarity": "pos"
           }
         ]
       },
       "confidence": "medium",
       "convergence": {
         "source_count": 3,
-        "polarity_agreement": 0.667,
+        "polarity_agreement": 1.0,
         "dominant_polarity": "neu",
-        "max_source_share": 0.545,
+        "max_source_share": 0.6,
         "contested": false
       },
       "notes": []
     },
     {
-      "axis_id": "waterproofing",
-      "display_name": "Waterproofing & Durability",
+      "axis_id": "image_quality",
+      "display_name": "Image Quality",
       "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 2,
+        "pos": 4,
         "neu": 5,
-        "neg": 2,
-        "total": 9,
+        "neg": 1,
+        "total": 10,
         "sources": [
           {
             "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
             "source_type": "reviewer_blog",
             "url": "https://www.digitalcameraworld.com/cameras/action-cameras/gopro-mission-1-pro-vs-dji-osmo-action-6-vs-insta360-ace-pro-2-which-action-camera-deserves-your-cash",
             "weight": 0.75,
-            "quote_excerpt": "Each camera is waterproof without a housing.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "Best waterproof Best waterproof travel camera: Olympus / OM System Tough TG-7 OM System Tough TG-7 in red.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "as they can be used on the beach and in the sea without fear of them getting damaged.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "For your money, the best waterproof compact you can get is the OM System Tough TG-7, a capable little shooter with a useful zoom lens and the ability to take a beating.",
+            "quote_excerpt": "camera, DJI's larger sensor and adjustable aperture give it a clear advantage in low light.",
             "witness": "unattested",
             "polarity": "pos"
           },
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://www.digitalcameraworld.com/cameras/action-cameras/gopro-mission-1-pro-vs-dji-osmo-action-6-vs-insta360-ace-pro-2-which-action-camera-deserves-your-cash",
             "weight": 0.75,
-            "quote_excerpt": "The TG-7 is waterproof to 15m, shockproof to a drop from 2.1m, freezeproof to -10°C, and crushproof .",
+            "quote_excerpt": "portrait and landscape after recording, without sacrificing the sensor's low-light advantage.",
             "witness": "unattested",
             "polarity": "neu"
           },
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://www.digitalcameraworld.com/cameras/action-cameras/gopro-mission-1-pro-vs-dji-osmo-action-6-vs-insta360-ace-pro-2-which-action-camera-deserves-your-cash",
             "weight": 0.75,
-            "quote_excerpt": "Take a look at other waterproof and underwater camera options here: Best Waterproof and Underwater Cameras .",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
-            "weight": 0.75,
-            "quote_excerpt": "However, as weâ€™ve discussed already, there is one aspect of the cameraâ€™s design that majorly restricts the time-lapse functions it can be used for: it isnâ€™t waterproof.",
-            "witness": "unattested",
-            "polarity": "neg"
-          },
-          {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
-            "weight": 0.75,
-            "quote_excerpt": "If youâ€™re looking for a time-lapse camera to leave outdoors for long periods, Iâ€™d go with the Brinno BCC300 (as long as you get the waterproof housing).",
+            "quote_excerpt": "In real-world low-light terms, then, it's arguably the most capable imaging system of the.",
             "witness": "unattested",
             "polarity": "pos"
           },
           {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "Itâ€™s more basic in some senses, with no exposure control, but the option of adding a waterproof housing does much to expand utility.",
+            "quote_excerpt": "First of all, it’s going to really improve low-light situations.",
+            "witness": "unattested",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
+            "weight": 0.75,
+            "quote_excerpt": "Of course, you can do that—you’re going to get nice exposure and nice color when filming at night.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
+            "weight": 0.75,
+            "quote_excerpt": "But just low light in general,.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
+            "weight": 0.75,
+            "quote_excerpt": "So, that larger 1/1.1-inch sensor is going to make a big difference in low light footage, allowing for less noise and.",
+            "witness": "unattested",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
+            "weight": 0.75,
+            "quote_excerpt": "It creates a starburst effect when filming things with light..",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
+            "weight": 0.75,
+            "quote_excerpt": "Ones that enhance the skin tone, some that add more vibrant colors.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Perhaps in low light there are some slight improvements due to the variable aperture on the Action 6 , but.",
             "witness": "unattested",
             "polarity": "neg"
           }
@@ -1536,235 +890,23 @@
       "confidence": "medium",
       "convergence": {
         "source_count": 3,
-        "polarity_agreement": 0.667,
-        "dominant_polarity": "neu",
-        "max_source_share": 0.556,
-        "contested": false
-      },
-      "notes": []
-    },
-    {
-      "axis_id": "mount_compat",
-      "display_name": "Mount Compatibility",
-      "axis_type": "lead",
-      "measurement": null,
-      "sentiment": {
-        "pos": 3,
-        "neu": 4,
-        "neg": 0,
-        "total": 7,
-        "sources": [
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "I loved my time with the X-E5.",
-            "witness": "firsthand",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "Kit yourself out with your preferred X-mount lenses, and you’ll have a travel photography setup that anyone would be envious of.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "A sample image taken with the Panasonic Lumix ZS99 / TZ99.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "DC-L10 · f/5.6 · 1/250s · 31.5mm · ISO100 Best compact Best pocketable fixed lens travel camera: Ricoh GR IV Ricoh GR IV.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "Read our Sony RX100 VII review Sony RX100 VII, 39mm equivalent, 1/1000sec at f/4, ISO 100 Best bridge Best bridge camera for travel : Panasonic Lumix FZ80D / FZ82D The Panasonic FZ80D/FZ82D.",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "DC-FZ82D · f/5.6 · 1/125s · 81.4mm · ISO80 Best premium bridge camera Best premium bridge camera for travel: Sony Cyber-shot RX10 V Sony RX10 V.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "Ricoh GR IV has been added as the best travel compact with an ND filter.",
-            "witness": "unattested",
-            "polarity": "pos"
-          }
-        ]
-      },
-      "confidence": "low",
-      "convergence": null,
-      "notes": []
-    }
-  ],
-  "detail_axes": [
-    {
-      "axis_id": "form_factor",
-      "display_name": "Form Factor",
-      "axis_type": "detail",
-      "measurement": null,
-      "sentiment": {
-        "pos": 4,
-        "neu": 1,
-        "neg": 0,
-        "total": 5,
-        "sources": [
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "Image: Amy Davies Amateur Photographer verdict If you want a long-zoom compact that will fit in your pocket, then this is a great option.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "There’s space for a larger, longer-lasting battery and the larger grip makes it nicer to carry around one-handed.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "Read our full DJI Osmo Pocket 4P review .",
-            "witness": "firsthand",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "A phone is best if you’re travelling light and want something pocketable.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
-            "weight": 0.75,
-            "quote_excerpt": "It really is tiny, very easy to carry around.",
-            "witness": "unattested",
-            "polarity": "pos"
-          }
-        ]
-      },
-      "confidence": "low",
-      "convergence": {
-        "source_count": 2,
-        "polarity_agreement": 1.0,
+        "polarity_agreement": 0.333,
         "dominant_polarity": "pos",
-        "max_source_share": 0.8,
-        "contested": false
+        "max_source_share": 0.6,
+        "contested": true
       },
-      "notes": []
-    },
-    {
-      "axis_id": "stabilization",
-      "display_name": "Stabilization",
-      "axis_type": "detail",
-      "measurement": null,
-      "sentiment": {
-        "pos": 1,
-        "neu": 4,
-        "neg": 0,
-        "total": 5,
-        "sources": [
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "1.04m-dot Viewfinder None Stabilisation In-body image stabilisation (CMOS shift",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "This function further benefits from the 5-axis in-body image stabilisation, letting you shoot hand-held.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "It’s a gimbal camera, meaning it’s built around a mechanical stabiliser that makes it possible to capture smooth, professional-looking handheld footage , even while on the move.",
-            "witness": "unattested",
-            "polarity": "neu"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "The stabilisation works extremely well, producing smooth movement even when you’re moving at pace – you have to actively try to get footage that judders.",
-            "witness": "unattested",
-            "polarity": "pos"
-          },
-          {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
-            "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-            "weight": 0.75,
-            "quote_excerpt": "1.62m-dot tilting touchscreen Stabilisation In-body image stabilisation (7 stops) In-body image stabilisation (CMOS shift",
-            "witness": "unattested",
-            "polarity": "neu"
-          }
-        ]
-      },
-      "confidence": "low",
-      "convergence": null,
       "notes": []
     },
     {
       "axis_id": "mounting_ecosystem",
       "display_name": "Mounting Ecosystem",
-      "axis_type": "detail",
+      "axis_type": "lead",
       "measurement": null,
       "sentiment": {
-        "pos": 0,
-        "neu": 2,
+        "pos": 1,
+        "neu": 5,
         "neg": 0,
-        "total": 2,
+        "total": 6,
         "sources": [
           {
             "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
@@ -1776,11 +918,182 @@
             "polarity": "neu"
           },
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "Over the many years it has been producing action camera, GoPro has built up a formidable ecosystem of accessories and mounts – whether you want to mount the Hero 13 Black to your chest, helmet, handlebars or dog, you’re covered.",
+            "quote_excerpt": "Gesture Control and Updated Magnetic Mounts Another interesting new feature is that we have gesture control.",
+            "witness": "firsthand",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
+            "weight": 0.75,
+            "quote_excerpt": "Now, something else that’s interesting is that they’ve updated their magnetic mounts to now make them reversible.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
+            "weight": 0.75,
+            "quote_excerpt": "“DJI.” On top of that, a lot of the accessories that they have that feature built-in magnetic mounts have been updated to feature those reversible.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Reversible Magnetic Mounts My seventh favorite feature.",
+            "witness": "firsthand",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "is the new reversible magnetic mounts.",
+            "witness": "unattested",
+            "polarity": "neu"
+          }
+        ]
+      },
+      "confidence": "medium",
+      "convergence": {
+        "source_count": 3,
+        "polarity_agreement": 0.667,
+        "dominant_polarity": "neu",
+        "max_source_share": 0.5,
+        "contested": false
+      },
+      "notes": []
+    },
+    {
+      "axis_id": "price",
+      "display_name": "Price & Value",
+      "axis_type": "lead",
+      "measurement": null,
+      "sentiment": {
+        "pos": 1,
+        "neu": 5,
+        "neg": 0,
+        "total": 6,
+        "sources": [
+          {
+            "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
+            "source_type": "reviewer_blog",
+            "url": "https://www.digitalcameraworld.com/cameras/action-cameras/gopro-mission-1-pro-vs-dji-osmo-action-6-vs-insta360-ace-pro-2-which-action-camera-deserves-your-cash",
+            "weight": 0.75,
+            "quote_excerpt": "DJI Osmo Action 6 and Insta360 Ace Pro 2 deals GoPro Mission 1 Pro $599.99 View See all prices DJI Osmo Action 6 $392.40 View.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
+            "source_type": "reviewer_blog",
+            "url": "https://www.digitalcameraworld.com/cameras/action-cameras/gopro-mission-1-pro-vs-dji-osmo-action-6-vs-insta360-ace-pro-2-which-action-camera-deserves-your-cash",
+            "weight": 0.75,
+            "quote_excerpt": "See all prices Insta360 Ace Pro 2 $449.99 View See all prices We check over 250 million products every day for the best prices GoPro.",
+            "witness": "firsthand",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
+            "source_type": "reviewer_blog",
+            "url": "https://www.digitalcameraworld.com/cameras/action-cameras/gopro-mission-1-pro-vs-dji-osmo-action-6-vs-insta360-ace-pro-2-which-action-camera-deserves-your-cash",
+            "weight": 0.75,
+            "quote_excerpt": "expensive of the three at $699.99 / AU$1,099, dropping to $599.99 / AU$949.95 only if you already hold a GoPro subscription.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
+            "source_type": "reviewer_blog",
+            "url": "https://www.digitalcameraworld.com/cameras/action-cameras/gopro-mission-1-pro-vs-dji-osmo-action-6-vs-insta360-ace-pro-2-which-action-camera-deserves-your-cash",
+            "weight": 0.75,
+            "quote_excerpt": "it's since become considerably cheaper still in some markets.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
+            "source_type": "reviewer_blog",
+            "url": "https://www.digitalcameraworld.com/cameras/action-cameras/gopro-mission-1-pro-vs-dji-osmo-action-6-vs-insta360-ace-pro-2-which-action-camera-deserves-your-cash",
+            "weight": 0.75,
+            "quote_excerpt": "&ndash; its lowest price of the year.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
+            "source_type": "reviewer_blog",
+            "url": "https://www.digitalcameraworld.com/cameras/action-cameras/gopro-mission-1-pro-vs-dji-osmo-action-6-vs-insta360-ace-pro-2-which-action-camera-deserves-your-cash",
+            "weight": 0.75,
+            "quote_excerpt": "For buyers working to a budget, that makes the Ace Pro 2 hard to argue with on value.",
+            "witness": "unattested",
+            "polarity": "pos"
+          }
+        ]
+      },
+      "confidence": "low",
+      "convergence": null,
+      "notes": [],
+      "face_quote": {
+        "quote_excerpt": "For buyers working to a budget, that makes the Ace Pro 2 hard to argue with on value.",
+        "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
+        "url": "https://www.digitalcameraworld.com/cameras/action-cameras/gopro-mission-1-pro-vs-dji-osmo-action-6-vs-insta360-ace-pro-2-which-action-camera-deserves-your-cash"
+      }
+    },
+    {
+      "axis_id": "generation_context",
+      "display_name": "Generation Context",
+      "axis_type": "lead",
+      "measurement": null,
+      "sentiment": {
+        "pos": 1,
+        "neu": 3,
+        "neg": 0,
+        "total": 4,
+        "sources": [
+          {
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
+            "weight": 0.75,
+            "quote_excerpt": "the brand new DJI Osmo Action 6 , and I have to say, this is one of those rare moments where the upgrades actually deserve.",
+            "witness": "firsthand",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
+            "weight": 0.75,
+            "quote_excerpt": "Upgrades that are going to change how you use.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
+            "weight": 0.75,
+            "quote_excerpt": "Long-Term Review: My Top 8 Favorite Features and Upgrades S.",
+            "witness": "firsthand",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "The New Square Sensor The first upgrade.",
             "witness": "unattested",
             "polarity": "neu"
           }
@@ -1791,28 +1104,147 @@
         "source_count": 2,
         "polarity_agreement": 1.0,
         "dominant_polarity": "neu",
-        "max_source_share": 0.5,
+        "max_source_share": 0.75,
         "contested": false
       },
       "notes": []
-    },
+    }
+  ],
+  "detail_axes": [
     {
       "axis_id": "audio_capture",
       "display_name": "Audio Capture",
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 0,
+        "pos": 1,
         "neu": 1,
-        "neg": 0,
-        "total": 1,
+        "neg": 1,
+        "total": 3,
         "sources": [
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "Compared to its predecessor, it gains an upgraded sensor that enables Sony’s AI-based tracking autofocus, along with a socket for an external microphone and a few interface improvements.",
+            "quote_excerpt": "Just an extremely simple way to get high-quality wireless audio.",
+            "witness": "unattested",
+            "polarity": "pos"
+          },
+          {
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "Of course, voice command is also available on.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
+            "weight": 0.75,
+            "quote_excerpt": "the Action 6 , but not every situation works well with voice.",
+            "witness": "unattested",
+            "polarity": "neg"
+          }
+        ]
+      },
+      "confidence": "low",
+      "convergence": {
+        "source_count": 2,
+        "polarity_agreement": 0.5,
+        "dominant_polarity": "pos",
+        "max_source_share": 0.667,
+        "contested": true
+      },
+      "notes": []
+    },
+    {
+      "axis_id": "mount_compat",
+      "display_name": "Mount Compatibility",
+      "axis_type": "detail",
+      "measurement": null,
+      "sentiment": {
+        "pos": 0,
+        "neu": 3,
+        "neg": 0,
+        "total": 3,
+        "sources": [
+          {
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
+            "weight": 0.75,
+            "quote_excerpt": "Now, if you have a lot of their older magnetic mounts, they are still compatible.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
+            "weight": 0.75,
+            "quote_excerpt": "difference between the two different types of magnetic mounts as the new ones say “Osmo” on them and the original ones, the older style, say.",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
+            "weight": 0.75,
+            "quote_excerpt": "This here is the battery handle that they sell, and it features the new reversible mount, as does their little mini tripod mount.",
+            "witness": "unattested",
+            "polarity": "neu"
+          }
+        ]
+      },
+      "confidence": "low",
+      "convergence": null,
+      "notes": [],
+      "face_quote": {
+        "quote_excerpt": "This here is the battery handle that they sell, and it features the new reversible mount, as does their little mini tripod mount.",
+        "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
+        "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/"
+      }
+    },
+    {
+      "axis_id": "weight",
+      "display_name": "Weight & Portability",
+      "axis_type": "detail",
+      "measurement": null,
+      "sentiment": {
+        "pos": 0,
+        "neu": 3,
+        "neg": 0,
+        "total": 3,
+        "sources": [
+          {
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
+            "weight": 0.75,
+            "quote_excerpt": "If we take a look at the weight, you can see the Action 5 Pro comes.",
+            "witness": "firsthand",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
+            "weight": 0.75,
+            "quote_excerpt": "in at 145g (5.1 ounces).",
+            "witness": "unattested",
+            "polarity": "neu"
+          },
+          {
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
+            "source_type": "reviewer_blog",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
+            "weight": 0.75,
+            "quote_excerpt": "The Action 6 comes in at 150g (5.3 ounces), so a few grams heavier.",
             "witness": "unattested",
             "polarity": "neu"
           }
@@ -1828,19 +1260,19 @@
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 1,
-        "neu": 0,
+        "pos": 0,
+        "neu": 1,
         "neg": 0,
         "total": 1,
         "sources": [
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "When reviewing the camera, I was really impressed by the battery life , though and I suspect it will get most users through a day’s shooting with no trouble at all.",
-            "witness": "firsthand",
-            "polarity": "pos"
+            "quote_excerpt": "However, with that said, the battery.",
+            "witness": "unattested",
+            "polarity": "neu"
           }
         ]
       },
@@ -1854,19 +1286,19 @@
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
-        "pos": 1,
-        "neu": 0,
+        "pos": 0,
+        "neu": 1,
         "neg": 0,
         "total": 1,
         "sources": [
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "Addressing it’s size, I have to say, I’ve found that the larger body fits my hand very nicely and provides plenty of space for controls, including larger, easier-to-use buttons.",
-            "witness": "firsthand",
-            "polarity": "pos"
+            "quote_excerpt": "a very slight size increase.",
+            "witness": "unattested",
+            "polarity": "neu"
           }
         ]
       },
@@ -1875,8 +1307,8 @@
       "notes": []
     },
     {
-      "axis_id": "generation_context",
-      "display_name": "Generation Context",
+      "axis_id": "stabilization",
+      "display_name": "Stabilization",
       "axis_type": "detail",
       "measurement": null,
       "sentiment": {
@@ -1886,11 +1318,37 @@
         "total": 1,
         "sources": [
           {
-            "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+            "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
             "source_type": "reviewer_blog",
-            "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
+            "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
             "weight": 0.75,
-            "quote_excerpt": "Photographer verdict While the Ricoh GR IV may look very much like its predecessor, it’s been substantially upgraded inside.",
+            "quote_excerpt": "just like previous generations, you can stabilize the footage in camera using RockSteady, or you can stabilize it in Gyroflow if that’s your preferred method..",
+            "witness": "unattested",
+            "polarity": "neu"
+          }
+        ]
+      },
+      "confidence": "low",
+      "convergence": null,
+      "notes": []
+    },
+    {
+      "axis_id": "waterproofing",
+      "display_name": "Waterproofing & Durability",
+      "axis_type": "detail",
+      "measurement": null,
+      "sentiment": {
+        "pos": 0,
+        "neu": 1,
+        "neg": 0,
+        "total": 1,
+        "sources": [
+          {
+            "source_id": "digitalcameraworld-cameras-action-cameras-gopro-mission-1-pro-vs-dji-osmo-action",
+            "source_type": "reviewer_blog",
+            "url": "https://www.digitalcameraworld.com/cameras/action-cameras/gopro-mission-1-pro-vs-dji-osmo-action-6-vs-insta360-ace-pro-2-which-action-camera-deserves-your-cash",
+            "weight": 0.75,
+            "quote_excerpt": "Each camera is waterproof without a housing.",
             "witness": "unattested",
             "polarity": "neu"
           }
@@ -2021,101 +1479,101 @@
     "conflicts": []
   },
   "synthesis": {
-    "consensus_paragraph": "Reviewers are most positive about image quality (50% positive, 31% neutral, 19% negative across 16 claims). Coverage of video quality is mostly neutral: 28% positive, 64% neutral, 8% negative across 36 claims.",
+    "consensus_paragraph": "Reviewers are most positive about video quality (33% positive, 48% neutral, 19% negative across 27 claims).",
     "aspect_breakdown": [
       {
         "aspect": "field_of_view",
-        "pos": 21,
-        "neu": 27,
-        "neg": 10,
-        "total": 58
+        "pos": 8,
+        "neu": 26,
+        "neg": 1,
+        "total": 35
       },
       {
         "aspect": "video_quality",
-        "pos": 10,
-        "neu": 23,
-        "neg": 3,
-        "total": 36
-      },
-      {
-        "aspect": "price",
-        "pos": 4,
-        "neu": 10,
-        "neg": 3,
-        "total": 17
-      },
-      {
-        "aspect": "image_quality",
-        "pos": 8,
-        "neu": 5,
-        "neg": 3,
-        "total": 16
+        "pos": 9,
+        "neu": 13,
+        "neg": 5,
+        "total": 27
       },
       {
         "aspect": "ease_of_use",
-        "pos": 3,
-        "neu": 6,
-        "neg": 2,
-        "total": 11
-      },
-      {
-        "aspect": "waterproofing",
         "pos": 2,
-        "neu": 5,
-        "neg": 2,
-        "total": 9
+        "neu": 7,
+        "neg": 1,
+        "total": 10
       },
       {
-        "aspect": "mount_compat",
-        "pos": 3,
-        "neu": 4,
-        "neg": 0,
-        "total": 7
-      },
-      {
-        "aspect": "form_factor",
+        "aspect": "image_quality",
         "pos": 4,
-        "neu": 1,
-        "neg": 0,
-        "total": 5
-      },
-      {
-        "aspect": "stabilization",
-        "pos": 1,
-        "neu": 4,
-        "neg": 0,
-        "total": 5
+        "neu": 5,
+        "neg": 1,
+        "total": 10
       },
       {
         "aspect": "mounting_ecosystem",
-        "pos": 0,
-        "neu": 2,
+        "pos": 1,
+        "neu": 5,
         "neg": 0,
-        "total": 2
+        "total": 6
+      },
+      {
+        "aspect": "price",
+        "pos": 1,
+        "neu": 5,
+        "neg": 0,
+        "total": 6
+      },
+      {
+        "aspect": "generation_context",
+        "pos": 1,
+        "neu": 3,
+        "neg": 0,
+        "total": 4
       },
       {
         "aspect": "audio_capture",
-        "pos": 0,
+        "pos": 1,
         "neu": 1,
+        "neg": 1,
+        "total": 3
+      },
+      {
+        "aspect": "mount_compat",
+        "pos": 0,
+        "neu": 3,
         "neg": 0,
-        "total": 1
+        "total": 3
+      },
+      {
+        "aspect": "weight",
+        "pos": 0,
+        "neu": 3,
+        "neg": 0,
+        "total": 3
       },
       {
         "aspect": "battery_runtime",
-        "pos": 1,
-        "neu": 0,
+        "pos": 0,
+        "neu": 1,
         "neg": 0,
         "total": 1
       },
       {
         "aspect": "dimensions",
-        "pos": 1,
-        "neu": 0,
+        "pos": 0,
+        "neu": 1,
         "neg": 0,
         "total": 1
       },
       {
-        "aspect": "generation_context",
+        "aspect": "stabilization",
+        "pos": 0,
+        "neu": 1,
+        "neg": 0,
+        "total": 1
+      },
+      {
+        "aspect": "waterproofing",
         "pos": 0,
         "neu": 1,
         "neg": 0,
@@ -2124,11 +1582,11 @@
     ],
     "issue_clusters": [],
     "attestation": {
-      "examined": 170,
-      "evaluated": 103,
-      "non_evaluative": 67,
+      "examined": 111,
+      "evaluated": 47,
+      "non_evaluative": 64,
       "non_evaluative_breakdown": {
-        "non_claim": 67
+        "non_claim": 64
       },
       "off_axis": 0,
       "ruleset": {
@@ -2136,7 +1594,7 @@
         "version": "",
         "ref": ""
       },
-      "receipt_line": "170 examined · 103 evaluated under askmaddi-polarity",
+      "receipt_line": "111 examined · 47 evaluated under askmaddi-polarity",
       "off_axis_line": ""
     }
   },
@@ -2149,8 +1607,8 @@
   "axis_roles": {
     "computed_by": "axis_roles@1",
     "most_discussed": "field_of_view",
-    "highest_rated": "image_quality",
-    "lowest_rated": "video_quality"
+    "highest_rated": "video_quality",
+    "lowest_rated": null
   },
   "sources": [
     {
@@ -2161,39 +1619,50 @@
       "url": "https://www.digitalcameraworld.com/cameras/action-cameras/gopro-mission-1-pro-vs-dji-osmo-action-6-vs-insta360-ace-pro-2-which-action-camera-deserves-your-cash",
       "title": "GoPro Mission 1 Pro vs DJI Osmo Action 6 vs Insta360 Ace Pro 2: Which action camera deserves your cash? | Digital Camera World",
       "publication_date": "",
-      "ingested_at": "2026-09-15T14:42:34.495354+00:00",
+      "ingested_at": "2026-12-18T07:36:29.310141+00:00",
       "weight": 0.75
     },
     {
-      "source_id": "rss-amateur-photographer-the-best-travel-cameras-in-2026-here-s-how-to-level-up-your-2026",
+      "source_id": "dronexl-2025-11-18-dji-osmo-action-6-review-versatile-camera",
       "source_type": "pro",
-      "reviewer": "Amateur Photographer",
+      "reviewer": "",
       "platform": "web",
-      "url": "https://amateurphotographer.com/buying-advice/the-best-travel-cameras-available-now/",
-      "title": "The best travel cameras in 2026: here’s how to level up your holiday photos",
+      "url": "https://dronexl.co/2025/11/18/dji-osmo-action-6-review-versatile-camera/",
+      "title": "DJI Osmo Action 6 Review – The Most Versatile Action Camera?",
       "publication_date": "",
-      "ingested_at": "2026-09-15T14:42:34.495362+00:00",
+      "ingested_at": "2026-12-18T07:36:29.310148+00:00",
       "weight": 0.75
     },
     {
-      "source_id": "rss-digital-camera-world-atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-go-2026",
+      "source_id": "dronexl-2026-02-25-dji-osmo-action-6-long-term-review",
       "source_type": "pro",
-      "reviewer": "Digital Camera World",
+      "reviewer": "",
       "platform": "web",
-      "url": "https://www.digitalcameraworld.com/cameras/video-cameras/atli-eon-time-lapse-camera-review-a-tiny-easy-way-to-make-good-looking-time-lapses",
-      "title": "ATLi Eon time-lapse camera review: a tiny, easy way to make good-looking time-lapses",
+      "url": "https://dronexl.co/2026/02/25/dji-osmo-action-6-long-term-review/",
+      "title": "DJI Osmo Action 6 Long-Term Review: My Top 8 Favorite Features and Upgrades",
       "publication_date": "",
-      "ingested_at": "2026-09-15T14:42:34.495367+00:00",
+      "ingested_at": "2026-12-18T07:36:29.310152+00:00",
+      "weight": 0.75
+    },
+    {
+      "source_id": "rss-dronedj-dji-osmo-action-6-gets-new-film-tones-frametap-remote-suppor-2026",
+      "source_type": "pro",
+      "reviewer": "DroneDJ",
+      "platform": "web",
+      "url": "https://dronedj.com/2026/12/01/dji-action-6-firmware-frametap/",
+      "title": "DJI Osmo Action 6 gets new Film Tones, FrameTap remote support",
+      "publication_date": "",
+      "ingested_at": "2026-12-18T07:36:29.310155+00:00",
       "weight": 0.75
     }
   ],
   "export": {
     "permalink": "https://askmaddi.com/cards/dji-osmo-action-6/",
-    "reddit": "DJI Osmo Action 6\n\nReviewers are most positive about image quality (50% positive, 31% neutral, 19% negative across 16 claims). Coverage of video quality is mostly neutral: 28% positive, 64% neutral, 8% negative across 36 claims.\n\nI pulled together all 3 reviews in one place: https://askmaddi.com/cards/dji-osmo-action-6/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
-    "discord": "**DJI Osmo Action 6**\nReviewers are most positive about image quality (50% positive, 31% neutral, 19% negative across 16 claims). Coverage of video quality is mostly neutral: 28% positive, 64% neutral, 8% negative across 36 claims.\nAll 3 reviews in one place: https://askmaddi.com/cards/dji-osmo-action-6/\n_(disclosure: I built this)_",
+    "reddit": "DJI Osmo Action 6\n\nReviewers are most positive about video quality (33% positive, 48% neutral, 19% negative across 27 claims).\n\nI pulled together all 4 reviews in one place: https://askmaddi.com/cards/dji-osmo-action-6/\n\n(Disclosure: I built this — a review aggregator, not a reviewer.)",
+    "discord": "**DJI Osmo Action 6**\nReviewers are most positive about video quality (33% positive, 48% neutral, 19% negative across 27 claims).\nAll 4 reviews in one place: https://askmaddi.com/cards/dji-osmo-action-6/\n_(disclosure: I built this)_",
     "og": {
       "title": "DJI Osmo Action 6 — Reviewed",
-      "description": "Reviewers are most positive about image quality (50% positive, 31% neutral, 19% negative across 16 claims). Coverage of video quality is mostly neutral: 28% positive, 64% neutral, 8% negative across 36 claims.",
+      "description": "Reviewers are most positive about video quality (33% positive, 48% neutral, 19% negative across 27 claims).",
       "image": null,
       "url": "https://askmaddi.com/cards/dji-osmo-action-6/"
     }
@@ -2206,7 +1675,9 @@
       "artifact": "fresh"
     },
     "blockers": [],
-    "warnings": [],
+    "warnings": [
+      "VIDEO LEG SKIPPED — the YouTube proxy's monthly allowance was spent (HTTP 402). Built on written reviews and any transcripts already cached; rebuild after the reset to add new video sources."
+    ],
     "shippable": true,
     "note": "Real gemma enrichment via flask shim."
   }
