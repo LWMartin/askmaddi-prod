@@ -21051,6 +21051,186 @@
       "rank": 110
     },
     {
+      "card_id": "sony-fx6",
+      "display_name": "Sony FX6",
+      "rankable": true,
+      "score": -0.8684,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "video_capability",
+          "weight": 3,
+          "s": -0.056,
+          "pos": 1,
+          "neg": 8,
+          "total": 125,
+          "confidence": "medium",
+          "contested": false,
+          "thin": false,
+          "contribution": -0.168,
+          "top_sources": [
+            {
+              "source_id": "newsshooter-2021-03-11-sony-fx6-review",
+              "url": "https://www.newsshooter.com/2021/03/11/sony-fx6-review/",
+              "witness": "unattested",
+              "quote": "External RAW recording with Atomos Shogun7 HD up to 180 fps Electronic Variable ND Four channels of audio recording 12G/6G/3G SDI TC In/Out User uploadable."
+            },
+            {
+              "source_id": "provideocoalition-reviewing-the-new-sony-fx6",
+              "url": "https://www.provideocoalition.com/reviewing-the-new-sony-fx6/",
+              "witness": "unattested",
+              "quote": "Yet, what kind of camera does one get with this mixture of camera line."
+            },
+            {
+              "source_id": "rss-cined-davinci-resolve-21-2-2-released-nikon-camera-control-blackma-2026",
+              "url": "https://www.cined.com/davinci-resolve-21-2-2-released-nikon-camera-control-blackmagic-raw-6-1-sony-fx6-braw-video-assist/",
+              "witness": "reported",
+              "quote": "According to its release notes, it adds three things: Support for Sony FX6 Blackmagic RAW clips recorded by Blackmagic Video Assist 12G HDR."
+            }
+          ],
+          "axis_display": "Video Capability"
+        },
+        {
+          "axis": "stabilization",
+          "weight": 2,
+          "s": -0.1429,
+          "pos": 0,
+          "neg": 2,
+          "total": 14,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": -0.2857,
+          "top_sources": [
+            {
+              "source_id": "newsshooter-2021-03-11-sony-fx6-review",
+              "url": "https://www.newsshooter.com/2021/03/11/sony-fx6-review/",
+              "witness": "firsthand",
+              "quote": "Sony is claiming 15+ stops of dynamic range from the FX6, but I would take that figure with a."
+            },
+            {
+              "source_id": "provideocoalition-reviewing-the-new-sony-fx6",
+              "url": "https://www.provideocoalition.com/reviewing-the-new-sony-fx6/",
+              "witness": "unattested",
+              "quote": "2ch/4ch recording options Professional interface &#8211; 12/6/3-G SDI, SDI RAW output, TC in/out Metadata &#8211; with Catalyst Browse for Stabilization, OK Flag, Rotation The Sony."
+            }
+          ],
+          "axis_display": "Stabilization"
+        },
+        {
+          "axis": "autofocus_body",
+          "weight": 2,
+          "s": 0.0417,
+          "pos": 2,
+          "neg": 1,
+          "total": 24,
+          "confidence": "low",
+          "contested": false,
+          "thin": false,
+          "contribution": 0.0833,
+          "top_sources": [
+            {
+              "source_id": "newsshooter-2021-03-11-sony-fx6-review",
+              "url": "https://www.newsshooter.com/2021/03/11/sony-fx6-review/",
+              "witness": "unattested",
+              "quote": "EI S-Log3) Claimed 15+ stops of DR High Sensitivity setting of 12,800 ISO AF with face detection and Eye-AF 4K 4:2:2 10bit internal recording S-Cinetone."
+            },
+            {
+              "source_id": "provideocoalition-reviewing-the-new-sony-fx6",
+              "url": "https://www.provideocoalition.com/reviewing-the-new-sony-fx6/",
+              "witness": "unattested",
+              "quote": "12,800 15 + Stops of Dynamic Range with S-log 3 in Cine EI Mode Phase Detection AF with Face Tracking and Real-time Eye AF S-log."
+            }
+          ],
+          "axis_display": "Autofocus"
+        },
+        {
+          "axis": "evf_lcd",
+          "weight": 1,
+          "s": -0.2632,
+          "pos": 0,
+          "neg": 5,
+          "total": 19,
+          "confidence": "low",
+          "contested": false,
+          "thin": false,
+          "contribution": -0.2632,
+          "top_sources": [
+            {
+              "source_id": "newsshooter-2021-03-11-sony-fx6-review",
+              "url": "https://www.newsshooter.com/2021/03/11/sony-fx6-review/",
+              "witness": "unattested",
+              "quote": "The LCD screen that comes with the FX6 is."
+            }
+          ],
+          "axis_display": "EVF & LCD"
+        },
+        {
+          "axis": "connectivity",
+          "weight": 1,
+          "s": -0.0769,
+          "pos": 0,
+          "neg": 1,
+          "total": 13,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": -0.0769,
+          "top_sources": [
+            {
+              "source_id": "rss-cined-davinci-resolve-21-2-2-released-nikon-camera-control-blackma-2026",
+              "url": "https://www.cined.com/davinci-resolve-21-2-2-released-nikon-camera-control-blackmagic-raw-6-1-sony-fx6-braw-video-assist/",
+              "witness": "firsthand",
+              "quote": "Most of it is fixes, but there are two items that I think are worth a closer look: Nikon tethering on the Photo page, and the new Blackmagic RAW SDK with its Sony FX6 and Panasonic LUMIX SHX1 support."
+            },
+            {
+              "source_id": "newsshooter-2021-03-11-sony-fx6-review",
+              "url": "https://www.newsshooter.com/2021/03/11/sony-fx6-review/",
+              "witness": "unattested",
+              "quote": "The biggest problem with this is that Sony failed to put a 3.5mm microphone jack on the camera body, so you need to use."
+            }
+          ],
+          "axis_display": "Connectivity"
+        },
+        {
+          "axis": "handling",
+          "weight": 1,
+          "s": -0.1579,
+          "pos": 3,
+          "neg": 9,
+          "total": 38,
+          "confidence": "low",
+          "contested": true,
+          "thin": false,
+          "contribution": -0.1579,
+          "top_sources": [
+            {
+              "source_id": "newsshooter-2021-03-11-sony-fx6-review",
+              "url": "https://www.newsshooter.com/2021/03/11/sony-fx6-review/",
+              "witness": "unattested",
+              "quote": "(well sort of) Clear Scan Zoom &amp; Zoom Form factor Size &amp; Weight Cooling &amp; Build Quality No Locking E-Mount Button Layout Menus Touchscreen Operation."
+            },
+            {
+              "source_id": "provideocoalition-reviewing-the-new-sony-fx6",
+              "url": "https://www.provideocoalition.com/reviewing-the-new-sony-fx6/",
+              "witness": "unattested",
+              "quote": "on-camera dial never gave me so much joy."
+            }
+          ],
+          "axis_display": "Handling"
+        }
+      ],
+      "missing_axes": [],
+      "thin_axes": [
+        "stabilization",
+        "connectivity"
+      ],
+      "flags": [
+        "thin (< 15 claims): stabilization, connectivity"
+      ],
+      "rank": 111
+    },
+    {
       "card_id": "hasselblad-x1d",
       "display_name": "Hasselblad X1D-50c",
       "rankable": true,
@@ -21235,7 +21415,7 @@
         "missing weighted axes: stabilization",
         "thin (< 15 claims): video_capability, autofocus_body, connectivity"
       ],
-      "rank": 111
+      "rank": 112
     },
     {
       "card_id": "fujifilm-x-t30-iii",
@@ -21425,7 +21605,7 @@
       "flags": [
         "thin (< 15 claims): video_capability, stabilization, autofocus_body, evf_lcd, connectivity, handling"
       ],
-      "rank": 112
+      "rank": 113
     }
   ],
   "excluded": [
@@ -21474,8 +21654,8 @@
   ],
   "pending_backfill": [],
   "counts": {
-    "in_scope": 118,
-    "ranked": 112,
+    "in_scope": 119,
+    "ranked": 113,
     "excluded": 6,
     "pending_backfill": 0
   }

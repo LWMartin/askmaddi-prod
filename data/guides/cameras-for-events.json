@@ -18091,6 +18091,159 @@
       "rank": 109
     },
     {
+      "card_id": "sony-fx6",
+      "display_name": "Sony FX6",
+      "rankable": true,
+      "score": 0.4281,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "sensor_performance",
+          "weight": 3,
+          "s": 0.0333,
+          "pos": 2,
+          "neg": 1,
+          "total": 30,
+          "confidence": "medium",
+          "contested": false,
+          "thin": false,
+          "contribution": 0.1,
+          "top_sources": [
+            {
+              "source_id": "newsshooter-2021-03-11-sony-fx6-review",
+              "url": "https://www.newsshooter.com/2021/03/11/sony-fx6-review/",
+              "witness": "unattested",
+              "quote": "let&#8217;s have a look at the key features: 4K 10.2MP full-frame sensor UHD up to 120p 4K DCI up to 60p Base ISO 800 (Cine."
+            },
+            {
+              "source_id": "provideocoalition-reviewing-the-new-sony-fx6",
+              "url": "https://www.provideocoalition.com/reviewing-the-new-sony-fx6/",
+              "witness": "unattested",
+              "quote": "FX6 Features: Exmor Full-Frame 10.2MP high BSI image sensor BIONZ XR Next Generation processing engine 409,600 max ISO, Base ISO 800 and high sensitivity ISO."
+            }
+          ],
+          "axis_display": "Sensor Performance"
+        },
+        {
+          "axis": "autofocus_body",
+          "weight": 2,
+          "s": 0.0417,
+          "pos": 2,
+          "neg": 1,
+          "total": 24,
+          "confidence": "low",
+          "contested": false,
+          "thin": false,
+          "contribution": 0.0833,
+          "top_sources": [
+            {
+              "source_id": "newsshooter-2021-03-11-sony-fx6-review",
+              "url": "https://www.newsshooter.com/2021/03/11/sony-fx6-review/",
+              "witness": "unattested",
+              "quote": "EI S-Log3) Claimed 15+ stops of DR High Sensitivity setting of 12,800 ISO AF with face detection and Eye-AF 4K 4:2:2 10bit internal recording S-Cinetone."
+            },
+            {
+              "source_id": "provideocoalition-reviewing-the-new-sony-fx6",
+              "url": "https://www.provideocoalition.com/reviewing-the-new-sony-fx6/",
+              "witness": "unattested",
+              "quote": "12,800 15 + Stops of Dynamic Range with S-log 3 in Cine EI Mode Phase Detection AF with Face Tracking and Real-time Eye AF S-log."
+            }
+          ],
+          "axis_display": "Autofocus"
+        },
+        {
+          "axis": "image_quality",
+          "weight": 2,
+          "s": 0.2609,
+          "pos": 6,
+          "neg": 0,
+          "total": 23,
+          "confidence": "medium",
+          "contested": false,
+          "thin": false,
+          "contribution": 0.5217,
+          "top_sources": [
+            {
+              "source_id": "newsshooter-2021-03-11-sony-fx6-review",
+              "url": "https://www.newsshooter.com/2021/03/11/sony-fx6-review/",
+              "witness": "unattested",
+              "quote": "the cameras in the Cinema Line have similar color science and that they have all been designed to match."
+            },
+            {
+              "source_id": "provideocoalition-reviewing-the-new-sony-fx6",
+              "url": "https://www.provideocoalition.com/reviewing-the-new-sony-fx6/",
+              "witness": "unattested",
+              "quote": "What is most important to me is the color the camera delivers."
+            }
+          ],
+          "axis_display": "Image Quality"
+        },
+        {
+          "axis": "connectivity",
+          "weight": 1,
+          "s": -0.0769,
+          "pos": 0,
+          "neg": 1,
+          "total": 13,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": -0.0769,
+          "top_sources": [
+            {
+              "source_id": "rss-cined-davinci-resolve-21-2-2-released-nikon-camera-control-blackma-2026",
+              "url": "https://www.cined.com/davinci-resolve-21-2-2-released-nikon-camera-control-blackmagic-raw-6-1-sony-fx6-braw-video-assist/",
+              "witness": "firsthand",
+              "quote": "Most of it is fixes, but there are two items that I think are worth a closer look: Nikon tethering on the Photo page, and the new Blackmagic RAW SDK with its Sony FX6 and Panasonic LUMIX SHX1 support."
+            },
+            {
+              "source_id": "newsshooter-2021-03-11-sony-fx6-review",
+              "url": "https://www.newsshooter.com/2021/03/11/sony-fx6-review/",
+              "witness": "unattested",
+              "quote": "The biggest problem with this is that Sony failed to put a 3.5mm microphone jack on the camera body, so you need to use."
+            }
+          ],
+          "axis_display": "Connectivity"
+        },
+        {
+          "axis": "build",
+          "weight": 1,
+          "s": -0.2,
+          "pos": 1,
+          "neg": 2,
+          "total": 5,
+          "confidence": "low",
+          "contested": true,
+          "thin": true,
+          "contribution": -0.2,
+          "top_sources": [
+            {
+              "source_id": "newsshooter-2021-03-11-sony-fx6-review",
+              "url": "https://www.newsshooter.com/2021/03/11/sony-fx6-review/",
+              "witness": "unattested",
+              "quote": "Cooling &amp; Build Quality The FX6 has."
+            },
+            {
+              "source_id": "provideocoalition-reviewing-the-new-sony-fx6",
+              "url": "https://www.provideocoalition.com/reviewing-the-new-sony-fx6/",
+              "witness": "unattested",
+              "quote": "Reliable options for the FX6 and well within Sony&#8217;s Cinema Line."
+            }
+          ],
+          "axis_display": "Build Quality"
+        }
+      ],
+      "missing_axes": [],
+      "thin_axes": [
+        "connectivity",
+        "build"
+      ],
+      "flags": [
+        "thin (< 15 claims): connectivity, build"
+      ],
+      "rank": 110
+    },
+    {
       "card_id": "canon-powershot-sx30",
       "display_name": "Canon PowerShot SX30 IS",
       "rankable": true,
@@ -18237,7 +18390,7 @@
       "flags": [
         "thin (< 15 claims): autofocus_body, image_quality, connectivity, build"
       ],
-      "rank": 110
+      "rank": 111
     },
     {
       "card_id": "hasselblad-x1d",
@@ -18421,7 +18574,7 @@
       "flags": [
         "thin (< 15 claims): autofocus_body, connectivity, build"
       ],
-      "rank": 111
+      "rank": 112
     },
     {
       "card_id": "nikon-d5600",
@@ -18525,7 +18678,7 @@
         "missing weighted axes: image_quality, build",
         "thin (< 15 claims): sensor_performance, autofocus_body, connectivity"
       ],
-      "rank": 112
+      "rank": 113
     },
     {
       "card_id": "canon-eos-r10",
@@ -18708,7 +18861,7 @@
       "flags": [
         "thin (< 15 claims): connectivity, build"
       ],
-      "rank": 113
+      "rank": 114
     },
     {
       "card_id": "panasonic-s1h",
@@ -18844,7 +18997,7 @@
       "flags": [
         "thin (< 15 claims): autofocus_body, connectivity, build"
       ],
-      "rank": 114
+      "rank": 115
     },
     {
       "card_id": "panasonic-gh3",
@@ -19017,7 +19170,7 @@
       "flags": [
         "thin (< 15 claims): sensor_performance, autofocus_body, connectivity, build"
       ],
-      "rank": 115
+      "rank": 116
     },
     {
       "card_id": "nikon-z8",
@@ -19167,7 +19320,7 @@
       "flags": [
         "thin (< 15 claims): sensor_performance, autofocus_body, image_quality, connectivity, build"
       ],
-      "rank": 116
+      "rank": 117
     },
     {
       "card_id": "nikon-d3200",
@@ -19327,7 +19480,7 @@
       "flags": [
         "thin (< 15 claims): autofocus_body, connectivity, build"
       ],
-      "rank": 117
+      "rank": 118
     },
     {
       "card_id": "canon-powershot-sx50",
@@ -19469,14 +19622,14 @@
         "missing weighted axes: build",
         "thin (< 15 claims): autofocus_body, image_quality, connectivity"
       ],
-      "rank": 118
+      "rank": 119
     }
   ],
   "excluded": [],
   "pending_backfill": [],
   "counts": {
-    "in_scope": 118,
-    "ranked": 118,
+    "in_scope": 119,
+    "ranked": 119,
     "excluded": 0,
     "pending_backfill": 0
   }

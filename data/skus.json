@@ -1,7 +1,7 @@
 {
   "_description": "eBay-resolved canonical identity layer. Bridges to the editorial contamination registry via contamination_key; does not subsume it.",
   "version": "0.1.0",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "skus": {
     "peak-design-pro-tripod": {
       "contamination_key": "peak-design-pro-tripod",
@@ -78924,6 +78924,531 @@
       "source": "generated",
       "minted_needs_review": true,
       "resolved_at": "2026-12-18T06:01:01Z"
+    },
+    "hasselblad-65mm-f1-7": {
+      "contamination_key": "hasselblad-65mm-f1-7",
+      "vendor": "Hasselblad",
+      "model": "65mm f1.7",
+      "gtin": "06980618770004",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "860243803521",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Hasselblad",
+        "mpn": "CP.HB.00601002.01",
+        "gtin_provenance": {
+          "chosen_source": "aspect",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "6980618770004",
+              "gtin14": "06980618770004",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Hasselblad XCD 65mm f/1.7 E Lens XCD 1.7/65E Medium Format X System New Japan",
+        "image": "https://i.ebayimg.com/images/g/-hYAAeSw0HJrJO1a/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "7790.00",
+          "currency": "USD",
+          "as_of": "2026-12-19T04:01:18Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/860243803521?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BQ7mfmsyGKVCO4K3y1CZjzdY0kl5x%2F0Y9BeMpH8RaympPj3EqY8inOkomop7k1xX3CXRCOFajusrn2FCvPkZIS3kXrPulPBz4zpfGHrfMwFA0gX7XXYCv7T9bL%2FI8PzTFHhZqazC56Jch6X1YPrvxWkQOHR1lYCv3TwDiK2F0O9Q8YbOhEQh3bgR0Db2tVHuw%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-19T04:01:18Z"
+    },
+    "sony-400mm-f2-8": {
+      "contamination_key": "sony-400mm-f2-8",
+      "vendor": "Sony",
+      "model": "400mm f2.8",
+      "gtin": "00027242913011",
+      "marketplace_ids": {
+        "ebay_epid": "8022439629",
+        "ebay_legacy_item_id": "206766957131",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Sony",
+        "mpn": "SEL400F28GM",
+        "gtin_provenance": {
+          "chosen_source": "product.gtins",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "product.gtins",
+              "identifier_type": "GTIN",
+              "raw": "0027242913011",
+              "gtin14": "00027242913011",
+              "valid": true
+            },
+            {
+              "source": "product.additionalProductIdentities",
+              "identifier_type": "UPC",
+              "raw": "0027242913011",
+              "gtin14": "00027242913011",
+              "valid": true
+            },
+            {
+              "source": "product.additionalProductIdentities",
+              "identifier_type": "EAN",
+              "raw": "0027242913011",
+              "gtin14": "00027242913011",
+              "valid": true
+            },
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "0027242913011",
+              "gtin14": "00027242913011",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Sony FE 400mm F/2.8 GM OSS SEL400F28GM Telephoto Lens [Top Mint] #8699",
+        "image": "https://i.ebayimg.com/images/g/pawAAeSwzSZq~Ti6/s-l1600.jpg",
+        "image_catalog": "https://i.ebayimg.com/images/g/C58AAOSwEJ9gUIFk/s-l640.jpg",
+        "price_seen": {
+          "value": "8244.76",
+          "currency": "USD",
+          "as_of": "2026-12-19T04:02:28Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/206766957131?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-19T04:02:28Z"
+    },
+    "canon-28-70mm-f2": {
+      "contamination_key": "canon-28-70mm-f2",
+      "vendor": "Canon",
+      "model": "28 70mm f2",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "147735151338",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Canon",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Canon RF 28-70mm f2 L IS USM Lens Mirrorless #893",
+        "image": "https://i.ebayimg.com/images/g/kbAAAeSwy~trJXgv/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "2575.00",
+          "currency": "USD",
+          "as_of": "2026-12-19T04:03:23Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/147735151338?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8%2FYosbsfpU5CxxFoO%2FU6q07yhF%2FI57735%2BRI3DUCDbXUOuUg%2BAj1ThWCN18AUo147FR%2FUsRaJmxus4ly5NXRHTCnXHEwWy5GDGyqOLYIN2vfl3jwrB5gBXUmZ3GhWYf8uU%2Fu9CNyorJmN0gnvnKnV8TAnnOGgWBO7SgunuJfLJbIwEO4yNY2mAPc10Zh3oBqE%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-19T04:03:23Z"
+    },
+    "parrot-bebop-2-skycontroller-goggles": {
+      "contamination_key": "parrot-bebop-2-skycontroller-goggles",
+      "vendor": "Parrot",
+      "model": "BEBOP 2 Skycontroller Goggles",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "276844823325",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "drone",
+      "marketplace_categories": {
+        "ebay_category_id": "179697"
+      },
+      "identity": {
+        "brand": "Parrot",
+        "mpn": "Skycontroller 2",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Parrot Bebop 2 - Skycontroller 2 w/ Battery - BLACK EDITION",
+        "image": "https://i.ebayimg.com/images/g/3~cAAOSwmyNno8T-/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "79.99",
+          "currency": "USD",
+          "as_of": "2026-12-19T04:46:10Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/276844823325?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2Bpk96a581MTE%2B4z7EY1su1TE5ouEjM8L%2FNOxYqRIl1%2FYVVEGhL4MFIeWf7rBAPybEGeosfiqS5QVvMjQ5YBfmHyio09scCfOM8QvNtA%2BPd9ZjassgcSMNybJT2x7URpaNc%2BmwAeR9SbF8a1JWjZM7tn4mKyVdPkyJz1gPOP%2BMqqkmD95rGeSMl4Jj0sw%2Fd51w%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-19T04:46:10Z"
+    },
+    "godox-mf12-dk1-dental-macro": {
+      "contamination_key": "godox-mf12-dk1-dental-macro",
+      "vendor": "Godox",
+      "model": "mf12 dk1 dental macro",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "407203495112",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "48515"
+      },
+      "identity": {
+        "brand": "Godox",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Godox MF12-DK1 Dental TTL Macro Ring Flash Light Speedlite w/Dual Head for Sony",
+        "image": "https://i.ebayimg.com/images/g/U2kAAOSw5t5lk-sF/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "359.00",
+          "currency": "USD",
+          "as_of": "2026-12-19T06:00:57Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/407203495112?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8GgJvmVN%2F9oI9yycmp9wiZhN1qYMaUqOcTJNkcekaXa8m6nViUY70x%2BjPzonf7CRpVQPhguuU51H0XYeIqMuznYn6dvo2u1pZE8UEcmVm7aALLEnjltgHUDwSRCwJgDrPCE0vA2bMoFM8CnrCme%2Bgv2pCTTN5cOlij8vEfGbNLiOGNg7NdZNjhcx253aVhUek%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-19T06:00:57Z"
+    },
+    "godox-mf-r76-ttl-macro": {
+      "contamination_key": "godox-mf-r76-ttl-macro",
+      "vendor": "Godox",
+      "model": "mf r76 ttl macro",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "185854044828",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "48515"
+      },
+      "identity": {
+        "brand": "Godox",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Godox MF-R76 Macro LED Ring Flash Light Close Up Speedlite for Canon Nikon Sony",
+        "image": "https://i.ebayimg.com/images/g/xPgAAOSwsmphtF1i/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "179.00",
+          "currency": "USD",
+          "as_of": "2026-12-19T06:01:15Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/185854044828?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FXpWZQijFQnENIOYIJxS%2Fgba0f9m1QUBVoQjIFsH8P%2Fg1X57RKQt7UTAvGOMzHdNQNsGN9s9FHVj3Jha1iJ9nK7VepFZvsuuftJQ9EDF2TgDrm%2FO7GNviD77XisAIho13l3ezXJkFelaBcYL%2BduVCXT2KqFj5jeQ9VKdlLECPII7zjfqHd3IghiIUMT39yr%2Bg%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-19T06:01:15Z"
+    },
+    "godox-lux-cadet-retro-flash": {
+      "contamination_key": "godox-lux-cadet-retro-flash",
+      "vendor": "Godox",
+      "model": "lux cadet retro flash",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "840233268247",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "48515"
+      },
+      "identity": {
+        "brand": "Godox",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Godox Lux Cadet Retro Auto Flash Light Speedlite Canon Fuji Sony Nikon Olympus",
+        "image": "https://i.ebayimg.com/images/g/0NYAAeSwC3drJhGh/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "94.90",
+          "currency": "USD",
+          "as_of": "2026-12-19T06:02:00Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/840233268247?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-19T06:02:00Z"
+    },
+    "godox-lux-master-retro-flash": {
+      "contamination_key": "godox-lux-master-retro-flash",
+      "vendor": "Godox",
+      "model": "lux master retro flash",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "128175774640",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "48515"
+      },
+      "identity": {
+        "brand": "Godox",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Godox Lux Master Retro Touch-Screen 2.4GHz TTL HSS Camera Flash Light Speedlite",
+        "image": "https://i.ebayimg.com/images/g/gCUAAeSwhehq69Lt/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "249.00",
+          "currency": "USD",
+          "as_of": "2026-12-19T06:02:17Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/128175774640?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2F5K6JfLC4i%2BJy4Km2Iuhvv%2BnLAz%2BiWQ%2BR4sz%2FmoF97LkVF%2BEFGfMpaZWc0wj8OznAdv2R3HvaaAWvH%2FlVd0k8GvBrcTErwWtlnLtcqWTlDZoNA8ycC2BK1dAfSC13Zca1usu1b4hy%2BM11aLdjulCqkDD5XOLbnxfR7V0FJ9gkIYAyCVLylmpCaMJqkZ8JbLi0%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-19T06:02:17Z"
+    },
+    "gopro-hero5": {
+      "contamination_key": "gopro-hero5",
+      "vendor": "GoPro",
+      "model": "hero5",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "820335376240",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "action_cam",
+      "marketplace_categories": {
+        "ebay_category_id": "11724"
+      },
+      "identity": {
+        "brand": "GoPro",
+        "mpn": "CHDHX-502",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "GoPro HERO5 Black CHDHX-502 4K Action Camera NEW Unopened Box 12MP Waterproof",
+        "image": "https://i.ebayimg.com/images/g/~ysAAeSwhItq8ep8/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "215.00",
+          "currency": "USD",
+          "as_of": "2026-12-19T06:03:17Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/820335376240?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BGBTUpgXmtNEU1wXAHZbOZU76oc262FJDR%2BuevXazw8i5hOyb9Fcd10D63xnPAVaJqDhlg4ZJEGlD7NUclLccgK2DjHwUisYgy2VMJJF1ioX2BtCXJZF%2FYYS9eiQPX5ziKpejlf9SQNOyOptRAAak6hzI81XkQY%2BxD8Pefl2eNTtziRbt8BEL%2Bm97njZuwczI%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-19T06:03:17Z"
+    },
+    "sony-20mm-f2-8": {
+      "contamination_key": "sony-20mm-f2-8",
+      "vendor": "Sony",
+      "model": "20mm f2.8",
+      "gtin": "04905524923209",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "377734445602",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Sony",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": "aspect",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "4905524923209",
+              "gtin14": "04905524923209",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Sony E 20mm F/2.8 SEL20F28 (APS-C / Sony E) #777",
+        "image": "https://i.ebayimg.com/images/g/FMkAAeSwR7VrIP~G/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "209.00",
+          "currency": "USD",
+          "as_of": "2026-12-19T06:03:35Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/377734445602?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-19T06:03:35Z"
+    },
+    "celestron-heavy-duty-tripod-cpc": {
+      "contamination_key": "celestron-heavy-duty-tripod-cpc",
+      "vendor": "Celestron",
+      "model": "heavy duty tripod cpc",
+      "gtin": "00050234934930",
+      "marketplace_ids": {
+        "ebay_epid": "99399108",
+        "ebay_legacy_item_id": "880203266615",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "support",
+      "marketplace_categories": {
+        "ebay_category_id": "30093"
+      },
+      "identity": {
+        "brand": "Celestron",
+        "mpn": "93493",
+        "gtin_provenance": {
+          "chosen_source": "product.gtins",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "product.gtins",
+              "identifier_type": "GTIN",
+              "raw": "0050234934930",
+              "gtin14": "00050234934930",
+              "valid": true
+            },
+            {
+              "source": "product.additionalProductIdentities",
+              "identifier_type": "UPC",
+              "raw": "0050234934930",
+              "gtin14": "00050234934930",
+              "valid": true
+            },
+            {
+              "source": "product.additionalProductIdentities",
+              "identifier_type": "EAN",
+              "raw": "0050234934930",
+              "gtin14": "00050234934930",
+              "valid": true
+            },
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "050234934930",
+              "gtin14": "00050234934930",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Celestron 93493 Heavy Duty CPC 1100 Tripod (Black/Silver)",
+        "image": "https://i.ebayimg.com/images/g/U~UAAeSwqW5rHt5Y/s-l1600.jpg",
+        "image_catalog": "https://i.ebayimg.com/images/g/X5AAAOxyoA1RJjg9/s-l640.jpg",
+        "price_seen": {
+          "value": "569.99",
+          "currency": "USD",
+          "as_of": "2026-12-19T08:00:59Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/880203266615?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FmA1ZXv1i%2FvcRwzt%2FYegy5JQdux0YMenbaT8AiTH4dNIfaWvwq3IJMA%2FuplTWk5U8XOwTbKHkTrmJacazyUnoVtd%2BPENIJFg6vixENaYItS7fg%2BTIHpq0wF1uWoj%2FjEMDqTLivTmTvdRZkIG0Z5SicwS46wbKFarVSrLDriiPiB3UiVAMOPotRQsMm7ph9fn8%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-19T08:00:59Z"
     }
   },
   "substrate": [
