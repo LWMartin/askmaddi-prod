@@ -66,3 +66,18 @@ def test_committed_plan_against_the_live_spine(tmp_path):
     sk = json.loads(spine.read_text())["skus"]
     assert sk["olympus-17mm-f1-2"]["facet"] == "lens" and sk["sony-fx6"]["facet"] == "body"
     assert run(PLAN, spine, apply=True, out=_W())["already"] == 4
+
+
+def test_a_facet_that_makes_a_dead_end_is_refused_in_dry_run_and_door(tmp_path, monkeypatch):
+    reg_json = tmp_path / "contamination.json"
+    reg_json.write_text(json.dumps({"products": {"drone-generic": {}}}))
+    monkeypatch.setenv("ASKMADDI_CONTAMINATION_JSON", str(reg_json))
+    p = _spine(tmp_path, {"nb-x1": {"facet": "", "vendor": "NoBrand", "contamination_key": "nb-x1"}})
+    plan = tmp_path / "plan.json"
+    plan.write_text(json.dumps({"corrections": [
+        {"slug": "nb-x1", "old": "", "new": "body", "reason": "r"}]}))
+    assert run(plan, p, apply=False, out=_W())["refused"] == 1
+    before = p.read_text()
+    assert skus_registry.correct_facet("nb-x1", "body", {}, "", path=p) == "no-contamination-entry"
+    assert p.read_text() == before
+    assert skus_registry.correct_facet("nb-x1", "drone", {}, "", path=p) == "corrected"

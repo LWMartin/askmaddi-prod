@@ -263,3 +263,21 @@ def test_cannot_reject_already_adjudicated(queue_path, skus_path):
 def test_load_queue_missing_file_is_empty(queue_path):
     assert review_queue.load_queue(queue_path)['queue'] == {}
     assert review_queue.load_pending(queue_path) == []
+
+
+def test_promote_refuses_a_contamination_dead_end(queue_path, skus_path, tmp_path, monkeypatch):
+    # Promoting a product nothing covers would block every machine commit
+    # (akaso-ek7000, 2026-12-20..22). Refused, still pending; works once authored.
+    reg_json = tmp_path / 'contamination.json'
+    reg_json.write_text(json.dumps({'products': {'sony-generic': {}}}))
+    monkeypatch.setenv('ASKMADDI_CONTAMINATION_JSON', str(reg_json))
+    rec = review_queue.enqueue(_ambiguous_generated(), _resolved(), 'NoBrand', 'X1', 'body',
+                               contamination_key='nobrand-x1', path=queue_path)
+    before = Path(skus_path).read_text() if Path(skus_path).exists() else None
+    with pytest.raises(review_queue.PromotionRejected, match='contamination.json'):
+        review_queue.promote(rec['queue_id'], 'nobrand-x1', skus_path=skus_path, path=queue_path)
+    assert (Path(skus_path).read_text() if Path(skus_path).exists() else None) == before
+    assert review_queue.get(rec['queue_id'], path=queue_path)['status'] == 'pending'
+    reg_json.write_text(json.dumps({'products': {'nobrand-generic': {}}}))
+    got, _ = review_queue.promote(rec['queue_id'], 'nobrand-x1', skus_path=skus_path, path=queue_path)
+    assert got['status'] == 'promoted'

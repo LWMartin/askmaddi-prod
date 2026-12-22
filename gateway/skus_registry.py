@@ -237,9 +237,16 @@ def _norm_join_mpn(x):
 # out both repos; the factory reaches build_card.py by the same route). Overridable
 # via env so tests/sandbox never depend on the box layout — mirrors card_factory's
 # DEFAULT_BUILD_CARD.
-DEFAULT_CONTAMINATION_JSON = (
-    Path.home() / 'phantom-ops' / 'claude' / 'workspace'
-    / 'aggregator-build' / 'fixtures' / 'manifests' / 'contamination.json'
+_CONTAMINATION_REL = Path(
+    'phantom-ops/claude/workspace/aggregator-build/fixtures/manifests/contamination.json')
+DEFAULT_CONTAMINATION_JSON = Path.home() / _CONTAMINATION_REL
+# The box (2026-12-22): resolve_pass runs as `askmaddi`, whose home holds no
+# phantom-ops checkout, so the home default alone was never found there and the
+# mint gate failed open on every mint since 2026-08-27. The absolute path is the
+# one tools/test_contamination_bridge.py already reads as `askmaddi`.
+CONTAMINATION_CANDIDATES = (
+    DEFAULT_CONTAMINATION_JSON,
+    Path('/home/phantomops') / _CONTAMINATION_REL,
 )
 
 
@@ -256,26 +263,46 @@ def _load_contamination_products(contam_path=None):
     """The contamination.json `products` map, or None if unreadable — the resolver
     then FAILS OPEN (an infra hiccup must never block a live mint; the nightly
     registry_join_check bridge stays the backstop)."""
-    p = Path(contam_path or os.environ.get('ASKMADDI_CONTAMINATION_JSON')
-             or DEFAULT_CONTAMINATION_JSON)
-    try:
-        return json.loads(p.read_text(encoding='utf-8')).get('products', {})
-    except (OSError, ValueError):
-        return None
+    named = contam_path or os.environ.get('ASKMADDI_CONTAMINATION_JSON')
+    # A path someone named is the only one tried; the defaults are searched.
+    for p in ((Path(named),) if named else CONTAMINATION_CANDIDATES):
+        try:
+            return json.loads(p.read_text(encoding='utf-8')).get('products', {})
+        except (OSError, ValueError):
+            continue
+    return None
+
+
+def contamination_dead_end(key, vendor, facet, *, contam_path=None):
+    """True when a build of this entry would FATAL: it has a facet, and neither
+    its key, its brand nor its category is in the contamination registry.
+
+    The same rule as tools/test_contamination_bridge.py, asked BEFORE the write.
+    That test gates every machine commit, so one such entry blocks all of them
+    (akaso-ek7000, 2026-12-20..22). Every door that can create one asks here:
+    mint (resolve_sku), promote (review_queue) and correct_facet.
+
+    False without a facet (build_card parks needs_category before the ladder)
+    and when the registry is unreadable (fail open; the test is the backstop).
+    """
+    if not str(facet or '').strip():
+        return False
+    return resolve_contamination_key(
+        key, vendor, facet, contam_path=contam_path)[1] == 'unresolved'
 
 
 def resolve_contamination_key(slug, vendor, facet, *, contam_path=None):
-    """Resolve the contamination_key a NEW spine entry should STORE, via the same
-    ladder build_card._require_contamination_join uses at build time:
+    """Find what a key resolves to, via the same ladder
+    build_card._require_contamination_join uses at build time:
 
         specific(slug)  ->  {vendor}-generic  ->  {facet}-generic
 
-    so the stored key resolves BY CONSTRUCTION — the dangling self-name class (the
-    15-key bridge break of 2026-08-27, `assert_joinable` built but never mounted)
-    cannot recur. Returns (key, tier):
+    A mint does NOT store the generic this finds (2026-12-22): it stores its own
+    slug, so a specific entry authored later joins by itself. The build walks
+    this ladder again anyway. Returns (key, tier):
 
       'specific' | 'brand_generic' | 'facet_generic'
-          `key` is a resolvable key to store. brand/facet tiers are coverage-debt
+          `key` is the entry it resolves to. brand/facet tiers are coverage-debt
           (coarser relevance; a specific entry is worth authoring later).
       'unresolved'
           nothing in the ladder resolved; `key` echoes the slug. The caller must
@@ -1204,7 +1231,9 @@ def correct_facet(slug, new_facet, provenance, expect_facet, path=SKUS_PATH):
     rotation; the facet itself survives because resolve re-reads the standing
     entry's facet.
 
-    Returns 'corrected' | 'stale-expect' | 'no-op' | 'missing-slug'. Atomic.
+    Returns 'corrected' | 'stale-expect' | 'no-op' | 'missing-slug'
+          | 'no-contamination-entry' (the build would FATAL under the new facet;
+            author an entry first). Atomic.
     """
     new_facet = str(new_facet or '').strip()
     if new_facet not in FACETS:
@@ -1218,6 +1247,9 @@ def correct_facet(slug, new_facet, provenance, expect_facet, path=SKUS_PATH):
         return 'stale-expect'
     if current == new_facet:
         return 'no-op'
+    if contamination_dead_end(entry.get('contamination_key') or slug,
+                              entry.get('vendor'), new_facet):
+        return 'no-contamination-entry'
     prov = dict(provenance or {})
     prov.setdefault('corrected_from', current)
     entry['facet'] = new_facet

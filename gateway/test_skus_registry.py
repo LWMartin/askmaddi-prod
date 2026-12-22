@@ -7,6 +7,7 @@ tmp_path-isolated — no real data/skus.json touched.
 """
 import json
 import os
+from pathlib import Path
 
 import skus_registry as reg
 
@@ -807,3 +808,30 @@ def test_unauthored_contamination_key_follows_the_replace(tmp_path):
     reg.upsert('sony-fe-35mm-f1-4-gm', _gm(ck='sony-35-f14-gm', tier=None, legacy='999999999999'), path=p)
     key, tier, prov = _ck(p)
     assert key == 'sony-35-f14-gm' and tier is None and prov is None
+
+
+# ── contamination_dead_end: one rule for every door (2026-12-22) ──────────────
+
+def test_dead_end_only_with_a_facet_and_no_rung(tmp_path):
+    cp = _contam(tmp_path, ['sony-generic', 'action-cam-generic', 'akaso-ek7000'])
+    dead = lambda k, v, f: reg.contamination_dead_end(k, v, f, contam_path=cp)
+    assert dead('nobrand-x1', 'NoBrand', 'body')
+    assert not dead('nobrand-x1', 'NoBrand', 'action_cam')   # category rung
+    assert not dead('sony-zz', 'Sony', 'body')               # brand rung
+    assert not dead('akaso-ek7000', 'AKASO', 'body')         # its own entry
+    assert not dead('nobrand-x1', 'NoBrand', '')
+    assert not dead('nobrand-x1', 'NoBrand', None)
+    assert not reg.contamination_dead_end(
+        'nobrand-x1', 'NoBrand', 'body', contam_path=tmp_path / 'nope.json')
+
+
+def test_the_box_path_is_searched():
+    assert Path('/home/phantomops/phantom-ops/claude/workspace/aggregator-build/'
+                'fixtures/manifests/contamination.json') in reg.CONTAMINATION_CANDIDATES
+
+
+def test_a_named_registry_is_the_only_one_tried(tmp_path, monkeypatch):
+    monkeypatch.setattr(reg, 'CONTAMINATION_CANDIDATES', (_contam(tmp_path, ['a']),))
+    assert reg._load_contamination_products(tmp_path / 'nope.json') is None
+    monkeypatch.setenv('ASKMADDI_CONTAMINATION_JSON', str(tmp_path / 'nope.json'))
+    assert reg._load_contamination_products() is None

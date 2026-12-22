@@ -297,7 +297,8 @@ def promote(queue_id, override_slug, *, skus_path=skus_registry.SKUS_PATH,
     'created'|'updated'|'unchanged' from skus_registry.upsert.
 
     Raises KeyError if the record is absent, ValueError if it isn't pending,
-    PromotionRejected if the authorized slug collides.
+    PromotionRejected if the authorized slug collides or no contamination entry
+    covers the product.
     """
     queue = load_queue(path)
     q = queue.get('queue', {})
@@ -323,6 +324,17 @@ def promote(queue_id, override_slug, *, skus_path=skus_registry.SKUS_PATH,
             f"spine slug '{res.collision}' (sony-a7iv ~ sony-a7-iv class). "
             f"Promotion is not a bypass — resolve the clash and re-promote with a "
             f"non-colliding slug."
+        )
+
+    # Promotion is not a bypass of the contamination join either (2026-12-22):
+    # a dead end written here blocks every machine commit until it is fixed.
+    if skus_registry.contamination_dead_end(
+            record['contamination_key'], vendor, record['category']):
+        raise PromotionRejected(
+            f"no contamination.json entry for '{record['contamination_key']}', "
+            f"for the brand {vendor!r}, or for the category "
+            f"{record['category']!r}. Author one, then promote again; nothing "
+            f"was written and the record is still pending."
         )
 
     # Build the spine entry from the FROZEN identity captured at enqueue. No

@@ -607,14 +607,14 @@ def _contam_file(tmp_path, keys):
     return p
 
 
-def _canon_r100_ebay():
+def _canon_r100_ebay(cat='31388'):
     """The contamination-join tests mint canon-eos-r100: the pick must be a Canon
     listing, or the mint brand guard (2026-11-18) rightly stops it first."""
     return MockEbay(
         candidates=[{'item_id': 'v1|700|0', 'title': 'Canon EOS R100 Body', 'price': '479',
                      'currency': 'USD', 'condition': 'New', 'epid': '', 'brand': 'Canon'}],
         resolve_map={'v1|700|0': {
-            'identity': {'epid': '', 'legacy_item_id': 'v1|700|0', 'ebay_category_id': '625',
+            'identity': {'epid': '', 'legacy_item_id': 'v1|700|0', 'ebay_category_id': cat,
                          'brand': 'Canon', 'mpn': '6052C002',
                          'market_title': 'Canon EOS R100 Body', 'image': 'https://img/r100.jpg',
                          'price_seen': {'value': '479', 'currency': 'USD', 'as_of': 'now'}},
@@ -640,10 +640,10 @@ def test_mint_unresolved_contamination_routes_to_review(
     assert 'canon-eos-r100' not in skus_registry.load_registry(skus_path)['skus']
 
 
-def test_mint_resolves_to_brand_generic_and_records_tier(
+def test_mint_covered_by_a_generic_keeps_its_own_key(
         skus_path, queue_path, demand_path, tmp_path, monkeypatch):
-    # canon-generic present -> the mint resolves (coarse) and stores the resolved
-    # key + a coverage-debt tier, instead of the dangling self-name.
+    # canon-generic covers it, so it mints, but under its OWN slug (2026-12-22):
+    # a canon-eos-r100 entry authored later then joins by itself.
     monkeypatch.setenv('ASKMADDI_CONTAMINATION_JSON',
                        str(_contam_file(tmp_path, ['canon-generic'])))
     ebay = _canon_r100_ebay()
@@ -655,8 +655,38 @@ def test_mint_resolves_to_brand_generic_and_records_tier(
         review_queue_path=queue_path, demand_log_path=demand_path)
     assert out['outcome'] == 'resolved'
     entry = skus_registry.load_registry(skus_path)['skus']['canon-eos-r100']
-    assert entry['contamination_key'] == 'canon-generic'
-    assert entry['contamination_tier'] == 'brand_generic'
+    assert entry['contamination_key'] == 'canon-eos-r100'
+    assert 'contamination_tier' not in entry
+
+
+def _mint_r100(skus_path, queue_path, demand_path, cat):
+    return resolve_sku.resolve_proposal(
+        'canon-eos-r100', vendor='Canon', model='EOS R100',
+        ebay=_canon_r100_ebay(cat), gemma=_gemma(0, 0.95),
+        demand_log=__import__('demand_log'), review_queue=review_queue,
+        floor=0.70, skus_path=skus_path,
+        review_queue_path=queue_path, demand_log_path=demand_path)
+
+
+def test_mint_without_a_facet_is_not_a_dead_end(
+        skus_path, queue_path, demand_path, tmp_path, monkeypatch):
+    # An unmapped eBay leaf gives no facet; build_card parks that before the
+    # ladder, so it is stored as before and does not crowd the review queue.
+    monkeypatch.setenv('ASKMADDI_CONTAMINATION_JSON',
+                       str(_contam_file(tmp_path, ['sony-generic'])))
+    assert _mint_r100(skus_path, queue_path, demand_path, '625')['outcome'] == 'resolved'
+
+
+def test_mint_gate_finds_the_registry_outside_its_own_home(
+        skus_path, queue_path, demand_path, tmp_path, monkeypatch):
+    # The box: no env var, nothing under this user's home, the registry under
+    # another user's. The gate must still fire (it never had, 08-27..12-22).
+    monkeypatch.delenv('ASKMADDI_CONTAMINATION_JSON', raising=False)
+    monkeypatch.setattr(skus_registry, 'CONTAMINATION_CANDIDATES',
+                        (tmp_path / 'my-home' / 'nope.json',
+                         _contam_file(tmp_path, ['sony-generic'])))
+    out = _mint_r100(skus_path, queue_path, demand_path, '31388')
+    assert (out['outcome'], out['reason']) == ('queued', 'no_contamination_entry')
 
 
 def test_mint_specific_entry_stores_slug_no_tier(

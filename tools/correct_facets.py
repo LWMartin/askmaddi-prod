@@ -49,6 +49,9 @@ def run(plan_path, spine_path, apply=False, out=sys.stdout):
             status, why = "already", ""
         elif cur != r["old"]:
             status, why = "refused", f"facet is {cur!r}, reviewed {r['old']!r}"
+        elif skus_registry.contamination_dead_end(
+                e.get("contamination_key") or r["slug"], e.get("vendor"), r["new"]):
+            status, why = "refused", "no contamination entry for it, its brand or its category"
         else:
             status, why = "ok", ""
         counts[status] += 1
