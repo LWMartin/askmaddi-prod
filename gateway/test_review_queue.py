@@ -281,3 +281,15 @@ def test_promote_refuses_a_contamination_dead_end(queue_path, skus_path, tmp_pat
     reg_json.write_text(json.dumps({'products': {'nobrand-generic': {}}}))
     got, _ = review_queue.promote(rec['queue_id'], 'nobrand-x1', skus_path=skus_path, path=queue_path)
     assert got['status'] == 'promoted'
+
+
+def test_promote_joins_an_older_record_to_the_registry_spelling(
+        queue_path, skus_path, tmp_path, monkeypatch):
+    reg_json = tmp_path / 'contamination.json'
+    reg_json.write_text(json.dumps({'products': {'dji-goggles-n3': {}}}))
+    monkeypatch.setenv('ASKMADDI_CONTAMINATION_JSON', str(reg_json))
+    rec = review_queue.enqueue(_ambiguous_generated(), _resolved(), 'DJI', 'Goggles N3 Goggles', '',
+                               contamination_key='dji-goggles-n3-goggles', path=queue_path)
+    review_queue.promote(rec['queue_id'], 'dji-goggles-n3-goggles', skus_path=skus_path, path=queue_path)
+    e = skus_registry.load_registry(skus_path)['skus']['dji-goggles-n3-goggles']
+    assert e['contamination_key'] == 'dji-goggles-n3'

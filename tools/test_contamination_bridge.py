@@ -250,6 +250,29 @@ def test_no_token_reordered_keys():
         i.line() for i in reorders)
 
 
+def test_the_mint_guard_and_this_gate_name_the_same_near_matches(tmp_path):
+    """The mint/promote guard must catch what this file refuses, or a new product
+    blocks every machine commit until someone notices (akaso 2026-12-20..22,
+    dji-goggles-n3-goggles 2026-12-23). Compared on the real registry, with every
+    key respelled three ways, against check() itself."""
+    sys.path.insert(0, str(_HERE.parent / "gateway"))
+    import skus_registry
+    mod = _load_check()
+    contam = _contam_path_or_skip()
+    products = json.loads(Path(contam).read_text())["products"]
+    probes = {"dji-goggles-n3-goggles", "nobody-made-this"} | set(list(products)[:40])
+    for k in list(products)[::6]:
+        w = k.split("-")
+        probes |= {"-".join(reversed(w)), k + "-" + w[-1], k.replace("-", "", 1)}
+    spine = tmp_path / "skus.json"
+    spine.write_text(json.dumps({"skus": {k: {"contamination_key": k} for k in probes}}))
+    gate = {i.sku_id for i in mod.check(skus_path=spine, contam_path=contam).issues
+            if i.near_match}
+    guard = {k for k in probes
+             if skus_registry.contamination_same_product(k, contam_path=contam)}
+    assert guard == gate and "dji-goggles-n3-goggles" in gate and len(gate) > 100
+
+
 # ── the finders must fail SAFE on an unreadable path ────────────────────────
 #
 # Found live on the box 2026-07-29. The two checkouts are not siblings there,

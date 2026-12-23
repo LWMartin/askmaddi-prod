@@ -273,6 +273,25 @@ def _load_contamination_products(contam_path=None):
     return None
 
 
+def contamination_same_product(key, *, contam_path=None):
+    """The registry key that names the SAME product under another spelling, or
+    None: same letters with different hyphens, or the same words reordered or
+    repeated (dji-goggles-n3-goggles ~ dji-goggles-n3, 2026-12-23). None when
+    `key` is itself in the registry, or the registry is unreadable.
+
+    The near-match rule of phantom-ops registry_join_check.check(), whose
+    reordered half gates every machine commit (test_no_token_reordered_keys).
+    tools/test_contamination_bridge.py pins the two together.
+    """
+    products = _load_contamination_products(contam_path)
+    if not key or not products or key in products:
+        return None
+    squash = lambda s: re.sub(r'[^a-z0-9]', '', s.lower())
+    words = frozenset(key.split('-'))
+    return (next((c for c in products if squash(c) == squash(key)), None)
+            or next((c for c in products if frozenset(c.split('-')) == words), None))
+
+
 def contamination_dead_end(key, vendor, facet, *, contam_path=None):
     """True when a build of this entry would FATAL: it has a facet, and neither
     its key, its brand nor its category is in the contamination registry.

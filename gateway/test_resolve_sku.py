@@ -677,6 +677,22 @@ def test_mint_without_a_facet_is_not_a_dead_end(
     assert _mint_r100(skus_path, queue_path, demand_path, '625')['outcome'] == 'resolved'
 
 
+def test_mint_that_respells_a_registry_product_goes_to_review(
+        skus_path, queue_path, demand_path, tmp_path, monkeypatch):
+    # dji-goggles-n3-goggles vs dji-goggles-n3 (2026-12-23), facet or not.
+    monkeypatch.setenv('ASKMADDI_CONTAMINATION_JSON',
+                       str(_contam_file(tmp_path, ['canon-r100-eos', 'canon-generic'])))
+    out = _mint_r100(skus_path, queue_path, demand_path, '625')
+    assert (out['outcome'], out['reason'], out['collision_with']) == (
+        'queued', 'ambiguous_identity', 'canon-r100-eos')
+    assert 'canon-eos-r100' not in skus_registry.load_registry(skus_path)['skus']
+    rec = review_queue.get(out['detail'], path=queue_path)
+    assert rec['contamination_key'] == rec['collision_with'] == 'canon-r100-eos'
+    review_queue.promote(rec['queue_id'], 'canon-eos-r100', skus_path=skus_path, path=queue_path)
+    assert skus_registry.load_registry(skus_path)['skus']['canon-eos-r100'][
+        'contamination_key'] == 'canon-r100-eos'
+
+
 def test_mint_gate_finds_the_registry_outside_its_own_home(
         skus_path, queue_path, demand_path, tmp_path, monkeypatch):
     # The box: no env var, nothing under this user's home, the registry under

@@ -328,10 +328,14 @@ def promote(queue_id, override_slug, *, skus_path=skus_registry.SKUS_PATH,
 
     # Promotion is not a bypass of the contamination join either (2026-12-22):
     # a dead end written here blocks every machine commit until it is fixed.
+    # A key that is another spelling of a registry product joins that product.
+    contamination_key = (
+        skus_registry.contamination_same_product(record['contamination_key'])
+        or record['contamination_key'])
     if skus_registry.contamination_dead_end(
-            record['contamination_key'], vendor, record['category']):
+            contamination_key, vendor, record['category']):
         raise PromotionRejected(
-            f"no contamination.json entry for '{record['contamination_key']}', "
+            f"no contamination.json entry for '{contamination_key}', "
             f"for the brand {vendor!r}, or for the category "
             f"{record['category']!r}. Author one, then promote again; nothing "
             f"was written and the record is still pending."
@@ -344,7 +348,7 @@ def promote(queue_id, override_slug, *, skus_path=skus_registry.SKUS_PATH,
         vendor=vendor,
         model=model,
         facet=record['category'],
-        contamination_key=record['contamination_key'],
+        contamination_key=contamination_key,
         resolved={
             'identity': record['identity'],
             'affiliate_url': record.get('affiliate_url', ''),

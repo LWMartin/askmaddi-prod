@@ -825,6 +825,26 @@ def resolve_proposal(slug, *, ebay, gemma, demand_log, review_queue,
                 'source': target['source'],
             }
 
+    # ── Same product, another spelling (2026-12-23) ───────────────────────────
+    # The registry already names this product under a different key, and the
+    # bridge test refuses such an entry. A person decides whether it is a
+    # duplicate; the record carries the registry's key, so promoting joins it.
+    same = minted and skus_registry.contamination_same_product(
+        target['contamination_key'])
+    if same:
+        resolution = _FactoryResolution(slug=slug, input_text=target['label'])
+        resolution.collision = same
+        eq_kwargs = {} if review_queue_path is None else {'path': review_queue_path}
+        record = review_queue.enqueue(
+            resolution, resolved, target['vendor'], target['model'], category,
+            contamination_key=same, reason_override='ambiguous_identity',
+            candidates=verdict['ranked'], **eq_kwargs)
+        return {
+            'slug': slug, 'outcome': 'queued', 'detail': record['queue_id'],
+            'reason': 'ambiguous_identity', 'collision_with': same,
+            'source': target['source'],
+        }
+
     # ── Contamination-join gate (2026-08-27, first live 2026-12-22) ───────────
     # A NEW spine entry must not be a dead end: a facet set, and no specific,
     # brand or category entry in the contamination registry. The build would
