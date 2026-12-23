@@ -1,7 +1,7 @@
 {
   "_description": "eBay-resolved canonical identity layer. Bridges to the editorial contamination registry via contamination_key; does not subsume it.",
   "version": "0.1.0",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "skus": {
     "peak-design-pro-tripod": {
       "contamination_key": "peak-design-pro-tripod",
@@ -79621,6 +79621,136 @@
       "source": "generated",
       "minted_needs_review": true,
       "resolved_at": "2026-12-22T04:00:49Z"
+    },
+    "sony-24mm-f2-8": {
+      "contamination_key": "sony-24mm-f2-8",
+      "vendor": "Sony",
+      "model": "24mm f2.8",
+      "gtin": "00027242922594",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "327507520084",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Sony",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": "product.gtins",
+          "conflict": true,
+          "observations": [
+            {
+              "source": "product.gtins",
+              "identifier_type": "GTIN",
+              "raw": "0027242922594",
+              "gtin14": "00027242922594",
+              "valid": true
+            },
+            {
+              "source": "product.additionalProductIdentities",
+              "identifier_type": "UPC",
+              "raw": "0027242922594",
+              "gtin14": "00027242922594",
+              "valid": true
+            },
+            {
+              "source": "product.additionalProductIdentities",
+              "identifier_type": "EAN",
+              "raw": "0027242922594",
+              "gtin14": "00027242922594",
+              "valid": true
+            },
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "027242922594",
+              "gtin14": "00027242922594",
+              "valid": true
+            }
+          ],
+          "superseded": {
+            "chosen_source": "aspect",
+            "conflict": false,
+            "observations": [
+              {
+                "source": "aspect",
+                "identifier_type": "UPC",
+                "raw": "4548736130593",
+                "gtin14": "04548736130593",
+                "valid": true
+              }
+            ]
+          }
+        },
+        "market_title": "Sony FE 24mm F/2.8 G SEL24F28G (Sony E mount) #408",
+        "image": "https://i.ebayimg.com/images/g/3PsAAeSwTQhrH6o1/s-l1600.jpg",
+        "image_catalog": "https://i.ebayimg.com/images/g/wasAAOSwZjFhG9-r/s-l640.jpg",
+        "price_seen": {
+          "value": "509.20",
+          "currency": "USD",
+          "as_of": "2026-12-23T06:00:20Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/327507520084?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-23T06:00:20Z"
+    },
+    "dji-goggles-n3-goggles": {
+      "contamination_key": "dji-goggles-n3",
+      "vendor": "DJI",
+      "model": "Goggles N3 – Goggles",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "358604129485",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "182969"
+      },
+      "identity": {
+        "brand": "DJI",
+        "mpn": "TKGSM",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "[NEW] / [IN STOCK] / DJI Goggles N3 / Express / Genuine",
+        "image": "https://i.ebayimg.com/images/g/qjQAAeSwCFdo9fh6/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "254.24",
+          "currency": "USD",
+          "as_of": "2026-12-23T04:48:10Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/358604129485?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8jNI6%2BIr8lVS10jIpSMHOd%2BYlTWAE4JG8JNkuGW%2B72KWy8A%2BONUGTRpfmAPsTspbmY7dENTLB%2Fe6vsjHKzV4slTFrP39Wke0d4K9Q1%2BzLqhGMaTut3XpMH%2B15ySbJmQWZm4K2mlrBt29SS2NSZhd8Wg1ga8axLShm7De83GjkO4cV%2F4BGQWnYbJ8LJM3vNMR8%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-23T04:48:10Z",
+      "contamination_key_provenance": {
+        "method": "correct_contamination_key",
+        "actor": "lee",
+        "reason": "same product: the registry already names the DJI Goggles N3",
+        "corrected_from": "dji-goggles-n3-goggles"
+      }
     }
   },
   "substrate": [
