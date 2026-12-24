@@ -1,7 +1,7 @@
 {
   "_description": "eBay-resolved canonical identity layer. Bridges to the editorial contamination registry via contamination_key; does not subsume it.",
   "version": "0.1.0",
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "skus": {
     "peak-design-pro-tripod": {
       "contamination_key": "peak-design-pro-tripod",
@@ -79751,6 +79751,174 @@
         "reason": "same product: the registry already names the DJI Goggles N3",
         "corrected_from": "dji-goggles-n3-goggles"
       }
+    },
+    "canon-80-200mm-f2-8": {
+      "contamination_key": "canon-80-200mm-f2-8",
+      "vendor": "Canon",
+      "model": "80 200mm f2.8",
+      "gtin": "04960999212036",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "900166647972",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Canon",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": "aspect",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "4960999212036",
+              "gtin14": "04960999212036",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Near Mint Canon EF 80-200mm f/2.8 L AF Zoom Telephoto Lens w/ Hood Caps",
+        "image": "https://i.ebayimg.com/images/g/AYUAAeSwDFBrHhRF/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "299.99",
+          "currency": "USD",
+          "as_of": "2026-12-24T04:00:45Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/900166647972?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BabSTvLGTA0DiBNxfNw8ppwGPFfZW9cmwSNWGLMzpQauXY%2B7lHbOvFQNcdUxuW4lniZM4tb30Oo80fjLnUxGg1hbHJ%2FklHcT1mrZ%2BHIMLT4XAP%2BhAPZ8Ze2m4MKvSPrVVKL5fNF5ENYAEU5G0F9VXt5K7U8Jp5xLatQxq0A8xU5bi3BH4Ywz6CX8IyHFzLChc%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-24T04:00:45Z"
+    },
+    "sony-55-200mm-f4": {
+      "contamination_key": "sony-55-200mm-f4",
+      "vendor": "Sony",
+      "model": "55 200mm f4",
+      "gtin": "00002724273784",
+      "marketplace_ids": {
+        "ebay_epid": "99689312",
+        "ebay_legacy_item_id": "206679752505",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Sony",
+        "mpn": "SAL552002",
+        "gtin_provenance": {
+          "chosen_source": "product.gtins",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "product.gtins",
+              "identifier_type": "GTIN",
+              "raw": "0002724273784",
+              "gtin14": "00002724273784",
+              "valid": true
+            },
+            {
+              "source": "product.additionalProductIdentities",
+              "identifier_type": "UPC",
+              "raw": "0002724273784",
+              "gtin14": "00002724273784",
+              "valid": true
+            },
+            {
+              "source": "product.additionalProductIdentities",
+              "identifier_type": "EAN",
+              "raw": "0002724273784",
+              "gtin14": "00002724273784",
+              "valid": true
+            },
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "0002724273784",
+              "gtin14": "00002724273784",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Sony DT 55-200mm f/4-5.6 SAM II A-Mount Zoom Lens SAL55200-2 55-200mm",
+        "image": "https://i.ebayimg.com/images/g/~wYAAeSwlXRq7bWm/s-l1600.jpg",
+        "image_catalog": "https://i.ebayimg.com/images/g/6WMAAMXQ2UVQ707I/s-l640.jpg",
+        "price_seen": {
+          "value": "46.99",
+          "currency": "USD",
+          "as_of": "2026-12-24T04:01:24Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/206679752505?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-24T04:01:24Z"
+    },
+    "canon-eos-1d-iv": {
+      "contamination_key": "canon-eos-1d-iv",
+      "vendor": "Canon",
+      "model": "eos 1d iv",
+      "gtin": "00013803119602",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "820447766378",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "body",
+      "marketplace_categories": {
+        "ebay_category_id": "31388"
+      },
+      "identity": {
+        "brand": "Canon",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": "aspect",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "0013803119602",
+              "gtin14": "00013803119602",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Canon EOS 1D Mark IV APS-H Digital Camera Body #152",
+        "image": "https://i.ebayimg.com/images/g/SDIAAeSwKrNrFmmf/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "490.20",
+          "currency": "USD",
+          "as_of": "2026-12-24T04:01:43Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/820447766378?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-24T04:01:43Z"
     }
   },
   "substrate": [
