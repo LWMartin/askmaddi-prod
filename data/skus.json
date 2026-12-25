@@ -1,7 +1,7 @@
 {
   "_description": "eBay-resolved canonical identity layer. Bridges to the editorial contamination registry via contamination_key; does not subsume it.",
   "version": "0.1.0",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "skus": {
     "peak-design-pro-tripod": {
       "contamination_key": "peak-design-pro-tripod",
@@ -73656,7 +73656,7 @@
       "gtin": null,
       "marketplace_ids": {
         "ebay_epid": "",
-        "ebay_legacy_item_id": "137963537159",
+        "ebay_legacy_item_id": "227674205845",
         "amazon_asin": null
       },
       "unspsc": null,
@@ -73665,45 +73665,30 @@
         "ebay_category_id": "179697"
       },
       "identity": {
-        "brand": "Zero Zero Robotics",
-        "mpn": "ZZ-H-1-001",
+        "brand": "HOVER",
+        "mpn": "Na",
         "gtin_provenance": {
           "chosen_source": null,
           "conflict": false,
           "observations": []
         },
-        "market_title": "HoverAir X1 Drone 2.7K HD AI Auto-Follow 125g Ready to Fly",
-        "image": "https://i.ebayimg.com/images/g/S04AAeSwRYlrB58U/s-l1600.jpg",
+        "market_title": "HOVERAir X1 Camera Drone Black 2.7K Video ",
+        "image": "https://i.ebayimg.com/images/g/BcwAAeSwMCprK1FN/s-l1600.jpg",
         "image_catalog": "",
         "price_seen": {
-          "value": "145.00",
+          "value": "150.00",
           "currency": "USD",
-          "as_of": "2026-11-26T04:47:18Z"
+          "as_of": "2026-12-25T04:45:53Z"
         }
       },
       "affiliate": {
-        "ebay_epn_url": "https://www.ebay.com/itm/137963537159?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8dbbPkfb1qyegSOgj6JTe%2FGC6x%2FoCQZ%2BGwy64fqxT8g9bnhugZ7g018O1UO3n0XKkue5icm184VrdCibFxhYjJItnM4sZ%2Foo1kk8RXkkBFbmAwxDumSTZBTbfCowMFPa7Oa0SNCi1H2tsYfJtcAZKdhz92WPbwldvF5fZO8h5pXecifHXiJVkEaUQEWbWhvtw%3D",
+        "ebay_epn_url": "https://www.ebay.com/itm/227674205845?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
         "amazon_asin": null
       },
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-12-03T22:01:04Z",
-      "rebind_rejected": {
-        "ts": "2026-12-18T04:45:49Z",
-        "item_id": "128197153291",
-        "title": "HOVERAir X1 Self-Flying Camera Drone – Brand New  only 1 left in Sealed Box -",
-        "price_seen": {
-          "value": "249.00",
-          "currency": "USD",
-          "as_of": "2026-12-18T04:45:49Z"
-        },
-        "signals": [
-          "mpn_wiped",
-          "category_flip"
-        ],
-        "hard": false
-      }
+      "resolved_at": "2026-12-25T04:45:53Z"
     },
     "sony-85mm": {
       "contamination_key": "sony-85mm",
@@ -79919,6 +79904,96 @@
       "source": "generated",
       "minted_needs_review": true,
       "resolved_at": "2026-12-24T04:01:43Z"
+    },
+    "canon-24-105mm-f3-5": {
+      "contamination_key": "canon-24-105mm-f3-5",
+      "vendor": "Canon",
+      "model": "24 105mm f3.5",
+      "gtin": "00013803240788",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "820395899519",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Canon",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": "aspect",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "0013803240788",
+              "gtin14": "00013803240788",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Canon EF 24-105mm F/3.5-5.6 IS STM (Canon EF mount) #340",
+        "image": "https://i.ebayimg.com/images/g/HaAAAeSw4qZrBqV3/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "289.00",
+          "currency": "USD",
+          "as_of": "2026-12-25T04:00:46Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/820395899519?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-25T04:00:46Z"
+    },
+    "zeiss-25mm-f2-8": {
+      "contamination_key": "zeiss-25mm-f2-8",
+      "vendor": "Zeiss",
+      "model": "25mm f2.8",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "336955569564",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Contax",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "[Almost Unused] Contax Carl Zeiss Distagon T* 25mm F2.8 MMJ Lens C/Y Mount JAPAN",
+        "image": "https://i.ebayimg.com/images/g/a9kAAeSwfEVrKonw/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "329.99",
+          "currency": "USD",
+          "as_of": "2026-12-25T06:00:42Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/336955569564?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-25T06:00:42Z"
     }
   },
   "substrate": [
