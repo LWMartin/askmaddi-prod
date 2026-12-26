@@ -1,7 +1,7 @@
 {
   "_description": "eBay-resolved canonical identity layer. Bridges to the editorial contamination registry via contamination_key; does not subsume it.",
   "version": "0.1.0",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "skus": {
     "peak-design-pro-tripod": {
       "contamination_key": "peak-design-pro-tripod",
@@ -67570,8 +67570,8 @@
       "model": "35mm f1.4",
       "gtin": "00027242921443",
       "marketplace_ids": {
-        "ebay_epid": "15044893527",
-        "ebay_legacy_item_id": "920113983285",
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "128269855002",
         "amazon_asin": null
       },
       "unspsc": null,
@@ -67581,7 +67581,7 @@
       },
       "identity": {
         "brand": "Sony",
-        "mpn": "SEL35F14GM",
+        "mpn": "",
         "gtin_provenance": {
           "chosen_source": "product.gtins",
           "conflict": false,
@@ -67616,38 +67616,23 @@
             }
           ]
         },
-        "market_title": "Sony FE 35mm f/1.4 GM Wide Angle Lens",
-        "image": "https://i.ebayimg.com/images/g/ae4AAeSwTbZqqwPn/s-l1600.jpg",
+        "market_title": "Sony FE 35mm F1.4 GM",
+        "image": "https://i.ebayimg.com/images/g/P5EAAeSwlSBrLrs-/s-l1600.jpg",
         "image_catalog": "https://i.ebayimg.com/images/g/qlcAAOSwwnVj7ftO/s-l1600.jpg",
         "price_seen": {
-          "value": "885.00",
+          "value": "999.00",
           "currency": "USD",
-          "as_of": "2026-11-08T04:00:53Z"
+          "as_of": "2026-12-26T04:00:40Z"
         }
       },
       "affiliate": {
-        "ebay_epn_url": "https://www.ebay.com/itm/920113983285?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9fLETTEYngMZzsCEEiXOCFVWa9q8Tx%2BM2dMtsfljU4evZCfM53YN7sy7GX%2BD0FN8eOjsaFZY3fC3fU0%2BZDSFG1tSHUUvIlxTcUcLG%2BgUWMLQNErSYaxnEJHGogwmiTWdbO%2BfVn%2FkQZEH0gSbj5uxxVvywm4l4TL8p20KXZRqz6x7VjpdD%2Fja0%2F%2B9pUQaN5BYg%3D",
+        "ebay_epn_url": "https://www.ebay.com/itm/128269855002?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
         "amazon_asin": null
       },
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-11-12T20:58:54Z",
-      "rebind_rejected": {
-        "ts": "2026-11-16T04:00:51Z",
-        "item_id": "227606927642",
-        "title": "Sony FE 35mm F1.4 GM G Master Full Frame E-Mount Prime Lens SEL35F14GM",
-        "price_seen": {
-          "value": "849.00",
-          "currency": "USD",
-          "as_of": "2026-11-16T04:00:51Z"
-        },
-        "signals": [
-          "mpn_wiped",
-          "category_flip"
-        ],
-        "hard": false
-      }
+      "resolved_at": "2026-12-26T04:00:40Z"
     },
     "olympus-75-300mm-f4.8": {
       "contamination_key": "olympus-75-300mm-f4.8",
@@ -79994,6 +79979,518 @@
       "source": "resolved",
       "minted_needs_review": false,
       "resolved_at": "2026-12-25T06:00:42Z"
+    },
+    "sigma-28-105mm-f3-8": {
+      "contamination_key": "sigma-28-105mm-f3-8",
+      "vendor": "Sigma",
+      "model": "28 105mm f3.8",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "236921053924",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Sigma",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Sigma 28-105mm F/3.8-5.6 Aspherical IF UC III Lens For Sony A Minolta AF  W/Hood",
+        "image": "https://i.ebayimg.com/images/g/8-YAAeSwdyxo9ZUH/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "34.99",
+          "currency": "USD",
+          "as_of": "2026-12-26T06:00:37Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/236921053924?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9rukUXz0NBuVB%2BUZwM5dfDgYCbinINg%2F5XmHvvZR45V1m4oRDxb720qGCFqOo60B7uIMTQKl5%2BsZB9TmdGsavWYTKSzr0c3WlZpVkfl5hqNff1OQGASxcHxbg%2FzuMSerFiW8j%2F56Lkm1AYZiquNhXJ5HT7dpHzJAspyf3gQek4ecRicB5G04wzQNB%2FT5Gdnks%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-26T06:00:37Z"
+    },
+    "voigtlander-35mm-f1-2": {
+      "contamination_key": "voigtlander-35mm-f1-2",
+      "vendor": "Voigtlander",
+      "model": "35mm f1.2",
+      "gtin": "04530076131422",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "327509161496",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Voigtlander",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": "aspect",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "4530076131422",
+              "gtin14": "04530076131422",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Voigtlander NOKTON 35mm F/1.2 ASPH. II VM (for Leica M mount) #781",
+        "image": "https://i.ebayimg.com/images/g/QhUAAeSwX81rIQRl/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "460.00",
+          "currency": "USD",
+          "as_of": "2026-12-26T04:02:37Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/327509161496?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-26T04:02:37Z"
+    },
+    "tamron-35-80mm-f2-8": {
+      "contamination_key": "tamron-35-80mm-f2-8",
+      "vendor": "Tamron",
+      "model": "35 80mm f2.8",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "920176147249",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Tamron",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Tamron Adaptall-2 SP 35-80mm f2.8-3.8 Lens Fully Tested [B+]",
+        "image": "https://i.ebayimg.com/images/g/8xIAAeSw8~9rBHKG/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "75.99",
+          "currency": "USD",
+          "as_of": "2026-12-26T04:02:59Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/920176147249?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-26T04:02:59Z"
+    },
+    "vecnos-iqui-ztq01-light-ultra": {
+      "contamination_key": "vecnos-iqui-ztq01-light-ultra",
+      "vendor": "Vecnos",
+      "model": "iqui ztq01 light ultra",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "237036870124",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "action_cam",
+      "marketplace_categories": {
+        "ebay_category_id": "11724"
+      },
+      "identity": {
+        "brand": "Vecnos",
+        "mpn": "VDCVEIQZTQ01",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "IQUI ZTQ01 Light and Ultra-Slim 360 Camera - SKU#2086319",
+        "image": "https://i.ebayimg.com/images/g/78oAAeSwWMBrLXzx/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "18.00",
+          "currency": "USD",
+          "as_of": "2026-12-26T04:03:26Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/237036870124?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-26T04:03:26Z"
+    },
+    "sony-75-300mm-f4-5": {
+      "contamination_key": "sony-75-300mm-f4-5",
+      "vendor": "Sony",
+      "model": "75 300mm f4.5",
+      "gtin": "00020388000058",
+      "marketplace_ids": {
+        "ebay_epid": "2302135263",
+        "ebay_legacy_item_id": "840200258964",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Sony",
+        "mpn": "SAL75300",
+        "gtin_provenance": {
+          "chosen_source": "product.gtins",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "product.gtins",
+              "identifier_type": "GTIN",
+              "raw": "0020388000058",
+              "gtin14": "00020388000058",
+              "valid": true
+            },
+            {
+              "source": "product.additionalProductIdentities",
+              "identifier_type": "UPC",
+              "raw": "0020388000058",
+              "gtin14": "00020388000058",
+              "valid": true
+            },
+            {
+              "source": "product.additionalProductIdentities",
+              "identifier_type": "EAN",
+              "raw": "0020388000058",
+              "gtin14": "00020388000058",
+              "valid": true
+            },
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "0020388000058",
+              "gtin14": "00020388000058",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Sony 75-300mm f/4.5-5.6 A-Mount Telephoto Zoom G Auto & Manual Lens,Zoom Lens",
+        "image": "https://i.ebayimg.com/images/g/ML0AAeSwiedrFtD8/s-l1600.jpg",
+        "image_catalog": "https://i.ebayimg.com/images/g/wkYAAOSwh51iieeP/s-l640.jpg",
+        "price_seen": {
+          "value": "71.99",
+          "currency": "USD",
+          "as_of": "2026-12-26T04:03:47Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/840200258964?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-26T04:03:47Z"
+    },
+    "manfrotto-element-mii-section-aluminum": {
+      "contamination_key": "manfrotto-element-mii-section-aluminum",
+      "vendor": "Manfrotto",
+      "model": "element mii section aluminum",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "318891373209",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "support",
+      "marketplace_categories": {
+        "ebay_category_id": "30093"
+      },
+      "identity": {
+        "brand": "Manfrotto",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Manfrotto Element MII 4-Section Aluminum Video Monopod",
+        "image": "https://i.ebayimg.com/images/g/gAsAAeSwy3Fqrnyw/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "55.00",
+          "currency": "USD",
+          "as_of": "2026-12-26T06:01:56Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/318891373209?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8O3B4zC8Gg2Q%2F7RP0K9A%2BF6IwzTddaasXSb3E3qHqEpotPmk%2FOy9qF8vBE%2BdaNq1SGKpnDvdLT%2BcXeXw118OFzFZOBnOvddl2FN0IQUv%2FIa9a3D3xhZf1JvT9WMkxtj1Jdc4pNIr44FLVLxbIVL785l4ToD3Dj3kU5ekN0jATZKbES%2BuG3Jd9xpqD3ZNmRuk0%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-26T06:01:56Z"
+    },
+    "canon-200e-speedlite-4aa": {
+      "contamination_key": "canon-200e-speedlite-4aa",
+      "vendor": "Canon",
+      "model": "200e speedlite 4aa",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "920254845022",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "48515"
+      },
+      "identity": {
+        "brand": "Canon",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Canon Speedlite 200E Shoe Mount Flash - TESTED",
+        "image": "https://i.ebayimg.com/images/g/OEwAAeSwhIJqAgYd/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "39.99",
+          "currency": "USD",
+          "as_of": "2026-12-26T06:02:13Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/920254845022?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BF9fX3nZ3vR0xlv88myUdVtTYUOO14Ewzf%2Fshl%2BAkegTYZLtGSMkTwwgEwJgPSbyUJLw8cJLaNbXYaf6bG4xmUvFvY%2BG%2FVT2MHrcdHRGn1uBG6A8%2BjbTGufkF4K98aGP1l6UTgdcAmMMWpBiBYHrq1JAhFvm9co5dBZAzwA0adhRfVwQHFC1xUtzV1XBMgXYk%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-26T06:02:13Z"
+    },
+    "insta360-link-2c-pro-4k": {
+      "contamination_key": "insta360-link-2c-pro-4k",
+      "vendor": "Insta360",
+      "model": "link 2c pro 4k",
+      "gtin": "00842126108631",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "198641796959",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "4616"
+      },
+      "identity": {
+        "brand": "Insta360",
+        "mpn": "CINSABPA-LINK2PRO01",
+        "gtin_provenance": {
+          "chosen_source": "aspect",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "842126108631",
+              "gtin14": "00842126108631",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Insta360 Link 2C Pro 4K AI Webcam 1/1.3 Sensor Graphite Black Sealed",
+        "image": "https://i.ebayimg.com/images/g/M90AAeSw2lNqqGbC/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "149.99",
+          "currency": "USD",
+          "as_of": "2026-12-26T06:02:32Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/198641796959?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FNwciY6sZulY8klHjnqzbIzc6r9k%2FMuvQHnBHC3l4l2UsGQEbbQDrHi7XrKKs1tPj3wMtgMDrB6rOGStDUGTDPafC3iaQCxi97PxWfeLI6b9dsyhdoz2ySNAAEEeAUi3g81Q3G%2FsJNjCGRemxTdo4349hMfoDFggkvoXIXcXvT2LIQLomumipZp9RQGQwEkX4%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-26T06:02:32Z"
+    },
+    "profoto-d30-500w-bi-color": {
+      "contamination_key": "profoto-d30-500w-bi-color",
+      "vendor": "Profoto",
+      "model": "d30 500w bi color",
+      "gtin": "07340027565957",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "146205527188",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "87637"
+      },
+      "identity": {
+        "brand": "Profoto",
+        "mpn": "901071",
+        "gtin_provenance": {
+          "chosen_source": "aspect",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "7340027565957",
+              "gtin14": "07340027565957",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "Profoto D30 500Ws Monolight",
+        "image": "https://i.ebayimg.com/images/g/LYsAAOSwqLtnPHCj/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "1795.00",
+          "currency": "USD",
+          "as_of": "2026-12-26T06:02:48Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/146205527188?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9E3Cu%2FteHDujBXJc522pxrlD8PmkU9nqLmXcldm5yvSQ%2Fvi%2BSaBruozDiaflmri3V28ex9rTY9bWxczVNUpxiCy9hs14y%2B6rTfJnbTMOhrvV4%2FskMBRwqVW5sHHV%2B9urCRwAvIftmNi8%2BrmDO9X%2FCH2ELaaZoEOVmLwA1cWT4RG%2BnECBjY5IUcegQtO4JE8Rk%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-26T06:02:48Z"
+    },
+    "profoto-d2-1000ws-airttl-monolight": {
+      "contamination_key": "profoto-d2-1000ws-airttl-monolight",
+      "vendor": "Profoto",
+      "model": "d2 1000ws airttl monolight",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "257909271574",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "87637"
+      },
+      "identity": {
+        "brand": "Profoto",
+        "mpn": "901013",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Profoto D2 1000Ws AirTTL Monolight (901013)",
+        "image": "https://i.ebayimg.com/images/g/6UkAAeSwQQBrKW7~/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "1400.00",
+          "currency": "USD",
+          "as_of": "2026-12-26T06:03:26Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/257909271574?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-26T06:03:26Z"
+    },
+    "dji-osmo-nano-2": {
+      "contamination_key": "dji-osmo-nano-2",
+      "vendor": "DJI",
+      "model": "osmo nano 2",
+      "gtin": "00190021140943",
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "366719452331",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "body",
+      "marketplace_categories": {
+        "ebay_category_id": "31388"
+      },
+      "identity": {
+        "brand": "DJI",
+        "mpn": "CP.OS.00000460.01",
+        "gtin_provenance": {
+          "chosen_source": "aspect",
+          "conflict": false,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "0190021140943",
+              "gtin14": "00190021140943",
+              "valid": true
+            }
+          ]
+        },
+        "market_title": "DJI Osmo Nano 128GB Action Camera Standard",
+        "image": "https://i.ebayimg.com/images/g/TRIAAeSwc~Rqxwl2/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "324.99",
+          "currency": "USD",
+          "as_of": "2026-12-26T08:00:26Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/366719452331?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-26T08:00:26Z"
     }
   },
   "substrate": [
