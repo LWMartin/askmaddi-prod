@@ -1,7 +1,7 @@
 {
   "_description": "eBay-resolved canonical identity layer. Bridges to the editorial contamination registry via contamination_key; does not subsume it.",
   "version": "0.1.0",
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "skus": {
     "peak-design-pro-tripod": {
       "contamination_key": "peak-design-pro-tripod",
@@ -79308,7 +79308,7 @@
       "gtin": "04905524923209",
       "marketplace_ids": {
         "ebay_epid": "",
-        "ebay_legacy_item_id": "377734445602",
+        "ebay_legacy_item_id": "327525751328",
         "amazon_asin": null
       },
       "unspsc": null,
@@ -79332,23 +79332,23 @@
             }
           ]
         },
-        "market_title": "Sony E 20mm F/2.8 SEL20F28 (APS-C / Sony E) #777",
-        "image": "https://i.ebayimg.com/images/g/FMkAAeSwR7VrIP~G/s-l1600.jpg",
+        "market_title": "Sony E 20mm F/2.8 SEL20F28 (APS-C / Sony E) #307",
+        "image": "https://i.ebayimg.com/images/g/o0UAAeSwa9lrLjki/s-l1600.jpg",
         "image_catalog": "",
         "price_seen": {
-          "value": "209.00",
+          "value": "202.00",
           "currency": "USD",
-          "as_of": "2026-12-19T06:03:35Z"
+          "as_of": "2026-12-27T04:03:10Z"
         }
       },
       "affiliate": {
-        "ebay_epn_url": "https://www.ebay.com/itm/377734445602?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "ebay_epn_url": "https://www.ebay.com/itm/327525751328?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
         "amazon_asin": null
       },
       "needs_review": true,
-      "source": "generated",
-      "minted_needs_review": true,
-      "resolved_at": "2026-12-19T06:03:35Z"
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-27T04:03:10Z"
     },
     "celestron-heavy-duty-tripod-cpc": {
       "contamination_key": "celestron-heavy-duty-tripod-cpc",
@@ -80491,6 +80491,88 @@
       "source": "generated",
       "minted_needs_review": true,
       "resolved_at": "2026-12-26T08:00:26Z"
+    },
+    "fujifilm-x-t6": {
+      "contamination_key": "fujifilm-x-t6",
+      "vendor": "Fujifilm",
+      "model": "x t6",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "880230799354",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "body",
+      "marketplace_categories": {
+        "ebay_category_id": "31388"
+      },
+      "identity": {
+        "brand": "Fujifilm",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "New Fujifilm X-T6 Digital Camera Body Only Black",
+        "image": "https://i.ebayimg.com/images/g/JAcAAeSw8StrK-hD/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "2300.00",
+          "currency": "USD",
+          "as_of": "2026-12-27T04:00:23Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/880230799354?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-27T04:00:23Z"
+    },
+    "leica-66mm-f2": {
+      "contamination_key": "leica-66mm-f2",
+      "vendor": "Leica",
+      "model": "66mm f2",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "880236443507",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Leica",
+        "mpn": "11099",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Leica Summicron-M 66mm f/2 11099 Limited Edition of 660 New Never Opened",
+        "image": "https://i.ebayimg.com/images/g/4dQAAeSwV0JrLyQB/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "27999.99",
+          "currency": "USD",
+          "as_of": "2026-12-27T04:01:15Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/880236443507?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-27T04:01:15Z"
     }
   },
   "substrate": [
