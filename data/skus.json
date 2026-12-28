@@ -1,7 +1,7 @@
 {
   "_description": "eBay-resolved canonical identity layer. Bridges to the editorial contamination registry via contamination_key; does not subsume it.",
   "version": "0.1.0",
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "skus": {
     "peak-design-pro-tripod": {
       "contamination_key": "peak-design-pro-tripod",
@@ -13177,7 +13177,7 @@
       "gtin": "00885170412385",
       "marketplace_ids": {
         "ebay_epid": "",
-        "ebay_legacy_item_id": "377011043100",
+        "ebay_legacy_item_id": "801016470437",
         "amazon_asin": null
       },
       "unspsc": null,
@@ -13187,7 +13187,7 @@
       },
       "identity": {
         "brand": "Panasonic",
-        "mpn": "IPCG9M2N",
+        "mpn": "",
         "gtin_provenance": {
           "chosen_source": "aspect",
           "conflict": false,
@@ -13201,23 +13201,23 @@
             }
           ]
         },
-        "market_title": "Panasonic LUMIX G9II Mirrorless Camera",
-        "image": "https://i.ebayimg.com/images/g/qQ0AAeSw0fJqjvlt/s-l1600.jpg",
+        "market_title": "Panasonic Lumix G9 II Mirrorless Camera Body, Excellent, Near Mint, Shutter 180",
+        "image": "https://i.ebayimg.com/images/g/pngAAeSwI7RrFzBL/s-l1600.jpg",
         "image_catalog": "",
         "price_seen": {
-          "value": "1497.99",
+          "value": "1349.00",
           "currency": "USD",
-          "as_of": "2026-08-27T23:18:39Z"
+          "as_of": "2026-12-28T04:02:04Z"
         }
       },
       "affiliate": {
-        "ebay_epn_url": "https://www.ebay.com/itm/377011043100?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2Bx7FeGbKEh5w4yFx9DHem0yLFbbYlQEbvVGMz81x3UotstiIRjsM9D2iZ%2FeLua0wB6YANka4el7uVMXLsDiWBPimi4Hn03hWfeS%2FeLCvmdxlm9ZwqA9g58KApIpJgoV28xgnTuypNAnEBDxgreN8%2F20Kx1ha6u%2BYjVdWAA2pdSPdwouxr9UAgooOo71U2mMzw%3D",
+        "ebay_epn_url": "https://www.ebay.com/itm/801016470437?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
         "amazon_asin": null
       },
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-08-29T02:34:36Z"
+      "resolved_at": "2026-12-28T04:02:04Z"
     },
     "sigma-200mm-f2": {
       "contamination_key": "sigma-200mm-f2",
@@ -55762,7 +55762,7 @@
       "gtin": null,
       "marketplace_ids": {
         "ebay_epid": "",
-        "ebay_legacy_item_id": "",
+        "ebay_legacy_item_id": "840229713617",
         "amazon_asin": null
       },
       "unspsc": null,
@@ -55773,51 +55773,44 @@
       "identity": {
         "brand": "Nikon",
         "mpn": "2029",
-        "mpn_provenance": {
-          "method": "wrong-listing-correction",
-          "reason": "card and all 43 sources are the Nikon Z70 (announced 2026-12-02, ships mid-December, so no Z70 listing existed); the bound listing, part number Z7IIBKUS, ePID and GTIN 018208016532 (Nikon item ref 01653 = Z 7II body) are the Z 7II. Z70 body part number 2029 per Nikon USA (/p/z70/2029) and B&H (MFR #2029)",
-          "tool": "fix_wrong_listing",
-          "corrected_from": "Z7IIBKUS"
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
         },
+        "market_title": "Nikon Z7 Mirrorless Digital Camera Body - 2.9K  Shutter Count",
+        "image": "https://i.ebayimg.com/images/g/558AAeSw7sRrJUHJ/s-l1600.jpg",
         "image_catalog": "https://askmaddi.com/images/heroes/nikon-z70.jpg",
+        "price_seen": {
+          "value": "999.00",
+          "currency": "USD",
+          "as_of": "2026-12-28T04:00:25Z"
+        },
         "image_provenance": {
           "method": "supplied-photo",
           "reason": "Nikon Z70 body photo supplied by Lee; spine held no photo after the 12-08 Z 7II listing was unbound",
           "tool": "set_card_photo",
           "at": "2026-12-14T20:44:27Z"
+        },
+        "mpn_provenance": {
+          "method": "wrong-listing-correction",
+          "reason": "card and all 43 sources are the Nikon Z70 (announced 2026-12-02, ships mid-December, so no Z70 listing existed); the bound listing, part number Z7IIBKUS, ePID and GTIN 018208016532 (Nikon item ref 01653 = Z 7II body) are the Z 7II. Z70 body part number 2029 per Nikon USA (/p/z70/2029) and B&H (MFR #2029)",
+          "tool": "fix_wrong_listing",
+          "corrected_from": "Z7IIBKUS"
         }
       },
       "affiliate": {
-        "ebay_epn_url": "",
+        "ebay_epn_url": "https://www.ebay.com/itm/840229713617?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2BDhM1EqOSDQYER7wbUA3j9prd9c3g2wSW%2FzCFCWF2iFsAreDd99lDXXgEnObm6pQPuPw6gxND3o9RrrTCimK8Ae3XocGYcMugqXqe976CqIPHZU0uqUMIHanSPHwVD603fDdg1jtBj9wiw0zBZr%2B6LhPBFrTnzHwr2be09kQaQ08wQm8THwRejTtifGaXaL3A%3D",
         "amazon_asin": null
       },
       "needs_review": true,
-      "source": "generated",
-      "minted_needs_review": true,
-      "resolved_at": "2026-10-21T04:02:27Z",
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-28T04:00:25Z",
       "overrides": {
         "display_name": "Nikon Z70",
         "body_type": "Mirrorless"
       },
-      "unbound_listings": [
-        {
-          "item_id": "206642264954",
-          "epid": "27041987056",
-          "affiliate_url": "https://www.ebay.com/itm/206642264954?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde86IXp%2BL1z2UgCWznfYrX5LCPCXiCBz5MwalXZ%2FRA%2BO0wWO2liGPeq7FpabGmySbFAZ4lPquhLz0U%2Bm69DHiL7NbjagzUOvmRWUQ1jW3eVcKqepfrXC%2F41GkCLM08MKJAgYL7SkdozHXnMgLmFE9HGm8lB%2B%2FjeuzmpT6igDt9IbsplHMh4jSuwnuBULJ0ROdYE%3D",
-          "unbound_at": "2026-12-08T21:30:52Z",
-          "market_title": "Nikon Z 7II 45.7MP Mirrorless Camera - Black (Body Only)CFexpress/SD/card reader",
-          "image": "https://i.ebayimg.com/images/g/a0IAAeSwyMBq2Coz/s-l1600.jpg",
-          "image_catalog": "https://i.ebayimg.com/images/g/We8AAOSw5oBlXNTM/s-l1600.jpg",
-          "price_seen": {
-            "value": "1550.00",
-            "currency": "USD",
-            "as_of": "2026-10-21T04:02:27Z"
-          },
-          "method": "unbind-wrong-product",
-          "reason": "card and all 43 sources are the Nikon Z70 (announced 2026-12-02, ships mid-December, so no Z70 listing existed); the bound listing, part number Z7IIBKUS, ePID and GTIN 018208016532 (Nikon item ref 01653 = Z 7II body) are the Z 7II. Z70 body part number 2029 per Nikon USA (/p/z70/2029) and B&H (MFR #2029)",
-          "tool": "fix_wrong_listing"
-        }
-      ],
       "cleared_gtins": [
         {
           "gtin": "00018208016532",
@@ -55857,6 +55850,25 @@
           },
           "cleared_at": "2026-12-08T21:30:52Z",
           "method": "clear-wrong-product-gtin",
+          "reason": "card and all 43 sources are the Nikon Z70 (announced 2026-12-02, ships mid-December, so no Z70 listing existed); the bound listing, part number Z7IIBKUS, ePID and GTIN 018208016532 (Nikon item ref 01653 = Z 7II body) are the Z 7II. Z70 body part number 2029 per Nikon USA (/p/z70/2029) and B&H (MFR #2029)",
+          "tool": "fix_wrong_listing"
+        }
+      ],
+      "unbound_listings": [
+        {
+          "item_id": "206642264954",
+          "epid": "27041987056",
+          "affiliate_url": "https://www.ebay.com/itm/206642264954?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde86IXp%2BL1z2UgCWznfYrX5LCPCXiCBz5MwalXZ%2FRA%2BO0wWO2liGPeq7FpabGmySbFAZ4lPquhLz0U%2Bm69DHiL7NbjagzUOvmRWUQ1jW3eVcKqepfrXC%2F41GkCLM08MKJAgYL7SkdozHXnMgLmFE9HGm8lB%2B%2FjeuzmpT6igDt9IbsplHMh4jSuwnuBULJ0ROdYE%3D",
+          "unbound_at": "2026-12-08T21:30:52Z",
+          "market_title": "Nikon Z 7II 45.7MP Mirrorless Camera - Black (Body Only)CFexpress/SD/card reader",
+          "image": "https://i.ebayimg.com/images/g/a0IAAeSwyMBq2Coz/s-l1600.jpg",
+          "image_catalog": "https://i.ebayimg.com/images/g/We8AAOSw5oBlXNTM/s-l1600.jpg",
+          "price_seen": {
+            "value": "1550.00",
+            "currency": "USD",
+            "as_of": "2026-10-21T04:02:27Z"
+          },
+          "method": "unbind-wrong-product",
           "reason": "card and all 43 sources are the Nikon Z70 (announced 2026-12-02, ships mid-December, so no Z70 listing existed); the bound listing, part number Z7IIBKUS, ePID and GTIN 018208016532 (Nikon item ref 01653 = Z 7II body) are the Z 7II. Z70 body part number 2029 per Nikon USA (/p/z70/2029) and B&H (MFR #2029)",
           "tool": "fix_wrong_listing"
         }
@@ -80578,6 +80590,47 @@
       "source": "generated",
       "minted_needs_review": true,
       "resolved_at": "2026-12-27T04:01:15Z"
+    },
+    "skydio-2-starter-cinema-upgrade-absolutely-no-signs-of-use": {
+      "contamination_key": "skydio-2-starter-cinema-upgrade-absolutely-no-signs-of-use",
+      "vendor": "Skydio",
+      "model": "2 Starter + Cinema Upgrade. Absolutely no signs of use.",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "227680429160",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "drone",
+      "marketplace_categories": {
+        "ebay_category_id": "179697"
+      },
+      "identity": {
+        "brand": "Skydio",
+        "mpn": "SDR35V1",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Skydio 2 Drone Starter kit + Cinema Upgrade. Absolutely no signs of use.",
+        "image": "https://i.ebayimg.com/images/g/hpAAAeSwaUdrMVA5/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "1000.00",
+          "currency": "USD",
+          "as_of": "2026-12-28T04:45:40Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/227680429160?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-28T04:45:40Z"
     }
   },
   "substrate": [
