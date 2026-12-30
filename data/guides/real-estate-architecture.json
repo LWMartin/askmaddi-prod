@@ -2808,6 +2808,13 @@
       ]
     },
     {
+      "card_id": "panasonic-lumix-g9-ii",
+      "display_name": "Panasonic lumix g9 ii",
+      "unknowns": [
+        "resolution_mp: resolution_mp not present on card"
+      ]
+    },
+    {
       "card_id": "panasonic-lumix-gh5-ii",
       "display_name": "Panasonic Lumix GH5 II",
       "unknowns": [
@@ -2880,6 +2887,13 @@
     {
       "card_id": "sony-a6300",
       "display_name": "Sony A6300",
+      "unknowns": [
+        "resolution_mp: resolution_mp not present on card"
+      ]
+    },
+    {
+      "card_id": "sony-a6400",
+      "display_name": "Sony a6400",
       "unknowns": [
         "resolution_mp: resolution_mp not present on card"
       ]
@@ -3005,9 +3019,9 @@
     }
   ],
   "counts": {
-    "in_scope": 119,
+    "in_scope": 121,
     "ranked": 16,
     "excluded": 2,
-    "pending_backfill": 101
+    "pending_backfill": 103
   }
 }

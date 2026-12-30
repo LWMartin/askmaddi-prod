@@ -7648,6 +7648,13 @@
       ]
     },
     {
+      "card_id": "hasselblad-65mm-f1-7",
+      "display_name": "Hasselblad 65mm f1.7",
+      "reasons": [
+        "require focal_length_mm >= 70: got 65"
+      ]
+    },
+    {
       "card_id": "leica-35mm-f1-4",
       "display_name": "Leica Summilux-M 35mm f/1.4",
       "reasons": [
@@ -8047,6 +8054,13 @@
       ]
     },
     {
+      "card_id": "sony-35mm-f1-4",
+      "display_name": "Sony 35mm f1.4",
+      "reasons": [
+        "require focal_length_mm >= 70: got 35"
+      ]
+    },
+    {
       "card_id": "sony-35mm-f2-8",
       "display_name": "Sony Sonnar T* FE 35mm f/2.8 ZA",
       "reasons": [
@@ -8141,9 +8155,9 @@
     }
   ],
   "counts": {
-    "in_scope": 153,
+    "in_scope": 155,
     "ranked": 54,
-    "excluded": 98,
+    "excluded": 100,
     "pending_backfill": 1
   }
 }

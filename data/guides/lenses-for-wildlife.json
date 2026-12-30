@@ -2929,6 +2929,13 @@
       ]
     },
     {
+      "card_id": "hasselblad-65mm-f1-7",
+      "display_name": "Hasselblad 65mm f1.7",
+      "reasons": [
+        "require focal_length_mm >= 300: got 65"
+      ]
+    },
+    {
       "card_id": "leica-100mm-f2-8",
       "display_name": "Leica APO-Macro-Elmarit-R 100mm f/2.8",
       "reasons": [
@@ -3489,6 +3496,13 @@
       ]
     },
     {
+      "card_id": "sony-35mm-f1-4",
+      "display_name": "Sony 35mm f1.4",
+      "reasons": [
+        "require focal_length_mm >= 300: got 35"
+      ]
+    },
+    {
       "card_id": "sony-35mm-f2-8",
       "display_name": "Sony Sonnar T* FE 35mm f/2.8 ZA",
       "reasons": [
@@ -3611,9 +3625,9 @@
     }
   ],
   "counts": {
-    "in_scope": 153,
+    "in_scope": 155,
     "ranked": 13,
-    "excluded": 139,
+    "excluded": 141,
     "pending_backfill": 1
   }
 }

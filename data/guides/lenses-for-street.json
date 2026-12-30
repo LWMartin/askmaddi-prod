@@ -7989,6 +7989,136 @@
       "rank": 57
     },
     {
+      "card_id": "sony-35mm-f1-4",
+      "display_name": "Sony 35mm f1.4",
+      "rankable": true,
+      "score": 1.6522,
+      "mention_boost": 0.0,
+      "rationale": [
+        {
+          "axis": "optical_performance",
+          "weight": 3,
+          "s": 0.2174,
+          "pos": 23,
+          "neg": 13,
+          "total": 46,
+          "confidence": "low",
+          "contested": false,
+          "thin": false,
+          "contribution": 0.6522,
+          "top_sources": [
+            {
+              "source_id": "cameralabs-sony-distagon-fe-35mm-f1-4-za-review",
+              "url": "https://www.cameralabs.com/sony-distagon-fe-35mm-f1-4-za-review/",
+              "witness": "firsthand",
+              "quote": "In my tests the Sony FE 35mm f1.4 ZA left a mixed impression: It’s pretty sharp in the center but."
+            },
+            {
+              "source_id": "cameralabs-sony-fe-35mm-f1-4-gm-review",
+              "url": "https://www.cameralabs.com/sony-fe-35mm-f1-4-gm-review/",
+              "witness": "unattested",
+              "quote": "maximum apertures and while their edges are crisp, there’s no harsh outlining."
+            },
+            {
+              "source_id": "dxomark-sony-carl-zeiss-distagon-t-fe-35mm-f1-4-za-lens-review-razor-sharp-germa",
+              "url": "https://www.dxomark.com/sony-carl-zeiss-distagon-t-fe-35mm-f1-4-za-lens-review-razor-sharp-german-precision/",
+              "witness": "unattested",
+              "quote": "T* FE 35mm f1.4 ZA Measurement: Top Sharpness and Transmission Achieving an overall DxOMark Score of 38, the FE 35mm f1.4 ranks 51 st for."
+            }
+          ],
+          "axis_display": "Optical Performance"
+        },
+        {
+          "axis": "handling",
+          "weight": 2,
+          "s": -0.2,
+          "pos": 2,
+          "neg": 3,
+          "total": 5,
+          "confidence": "low",
+          "contested": true,
+          "thin": true,
+          "contribution": -0.4,
+          "top_sources": [
+            {
+              "source_id": "cameralabs-sony-distagon-fe-35mm-f1-4-za-review",
+              "url": "https://www.cameralabs.com/sony-distagon-fe-35mm-f1-4-za-review/",
+              "witness": "unattested",
+              "quote": "shows that the features of the Sony FE 35mm f1.4 ZA are reasonably well balanced: It is a bit long for a 35mm prime lens."
+            }
+          ],
+          "axis_display": "Handling"
+        },
+        {
+          "axis": "bokeh",
+          "weight": 1,
+          "s": 0.4,
+          "pos": 4,
+          "neg": 0,
+          "total": 10,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 0.4,
+          "top_sources": [
+            {
+              "source_id": "cameralabs-sony-distagon-fe-35mm-f1-4-za-review",
+              "url": "https://www.cameralabs.com/sony-distagon-fe-35mm-f1-4-za-review/",
+              "witness": "unattested",
+              "quote": "Bokeh, and the de-clickable aperture-ring."
+            },
+            {
+              "source_id": "cameralabs-sony-fe-35mm-f1-4-gm-review",
+              "url": "https://www.cameralabs.com/sony-fe-35mm-f1-4-gm-review/",
+              "witness": "unattested",
+              "quote": "toward the centre are bitingly crisp, while the rendering of blurred areas is satisfyingly smooth with minimal outlining or textures in bokeh blobs."
+            },
+            {
+              "source_id": "dxomark-sony-carl-zeiss-distagon-t-fe-35mm-f1-4-za-lens-review-razor-sharp-germa",
+              "url": "https://www.dxomark.com/sony-carl-zeiss-distagon-t-fe-35mm-f1-4-za-lens-review-razor-sharp-german-precision/",
+              "witness": "unattested",
+              "quote": "The FE 35mm f1.4&rsquo;s aperture blades are of the circular variety to create attractive background bokeh effects, and the lens offers a minimum 12-inch."
+            }
+          ],
+          "axis_display": "Bokeh"
+        },
+        {
+          "axis": "color_rendition",
+          "weight": 1,
+          "s": 1.0,
+          "pos": 1,
+          "neg": 0,
+          "total": 1,
+          "confidence": "low",
+          "contested": false,
+          "thin": true,
+          "contribution": 1.0,
+          "top_sources": [
+            {
+              "source_id": "mirrorlessons-2015-04-24-sony-fe-35mm-1-4-review",
+              "url": "https://www.mirrorlessons.com/2015/04/24/sony-fe-35mm-1-4-review/",
+              "witness": "unattested",
+              "quote": "Colour rendering is great and."
+            }
+          ],
+          "axis_display": "Color Rendition"
+        }
+      ],
+      "missing_axes": [
+        "af_performance"
+      ],
+      "thin_axes": [
+        "handling",
+        "bokeh",
+        "color_rendition"
+      ],
+      "flags": [
+        "missing weighted axes: af_performance",
+        "thin (< 15 claims): handling, bokeh, color_rendition"
+      ],
+      "rank": 58
+    },
+    {
       "card_id": "canon-17-55mm-f2-8",
       "display_name": "Canon EF-S 17-55mm f/2.8 IS USM",
       "rankable": true,
@@ -8092,7 +8222,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, bokeh, color_rendition"
       ],
-      "rank": 58
+      "rank": 59
     },
     {
       "card_id": "canon-35mm-f1-4",
@@ -8240,7 +8370,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, bokeh, color_rendition"
       ],
-      "rank": 59
+      "rank": 60
     },
     {
       "card_id": "sigma-20mm-f1-4",
@@ -8343,7 +8473,7 @@
         "missing weighted axes: color_rendition, af_performance",
         "thin (< 15 claims): handling, bokeh"
       ],
-      "rank": 60
+      "rank": 61
     },
     {
       "card_id": "sigma-30mm-f1-4",
@@ -8452,7 +8582,7 @@
         "missing weighted axes: color_rendition, af_performance",
         "thin (< 15 claims): handling, bokeh"
       ],
-      "rank": 61
+      "rank": 62
     },
     {
       "card_id": "canon-32mm-f1-4",
@@ -8529,7 +8659,7 @@
         "missing weighted axes: handling, color_rendition, af_performance",
         "thin (< 15 claims): optical_performance, bokeh"
       ],
-      "rank": 62
+      "rank": 63
     },
     {
       "card_id": "voigtlander-21mm-f1-4",
@@ -8660,7 +8790,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh, color_rendition"
       ],
-      "rank": 63
+      "rank": 64
     },
     {
       "card_id": "canon-24mm-f1-4",
@@ -8778,7 +8908,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, bokeh, color_rendition"
       ],
-      "rank": 64
+      "rank": 65
     },
     {
       "card_id": "canon-16-28mm-f2-8",
@@ -8887,7 +9017,7 @@
         "missing weighted axes: color_rendition, af_performance",
         "thin (< 15 claims): handling, bokeh"
       ],
-      "rank": 65
+      "rank": 66
     },
     {
       "card_id": "canon-15mm-f2-8",
@@ -8985,7 +9115,7 @@
         "missing weighted axes: bokeh, af_performance",
         "thin (< 15 claims): optical_performance, handling, color_rendition"
       ],
-      "rank": 66
+      "rank": 67
     },
     {
       "card_id": "nikon-28mm-f2-8",
@@ -9138,7 +9268,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): bokeh, color_rendition"
       ],
-      "rank": 67
+      "rank": 68
     },
     {
       "card_id": "nikon-20mm-f1-8",
@@ -9275,7 +9405,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh, color_rendition"
       ],
-      "rank": 68
+      "rank": 69
     },
     {
       "card_id": "pentax-11-18mm-f2-8",
@@ -9405,7 +9535,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, bokeh, color_rendition"
       ],
-      "rank": 69
+      "rank": 70
     },
     {
       "card_id": "olympus-25mm-f1-8",
@@ -9530,7 +9660,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh, color_rendition"
       ],
-      "rank": 70
+      "rank": 71
     },
     {
       "card_id": "canon-50mm-f1-2",
@@ -9655,7 +9785,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh, color_rendition"
       ],
-      "rank": 71
+      "rank": 72
     },
     {
       "card_id": "sigma-10-18mm-f2-8",
@@ -9807,7 +9937,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): color_rendition"
       ],
-      "rank": 72
+      "rank": 73
     },
     {
       "card_id": "canon-16mm-f2-8",
@@ -9927,7 +10057,7 @@
         "missing weighted axes: color_rendition, af_performance",
         "thin (< 15 claims): bokeh"
       ],
-      "rank": 73
+      "rank": 74
     },
     {
       "card_id": "sigma-16mm-f1-4",
@@ -10052,7 +10182,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh, color_rendition"
       ],
-      "rank": 74
+      "rank": 75
     },
     {
       "card_id": "sigma-28-70mm-f2-8",
@@ -10161,7 +10291,7 @@
         "missing weighted axes: handling, af_performance",
         "thin (< 15 claims): bokeh, color_rendition"
       ],
-      "rank": 75
+      "rank": 76
     },
     {
       "card_id": "canon-50mm-f2-5",
@@ -10211,7 +10341,7 @@
         "missing weighted axes: handling, bokeh, color_rendition, af_performance",
         "thin (< 15 claims): optical_performance"
       ],
-      "rank": 76
+      "rank": 77
     },
     {
       "card_id": "canon-50mm-f1-8",
@@ -10365,7 +10495,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, bokeh, color_rendition"
       ],
-      "rank": 77
+      "rank": 78
     },
     {
       "card_id": "panasonic-25mm-f1-7",
@@ -10518,7 +10648,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, color_rendition"
       ],
-      "rank": 78
+      "rank": 79
     },
     {
       "card_id": "olympus-7-14mm-f2-8",
@@ -10637,7 +10767,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh, color_rendition"
       ],
-      "rank": 79
+      "rank": 80
     },
     {
       "card_id": "canon-28-70mm-f2-8",
@@ -10772,7 +10902,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, color_rendition"
       ],
-      "rank": 80
+      "rank": 81
     },
     {
       "card_id": "nikon-24mm-f1-8",
@@ -10897,7 +11027,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh, color_rendition"
       ],
-      "rank": 81
+      "rank": 82
     },
     {
       "card_id": "panasonic-15mm-f1-7",
@@ -11009,7 +11139,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, bokeh, color_rendition"
       ],
-      "rank": 82
+      "rank": 83
     },
     {
       "card_id": "canon-50mm-f1-4",
@@ -11156,7 +11286,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, color_rendition"
       ],
-      "rank": 83
+      "rank": 84
     },
     {
       "card_id": "nikon-35mm-f2-8",
@@ -11247,7 +11377,7 @@
         "missing weighted axes: handling, af_performance",
         "thin (< 15 claims): bokeh, color_rendition"
       ],
-      "rank": 84
+      "rank": 85
     },
     {
       "card_id": "sony-16mm-f1-8",
@@ -11363,7 +11493,7 @@
         "missing weighted axes: color_rendition, af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh"
       ],
-      "rank": 85
+      "rank": 86
     },
     {
       "card_id": "canon-20mm-f2-8",
@@ -11505,7 +11635,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): handling, bokeh, color_rendition"
       ],
-      "rank": 86
+      "rank": 87
     },
     {
       "card_id": "nikon-35mm-f1-8",
@@ -11618,7 +11748,7 @@
         "missing weighted axes: af_performance",
         "thin (< 15 claims): optical_performance, handling, bokeh, color_rendition"
       ],
-      "rank": 87
+      "rank": 88
     }
   ],
   "excluded": [
@@ -11794,6 +11924,13 @@
       "display_name": "Hasselblad XCD 21mm f/4",
       "reasons": [
         "require max_aperture <= 2.8: got 4"
+      ]
+    },
+    {
+      "card_id": "hasselblad-65mm-f1-7",
+      "display_name": "Hasselblad 65mm f1.7",
+      "reasons": [
+        "require focal_length_mm <= 50: got 65"
       ]
     },
     {
@@ -12105,9 +12242,9 @@
     }
   ],
   "counts": {
-    "in_scope": 153,
-    "ranked": 87,
-    "excluded": 64,
+    "in_scope": 155,
+    "ranked": 88,
+    "excluded": 65,
     "pending_backfill": 2
   }
 }

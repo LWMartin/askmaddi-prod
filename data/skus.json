@@ -1,7 +1,7 @@
 {
   "_description": "eBay-resolved canonical identity layer. Bridges to the editorial contamination registry via contamination_key; does not subsume it.",
   "version": "0.1.0",
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "skus": {
     "peak-design-pro-tripod": {
       "contamination_key": "peak-design-pro-tripod",
@@ -18058,11 +18058,31 @@
         },
         "market_title": "DJI Mavic 2 Zoom 4K Drone Body Only Used - Unbound, US Stock, 2-4 Day Ship",
         "image": "https://i.ebayimg.com/images/g/6VEAAeSwRvdqkU5h/s-l1600.jpg",
-        "image_catalog": "",
+        "image_catalog": "https://i.ebayimg.com/images/g/9y8AAOSw561g3GLZ/s-l640.jpg",
         "price_seen": {
           "value": "429.99",
           "currency": "USD",
           "as_of": "2026-09-03T21:53:35Z"
+        },
+        "image_provenance": {
+          "recovered_by": "image-second-pass",
+          "recovered_at": "2026-12-30T04:33:18Z",
+          "query": "DJI L1Z",
+          "winner": {
+            "item_id": "v1|920306019144|0",
+            "epid": "10026969286",
+            "title": "DJI Mavic 2 Zoom 4K Camera Drone L1Z"
+          },
+          "epid_match": false,
+          "inspected": [
+            {
+              "item_id": "v1|920306019144|0",
+              "epid": "10026969286",
+              "title": "DJI Mavic 2 Zoom 4K Camera Drone L1Z",
+              "had_catalog": true,
+              "accepted": true
+            }
+          ]
         }
       },
       "affiliate": {
@@ -80699,6 +80719,47 @@
       "source": "generated",
       "minted_needs_review": true,
       "resolved_at": "2026-12-29T04:00:25Z"
+    },
+    "sony-rx100-vi": {
+      "contamination_key": "sony-rx100-vi",
+      "vendor": "Sony",
+      "model": "rx100 vi",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "860271520081",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "body",
+      "marketplace_categories": {
+        "ebay_category_id": "31388"
+      },
+      "identity": {
+        "brand": "Sony",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "[Good, Shipping from California] Sony DSC-RX100 VI M6 - SN. 9015460",
+        "image": "https://i.ebayimg.com/images/g/Oj8AAeSwqxhrMkcy/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "709.00",
+          "currency": "USD",
+          "as_of": "2026-12-30T04:02:00Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/860271520081?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-30T04:02:00Z"
     }
   },
   "substrate": [
