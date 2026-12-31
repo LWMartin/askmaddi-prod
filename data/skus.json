@@ -1,7 +1,7 @@
 {
   "_description": "eBay-resolved canonical identity layer. Bridges to the editorial contamination registry via contamination_key; does not subsume it.",
   "version": "0.1.0",
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "skus": {
     "peak-design-pro-tripod": {
       "contamination_key": "peak-design-pro-tripod",
@@ -76984,7 +76984,7 @@
       "gtin": null,
       "marketplace_ids": {
         "ebay_epid": "",
-        "ebay_legacy_item_id": "397629760188",
+        "ebay_legacy_item_id": "287815459290",
         "amazon_asin": null
       },
       "unspsc": null,
@@ -76993,45 +76993,30 @@
         "ebay_category_id": "179697"
       },
       "identity": {
-        "brand": "HOVERAir",
+        "brand": "HOVER",
         "mpn": "HOVERAir X1 PROMAX",
         "gtin_provenance": {
           "chosen_source": null,
           "conflict": false,
           "observations": []
         },
-        "market_title": "HOVERAir X1 PROMAX Combo 8K Self-Flying Camera Bundle - SEALED - BRAND NEW!",
-        "image": "https://i.ebayimg.com/images/g/0MAAAeSw1fRpYIuL/s-l1600.jpg",
+        "market_title": "HOVERAir X1 PROMAX 8K Self-Flying  Camera Drone –Ready to Fly",
+        "image": "https://i.ebayimg.com/images/g/LVAAAeSwTLxrLXs0/s-l1600.jpg",
         "image_catalog": "",
         "price_seen": {
-          "value": "525.00",
+          "value": "500.00",
           "currency": "USD",
-          "as_of": "2026-12-09T04:46:51Z"
+          "as_of": "2026-12-31T04:46:25Z"
         }
       },
       "affiliate": {
-        "ebay_epn_url": "https://www.ebay.com/itm/397629760188?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde8q318j00zfoapn4fOSFUBYZdh7%2B7izrmP9cdcotq4kOJ00dGXB3fE3Tbe9kxum2fbZ8yGXgvme3TO0z7fmMvvZwLZ8ef3Np9ZYWS08xhg972yIgShKXpeY1Iam3FOZKWVa1hJY4u%2FDCrMxc18U7cYnzX5F2HC0Flh7CpOU0H4ZXLWV6EORf%2FTfimv0l56XzVE%3D",
+        "ebay_epn_url": "https://www.ebay.com/itm/287815459290?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
         "amazon_asin": null
       },
       "needs_review": true,
       "source": "resolved",
       "minted_needs_review": false,
-      "resolved_at": "2026-12-15T15:40:32Z",
-      "rebind_rejected": {
-        "ts": "2026-12-16T04:46:40Z",
-        "item_id": "128197153291",
-        "title": "HOVERAir X1 Self-Flying Camera Drone – Brand New in Sealed Box",
-        "price_seen": {
-          "value": "259.00",
-          "currency": "USD",
-          "as_of": "2026-12-16T04:46:40Z"
-        },
-        "signals": [
-          "mpn_wiped",
-          "category_flip"
-        ],
-        "hard": false
-      }
+      "resolved_at": "2026-12-31T04:46:25Z"
     },
     "leica-24-70mm-f2.8": {
       "contamination_key": "leica-24-70mm-f2.8",
@@ -80760,6 +80745,301 @@
       "source": "generated",
       "minted_needs_review": true,
       "resolved_at": "2026-12-30T04:02:00Z"
+    },
+    "sony-rx0-ii": {
+      "contamination_key": "sony-rx0-ii",
+      "vendor": "Sony",
+      "model": "rx0 ii",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "28048191110",
+        "ebay_legacy_item_id": "800971129859",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "body",
+      "marketplace_categories": {
+        "ebay_category_id": "31388"
+      },
+      "identity": {
+        "brand": "Sony",
+        "mpn": "DSCRX0M2",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Sony RX0 II 15.3 MP 1” Sensor Ultra-Compact Camera - Black",
+        "image": "https://i.ebayimg.com/images/g/EMsAAeSwkIVrCMUL/s-l1600.jpg",
+        "image_catalog": "https://i.ebayimg.com/images/g/cvsAAOSw2g5izo74/s-l640.jpg",
+        "price_seen": {
+          "value": "649.00",
+          "currency": "USD",
+          "as_of": "2026-12-31T04:00:43Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/800971129859?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-31T04:00:43Z"
+    },
+    "leica-100-400mm-f5": {
+      "contamination_key": "leica-100-400mm-f5",
+      "vendor": "Leica",
+      "model": "100 400mm f5",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "206655108274",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Leica",
+        "mpn": "11191",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Leica Vario-Elmar-SL 100-400mm f/5-6.3 Lens L-Mount",
+        "image": "https://i.ebayimg.com/images/g/iRUAAeSwIR1q3zfN/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "2349.95",
+          "currency": "USD",
+          "as_of": "2026-12-31T04:01:03Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/206655108274?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde9iwEELW5vEkQkXC19noIS0GW8u9A9IykbH9LaYFwIV9NyDtFte3A270a968vAPZmrrC1W1hPlppmhfLMRI2ftZk%2F5EGg%2BlzvoKlSqLCG45HZd3R5%2F8sNvGgGycXBce8G%2FHKa6ah4hNe%2BXl8dyfLLZXr4igJBnGxG%2BTb8WlYHCnkO98udSg5FWbztT7RJPyIM0%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-31T04:01:03Z"
+    },
+    "olympus-135mm-f2-8": {
+      "contamination_key": "olympus-135mm-f2-8",
+      "vendor": "Olympus",
+      "model": "135mm f2.8",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "407467447810",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "lens",
+      "marketplace_categories": {
+        "ebay_category_id": "3323"
+      },
+      "identity": {
+        "brand": "Olympus",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Late Version [Top MINT] Olympus OM-System Zuiko Auto-T 135mm f/2.8 MF Lens JAPAN",
+        "image": "https://i.ebayimg.com/images/g/4zAAAeSwT2FrNdmG/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "129.99",
+          "currency": "USD",
+          "as_of": "2026-12-31T06:00:22Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/407467447810?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "resolved",
+      "minted_needs_review": false,
+      "resolved_at": "2026-12-31T06:00:22Z"
+    },
+    "gopro-mission-pro": {
+      "contamination_key": "gopro-mission-pro",
+      "vendor": "GoPro",
+      "model": "mission pro",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "128227783606",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "action_cam",
+      "marketplace_categories": {
+        "ebay_category_id": "11724"
+      },
+      "identity": {
+        "brand": "GoPro",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "GoPro Mission 1 Pro Camera - Black - Brand New! Camera Only, No Accessories",
+        "image": "https://i.ebayimg.com/images/g/k-MAAeSwaelrDx5v/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "449.95",
+          "currency": "USD",
+          "as_of": "2026-12-31T04:01:39Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/128227783606?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-31T04:01:39Z"
+    },
+    "flashpoint-zoom-ttl-r2-flash": {
+      "contamination_key": "flashpoint-zoom-ttl-r2-flash",
+      "vendor": "Flashpoint",
+      "model": "zoom ttl r2 flash",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "267884672083",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "",
+      "marketplace_categories": {
+        "ebay_category_id": "48515"
+      },
+      "identity": {
+        "brand": "Flashpoint",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "Flashpoint R2 Zoom TTL II C Speedlight Flash for Canon",
+        "image": "https://i.ebayimg.com/images/g/IuoAAeSw2eZrMqpF/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "60.00",
+          "currency": "USD",
+          "as_of": "2026-12-31T04:01:53Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/267884672083?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-31T04:01:53Z"
+    },
+    "dji-mavic-1-pro-extras-amazing": {
+      "contamination_key": "dji-mavic-1-pro-extras-amazing",
+      "vendor": "DJI",
+      "model": "Mavic 1 Pro + Extras - Amazing !!!",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "405604571252",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "drone",
+      "marketplace_categories": {
+        "ebay_category_id": "179697"
+      },
+      "identity": {
+        "brand": "DJI",
+        "mpn": "",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": [
+            {
+              "source": "aspect",
+              "identifier_type": "UPC",
+              "raw": "Dose not apply",
+              "gtin14": null,
+              "valid": false
+            }
+          ]
+        },
+        "market_title": "DJI Mavic Pro/Platinum - Gimbal and Camera Assembly",
+        "image": "https://i.ebayimg.com/images/g/SkQAAOSwUHdnE3pd/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "98.00",
+          "currency": "USD",
+          "as_of": "2026-12-31T04:48:33Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/405604571252?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050&amdata=enc%3AAQALAAAAoCHNgUiiE%2FjQhlDTaMiAde%2FwefzcRc1QxR3KoVWCqNqbuIAgeVoGvdXU5jo%2B8iufvmAFRodQvddbNDyYWRubiTbNutlEmrHBgHs5HU4NmV9Rm%2FlIK1QZyC3%2Ff%2BsZzKrwx%2BvtGYHiSCh5JXfmtAVkn63HyDKxjzcri%2FY%2BIPBgr7FwWioN83wBTTmj2YPUvmhedcOJpu09%2BgxZk4kHEG9aO%2Bs%3D",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-31T04:48:33Z"
+    },
+    "hoverair-x1-promax-zz-h-1-004-follow-me": {
+      "contamination_key": "hoverair-x1-promax-zz-h-1-004-follow-me",
+      "vendor": "HoverAir",
+      "model": "X1 PROMAX ZZ-H-1-004 Follow-Me",
+      "gtin": null,
+      "marketplace_ids": {
+        "ebay_epid": "",
+        "ebay_legacy_item_id": "940206568370",
+        "amazon_asin": null
+      },
+      "unspsc": null,
+      "facet": "drone",
+      "marketplace_categories": {
+        "ebay_category_id": "179697"
+      },
+      "identity": {
+        "brand": "HOVERAir",
+        "mpn": "ZZ-H-1-004",
+        "gtin_provenance": {
+          "chosen_source": null,
+          "conflict": false,
+          "observations": []
+        },
+        "market_title": "HOVERAir X1 PROMAX ZZ-H-1-004 Follow-Me Drone",
+        "image": "https://i.ebayimg.com/images/g/IQgAAeSwcO9rNb2X/s-l1600.jpg",
+        "image_catalog": "",
+        "price_seen": {
+          "value": "399.99",
+          "currency": "USD",
+          "as_of": "2026-12-31T04:48:49Z"
+        }
+      },
+      "affiliate": {
+        "ebay_epn_url": "https://www.ebay.com/itm/940206568370?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339138080&customid=&toolid=10050",
+        "amazon_asin": null
+      },
+      "needs_review": true,
+      "source": "generated",
+      "minted_needs_review": true,
+      "resolved_at": "2026-12-31T04:48:50Z"
     }
   },
   "substrate": [
