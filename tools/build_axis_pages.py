@@ -66,8 +66,12 @@ def _pick_quotes(sentiment, face_quote, reviewers):
     seen = set()
 
     def _add(q):
+        # phantom-ops face_quote_rulings: a person read this clip. Hidden means
+        # wrong product, topic or side; shown is its whole-sentence version.
+        if q.get("quote_hidden"):
+            return
         sid = q.get("source_id")
-        text = (q.get("quote_excerpt") or "").strip()
+        text = (q.get("quote_shown") or q.get("quote_excerpt") or "").strip()
         if not text or sid in seen:
             return
         seen.add(sid)

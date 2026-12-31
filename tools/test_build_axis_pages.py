@@ -60,3 +60,12 @@ def test_lead_detail_axis_dedup(tmp_path):
             "lead_axes": [a], "detail_axes": [dict(a)]}  # same axis in both
     urls = ax.build_pages([card], str(tmp_path), "https://x.com")
     assert sum("image_quality" in u for u in urls) == 1  # one page, not two
+
+
+def test_a_hidden_clip_never_reaches_the_page_and_its_source_can_still_speak():
+    refs = [{"source_id": "a", "weight": 1.0, "quote_excerpt": "wrong lens", "quote_hidden": True},
+            {"source_id": "a", "weight": 0.9, "quote_excerpt": "right lens"},
+            {"source_id": "b", "weight": 0.8, "quote_excerpt": "raw fragment and",
+             "quote_shown": "A whole sentence."}]
+    rows = ax._pick_quotes({"sources": refs}, None, {})
+    assert [r["text"] for r in rows] == ["right lens", "A whole sentence."]
