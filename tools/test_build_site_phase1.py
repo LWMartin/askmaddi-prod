@@ -206,8 +206,9 @@ class TestDateClaimsDescribeTheAnalysisNotTheSources:
 
     def test_asof_uses_the_cards_date_not_todays(self):
         """The card was built in June; rendering it in July must not relabel
-        the analysis as current."""
-        assert str(datetime.now(timezone.utc).year) in asof_phrase(_card())
+        the analysis as current. The year is the CARD's too: asking for today's
+        year here failed the save gate at 00:00 UTC on 2027-01-01."""
+        assert "2026" in asof_phrase(_card())
         assert "June" in asof_phrase(_card())
 
     def test_no_date_claim_when_no_synthesis_date(self):
@@ -228,14 +229,14 @@ class TestDateClaimsDescribeTheAnalysisNotTheSources:
         html = render_page(_card())
         h1 = re.search(r"<h1[^>]*>(.*?)</h1>", html, re.S).group(1)
         assert "Sony A7 IV" in h1
-        assert str(datetime.now(timezone.utc).year) not in h1
+        assert "2026" not in h1
 
     def test_year_still_present_in_the_title(self):
         """The citation gain from a year in the title is real (~+30% per the
         spec) — it is kept, just attached to a claim we can defend."""
         html = render_page(_card())
         title = re.search(r"<title>(.*?)</title>", html, re.S).group(1)
-        assert str(datetime.now(timezone.utc).year) in title
+        assert "2026" in title
 
 
 class TestClaimScope:
