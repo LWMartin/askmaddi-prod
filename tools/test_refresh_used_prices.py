@@ -215,9 +215,12 @@ def test_boundary_on(monkeypatch, query, title, want):
     assert listing_matches(title, significant_tokens(query)) is want
 
 
-def test_boundary_is_off_by_default_and_off_keeps_containment(monkeypatch):
+def test_boundary_is_on_by_default_and_0_restores_containment(monkeypatch):
+    title, toks = "Nikon Nikkor Z 70-200mm f/2.8 VR S", significant_tokens("Nikon Z70")
     monkeypatch.delenv("MADDI_USED_BOUNDARY", raising=False)
-    assert listing_matches("Nikon Nikkor Z 70-200mm f/2.8 VR S", significant_tokens("Nikon Z70"))
+    assert not listing_matches(title, toks)
+    monkeypatch.setenv("MADDI_USED_BOUNDARY", "0")
+    assert listing_matches(title, toks)
 
 
 @pytest.mark.parametrize("query,title,_", BOUNDARY_CASES)
@@ -245,3 +248,100 @@ def test_measure_tool_reports_flips(tmp_path):
     assert r["off_bands"] and not r["on_bands"]              # newly gated
     assert len(r["dropped"]) == 3 and not r["added"]
     assert os.environ.get("MADDI_USED_BOUNDARY") is None     # switch restored
+
+
+# ── 2027-01-02: bracketed names, book grades, other makers' lenses ───────────
+import refresh_used_prices as rup  # noqa: E402
+
+
+def _listing(name, price, cond="Used"):
+    return {"name": name, "price": str(price), "currency": "USD", "condition": cond}
+
+
+def _card_file(tmp_path, name, category, bands=None, **pricing):
+    used = {"bands": bands or {}}
+    p = tmp_path / "c.json"
+    p.write_text(json.dumps({"identity": {"display_name": name, "category": category},
+                             "pricing": dict(pricing, used_market=used)}), encoding="utf-8")
+    return p
+
+
+def _bands(p):
+    return json.loads(p.read_text(encoding="utf-8"))["pricing"]["used_market"]["bands"]
+
+
+def test_parenthesis_is_not_searched_for_or_required(tmp_path):
+    p = _card_file(tmp_path, "Sony A7 IV (ILCE-7M4)", "body")
+    card = json.loads(p.read_text(encoding="utf-8"))
+    assert rup.used_query(card) == "Sony A7 IV"
+    items = [_listing("Sony a7 IV ILCE-7M4 33MP Body", 1500 + i) for i in range(3)]
+    assert rup.refresh_card(p, items) and _bands(p) == {"pre_owned": 1500.0}
+
+
+def test_used_query_keeps_an_authored_query_and_plain_names():
+    q = lambda name, **pr: rup.used_query({"identity": {"display_name": name}, "pricing": pr})
+    assert q("X (Y)", used_query="Mine (kept)") == "Mine (kept)"
+    assert q("Nikon 85mm f/1.4 (AF-S G / AF D / AI-S)") == "Nikon 85mm f/1.4"
+    assert q("Canon EOS R5") == "Canon EOS R5"
+    assert q("(only)") == "(only)"
+
+
+def test_books_never_price_a_camera():
+    books = [_listing("Canon EOS Rebel T2i / 550D For Dummies", 4.72, c)
+             for c in ("Very Good", "Good", "Acceptable", "Like New")]
+    cams = [_listing("Canon EOS Kiss X4 / Rebel T2i / 550D", 88 + i) for i in range(3)]
+    assert rup.compute_bands(books + cams, "Canon EOS 550D") == ({"pre_owned": 88.0}, 3)
+    assert rup.condition_slug("Very Good - Refurbished") == "refurbished"
+
+
+def test_another_makers_lens_never_prices_a_lens_card():
+    q = "Canon 24mm f/1.4"
+    items = [_listing("Rokinon 24mm f1.4 Canon EF Lens", 225)] + [
+        _listing("Canon EF 24mm f1.4 L II USM", 440 + i) for i in range(3)]
+    assert rup.compute_bands(items, q, lens=True)[0] == {"pre_owned": 440.0}
+    assert rup.compute_bands(items, q)[0] == {"pre_owned": 225.0}      # a body card: kits stay
+    assert rup.other_maker("Sigma 24mm f1.4 Art for Canon", "Sigma 24mm f/1.4") is None
+    assert rup.other_maker("Voigtl\u00e4nder Nokton 58mm for Nikon", "Nikon 58mm") == "voigtlander"
+    assert rup.other_maker("Sony Zeiss Sonnar 35mm", "Sony Sonnar 35mm") is None
+
+
+def test_price_set_by_another_maker_is_cleared_not_kept(tmp_path):
+    p = _card_file(tmp_path, "Nikon 58mm f/1.4", "lens", bands={"pre_owned": 355.99})
+    other = [_listing("Voigtlander Nokton 58mm f1.4 for Nikon", 356 + i) for i in range(7)]
+    assert rup.refresh_card(p, other, dry_run=True) and _bands(p) == {"pre_owned": 355.99}
+    assert rup.refresh_card(p, other) and _bands(p) == {}
+
+
+def test_a_merely_thin_night_keeps_the_price(tmp_path):
+    p = _card_file(tmp_path, "Nikon 58mm f/1.4", "lens", bands={"pre_owned": 900.0})
+    assert not rup.refresh_card(p, [_listing("Nikon AF-S 58mm f1.4 G", 910)])
+    assert _bands(p) == {"pre_owned": 900.0}
+
+
+def test_a7r_iv_never_prices_the_a7_iv(tmp_path):
+    p = _card_file(tmp_path, "Sony A7 IV (ILCE-7M4)", "body")
+    items = [_listing("Sony Alpha a7R IV-A 61MP Mirrorless Digital Camera Body", 687.29)] + [
+        _listing("Sony Alpha a7 IV Mirrorless Camera Body 33MP", 1200 + i) for i in range(3)]
+    assert rup.refresh_card(p, items) and _bands(p) == {"pre_owned": 1200.0}
+
+
+def test_bracketed_words_stay_the_cards_own():
+    name = "Nikon 85mm f/1.4 (AF-S G / AF D / AI-S)"
+    items = [_listing(t, 400) for t in ("Nikon AF NIKKOR 85mm f/1.4D IF",
+                                        "Nikon AF-S NIKKOR 85mm f/1.4G", "Nikon Ai-S 85mm f/1.4")]
+    assert rup.compute_bands(items, "Nikon 85mm f/1.4", lens=True, name=name)[1] == 3
+    assert rup.compute_bands(items, "Nikon 85mm f/1.4", lens=True)[1] == 1
+
+
+def test_price_set_by_a_longer_model_code_is_cleared(tmp_path):
+    p = _card_file(tmp_path, "Sony FE 400mm f/4.5 GM OSS", "lens", bands={"pre_owned": 1174.0})
+    zooms = [_listing("Sony FE 100-400mm F4.5-5.6 GM OSS Lens", 1174 + i) for i in range(9)]
+    assert rup.refresh_card(p, zooms) and _bands(p) == {}
+
+
+def test_a_junk_or_new_listing_is_not_grounds_to_clear(tmp_path):
+    p = _card_file(tmp_path, "Nikon 58mm f/1.4", "lens", bands={"pre_owned": 900.0})
+    assert not rup.refresh_card(p, [
+        _listing("Voigtlander 58mm f1.4 for Nikon", 400, "New"),
+        _listing("Voigtlander 58mm f1.4 lens cap for Nikon", 9)])
+    assert _bands(p) == {"pre_owned": 900.0}

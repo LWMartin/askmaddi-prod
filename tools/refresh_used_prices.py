@@ -62,10 +62,53 @@ from rebind_firewall import JUNK_PHRASES, JUNK_WORDS  # noqa: E402
 
 TITLE_BLACKLIST = list(JUNK_PHRASES) + list(JUNK_WORDS)
 
+# Independent lens makers whose titles name the camera brand they FIT ('Rokinon
+# 24mm f1.4 ... for Canon EF'). Every query token is in such a title, so the token
+# gate admits it, and being cheaper it sets the 'from' price (2026-12-08 capture:
+# canon-24mm-f1-4 from $225 was a Rokinon; 7 of 7 nikon-58mm-f1-4 listings were
+# Voigtlanders). Lens cards only: a camera sold WITH a Sigma lens is still that
+# camera. Zeiss is absent on purpose: Sony and Hasselblad lenses carry its name.
+INDEPENDENT_LENS_MAKERS = (
+    "7artisans", "bower", "brightin star", "irix", "laowa", "meike", "mitakon",
+    "neewer", "opteka", "pergear", "phoenix", "promaster", "quantaray", "rokinon",
+    "samyang", "sigma", "sirui", "soligor", "sunpak", "tamron", "tokina",
+    "ttartisan", "viltrox", "vivitar", "voigtlander", "yongnuo")
+_MAKER_RE = re.compile(r"(?<![a-z0-9])(" + "|".join(INDEPENDENT_LENS_MAKERS) + r")(?![a-z0-9])")
+
+
+def other_maker(title, query):
+    """An independent lens maker the title names and the query does not, or None."""
+    fold = lambda t: (t or "").lower().replace("\u00e4", "a")
+    own = set(_MAKER_RE.findall(fold(query)))
+    return next((m for m in _MAKER_RE.findall(fold(title)) if m not in own), None)
+
+
+def used_query(card):
+    """What to search for and match on: the card's own used_query, else its name
+    without the parenthesis. 'Sony A7 IV (ILCE-7M4)' made '(ilce-7m4)' a REQUIRED
+    title token, brackets included, so 'Sony a7 IV ILCE-7M4' was refused and the
+    price sat still from 2026-12-10."""
+    own = (card.get("pricing") or {}).get("used_query")
+    if own:
+        return own
+    name = card["identity"]["display_name"]
+    return re.sub(r"\s+", " ", re.sub(r"\([^)]*\)", " ", name)).strip() or name
+
+
+def is_lens(card):
+    return (card.get("identity") or {}).get("category") == "lens"
+
+
+# eBay grades books with these bare words; cameras and lenses come as 'Used',
+# 'Open box' or 'Very Good - Refurbished'. 'Canon EOS Rebel T2i/550D For Dummies'
+# ($4.72, 'Very Good') otherwise prices the camera.
+BOOK_GRADES = {"like new", "very good", "good", "acceptable"}
+
+
 # eBay condition strings -> band slug. None = excluded from used bands.
 def condition_slug(cond):
     c = (cond or "").strip().lower()
-    if not c:
+    if not c or c in BOOK_GRADES:
         return None
     if "parts" in c or "not working" in c:
         return None
@@ -94,10 +137,14 @@ class _Tokens(list):
     words = None
 
 
-def significant_tokens(query):
+def significant_tokens(query, name=None):
+    """`name`: the card's full name. Its bracketed words are not required, but they
+    are the card's own: 'Nikon 85mm f/1.4 (AF-S G / AF D / AI-S)' owns the 'd' in
+    'f/1.4D', which the boundary would otherwise read as another model."""
     toks = [t.lower() for t in re.split(r"[\s/|]+", query) if len(t) >= 2]
     out = _Tokens(t for t in toks if t not in TOKEN_STOPWORDS)
-    out.words = [w for w in re.split(r"[\s/|]+", (query or "").lower()) if w]
+    own = f"{query or ''} {name or ''}".lower()
+    out.words = [w for w in re.split(r"[\s/|()]+", own) if w]
     return out
 
 
@@ -127,10 +174,9 @@ def listing_matches(title, tokens):
 #   - a generation suffix ('II'..'X', 'Mark II') that is not a query token
 #     ('Z7 II' is the successor).
 # Word tokens without a digit keep containment (plurals, 'carbon' in 'carbon
-# fiber'). New subset of old: it only ever drops listings. Ships OFF until the
-# box measure passes (tools/measure_used_boundary.py; pre-registration in
-# phantom-ops claude/notes/2026-12-08-askmaddi-used-price-boundary-
-# preregistration.md). MADDI_USED_BOUNDARY=1 turns it on.
+# fiber'). New subset of old: it only ever drops listings. ON since 2027-01-02,
+# after the held-out pass (phantom-ops claude/notes/2026-12-08-askmaddi-used-
+# price-boundary-findings.md). MADDI_USED_BOUNDARY=0 turns it off.
 BOUNDARY_ENV = "MADDI_USED_BOUNDARY"
 # v2 (2026-12-08, after the v1 box measure FAILED at 62.5 % precision): bare 'x'
 # is not a suffix ("X Series", "X mount"); 'mark x' still is.
@@ -141,7 +187,7 @@ _RANGE_TAIL = re.compile(r"-(\d+)")
 
 def boundary_enabled():
     import os
-    return os.environ.get(BOUNDARY_ENV, "0") == "1"
+    return os.environ.get(BOUNDARY_ENV, "1") != "0"
 
 
 def _tok_re(tok):
@@ -213,15 +259,18 @@ def parse_price(item):
     return v
 
 
-def compute_bands(items, query):
-    """Filter gateway items -> (bands dict, sample_size). Empty dict if gated."""
-    tokens = significant_tokens(query)
+def compute_bands(items, query, lens=False, name=None):
+    """Filter gateway items -> (bands dict, sample_size). Empty dict if gated.
+    `lens`: the card is a lens, so another lens maker's listing is refused."""
+    tokens = significant_tokens(query, name)
     survivors = []  # (slug, price)
     for it in items:
         slug = condition_slug(it.get("condition"))
         if slug is None:
             continue
         if not listing_matches(it.get("name") or "", tokens):
+            continue
+        if lens and other_maker(it.get("name"), query):
             continue
         price = parse_price(it)
         if price is None:
@@ -244,6 +293,21 @@ def compute_bands(items, query):
     return bands, len(trimmed)
 
 
+def refused(item, query, lens=False, name=None):
+    """A used listing that carries every word of the query and is still another
+    product: another maker's lens, or a longer model code."""
+    title = item.get("name") or ""
+    if condition_slug(item.get("condition")) is None:
+        return False
+    if any(bad in title.lower() for bad in TITLE_BLACKLIST):
+        return False
+    tokens = significant_tokens(query, name)
+    t, t_nospace = title.lower(), re.sub(r"[\s\-]+", "", title.lower())
+    if not all(tok in t or re.sub(r"[\s\-]+", "", tok) in t_nospace for tok in tokens):
+        return False
+    return bool(lens and other_maker(title, query)) or not listing_matches(title, tokens)
+
+
 def fetch_gateway(gateway, query):
     url = f"{gateway.rstrip('/')}/ebay/search?" + urllib.parse.urlencode(
         {"q": query, "limit": FETCH_LIMIT}
@@ -256,10 +320,23 @@ def fetch_gateway(gateway, query):
 def refresh_card(path, items, dry_run=False):
     card = json.loads(path.read_text(encoding="utf-8"))
     pricing = card.setdefault("pricing", {})
-    query = pricing.get("used_query") or card["identity"]["display_name"]
+    query = used_query(card)
 
-    bands, n = compute_bands(items, query)
+    name = card["identity"]["display_name"]
+    bands, n = compute_bands(items, query, lens=is_lens(card), name=name)
     if not bands:
+        # Keeping the last price is right on a thin night, wrong when what thinned it
+        # out is another product: the last price may be that product's
+        # (sony-400mm-f4-5 from $1174, every match a 100-400). Then say nothing.
+        used = pricing.get("used_market") or {}
+        if used.get("bands") and any(
+                refused(it, query, is_lens(card), name) for it in items):
+            used.update({"bands": {}, "sample_size": n,
+                         "price_updated_at": datetime.now(timezone.utc).isoformat()})
+            print(f"  - {path.stem}: cleared ({n} survivors; other products' listings refused)")
+            if not dry_run:
+                path.write_text(json.dumps(card, indent=2, ensure_ascii=False), encoding="utf-8")
+            return True
         print(f"  ~ {path.stem}: gated ({n} survivors < {MIN_SAMPLE}) — used_market untouched")
         return False
 
@@ -301,8 +378,7 @@ def main():
     changed = 0
     for path in cards:
         card = json.loads(path.read_text(encoding="utf-8"))
-        query = (card.get("pricing", {}).get("used_query")
-                 or card["identity"]["display_name"])
+        query = used_query(card)
         if args.from_json:
             fx = Path(args.from_json) / f"{path.stem}.json"
             if not fx.exists():
