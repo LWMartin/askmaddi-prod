@@ -345,3 +345,17 @@ def test_a_junk_or_new_listing_is_not_grounds_to_clear(tmp_path):
         _listing("Voigtlander 58mm f1.4 for Nikon", 400, "New"),
         _listing("Voigtlander 58mm f1.4 lens cap for Nikon", 9)])
     assert _bands(p) == {"pre_owned": 900.0}
+
+
+@pytest.mark.parametrize("query,title,other", [
+    ("Nikon Nikkor 50mm f/2", "Nikon AF Nikkor 50mm f/1.8D", True),
+    ("Nikon Nikkor 50mm f/2", "Nikon Micro Nikkor 50mm F2.8", True),
+    ("Nikon Nikkor 50mm f/2", "Nikon Nikkor-H Auto 50mm f/2 Non-Ai", False),
+    ("Nikon Nikkor 50mm f/2", "Nikon NIKKOR 50mm 1:2 for F2 camera", False),
+    ("Nikon Nikkor 50mm f/2", "Nikon Nikkor 50mm F2.0 Ai", False),
+    ("Nikon Nikkor 50mm f/2", "Nikon Nikkor 50mm lens", False),
+    ("Nikon Nikkor 200mm f/4", "Nikon Nikkor 70-200mm f/4-5.6", False),
+    ("Canon 24mm f/1.4", "Canon 24mm f/2.8", False),            # '1.4' is a required word already
+])
+def test_whole_number_aperture(query, title, other):
+    assert rup.other_aperture(title, query) is other

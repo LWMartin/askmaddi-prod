@@ -83,6 +83,19 @@ def other_maker(title, query):
     return next((m for m in _MAKER_RE.findall(fold(title)) if m not in own), None)
 
 
+_APERTURE_RE = re.compile(r"(?<![a-z0-9])(?:f\s*/?\s*|1\s*:\s*)(\d+(?:\.\d+)?)(?!\d)")
+
+
+def other_aperture(title, query):
+    """Does the title name only other apertures than a whole-number one in the query?
+    'f/2' splits into one-letter words that are never required, so 'Nikon Nikkor
+    50mm f/2' also matched every 50mm f/1.8. 'f/2.8' is required as '2.8' already."""
+    norm = lambda t: {a[:-2] if a.endswith(".0") else a for a in _APERTURE_RE.findall((t or "").lower())}
+    want, named = norm(query), norm(title)
+    return (len(want) == 1 and "." not in next(iter(want))
+            and bool(named) and not (want & named))
+
+
 def used_query(card):
     """What to search for and match on: the card's own used_query, else its name
     without the parenthesis. 'Sony A7 IV (ILCE-7M4)' made '(ilce-7m4)' a REQUIRED
@@ -270,7 +283,7 @@ def compute_bands(items, query, lens=False, name=None):
             continue
         if not listing_matches(it.get("name") or "", tokens):
             continue
-        if lens and other_maker(it.get("name"), query):
+        if lens and (other_maker(it.get("name"), query) or other_aperture(it.get("name"), query)):
             continue
         price = parse_price(it)
         if price is None:
@@ -305,7 +318,7 @@ def refused(item, query, lens=False, name=None):
     t, t_nospace = title.lower(), re.sub(r"[\s\-]+", "", title.lower())
     if not all(tok in t or re.sub(r"[\s\-]+", "", tok) in t_nospace for tok in tokens):
         return False
-    return bool(lens and other_maker(title, query)) or not listing_matches(title, tokens)
+    return bool(lens and (other_maker(title, query) or other_aperture(title, query))) or not listing_matches(title, tokens)
 
 
 def fetch_gateway(gateway, query):
