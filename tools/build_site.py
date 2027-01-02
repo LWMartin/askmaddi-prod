@@ -2306,6 +2306,42 @@ def live_deal_count(out_dir):
         return 0
 
 
+# Spin-off page families Google is asked not to list (decided 2027-01-02).
+# Each page repeats a slice of a card in ~100-200 words; together they were ~9 in
+# 10 of our URLs, and Search Console showed 2,500 "Crawled - currently not
+# indexed". Visitors, Bing and the AI crawlers keep them: the tag names googlebot
+# only. robots.txt must NOT block these paths, or Google can never read the tag.
+GOOGLE_SKIP_FAMILIES = ("aspect", "where-they-split", "specs", "fit")
+GOOGLE_SKIP_TAG = '<meta name="googlebot" content="noindex">'
+
+
+def is_google_skip_url(url):
+    """True for a URL inside a family that carries GOOGLE_SKIP_TAG."""
+    path = url.split("://", 1)[-1]
+    parts = path.split("/")
+    return len(parts) > 1 and parts[1] in GOOGLE_SKIP_FAMILIES
+
+
+def mark_google_skip(out_dir):
+    """Put GOOGLE_SKIP_TAG on every page of GOOGLE_SKIP_FAMILIES under out_dir.
+
+    Works from the files on disk, not the list just built, so old pages the
+    corpus no longer builds are covered too. Idempotent. Returns pages changed."""
+    changed = 0
+    for fam in GOOGLE_SKIP_FAMILIES:
+        base = Path(out_dir) / fam
+        for page in (sorted(base.rglob("index.html")) if base.exists() else []):
+            html = page.read_text(encoding="utf-8")
+            if GOOGLE_SKIP_TAG in html:
+                continue
+            if "</title>" not in html:
+                raise ValueError(f"{page}: no </title> to place the googlebot tag after")
+            page.write_text(html.replace("</title>", "</title>\n" + GOOGLE_SKIP_TAG, 1),
+                            encoding="utf-8")
+            changed += 1
+    return changed
+
+
 def write_sitemap(out_dir, cards, guides=None, brands=None, vs_slugs=None,
                   surface_urls=None, deals_live=False):
     """browser/sitemap.xml — static pages + every card page + every use-case
@@ -2342,13 +2378,10 @@ def write_sitemap(out_dir, cards, guides=None, brands=None, vs_slugs=None,
         # is thin (it also carries noindex then — build_deals_page.py).
         entries += [url_el(f"{BASE_URL}/deals/")]
     if surface_urls:
-        # Long-tail derived surfaces (where-they-split / specs / fit) + their hubs.
-        # /aspect/ pages are EXCLUDED from the sitemap on purpose: ~1,288 thin
-        # programmatic combos dilute crawl budget on a young/low-authority domain
-        # and bury the real money-pages (cards + brand/fit/vs hubs). They stay on
-        # the site and remain reachable if internally linked — we just stop
-        # advertising them for crawl so Google spends its budget where it counts.
-        surface_urls = [u for u in surface_urls if "/aspect/" not in u]
+        # Price-band lists only. The GOOGLE_SKIP_FAMILIES pages stay live and
+        # linked but are left out: a sitemap lists pages we want listed.
+        # (indexnow_ping.py still sends Bing the ones it was sent before.)
+        surface_urls = [u for u in surface_urls if not is_google_skip_url(u)]
         entries += [url_el(u, home_mod) for u in sorted(set(surface_urls))]
 
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -3655,6 +3688,8 @@ def main():
         # newly-built/priced card auto-appears in its bands on this whole-corpus
         # run — no per-card sorting step. Returns absolute URLs already.
         _pb_urls = _pb.build_pages(cards, guides, str(out), BASE_URL)
+        n_skip = mark_google_skip(out)
+        print(f"  \u2713 googlebot noindex \u2192 {n_skip} spin-off page(s) tagged")
         surface_urls = (_surface_urls(_dp) + _surface_urls(_sp)
                         + _surface_urls(_fp) + list(_pb_urls) + list(_ap))
         # guide → which price-bands actually got a page, for the guide→band

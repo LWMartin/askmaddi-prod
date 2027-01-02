@@ -50,6 +50,18 @@ def find_key(browser_dir):
     return hits[0].stem
 
 
+# Spin-off families kept out of the sitemap since 2027-01-02 for Google's sake
+# (build_site.GOOGLE_SKIP_FAMILIES). Bing was always told about these three, and
+# still is. /aspect/ was never submitted and stays that way.
+BING_ONLY_FAMILIES = ("where-they-split", "specs", "fit")
+
+
+def bing_only_urls(browser_dir):
+    return [f"https://{HOST}/{fam}/{page.parent.name}/"
+            for fam in BING_ONLY_FAMILIES
+            for page in sorted((Path(browser_dir) / fam).glob("*/index.html"))]
+
+
 def sitemap_urls(sitemap_path):
     root = ET.parse(sitemap_path).getroot()
     urls = [el.text.strip() for el in root.findall(".//sm:loc", _SM_NS)
@@ -94,6 +106,7 @@ def main():
     try:
         key = find_key(browser)
         urls = sitemap_urls(browser / "sitemap.xml")
+        urls += [u for u in bing_only_urls(browser) if u not in set(urls)]
         ok = submit(urls, key, dry_run=args.dry_run)
         return 0 if ok else (1 if args.strict else 0)
     except SystemExit:
