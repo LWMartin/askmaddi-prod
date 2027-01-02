@@ -84,12 +84,10 @@ def vs_slug(card_a, card_b):
 def _product_jsonld(card):
     ident = card.get('identity', {}) or {}
     obj = {
-        '@type': 'Product',
+        '@type': 'Thing',     # a mention, not a snippet: see build_site.webpage_jsonld
         'name': ident.get('display_name', ''),
         'url': B.abs_url(f"/cards/{card['card_id']}/"),
     }
-    if ident.get('brand'):
-        obj['brand'] = {'@type': 'Brand', 'name': ident['brand']}
     return obj
 
 

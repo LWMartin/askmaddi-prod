@@ -1403,7 +1403,10 @@ def webpage_jsonld(card, canonical_url):
         "@type": "WebPage",
         "name": f"{ident['display_name']} — review synthesis",
         "url": canonical_url,
-        "about": {"@type": "Product", "name": ident["display_name"]},
+        # Thing, not Product: Google reads every Product node as a product snippet
+        # and demands offers/review on it (GSC, 2027-01-02). The page's one Product
+        # is schema_org_jsonld's.
+        "about": {"@type": "Thing", "name": ident["display_name"], "url": canonical_url},
         "description": METHOD_SUMMARY,
         "publisher": {
             "@type": "Organization",

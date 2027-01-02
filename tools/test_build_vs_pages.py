@@ -162,7 +162,7 @@ def test_canonical_url_and_jsonld():
     assert "/vs/alpha-one-vs-beta-two/" in html
     assert "application/ld+json" in html
     # both products are described in structured data
-    assert html.count('"Product"') >= 2 or '"ItemList"' in html
+    assert '"ItemList"' in html and '"Product"' not in html
 
 
 def test_year_and_asof_stamp_surfaced():

@@ -211,7 +211,7 @@ def _card_jsonld(card, canonical, base_url):
         "headline": f"Where reviewers push back on {name}",
         "url": canonical,
         "mainEntityOfPage": canonical,
-        "about": {"@type": "Product", "name": name,
+        "about": {"@type": "Thing", "name": name,      # see build_site.webpage_jsonld
                   "url": f"{base_url}/cards/{card['card_id']}/"},
         "isPartOf": {"@type": "WebSite", "name": SITE_NAME, "url": base_url + "/"},
     }

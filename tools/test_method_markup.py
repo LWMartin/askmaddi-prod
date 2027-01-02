@@ -40,3 +40,16 @@ def test_sitemap_llms_and_footers_point_to_method(tmp_path):
     assert src.count('href="/method/">Our method') >= 6
     page = (ROOT / "browser" / "method" / "index.html").read_text()
     assert "<h1>How AskMaddi counts reviews</h1>" in page and "ratingValue" not in page
+
+
+def test_no_page_type_emits_a_bare_product():
+    """Google treats every Product node as a product snippet and wants offers,
+    review or aggregateRating on it (Search Console critical issue, 2027-01-02).
+    Only the card page's own schema_org_jsonld may say Product."""
+    import re
+    from pathlib import Path
+    tools = Path(__file__).resolve().parent
+    found = {p.name: len(re.findall(r"""['"]@type['"]\s*:\s*['"]Product['"]""", p.read_text(encoding="utf-8")))
+             for p in tools.glob("build_*.py")}
+    assert {k: n for k, n in found.items() if n} == {"build_site.py": 1}
+

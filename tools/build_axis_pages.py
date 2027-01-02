@@ -113,7 +113,7 @@ def _jsonld(base_url, canonical, product, aspect, sent):
         "@type": "WebPage",
         "url": canonical,
         "name": f"{product}: {aspect} — what reviewers say",
-        "about": {"@type": "Product", "name": product},
+        "about": {"@type": "Thing", "name": product},   # see build_site.webpage_jsonld
         "description": (f"{sent.get('pos', 0)} positive, {sent.get('neu', 0)} mixed, "
                         f"{sent.get('neg', 0)} critical mentions of {aspect.lower()} "
                         f"across {len(sent.get('sources') or [])} sources."),
